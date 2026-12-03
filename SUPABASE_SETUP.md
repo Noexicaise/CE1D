@@ -55,3 +55,15 @@ Les clés locales V1/V2 sont conservées :
 - `cap-ce1d-2027-progress-v1`
 - `cap-ce1d-2027-usage-v1`
 Les progrès enregistrés sur le même navigateur et la même origine sont repris. Fais quand même un export JSON depuis la V2 avant la mise à jour par précaution.
+
+
+## Version 5.0.0 – évolutions
+- Objectif hebdomadaire de 90 minutes et badges de motivation.
+- Entraînement adaptatif qui priorise les chapitres fragiles ou non encore travaillés.
+- Export PDF des fiches de théorie par chapitre, par matière ou pour l'ensemble du programme (via Imprimer > Enregistrer au format PDF).
+- Rapport parent complet ou hebdomadaire exportable en PDF.
+- Profils multiples d'élèves rattachés au même compte parent Supabase. Les profils et leurs données sont conservés dans le JSONB `progress` de la ligne `ce1d_progress`; aucune migration SQL supplémentaire n'est nécessaire.
+- Les profils sont des espaces de travail séparés sous un même compte parent, et non des comptes élèves avec authentification indépendante. Le sélecteur n'est pas une barrière de confidentialité. Pour un établissement ou une vraie plateforme multi-tenant, prévoir ultérieurement une table `students`, une table de liaison parent/élève et des comptes Auth distincts avec RLS dédiée.
+
+### Mise à jour
+Remplacer les fichiers de l'archive dans le dépôt GitHub existant, puis Commit et Push. Conserver `supabase-config.js`. Le service worker a une nouvelle version pour forcer le renouvellement du cache.

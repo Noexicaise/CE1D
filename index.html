@@ -9,14 +9,30 @@
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,input{font:inherit}button{cursor:pointer}header{background:linear-gradient(130deg,#173b34,#28715f);color:#fff;padding:18px max(16px,calc((100vw - 1060px)/2)) 24px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{font-weight:850;letter-spacing:.3px}.tag{border:1px solid #ffffff70;border-radius:99px;padding:5px 10px;font-size:12px}.hero{display:flex;align-items:center;gap:17px;margin-top:22px}.avatar{width:88px;height:88px;object-fit:cover;border-radius:50%;border:3px solid #fff;box-shadow:0 4px 18px #0003}.hero h1{font-size:clamp(25px,5vw,36px);line-height:1.1;margin:0 0 6px}.hero p{margin:0;color:#d9ebe4}.header-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}.header-actions button{background:#ffffff18;color:#fff;border:1px solid #ffffff55;border-radius:10px;padding:8px 12px;font-weight:650}
 main{max-width:1060px;margin:auto;padding:20px 16px 54px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.stat,.panel,.subject,.chapter,.lesson,.question,.result,.admin-card{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}.stat{padding:13px}.stat b{display:block;font-size:23px}.stat span{font-size:12px;color:var(--muted)}.section-title{display:flex;align-items:end;justify-content:space-between;gap:10px;margin:25px 0 12px}.section-title h2{font-size:20px;margin:0}.section-title small{color:var(--muted)}.subjects{display:grid;grid-template-columns:repeat(4,1fr);gap:11px}.subject{padding:15px;text-align:left;color:var(--ink);border:2px solid var(--line)}.subject.active,.subject:hover{border-color:var(--green)}.subject .emoji{font-size:25px}.subject strong{display:block;margin:6px 0 2px}.subject small{color:var(--muted)}.progress{height:7px;background:#e8eeeb;border-radius:10px;overflow:hidden;margin-top:10px}.progress i{display:block;height:100%;background:var(--green);width:0}.panel{padding:18px;margin-top:16px}.panel-head{display:flex;align-items:center;justify-content:space-between;gap:12px}.panel h2{font-size:22px;margin:0}.muted{color:var(--muted)}.chapter-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:14px}.chapter{padding:14px;box-shadow:none;text-align:left;color:var(--ink)}.chapter strong{display:block}.chapter small{color:var(--muted)}.actions{display:flex;flex-wrap:wrap;gap:8px;margin:15px 0}.btn{border:1px solid var(--line);background:#fff;color:var(--ink);padding:10px 14px;border-radius:11px;font-weight:650}.btn.primary{background:var(--green);color:white;border-color:var(--green)}.btn.soft{background:var(--green2);border-color:#cfe3d9;color:var(--green)}.btn:disabled{opacity:.45;cursor:not-allowed}.lesson,.question{padding:20px;box-shadow:none;margin-top:14px}.lesson h3{margin:0 0 10px}.lesson h4{margin:18px 0 6px}.lesson ul,.lesson ol{padding-left:22px}.formula{background:#f1f6f3;padding:12px;border-radius:10px;font-weight:650}.qmeta{display:flex;justify-content:space-between;color:var(--muted);font-size:13px}.qtext{font-size:18px;font-weight:700;margin:14px 0}.choices{display:grid;gap:9px}.choice{padding:12px;border:1px solid var(--line);border-radius:11px;background:white;text-align:left;color:var(--ink)}.choice.selected{border:2px solid var(--green);background:var(--green2);padding:11px}.choice:disabled{cursor:default}.feedback{margin-top:14px;padding:14px;border-radius:12px;background:#f1f6f3;border:1px solid var(--line)}.feedback.good{background:#e8f4ec;border-color:#c6e4ce}.feedback.bad{background:#fff2ef;border-color:#f0d1ca}.result{padding:20px;margin-top:14px}.score{font-size:38px;font-weight:850;color:var(--green)}.hidden{display:none!important}.back{background:none;border:0;color:var(--green);font-weight:700;padding:4px 0}.badge{display:inline-block;background:var(--green2);color:var(--green);padding:4px 9px;border-radius:99px;font-size:12px;font-weight:750}.admin-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.admin-card{padding:15px;box-shadow:none}.admin-card h3{margin:0 0 8px;font-size:16px}.barrow{display:grid;grid-template-columns:110px 1fr 42px;gap:9px;align-items:center;margin:10px 0;font-size:13px}.bar{height:9px;border-radius:9px;background:#e8eeeb;overflow:hidden}.bar i{display:block;height:100%;background:var(--green)}table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:9px 6px;border-bottom:1px solid var(--line);text-align:left}th{color:var(--muted)}.field{width:100%;padding:10px;border:1px solid var(--line);border-radius:10px;background:white}.notice{padding:12px;background:#fff7e6;border:1px solid #f0dfb5;border-radius:12px;color:#604c20;font-size:13px}.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#193c34;color:white;padding:10px 16px;border-radius:12px;box-shadow:var(--shadow);z-index:5}.hidden{display:none!important}footer{max-width:1060px;margin:auto;padding:0 16px 28px;color:var(--muted);font-size:12px}
 @media(max-width:720px){.subjects{grid-template-columns:repeat(2,1fr)}.stats{grid-template-columns:repeat(2,1fr)}.chapter-grid,.admin-grid{grid-template-columns:1fr}.hero{align-items:flex-start}.avatar{width:74px;height:74px}.barrow{grid-template-columns:90px 1fr 38px}}
+
+/* V5 : progression adaptative, profils et fiches */
+.profilebar{display:flex;align-items:center;gap:8px;margin-top:12px;flex-wrap:wrap}
+.profilebar select{max-width:210px;border:1px solid #ffffff70;background:#ffffff18;color:white;border-radius:10px;padding:8px}
+.profilebar option{color:#1d302b}
+.feature-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.feature-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;box-shadow:var(--shadow)}
+.badges{display:flex;gap:8px;flex-wrap:wrap}.achievement{background:#fff7e6;border:1px solid #f0dfb5;border-radius:12px;padding:8px 11px;font-size:13px;font-weight:700}
+.weekbar{height:12px;background:#e8eeeb;border-radius:99px;overflow:hidden}.weekbar i{display:block;height:100%;background:var(--green)}
+.subject-trend{display:flex;align-items:end;gap:4px;height:68px;margin:10px 0}.subject-trend i{flex:1;background:#1d6254;border-radius:4px 4px 0 0;min-height:3px}
+@media(max-width:720px){.feature-grid{grid-template-columns:1fr}.profilebar select{max-width:100%}}
+@media print{header,.header-actions,.profilebar,button,.no-print,footer{display:none!important}body{background:white}.lesson{box-shadow:none;border:0}.print-page{break-after:page}}
 </style></head><body>
-<header><div class="top"><div class="brand">🌱 CAP CE1D 2027</div><span class="tag">Espace personnel</span></div><div class="hero"><img class="avatar" src="maya-avatar.jpg" alt="Avatar de Maya"><div><h1>Bonjour Maya ! 👋</h1><p>Chaque petit pas te rapproche de ton objectif.</p></div></div><div class="header-actions"><button id="homeBtn">🏡 Mon parcours</button><button id="examBtn">📝 Examens blancs</button><button id="parentBtn">🔐 Espace parent</button></div></header>
+<header><div class="top"><div class="brand">🌱 CAP CE1D 2027</div><span class="tag">Espace personnel</span></div><div class="hero"><img class="avatar" src="maya-avatar.jpg" alt="Avatar de Maya"><div><h1 id="heroName">Bonjour Maya ! 👋</h1><p>Chaque petit pas te rapproche de ton objectif.</p></div></div><div class="profilebar"><label for="studentSelect">Profil élève</label><select id="studentSelect" aria-label="Choisir le profil élève"></select><span class="tag" id="profileCloudStatus">Profil familial</span></div><div class="header-actions"><button id="homeBtn">🏡 Mon parcours</button><button id="examBtn">📝 Examens blancs</button><button id="parentBtn">🔐 Espace parent</button></div></header>
 <main>
 <div id="homeView">
  <div class="stats"><div class="stat"><b id="totalDone">0</b><span>exercices terminés</span></div><div class="stat"><b id="average">—</b><span>réussite moyenne</span></div><div class="stat"><b id="totalTime">0 min</b><span>temps de révision</span></div><div class="stat"><b id="streak">0</b><span>jours actifs</span></div></div>
  <div class="section-title"><h2>Mes progrès par matière</h2><small>Mes résultats récents</small></div><div class="admin-grid" id="homeSubjectStats"></div>
  <div class="section-title"><h2>Choisis ta matière</h2><small>4 matières à travailler régulièrement</small></div><div class="subjects" id="subjects"></div>
- <section class="panel" id="workspace"><div class="panel-head"><div><div class="muted" id="subjectEyebrow">TON PARCOURS</div><h2 id="subjectTitle">Bienvenue Maya !</h2></div><span id="subjectIcon" style="font-size:30px">📚</span></div><p class="muted" id="subjectIntro">Choisis une matière pour découvrir tes chapitres.</p><div class="chapter-grid" id="chapters"></div></section>
+ <section class="feature-grid" style="margin-top:16px">
+ <div class="feature-card"><h3>🎯 Mon objectif de la semaine</h3><p class="muted" id="weeklyGoalText">0 / 90 minutes de révision</p><div class="weekbar"><i id="weeklyGoalBar" style="width:0%"></i></div><p class="muted" style="font-size:12px">Un peu de régularité chaque semaine fait la différence.</p></div>
+ <div class="feature-card"><h3>🏅 Mes réussites</h3><div class="badges" id="achievementBadges"><span class="muted">Tes premiers badges arrivent bientôt !</span></div><div class="actions"><button class="btn soft" id="adaptiveBtn">✨ Mon entraînement personnalisé</button><button class="btn" id="theoryPdfBtn">📄 Fiches théorie en PDF</button></div></div>
+</section>
+<section class="panel" id="workspace"><div class="panel-head"><div><div class="muted" id="subjectEyebrow">TON PARCOURS</div><h2 id="subjectTitle">Bienvenue Maya !</h2></div><span id="subjectIcon" style="font-size:30px">📚</span></div><p class="muted" id="subjectIntro">Choisis une matière pour découvrir tes chapitres.</p><div class="chapter-grid" id="chapters"></div><div class="actions"><button class="btn soft" id="subjectPdfBtn">📄 Télécharger les fiches de cette matière</button></div></section>
  <section id="activity" class="hidden"></section><section class="panel" id="examPanel"><div class="section-title" style="margin-top:0"><h2>Examens blancs</h2><small>Mini-simulations chronométrées</small></div><p class="muted">Entraîne-toi sans aide, puis découvre ton résultat et les explications à la fin.</p><div class="chapter-grid" id="examChoices"></div></section>
 </div>
 <div id="adminView" class="hidden">
@@ -35,6 +51,10 @@ main{max-width:1060px;margin:auto;padding:20px 16px 54px}.stats{display:grid;gri
  <div class="section-title"><h2>Tableau de bord parent</h2><small>Suivi de la progression de Maya</small></div>
  <div class="actions"><button class="btn soft" id="syncNow">Synchroniser maintenant</button><button class="btn" id="parentLogout">Se déconnecter</button></div>
  <div class="stats" style="margin-top:12px"><div class="stat"><b id="aAttempts">0</b><span>tentatives</span></div><div class="stat"><b id="aAverage">—</b><span>moyenne générale</span></div><div class="stat"><b id="aMinutes">0 min</b><span>temps cumulé</span></div><div class="stat"><b id="aDays">0</b><span>jours d'activité</span></div></div>
+ <div class="section-title"><h2>Gestion des profils élèves</h2><small>Profils rattachés à ce compte parent</small></div>
+ <div class="admin-card"><p class="muted">Ajoute un profil par enfant. Chaque profil conserve ses exercices, résultats et temps de travail. Les profils sont synchronisés dans le compte parent Supabase.</p><div class="actions"><input id="newStudentName" class="field" style="max-width:260px" placeholder="Prénom de l'élève"><button class="btn primary" id="addStudentBtn">＋ Ajouter un élève</button><button class="btn" id="renameStudentBtn">Renommer le profil actuel</button></div><div id="studentProfileList" class="muted"></div><p class="notice">Les profils sont des espaces de travail distincts sous le même compte parent. Le sélecteur élève n'est pas un système de mot de passe individuel : tous les profils restent accessibles depuis les appareils connectés au compte parent.</p></div>
+ <div class="section-title"><h2>Rapport de progression</h2></div>
+ <div class="admin-card"><p class="muted">Génère une synthèse imprimable ou enregistrable en PDF avec résultats, points forts, matières à renforcer et temps de travail.</p><div class="actions"><button class="btn primary" id="parentReportBtn">📊 Exporter le bilan PDF</button><button class="btn soft" id="weeklyReportBtn">📅 Bilan de la semaine</button></div></div>
  <div class="section-title"><h2>Résultats détaillés par matière</h2></div><div class="admin-grid" id="subjectReports"></div>
  <div class="section-title"><h2>Temps de travail par matière</h2></div><div class="admin-card" id="subjectTimeReports"></div>
  <div class="section-title"><h2>Historique des séances</h2></div><div class="admin-card"><div id="sessionHistory" class="muted">Aucune séance enregistrée pour le moment.</div></div>
@@ -51,14 +71,134 @@ const LABELS={fr:"Français",math:"Mathématiques",sci:"Sciences",nl:"Néerlanda
 const PROGRESS_KEY="cap-ce1d-2027-progress-v1",USAGE_KEY="cap-ce1d-2027-usage-v1";
 const $=s=>document.querySelector(s);let currentSubject=null,currentChapter=null,qIndex=0,selected=null,score=0,mode="theory",startedAt=Date.now(),lastPersist=Date.now(),examMode=false,examSet=[],examAnswers=[],examEnd=0,examTicker=null;
 function loadProgress(){try{return JSON.parse(localStorage.getItem(PROGRESS_KEY))||{attempts:[],chapters:{}}}catch(e){return{attempts:[],chapters:{}}}}
-function saveProgress(p){localStorage.setItem(PROGRESS_KEY,JSON.stringify(p));renderStats();renderSubjects()}
+function saveProgress(p){localStorage.setItem(PROGRESS_KEY,JSON.stringify(p));if(typeof storeActiveProfile==="function")storeActiveProfile();renderStats();renderSubjects();if(typeof renderStudentFeatures==="function")renderStudentFeatures()}
 function loadUsage(){try{let u=JSON.parse(localStorage.getItem(USAGE_KEY))||{seconds:0,sessions:[]};u.subjectSeconds=u.subjectSeconds||{};return u}catch(e){return{seconds:0,sessions:[],subjectSeconds:{}}}}
 function fmtTime(sec){sec=Math.max(0,Math.floor(sec||0));let h=Math.floor(sec/3600),m=Math.floor(sec%3600/60);return h?`${h} h ${m} min`:`${m} min`}
-function persistTime(){let now=Date.now(),delta=Math.max(0,Math.floor((now-lastPersist)/1000));if(delta>0&&delta<180){let u=loadUsage();u.seconds+=delta;u.currentSeconds=(u.currentSeconds||0)+delta;if(currentSubject)u.subjectSeconds[currentSubject]=(u.subjectSeconds[currentSubject]||0)+delta;localStorage.setItem(USAGE_KEY,JSON.stringify(u));lastPersist=now;renderStats()}}
+function persistTime(){let now=Date.now(),delta=Math.max(0,Math.floor((now-lastPersist)/1000));if(delta>0&&delta<180){let u=loadUsage();u.seconds+=delta;u.currentSeconds=(u.currentSeconds||0)+delta;if(currentSubject)u.subjectSeconds[currentSubject]=(u.subjectSeconds[currentSubject]||0)+delta;localStorage.setItem(USAGE_KEY,JSON.stringify(u));if(typeof storeActiveProfile==="function")storeActiveProfile();lastPersist=now;renderStats()}}
 function closeSession(){persistTime();let u=loadUsage();if((u.currentSeconds||0)>10){u.sessions.unshift({date:new Date().toISOString(),seconds:u.currentSeconds,subject:currentSubject||null});u.sessions=u.sessions.slice(0,100);u.currentSeconds=0;localStorage.setItem(USAGE_KEY,JSON.stringify(u))}}
 setInterval(persistTime,15000);document.addEventListener("visibilitychange",()=>{if(document.hidden)persistTime();else lastPersist=Date.now()});window.addEventListener("pagehide",closeSession);
 function activeDays(){let u=loadUsage(),p=loadProgress(),set=new Set();[...u.sessions.map(s=>s.date),...p.attempts.map(a=>a.date)].forEach(d=>set.add(new Date(d).toLocaleDateString("en-CA")));return set.size}
-function renderStats(){let p=loadProgress(),u=loadUsage(),a=p.attempts;$("#totalDone").textContent=a.length;$("#average").textContent=a.length?Math.round(a.reduce((s,x)=>s+x.percent,0)/a.length)+"%":"—";$("#totalTime").textContent=fmtTime(u.seconds+(u.currentSeconds||0));$("#streak").textContent=activeDays();if($("#homeSubjectStats"))renderHomeSubjectStats()}
+
+// ===== V5 : profils élèves, objectifs, badges, entraînement adaptatif et PDF =====
+const PROFILE_KEY="cap-ce1d-profiles-v1", ACTIVE_PROFILE_KEY="cap-ce1d-active-profile-v1";
+let activeProfileId="maya", profiles=[];
+function readProfiles(){
+ try{profiles=JSON.parse(localStorage.getItem(PROFILE_KEY)||"[]")}catch(e){profiles=[]}
+ if(!profiles.length){
+  const legacyP=JSON.parse(localStorage.getItem(PROGRESS_KEY)||'{"attempts":[],"chapters":{}}');
+  const legacyU=JSON.parse(localStorage.getItem(USAGE_KEY)||'{"seconds":0,"sessions":[],"subjectSeconds":{}}');
+  profiles=[{id:"maya",name:"Maya",avatar:"maya-avatar.jpg",progress:legacyP,usage:legacyU,createdAt:new Date().toISOString()}];
+  persistProfiles();
+ }
+ activeProfileId=localStorage.getItem(ACTIVE_PROFILE_KEY)||profiles[0].id;
+ if(!profiles.some(x=>x.id===activeProfileId))activeProfileId=profiles[0].id;
+ activateProfile(activeProfileId,false);
+}
+function persistProfiles(){localStorage.setItem(PROFILE_KEY,JSON.stringify(profiles))}
+function activeProfile(){return profiles.find(x=>x.id===activeProfileId)||profiles[0]}
+function storeActiveProfile(){
+ const x=activeProfile(); if(!x)return;
+ try{x.progress=JSON.parse(localStorage.getItem(PROGRESS_KEY)||'{"attempts":[],"chapters":{}}')}catch(e){}
+ try{x.usage=JSON.parse(localStorage.getItem(USAGE_KEY)||'{"seconds":0,"sessions":[],"subjectSeconds":{}}')}catch(e){}
+ persistProfiles();
+}
+function activateProfile(id,refresh=true){
+ if(!profiles.some(x=>x.id===id))return;
+ if(activeProfileId && profiles.length)storeActiveProfile();
+ activeProfileId=id;localStorage.setItem(ACTIVE_PROFILE_KEY,id);
+ const x=activeProfile();
+ localStorage.setItem(PROGRESS_KEY,JSON.stringify(x.progress||{attempts:[],chapters:{}}));
+ localStorage.setItem(USAGE_KEY,JSON.stringify(x.usage||{seconds:0,sessions:[],subjectSeconds:{}}));
+ if(refresh){
+  $("#studentSelect").value=id;
+  $("#studentSelect").options[$("#studentSelect").selectedIndex].textContent=x.name;
+  $("#heroName") && ($("#heroName").textContent="Bonjour "+x.name+" ! 👋");
+  renderStats();renderSubjects();renderStudentFeatures();
+  if(currentSubject)selectSubject(currentSubject);
+  toast("Profil de "+x.name+" chargé.");
+  scheduleSync();
+ }
+}
+function renderProfileSelect(){
+ const s=$("#studentSelect");if(!s)return;
+ s.innerHTML=profiles.map(x=>`<option value="${x.id}">${escapeHtml(x.name)}</option>`).join("");
+ s.value=activeProfileId;
+ s.onchange=()=>activateProfile(s.value);
+}
+function escapeHtml(v){return String(v||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function addStudentProfile(name){
+ name=(name||"").trim();if(name.length<2){toast("Indique un prénom (2 caractères minimum).");return}
+ const id="student-"+Date.now().toString(36);
+ profiles.push({id,name,avatar:"",progress:{attempts:[],chapters:{}},usage:{seconds:0,sessions:[],subjectSeconds:{}},createdAt:new Date().toISOString()});
+ persistProfiles();renderProfileSelect();activateProfile(id);renderProfileManager();toast("Profil créé.");
+}
+function renderProfileManager(){
+ const el=$("#studentProfileList");if(!el)return;
+ el.innerHTML=profiles.map(x=>`<div style="padding:8px 0;border-bottom:1px solid var(--line)">${escapeHtml(x.name)} ${x.id===activeProfileId?'· <strong>profil actif</strong>':''} · ${(x.progress?.attempts||[]).length} exercices</div>`).join("");
+}
+function renameActiveStudent(){
+ const x=activeProfile(),name=prompt("Nouveau prénom du profil :",x?.name||"");
+ if(name&&name.trim().length>1){x.name=name.trim();persistProfiles();renderProfileSelect();renderProfileManager();$("#heroName").textContent="Bonjour "+x.name+" ! 👋";toast("Profil renommé.")}
+}
+function weekSeconds(){
+ const start=new Date();start.setHours(0,0,0,0);start.setDate(start.getDate()-((start.getDay()+6)%7));
+ const u=loadUsage();return (u.sessions||[]).filter(s=>new Date(s.date)>=start).reduce((a,s)=>a+(s.seconds||0),0)+(u.currentSeconds||0);
+}
+function renderStudentFeatures(){
+ const sec=weekSeconds(),target=90*60;
+ if($("#weeklyGoalText"))$("#weeklyGoalText").textContent=`${Math.min(90,Math.round(sec/60))} / 90 minutes cette semaine`;
+ if($("#weeklyGoalBar"))$("#weeklyGoalBar").style.width=Math.min(100,sec/target*100)+"%";
+ const p=loadProgress(),badges=[];
+ if(p.attempts.length>=1)badges.push("🌱 Premier exercice");
+ if(p.attempts.length>=5)badges.push("⭐ 5 entraînements");
+ if(p.attempts.length>=20)badges.push("🏅 20 entraînements");
+ if(p.attempts.some(x=>x.percent>=80))badges.push("🎯 Score 80 %");
+ if(p.attempts.some(x=>x.percent===100))badges.push("💯 Sans faute");
+ if(Object.keys(p.chapters||{}).length>=5)badges.push("📚 5 chapitres");
+ if(sec>=90*60)badges.push("🔥 Objectif hebdo");
+ $("#achievementBadges").innerHTML=badges.length?badges.map(x=>`<span class="achievement">${x}</span>`).join(""):'<span class="muted">Tes premiers badges arrivent bientôt !</span>';
+}
+function weakChapterCandidates(){
+ const p=loadProgress(),all=[];
+ Object.keys(DATA).forEach(s=>DATA[s].chapters.forEach(c=>{
+  const a=p.attempts.filter(x=>x.subject===s&&x.chapter===c.id);
+  const avg=a.length?a.reduce((n,x)=>n+x.percent,0)/a.length:50;
+  all.push({subject:s,chapter:c,avg,count:a.length});
+ }));
+ return all.sort((a,b)=>(a.count?0:1)-(b.count?0:1)||a.avg-b.avg);
+}
+function startAdaptive(){
+ const best=weakChapterCandidates()[0];if(!best){toast("Aucun chapitre disponible.");return}
+ currentSubject=best.subject;currentChapter=best.chapter;
+ $("#workspace").classList.add("hidden");$("#activity").classList.remove("hidden");
+ showTheory();
+ toast(best.count?`On reprend une notion à consolider : ${best.chapter.title}`:`Découvrons un nouveau chapitre : ${best.chapter.title}`);
+}
+function printTheory(subject,chapters){
+ const title=subject?LABELS[subject]:"Toutes les matières";
+ const list=chapters||Object.keys(DATA).flatMap(k=>DATA[k].chapters.map(c=>({...c,subject:k})));
+ const body=list.map(c=>`<section class="sheet"><h1>${escapeHtml(c.title)}</h1>${c.subject?`<p><b>${LABELS[c.subject]}</b></p>`:""}${c.theory}</section>`).join("");
+ const w=window.open("","_blank");if(!w){toast("Autorise les fenêtres pop-up pour exporter le PDF.");return}
+ w.document.write(`<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Fiches CE1D – ${title}</title><style>body{font:15px/1.6 Arial,sans-serif;color:#20352e;max-width:850px;margin:30px auto;padding:0 24px}h1{color:#1d6254;border-bottom:2px solid #dce7e0;padding-bottom:8px}h3{margin-top:0}li{margin:6px 0}.formula{background:#eef5f0;padding:12px;border-radius:8px}.sheet{break-after:page;padding:12px 0 28px}@media print{.sheet{break-after:page}}</style></head><body><h1>Cap CE1D 2027 – ${title}</h1><p>Fiches de théorie · ${new Date().toLocaleDateString("fr-BE")}</p>${body}<script>window.onload=()=>window.print()<\/script></body></html>`);
+ w.document.close();
+}
+function reportHtml(weekly=false){
+ const p=loadProgress(),u=loadUsage(),now=new Date(),cut=new Date();if(weekly)cut.setDate(cut.getDate()-7);
+ const attempts=p.attempts.filter(a=>!weekly||new Date(a.date)>=cut);
+ const rows=Object.keys(DATA).map(k=>{
+  const a=attempts.filter(x=>x.subject===k),avg=a.length?Math.round(a.reduce((s,x)=>s+x.percent,0)/a.length):null;
+  const done=Object.keys(p.chapters||{}).filter(x=>x.startsWith(k+"-")).length;
+  return `<tr><td>${ICONS[k]} ${LABELS[k]}</td><td>${a.length}</td><td>${avg===null?"—":avg+"%"}</td><td>${done}/${DATA[k].chapters.length}</td><td>${fmtTime(u.subjectSeconds[k]||0)}</td></tr>`;
+ }).join("");
+ const weak=weakChapterCandidates().slice(0,3).map(x=>`${LABELS[x.subject]} – ${x.chapter.title} (${x.count?Math.round(x.avg)+"%":"à découvrir"})`).join("<br>");
+ return `<h1>Cap CE1D 2027 – Bilan ${weekly?"hebdomadaire":"de progression"}</h1><p>Élève : <b>${escapeHtml(activeProfile().name)}</b> · Généré le ${now.toLocaleDateString("fr-BE")}</p><h2>Synthèse</h2><p>${attempts.length} exercice(s) sur la période · ${fmtTime(weekly?u.sessions.filter(s=>new Date(s.date)>=cut).reduce((a,s)=>a+s.seconds,0):u.seconds)} de travail enregistré.</p><h2>Résultats par matière</h2><table><thead><tr><th>Matière</th><th>Essais</th><th>Moyenne</th><th>Chapitres</th><th>Temps total</th></tr></thead><tbody>${rows}</tbody></table><h2>À travailler en priorité</h2><p>${weak}</p><h2>Conseil</h2><p>Reprendre une notion à la fois, relire la théorie, refaire les exercices et vérifier les erreurs avant de passer à la suite.</p>`;
+}
+function printReport(weekly=false){
+ const w=window.open("","_blank");if(!w){toast("Autorise les fenêtres pop-up pour exporter le bilan.");return}
+ w.document.write(`<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Bilan CE1D</title><style>body{font:14px/1.6 Arial,sans-serif;color:#20352e;max-width:900px;margin:30px auto;padding:0 24px}h1,h2{color:#1d6254}table{width:100%;border-collapse:collapse}td,th{border:1px solid #dce7e0;padding:8px;text-align:left}th{background:#eef5f0}</style></head><body>${reportHtml(weekly)}<script>window.onload=()=>window.print()<\/script></body></html>`);w.document.close();
+}
+
+function renderStats(){let p=loadProgress(),u=loadUsage(),a=p.attempts;$("#totalDone").textContent=a.length;$("#average").textContent=a.length?Math.round(a.reduce((s,x)=>s+x.percent,0)/a.length)+"%":"—";$("#totalTime").textContent=fmtTime(u.seconds+(u.currentSeconds||0));$("#streak").textContent=activeDays();if($("#homeSubjectStats"))renderHomeSubjectStats();if(typeof renderStudentFeatures==="function")renderStudentFeatures()}
 
 function renderHomeSubjectStats(){
  let p=loadProgress(),u=loadUsage();
@@ -74,23 +214,29 @@ function renderExamChoices(){$("#examChoices").innerHTML=Object.keys(DATA).map(k
 function startExam(subject){currentSubject=subject;currentChapter={id:"exam-blanc",title:"Mini-examen blanc – "+LABELS[subject]};examSet=[];DATA[subject].chapters.forEach(c=>c.questions.slice(0,3).forEach(q=>examSet.push({...q,chapterName:c.title})));examSet=examSet.slice(0,15);examAnswers=Array(examSet.length).fill(null);qIndex=0;score=0;examMode=true;examEnd=Date.now()+25*60*1000;$("#workspace").classList.add("hidden");$("#examPanel").classList.add("hidden");$("#activity").classList.remove("hidden");renderExamQuestion();if(examTicker)clearInterval(examTicker);examTicker=setInterval(()=>{let left=Math.max(0,Math.ceil((examEnd-Date.now())/1000));let el=$("#examTimer");if(el)el.textContent=`Temps restant : ${Math.floor(left/60)}:${String(left%60).padStart(2,"0")}`;if(left<=0)finishExam()},1000)}
 function renderExamQuestion(){let q=examSet[qIndex],left=Math.max(0,Math.ceil((examEnd-Date.now())/1000));$("#activity").innerHTML=`<button class="back" id="quitExam">← Quitter l’examen</button><div class="section-title"><h2>Mini-examen blanc</h2><small>${LABELS[currentSubject]}</small></div><div class="question"><div class="qmeta"><span>Question ${qIndex+1}/${examSet.length}</span><span id="examTimer">Temps restant : ${Math.floor(left/60)}:${String(left%60).padStart(2,"0")}</span></div><div class="muted" style="margin-top:8px">Thème : ${q.chapterName}</div><div class="qtext">${q.prompt}</div><div class="choices">${q.choices.map((c,i)=>`<button class="choice ${examAnswers[qIndex]===i?'selected':''}" data-echoice="${i}">${String.fromCharCode(65+i)}. ${c}</button>`).join("")}</div><div class="actions"><button class="btn" id="prevQ" ${qIndex===0?'disabled':''}>← Précédente</button><button class="btn primary" id="nextQ">${qIndex===examSet.length-1?'Terminer l’examen':'Suivante →'}</button></div><p class="muted">Les réponses et corrections seront affichées à la fin.</p></div>`;$("#quitExam").onclick=()=>{if(confirm("Quitter cet examen ? Les réponses ne seront pas enregistrées.")){clearInterval(examTicker);examMode=false;$("#activity").classList.add("hidden");$("#workspace").classList.remove("hidden");$("#examPanel").classList.remove("hidden")}};document.querySelectorAll("[data-echoice]").forEach(b=>b.onclick=()=>{examAnswers[qIndex]=Number(b.dataset.echoice);document.querySelectorAll("[data-echoice]").forEach(x=>x.classList.toggle("selected",Number(x.dataset.echoice)===examAnswers[qIndex]))});$("#prevQ").onclick=()=>{qIndex--;renderExamQuestion()};$("#nextQ").onclick=()=>{if(qIndex===examSet.length-1)finishExam();else{qIndex++;renderExamQuestion()}}}
 function finishExam(){if(!examMode)return;examMode=false;if(examTicker)clearInterval(examTicker);let points=0,total=0;examSet.forEach((q,i)=>{total+=q.points;if(examAnswers[i]===q.answer)points+=q.points});let percent=Math.round(points/total*100),p=loadProgress();p.attempts.push({date:new Date().toISOString(),subject:currentSubject,chapter:"exam-blanc",chapterTitle:"Mini-examen blanc",percent,score:points,total});saveProgress(p);let corrections=examSet.map((q,i)=>`<div class="feedback ${examAnswers[i]===q.answer?'good':'bad'}"><strong>Question ${i+1} · ${examAnswers[i]===q.answer?'Correct':'À revoir'}</strong><p>${q.prompt}</p><p><strong>Réponse attendue :</strong> ${q.choices[q.answer]}</p><p>${q.explanation}</p></div>`).join("");$("#activity").innerHTML=`<button class="back" id="examHome">← Retour aux examens blancs</button><div class="result"><div class="muted">RÉSULTAT DU MINI-EXAMEN</div><div class="score">${percent}%</div><h2>${percent>=70?'Très bon travail !':'Continue tes efforts, les corrections vont t’aider.'}</h2><p>${points} / ${total} points · ${examAnswers.filter(x=>x!==null).length}/${examSet.length} réponses données</p><p class="muted">Le résultat a été ajouté à ton historique.</p></div><div class="section-title"><h2>Corrigé détaillé</h2></div>${corrections}`;$("#examHome").onclick=()=>{$("#activity").classList.add("hidden");$("#examPanel").classList.remove("hidden");$("#workspace").classList.remove("hidden")}}
-function selectSubject(k){currentSubject=k;$("#activity").classList.add("hidden");$("#workspace").classList.remove("hidden");$("#subjectEyebrow").textContent="TON PARCOURS";$("#subjectTitle").textContent=LABELS[k];$("#subjectIcon").textContent=ICONS[k];$("#subjectIntro").textContent=DATA[k].intro;let p=loadProgress();$("#chapters").innerHTML=DATA[k].chapters.map(c=>{let done=!!p.chapters[k+"-"+c.id];return `<button class="chapter" data-ch="${c.id}"><strong>${done?'✅ ':''}${c.title}</strong><small>${c.level} · ${c.questions.length} questions · ${done?'déjà travaillé':'à découvrir'}</small></button>`}).join("");document.querySelectorAll("[data-ch]").forEach(b=>b.onclick=()=>openChapter(b.dataset.ch));renderSubjects()}
+function selectSubject(k){currentSubject=k;$("#activity").classList.add("hidden");$("#workspace").classList.remove("hidden");$("#subjectEyebrow").textContent="TON PARCOURS";$("#subjectTitle").textContent=LABELS[k];$("#subjectIcon").textContent=ICONS[k];$("#subjectIntro").textContent=DATA[k].intro;let p=loadProgress();$("#chapters").innerHTML=DATA[k].chapters.map(c=>{let done=!!p.chapters[k+"-"+c.id];return `<button class="chapter" data-ch="${c.id}"><strong>${done?'✅ ':''}${c.title}</strong><small>${c.level} · ${c.questions.length} questions · ${done?'déjà travaillé':'à découvrir'}</small></button>`}).join("");document.querySelectorAll("[data-ch]").forEach(b=>b.onclick=()=>openChapter(b.dataset.ch));$("#subjectPdfBtn").onclick=()=>printTheory(k);renderSubjects()}
 function openChapter(id){currentChapter=DATA[currentSubject].chapters.find(c=>c.id===id);mode="theory";$("#workspace").classList.add("hidden");$("#activity").classList.remove("hidden");showTheory()}
 function shell(){return `<button class="back" id="backChapters">← Retour aux chapitres</button><div class="section-title"><h2>${currentChapter.title}</h2><small>${LABELS[currentSubject]}</small></div><div class="actions"><button class="btn ${mode==='theory'?'primary':'soft'}" id="theoryBtn">📖 Théorie</button><button class="btn ${mode==='exercise'?'primary':'soft'}" id="exerciseBtn">✏️ Exercices</button></div>`}
 function bindNav(){$("#backChapters").onclick=()=>{persistTime();$("#activity").classList.add("hidden");$("#workspace").classList.remove("hidden");selectSubject(currentSubject)};$("#theoryBtn").onclick=()=>{mode="theory";showTheory()};$("#exerciseBtn").onclick=()=>{mode="exercise";startQuiz()}}
-function showTheory(){$("#activity").innerHTML=shell()+`<article class="lesson">${currentChapter.theory}</article><div class="actions"><button class="btn primary" id="goQuiz">J'ai compris, je m'entraîne →</button></div>`;bindNav();$("#goQuiz").onclick=()=>{mode="exercise";startQuiz()}}
+function showTheory(){$("#activity").innerHTML=shell()+`<article class="lesson">${currentChapter.theory}</article><div class="actions"><button class="btn primary" id="goQuiz">J'ai compris, je m'entraîne →</button><button class="btn soft" id="chapterPdf">📄 Exporter cette fiche en PDF</button></div>`;bindNav();$("#goQuiz").onclick=()=>{mode="exercise";startQuiz()};$("#chapterPdf").onclick=()=>printTheory(currentSubject,[currentChapter])}
 function startQuiz(){qIndex=0;score=0;selected=null;renderQuestion()}
 function renderQuestion(){let qs=currentChapter.questions;if(qIndex>=qs.length){finishQuiz();return}let q=qs[qIndex];$("#activity").innerHTML=shell()+`<div class="question"><div class="qmeta"><span>Question ${qIndex+1}/${qs.length}</span><span>${q.points} point${q.points>1?'s':''}</span></div><div class="qtext">${q.prompt}</div><div class="choices">${q.choices.map((c,i)=>`<button class="choice" data-choice="${i}">${String.fromCharCode(65+i)}. ${c}</button>`).join("")}</div><div id="feedback"></div><div class="actions"><button class="btn primary" id="check" disabled>Vérifier</button><button class="btn soft hidden" id="next">${qIndex===qs.length-1?'Voir mon résultat':'Question suivante →'}</button></div></div>`;bindNav();document.querySelectorAll("[data-choice]").forEach(b=>b.onclick=()=>{selected=Number(b.dataset.choice);document.querySelectorAll("[data-choice]").forEach(x=>x.classList.toggle("selected",Number(x.dataset.choice)===selected));$("#check").disabled=false});$("#check").onclick=()=>{let ok=selected===q.answer;if(ok)score+=q.points;document.querySelectorAll("[data-choice]").forEach((b,i)=>{b.disabled=true;if(i===q.answer)b.style.borderColor="#23804d";if(i===selected&&!ok)b.style.borderColor="#b34b43"});$("#feedback").innerHTML=`<div class="feedback ${ok?'good':'bad'}"><strong>${ok?'Bravo, bonne réponse !':'On reprend ensemble.'}</strong><p>${q.explanation}</p><p><strong>Réponse attendue :</strong> ${q.choices[q.answer]}</p></div>`;$("#check").classList.add("hidden");$("#next").classList.remove("hidden")};$("#next").onclick=()=>{qIndex++;selected=null;renderQuestion()}}
 function finishQuiz(){let qs=currentChapter.questions,total=qs.reduce((s,q)=>s+q.points,0),percent=Math.round(score/total*100),p=loadProgress();p.attempts.push({date:new Date().toISOString(),subject:currentSubject,chapter:currentChapter.id,chapterTitle:currentChapter.title,percent,score,total});p.chapters[currentSubject+"-"+currentChapter.id]=true;saveProgress(p);$("#activity").innerHTML=shell()+`<div class="result"><div class="muted">RÉSULTAT DE TON ENTRAÎNEMENT</div><div class="score">${percent}%</div><h2>${percent>=80?'Excellent travail ! 🌟':percent>=60?'Tu progresses, continue !':'Chaque erreur est une occasion d’apprendre.'}</h2><p>Tu as obtenu <strong>${score} / ${total}</strong> points.</p><p class="muted">Tes résultats sont enregistrés. Tu pourras revenir à ce chapitre sans perdre tes progrès. Relis les corrections et réessaie dans quelques jours.</p><div class="actions"><button class="btn primary" id="again">Refaire les exercices</button><button class="btn soft" id="review">Revoir la théorie</button></div></div>`;bindNav();$("#again").onclick=()=>startQuiz();$("#review").onclick=()=>{mode="theory";showTheory()}}
 function toast(msg){let t=$("#toast");t.textContent=msg;t.classList.remove("hidden");setTimeout(()=>t.classList.add("hidden"),2400)}
 function showAdmin(){openParentGate()}
-function renderAdmin(){let p=loadProgress(),u=loadUsage(),a=p.attempts;$("#aAttempts").textContent=a.length;$("#aAverage").textContent=a.length?Math.round(a.reduce((s,x)=>s+x.percent,0)/a.length)+"%":"—";$("#aMinutes").textContent=fmtTime(u.seconds+(u.currentSeconds||0));$("#aDays").textContent=activeDays();$("#subjectReports").innerHTML=Object.keys(DATA).map(k=>{let list=a.filter(x=>x.subject===k),avg=list.length?Math.round(list.reduce((s,x)=>s+x.percent,0)/list.length):null,done=Object.keys(p.chapters||{}).filter(x=>x.startsWith(k+"-")).length,latest=list.length?list[list.length-1].percent:null,best=list.length?Math.max(...list.map(x=>x.percent)):null;return `<div class="admin-card"><h3>${ICONS[k]} ${LABELS[k]}</h3><div style="font-size:26px;font-weight:800">${avg===null?'—':avg+'%'}</div><div class="muted">${list.length} tentatives · ${done}/${DATA[k].chapters.length} chapitres travaillés</div><div class="bar"><i style="width:${avg||0}%"></i></div><p class="muted" style="font-size:12px">Dernier : ${latest===null?'—':latest+'%'} · Meilleur : ${best===null?'—':best+'%'}</p></div>`}).join("");
+function renderAdmin(){renderProfileManager();let p=loadProgress(),u=loadUsage(),a=p.attempts;$("#aAttempts").textContent=a.length;$("#aAverage").textContent=a.length?Math.round(a.reduce((s,x)=>s+x.percent,0)/a.length)+"%":"—";$("#aMinutes").textContent=fmtTime(u.seconds+(u.currentSeconds||0));$("#aDays").textContent=activeDays();$("#subjectReports").innerHTML=Object.keys(DATA).map(k=>{let list=a.filter(x=>x.subject===k),avg=list.length?Math.round(list.reduce((s,x)=>s+x.percent,0)/list.length):null,done=Object.keys(p.chapters||{}).filter(x=>x.startsWith(k+"-")).length,latest=list.length?list[list.length-1].percent:null,best=list.length?Math.max(...list.map(x=>x.percent)):null;return `<div class="admin-card"><h3>${ICONS[k]} ${LABELS[k]}</h3><div style="font-size:26px;font-weight:800">${avg===null?'—':avg+'%'}</div><div class="muted">${list.length} tentatives · ${done}/${DATA[k].chapters.length} chapitres travaillés</div><div class="bar"><i style="width:${avg||0}%"></i></div><p class="muted" style="font-size:12px">Dernier : ${latest===null?'—':latest+'%'} · Meilleur : ${best===null?'—':best+'%'}</p><div class="subject-trend" aria-label="Evolution des derniers scores">${list.slice(-6).map(x=>`<i title="${x.percent}%" style="height:${Math.max(4,x.percent)}%"></i>`).join("")}</div></div>`}).join("");
 $("#subjectTimeReports").innerHTML=Object.keys(DATA).map(k=>`<div class="barrow"><span>${ICONS[k]} ${LABELS[k]}</span><div class="bar"><i style="width:${Math.min(100,Math.round((u.subjectSeconds[k]||0)/Math.max(1,u.seconds)*100))}%"></i></div><strong>${fmtTime(u.subjectSeconds[k]||0)}</strong></div>`).join("");$("#sessionHistory").innerHTML=u.sessions.length?`<table><thead><tr><th>Date</th><th>Durée</th></tr></thead><tbody>${u.sessions.slice(0,20).map(s=>`<tr><td>${new Date(s.date).toLocaleString('fr-BE')}</td><td>${fmtTime(s.seconds)}</td></tr>`).join("")}</tbody></table>`:"Aucune séance enregistrée pour le moment.";$("#attemptHistory").innerHTML=a.length?`<table><thead><tr><th>Date</th><th>Matière</th><th>Chapitre</th><th>Score</th></tr></thead><tbody>${a.slice().reverse().slice(0,50).map(x=>`<tr><td>${new Date(x.date).toLocaleDateString('fr-BE')}</td><td>${LABELS[x.subject]||x.subject}</td><td>${x.chapterTitle||x.chapter}</td><td><strong>${x.percent}%</strong></td></tr>`).join("")}</tbody></table>`:"Aucun exercice terminé.";}
 $("#homeBtn").onclick=()=>{$("#adminView").classList.add("hidden");$("#homeView").classList.remove("hidden")};$("#parentBtn").onclick=showAdmin;$("#backHome").onclick=()=>{$("#adminView").classList.add("hidden");$("#homeView").classList.remove("hidden")};
 
 $("#exportBtn").onclick=()=>{let payload={app:"Cap CE1D 2027",version:2,exportedAt:new Date().toISOString(),progress:loadProgress(),usage:loadUsage()};let blob=new Blob([JSON.stringify(payload,null,2)],{type:"application/json"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="maya-cap-ce1d-sauvegarde.json";a.click();URL.revokeObjectURL(url);toast("Sauvegarde exportée.")};
 $("#importBtn").onclick=()=>$("#importFile").click();$("#importFile").onchange=async e=>{let f=e.target.files[0];if(!f)return;try{let d=JSON.parse(await f.text());if(!d.progress||!Array.isArray(d.progress.attempts))throw Error();if(!confirm("Importer cette sauvegarde et remplacer les données présentes sur cet appareil ?"))return;localStorage.setItem(PROGRESS_KEY,JSON.stringify(d.progress));if(d.usage)localStorage.setItem(USAGE_KEY,JSON.stringify(d.usage));renderAdmin();renderStats();renderSubjects();toast("Sauvegarde restaurée.")}catch(err){alert("Fichier de sauvegarde invalide.")}e.target.value=""};
-renderStats();renderSubjects();renderExamChoices();$("#examBtn").onclick=()=>{$("#examPanel").scrollIntoView({behavior:"smooth"})};
+readProfiles();renderProfileSelect();renderProfileManager();renderStudentFeatures();renderStats();renderSubjects();renderExamChoices();$("#examBtn").onclick=()=>{$("#examPanel").scrollIntoView({behavior:"smooth"})};
+$("#adaptiveBtn").onclick=startAdaptive;
+$("#theoryPdfBtn").onclick=()=>printTheory(null);
+$("#addStudentBtn").onclick=()=>{addStudentProfile($("#newStudentName").value);$("#newStudentName").value=""};
+$("#renameStudentBtn").onclick=renameActiveStudent;
+$("#parentReportBtn").onclick=()=>printReport(false);
+$("#weeklyReportBtn").onclick=()=>printReport(true);
 </script>
 <script>
 /* Synchronisation Supabase : aucune clé secrète côté navigateur.
@@ -103,7 +249,7 @@ if(syncConfigured()&&window.supabase){sbClient=window.supabase.createClient(SB_C
 function mergeProgress(a,b){
  a=a||{attempts:[],chapters:{}};b=b||{attempts:[],chapters:{}};
  const map=new Map();[...(a.attempts||[]),...(b.attempts||[])].forEach(x=>map.set([x.date,x.subject,x.chapter,x.percent,x.score].join("|"),x));
- return {attempts:[...map.values()].sort((x,y)=>new Date(x.date)-new Date(y.date)),chapters:{...(a.chapters||{}),...(b.chapters||{})}};
+ return {attempts:[...map.values()].sort((x,y)=>new Date(x.date)-new Date(y.date)),chapters:{...(a.chapters||{}),...(b.chapters||{})},profiles:{...(a.profiles||{}),...(b.profiles||{})}};
 }
 function mergeUsage(a,b){
  a=a||{seconds:0,sessions:[],subjectSeconds:{}};b=b||{seconds:0,sessions:[],subjectSeconds:{}};
@@ -119,12 +265,29 @@ async function syncNow(){
   const user=await currentUser();if(!user){setSyncStatus("Connecte-toi avec le compte parent pour activer la synchronisation.");return}
   const {data,error}=await sbClient.from("ce1d_progress").select("progress,usage,updated_at").eq("user_id",user.id).maybeSingle();
   if(error)throw error;
-  let localP=loadProgress(),localU=loadUsage();
-  let mergedP=mergeProgress(localP,data?.progress),mergedU=mergeUsage(localU,data?.usage);
+  storeActiveProfile();
+  const localProfiles=Object.fromEntries(profiles.map(x=>[x.id,x]));
+  const cloudProfiles=data?.progress?.profiles||{};
+  const mergedProfiles={...cloudProfiles,...localProfiles};
+  Object.keys(cloudProfiles).forEach(id=>{
+   if(!localProfiles[id])mergedProfiles[id]=cloudProfiles[id];
+   else{
+    mergedProfiles[id]={...cloudProfiles[id],...localProfiles[id],
+      progress:mergeProgress(localProfiles[id].progress,cloudProfiles[id].progress),
+      usage:mergeUsage(localProfiles[id].usage,cloudProfiles[id].usage)};
+   }
+  });
+  const active=mergedProfiles[activeProfileId]||activeProfile();
+  let mergedP=mergeProgress(active?.progress||loadProgress(),data?.progress);
+  let mergedU=mergeUsage(active?.usage||loadUsage(),data?.usage);
+  mergedProfiles[activeProfileId]={...(active||{}),progress:mergedP,usage:mergedU};
+  const cloudP={...mergedP,profiles:mergedProfiles};
+  const cloudU={...mergedU,profiles:Object.fromEntries(Object.entries(mergedProfiles).map(([id,x])=>[id,x.usage||{}]))};
+  profiles=Object.values(mergedProfiles);persistProfiles();
   localStorage.setItem(PROGRESS_KEY,JSON.stringify(mergedP));localStorage.setItem(USAGE_KEY,JSON.stringify(mergedU));
-  const {error:upErr}=await sbClient.from("ce1d_progress").upsert({user_id:user.id,progress:mergedP,usage:mergedU,updated_at:new Date().toISOString()},{onConflict:"user_id"});
+  const {error:upErr}=await sbClient.from("ce1d_progress").upsert({user_id:user.id,progress:cloudP,usage:cloudU,updated_at:new Date().toISOString()},{onConflict:"user_id"});
   if(upErr)throw upErr;
-  renderStats();renderSubjects();if(!$("#parentDashboard").classList.contains("hidden"))renderAdmin();
+  renderProfileSelect();renderProfileManager();renderStats();renderSubjects();renderStudentFeatures();if(!$("#parentDashboard").classList.contains("hidden"))renderAdmin();
   setSyncStatus("Synchronisé · "+new Date().toLocaleString("fr-BE"));
  }catch(e){console.error(e);setSyncStatus("Échec de synchronisation : "+(e.message||"vérifie la configuration et les règles SQL."))}
  finally{syncBusy=false}
