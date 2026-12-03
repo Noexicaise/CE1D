@@ -1,0 +1,11 @@
+Cap CE1D 2027 – Version 4.1.0
+Date : 3 décembre 2026
+
+Nouveauté :
+- Affichage permanent du numéro de version et de la date de mise à jour en bas de page.
+- Cache du service worker renouvelé pour déclencher la mise à jour de l'application installée.
+
+Synchronisation :
+- La synchronisation Supabase de la V4 est conservée.
+- Chaque appareil (iPad, ordinateur) doit ouvrir l'application avec le même compte parent Supabase au moins une fois.
+- Les activités effectuées sur un appareil connecté sont synchronisées automatiquement.
