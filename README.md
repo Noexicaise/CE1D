@@ -1,31 +1,57 @@
-# Cap CE1D 2027
+# Cap CE1D 2027 – Version 3 : statistiques et synchronisation sécurisée
 
-Application web autonome (PWA) de préparation au CE1D.
+## Nouveautés
+- Statistiques visibles pour Maya par matière : moyenne, dernier score, meilleur score, chapitres travaillés et temps estimé.
+- Tableau parent enrichi : tentatives, moyenne, temps global, jours actifs, résultats par matière, temps par matière, historique.
+- Synchronisation multi-appareils via Supabase Auth + PostgreSQL.
+- Connexion parent par e-mail/mot de passe et nouvelle vérification lors de l'ouverture de l'espace parent.
+- RLS (Row Level Security) : un compte ne peut lire/écrire que sa propre ligne.
+- Mode local conservé si Supabase n'est pas encore configuré.
+- Conservation des clés de stockage locales de la V2 pour ne pas repartir de zéro.
 
-## Contenu de cette première version
-- Français, mathématiques, sciences et néerlandais
-- Fiches de théorie courtes
-- Exercices interactifs avec corrections expliquées
-- Suivi des tentatives et progression par chapitre
-- Interface adaptée aux téléphones, tablettes et ordinateurs
-- Mise en cache pour un usage hors ligne après le premier chargement
+## A. Créer le backend Supabase
+1. Crée un projet sur https://supabase.com/ avec un compte parent.
+2. Dans Authentication > Users, crée un utilisateur parent avec une adresse e-mail et un mot de passe fort. Désactive l'inscription publique si tu n'en as pas besoin.
+3. Dans SQL Editor, exécute tout le contenu de `supabase-setup.sql`.
+4. Dans Project Settings > API, copie la Project URL et la clé `anon` / `publishable`.
+5. Ouvre `supabase-config.js` et remplace :
+   - `VOTRE_SUPABASE_PROJECT_URL`
+   - `VOTRE_SUPABASE_ANON_OU_PUBLISHABLE_KEY`
+6. Ne mets JAMAIS la clé `service_role` dans l'application, GitHub ou le navigateur.
 
-## Hébergement gratuit avec GitHub Pages
-1. Crée un dépôt GitHub, par exemple `cap-ce1d-2027`.
-2. Décompresse cette archive.
-3. Envoie `index.html`, `manifest.webmanifest` et `service-worker.js` à la racine du dépôt.
-4. Dans GitHub : Settings > Pages.
-5. Choisis `Deploy from a branch`, puis `main` et `/ (root)`.
-6. Enregistre. GitHub affichera l'adresse de l'application.
+## B. Publier sur GitHub Pages
+Remplace les fichiers du dépôt existant par ceux de cette archive :
+- `index.html`
+- `manifest.webmanifest`
+- `service-worker.js`
+- `maya-avatar.jpg`
+- `supabase-config.js`
+Tu peux aussi ajouter `supabase-setup.sql` et `README.md` pour documentation. Commit les changements.
 
-## Installation sur iPad
-1. Ouvre l'adresse GitHub Pages dans Safari.
-2. Appuie sur Partager.
-3. Choisis « Sur l'écran d'accueil ».
-4. Lance l'application depuis son icône.
+Le fichier `supabase-config.js` est une configuration cliente : la clé anon/publishable est conçue pour être utilisée côté navigateur. La sécurité réelle dépend des politiques RLS du SQL. Ne partage jamais la clé service_role.
 
-## Données et confidentialité
-Les résultats sont enregistrés dans le stockage local du navigateur (localStorage). Aucun compte ni serveur applicatif n'est utilisé. Les résultats ne sont donc pas synchronisés entre appareils. Effacer les données du site peut supprimer la progression.
+## C. Première connexion et synchronisation
+1. Sur l'iPad de Maya, ouvre l'application publiée.
+2. Clique sur « Espace parent ».
+3. Saisis l'e-mail et le mot de passe du compte parent, puis clique « Se connecter et synchroniser ».
+4. Les données locales et celles du cloud sont fusionnées. La session Supabase reste enregistrée dans ce navigateur pour synchroniser les prochaines activités.
+5. Sur ton ordinateur, ouvre la même application et connecte-toi avec le même compte parent.
+6. Les progrès sont fusionnés à la connexion et les nouvelles activités sont envoyées automatiquement.
 
-## À savoir
-Cette version est un prototype fonctionnel de départ avec des exercices originaux. Elle ne contient pas encore un corpus complet couvrant tout le programme officiel, ni les véritables épreuves officielles. Les contenus devront être enrichis et vérifiés au fil des chapitres. Pour les sujets d'examen, utiliser les archives officielles de la Fédération Wallonie-Bruxelles comme référence.
+Pour ouvrir le tableau parent, renseigne l'e-mail et le mot de passe dans le formulaire et clique sur « Se connecter et synchroniser ». Il faut refaire cette vérification à chaque ouverture de l'espace parent. Sur l'iPad, la session reste connectée pour que les activités de Maya puissent être synchronisées.
+
+## D. Statistiques et temps
+Le temps est une estimation de la durée pendant laquelle l'application est ouverte au premier plan. Le temps par matière est attribué à la matière sélectionnée pendant la session. Ce n'est pas une mesure de l'attention réelle.
+
+## E. Confidentialité et limites
+- Utilise un mot de passe parent unique et fort.
+- Ne publie pas l'avatar identifiable de Maya dans un dépôt public. Mets le dépôt GitHub en privé ou remplace l'image.
+- Les données sont stockées dans le projet Supabase. Protège l'accès au compte parent et active la MFA si disponible.
+- La synchronisation est une fusion de snapshots JSON. Pour un usage familial normal, connecte les appareils régulièrement. En cas d'utilisation simultanée intensive sur plusieurs appareils, une architecture avec une ligne par tentative et par séance serait plus robuste.
+- Le code source reste accessible dans GitHub Pages ; la sécurité des données repose sur l'authentification et les politiques RLS, pas sur le fait de cacher le code.
+
+## F. Conservation de l'ancienne progression
+Les clés locales V1/V2 sont conservées :
+- `cap-ce1d-2027-progress-v1`
+- `cap-ce1d-2027-usage-v1`
+Les progrès enregistrés sur le même navigateur et la même origine sont repris. Fais quand même un export JSON depuis la V2 avant la mise à jour par précaution.
