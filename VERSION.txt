@@ -1,13 +1,14 @@
-Cap CE1D 2027 – Version 5.0.0
+Cap CE1D 2027 – Version 6.0.0
 Date : 3 décembre 2026
 
-Nouveautés :
-- Tableau de bord par matière avec historique visuel des derniers scores.
-- Entraînement adaptatif.
-- Objectif hebdomadaire et badges.
-- Rapports parent PDF, global et hebdomadaire.
-- Export PDF des synthèses de théorie : chapitre, matière ou toutes les matières.
-- Profils multiples d'élèves sous un même compte parent Supabase.
+Multi-familles :
+- Un compte parent Supabase par famille.
+- Création automatique d'une famille à l'inscription.
+- Plusieurs profils enfants par parent.
+- Progression et temps de travail stockés par élève.
+- Renommer, réinitialiser ou supprimer un profil enfant.
+- RLS : un parent ne peut consulter que les élèves de sa famille.
+- Correction du mélange localStorage entre comptes.
+- Service worker excluant les API Supabase du cache.
 
-Multi-profils :
-Les profils sont stockés dans le champ JSONB progress de la ligne ce1d_progress. Pas de nouvelle migration SQL requise. Tous les profils sont rattachés au même compte parent; ils ne disposent pas de comptes Auth individuels ni d'une séparation de confidentialité entre élèves.
+La V6.1 (groupes d'amis, invitations, défis partagés) est la prochaine étape.

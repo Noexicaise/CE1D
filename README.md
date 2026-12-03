@@ -1,69 +1,60 @@
-# Cap CE1D 2027 – Version 3 : statistiques et synchronisation sécurisée
+# Cap CE1D 2027 – Version 6.0.0
 
-## Nouveautés
-- Statistiques visibles pour Maya par matière : moyenne, dernier score, meilleur score, chapitres travaillés et temps estimé.
-- Tableau parent enrichi : tentatives, moyenne, temps global, jours actifs, résultats par matière, temps par matière, historique.
-- Synchronisation multi-appareils via Supabase Auth + PostgreSQL.
-- Connexion parent par e-mail/mot de passe et nouvelle vérification lors de l'ouverture de l'espace parent.
-- RLS (Row Level Security) : un compte ne peut lire/écrire que sa propre ligne.
-- Mode local conservé si Supabase n'est pas encore configuré.
-- Conservation des clés de stockage locales de la V2 pour ne pas repartir de zéro.
+## V6 : comptes parent et familles séparées
 
-## A. Créer le backend Supabase
-1. Crée un projet sur https://supabase.com/ avec un compte parent.
-2. Dans Authentication > Users, crée un utilisateur parent avec une adresse e-mail et un mot de passe fort. Désactive l'inscription publique si tu n'en as pas besoin.
-3. Dans SQL Editor, exécute tout le contenu de `supabase-setup.sql`.
-4. Dans Project Settings > API, copie la Project URL et la clé `anon` / `publishable`.
-5. Ouvre `supabase-config.js` et remplace :
-   - `VOTRE_SUPABASE_PROJECT_URL`
-   - `VOTRE_SUPABASE_ANON_OU_PUBLISHABLE_KEY`
-6. Ne mets JAMAIS la clé `service_role` dans l'application, GitHub ou le navigateur.
+- Chaque parent s'inscrit avec son propre compte Supabase Auth.
+- Une famille est créée automatiquement à l'inscription.
+- Un parent peut créer, renommer, réinitialiser et supprimer plusieurs profils enfants.
+- Chaque enfant possède sa propre progression et ses temps de travail.
+- Les données sont synchronisées entre iPad, ordinateur et autres appareils.
+- Les politiques RLS limitent l'accès aux enfants de la famille du parent connecté.
+- Le cache local est remplacé par les données de la famille à chaque connexion : il n'est plus fusionné avec les données d'un autre compte.
+- Le service worker ne met jamais en cache les réponses Supabase Auth / Data API, afin d'éviter les données périmées ou croisées.
 
-## B. Publier sur GitHub Pages
-Remplace les fichiers du dépôt existant par ceux de cette archive :
-- `index.html`
-- `manifest.webmanifest`
-- `service-worker.js`
-- `maya-avatar.jpg`
-- `supabase-config.js`
-Tu peux aussi ajouter `supabase-setup.sql` et `README.md` pour documentation. Commit les changements.
+## Déploiement
 
-Le fichier `supabase-config.js` est une configuration cliente : la clé anon/publishable est conçue pour être utilisée côté navigateur. La sécurité réelle dépend des politiques RLS du SQL. Ne partage jamais la clé service_role.
+1. Dans Supabase, ouvre **SQL Editor**.
+2. Copie et exécute `supabase-v6-migration.sql` (script idempotent).
+3. Vérifie que les tables `families`, `students` et `student_progress` sont créées.
+4. Le script crée une famille pour les comptes Auth déjà existants.
+5. Le script migre les anciennes données de `ce1d_progress` vers un profil « Maya » dans la famille correspondante. Ne supprime pas l'ancienne table avant d'avoir vérifié les données.
+6. Remplace les fichiers du dépôt GitHub par ceux de cette archive.
+7. Conserve `supabase-config.js` avec l'URL et la clé `sb_publishable_...` du projet.
+8. Commit et Push. Recharge l'application ; le service worker V6 remplace le cache précédent.
 
-## C. Première connexion et synchronisation
-1. Sur l'iPad de Maya, ouvre l'application publiée.
-2. Clique sur « Espace parent ».
-3. Saisis l'e-mail et le mot de passe du compte parent, puis clique « Se connecter et synchroniser ».
-4. Les données locales et celles du cloud sont fusionnées. La session Supabase reste enregistrée dans ce navigateur pour synchroniser les prochaines activités.
-5. Sur ton ordinateur, ouvre la même application et connecte-toi avec le même compte parent.
-6. Les progrès sont fusionnés à la connexion et les nouvelles activités sont envoyées automatiquement.
+## Première connexion
 
-Pour ouvrir le tableau parent, renseigne l'e-mail et le mot de passe dans le formulaire et clique sur « Se connecter et synchroniser ». Il faut refaire cette vérification à chaque ouverture de l'espace parent. Sur l'iPad, la session reste connectée pour que les activités de Maya puissent être synchronisées.
+- Le bouton « Créer un compte parent » crée un compte Supabase Auth.
+- Selon le paramétrage Supabase, une confirmation de l'adresse e-mail peut être demandée avant la première connexion.
+- Connecte-toi ensuite et crée les profils enfants depuis l'espace parent.
+- Pour les comptes existants, la progression historique de Maya est migrée par le script SQL.
 
-## D. Statistiques et temps
-Le temps est une estimation de la durée pendant laquelle l'application est ouverte au premier plan. Le temps par matière est attribué à la matière sélectionnée pendant la session. Ce n'est pas une mesure de l'attention réelle.
+## Réinitialiser le parcours d'un enfant
 
-## E. Confidentialité et limites
-- Utilise un mot de passe parent unique et fort.
-- Ne publie pas l'avatar identifiable de Maya dans un dépôt public. Mets le dépôt GitHub en privé ou remplace l'image.
-- Les données sont stockées dans le projet Supabase. Protège l'accès au compte parent et active la MFA si disponible.
-- La synchronisation est une fusion de snapshots JSON. Pour un usage familial normal, connecte les appareils régulièrement. En cas d'utilisation simultanée intensive sur plusieurs appareils, une architecture avec une ligne par tentative et par séance serait plus robuste.
-- Le code source reste accessible dans GitHub Pages ; la sécurité des données repose sur l'authentification et les politiques RLS, pas sur le fait de cacher le code.
+Dans l'espace parent, sélectionne l'enfant puis utilise « Réinitialiser son parcours ». Cette action supprime ses tentatives, chapitres validés et temps de travail, mais conserve son compte enfant. Une confirmation est demandée.
 
-## F. Conservation de l'ancienne progression
-Les clés locales V1/V2 sont conservées :
-- `cap-ce1d-2027-progress-v1`
-- `cap-ce1d-2027-usage-v1`
-Les progrès enregistrés sur le même navigateur et la même origine sont repris. Fais quand même un export JSON depuis la V2 avant la mise à jour par précaution.
+La suppression d'un profil enfant supprime aussi sa progression associée.
 
+## Diagnostic de progression fantôme
 
-## Version 5.0.0 – évolutions
-- Objectif hebdomadaire de 90 minutes et badges de motivation.
-- Entraînement adaptatif qui priorise les chapitres fragiles ou non encore travaillés.
-- Export PDF des fiches de théorie par chapitre, par matière ou pour l'ensemble du programme (via Imprimer > Enregistrer au format PDF).
-- Rapport parent complet ou hebdomadaire exportable en PDF.
-- Profils multiples d'élèves rattachés au même compte parent Supabase. Les profils et leurs données sont conservés dans le JSONB `progress` de la ligne `ce1d_progress`; aucune migration SQL supplémentaire n'est nécessaire.
-- Les profils sont des espaces de travail séparés sous un même compte parent, et non des comptes élèves avec authentification indépendante. Le sélecteur n'est pas une barrière de confidentialité. Pour un établissement ou une vraie plateforme multi-tenant, prévoir ultérieurement une table `students`, une table de liaison parent/élève et des comptes Auth distincts avec RLS dédiée.
+La V5 stockait les profils dans le `localStorage` partagé par le navigateur. Les profils pouvaient donc être fusionnés lors d'une connexion avec un autre compte parent. La V6 ne fusionne plus les profils locaux avec les données cloud à la connexion. Les données cloud du compte authentifié sont la source de vérité. Les réponses Supabase ne sont plus mises en cache par le service worker.
 
-### Mise à jour
-Remplacer les fichiers de l'archive dans le dépôt GitHub existant, puis Commit et Push. Conserver `supabase-config.js`. Le service worker a une nouvelle version pour forcer le renouvellement du cache.
+Si un ancien résultat erroné subsiste déjà dans Supabase, connecte-toi au bon compte parent, sélectionne le bon enfant et utilise « Réinitialiser son parcours ». Ne fais cela qu'après avoir confirmé qu'il s'agit bien d'un profil de test et non des résultats réels de Maya.
+
+## Sécurité et limites
+
+- La clé `sb_publishable_...` peut être utilisée côté navigateur ; ne jamais publier une clé `service_role` ou une clé secrète.
+- La protection des données repose sur les politiques RLS du script SQL.
+- La V6 fournit des comptes parents et des profils enfants gérés par le parent. Les enfants n'ont pas encore de compte Auth autonome.
+- La V6.1 ajoutera les groupes d'étude, invitations et défis entre amis, avec partage limité aux données explicitement choisies.
+- Les contenus pédagogiques restent à enrichir dans une version ultérieure.
+
+## Fichiers
+
+- `index.html` : application.
+- `supabase-config.js` : URL et clé publishable du projet.
+- `supabase-v6-migration.sql` : schéma multi-familles et migration des données existantes.
+- `supabase-setup.sql` : copie du script de migration V6.
+- `service-worker.js` : cache V6 sans mise en cache des API Supabase.
+- `maya-avatar.jpg` : avatar actuel.
+- `manifest.webmanifest` : métadonnées PWA.
