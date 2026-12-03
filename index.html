@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#183b35">
+<meta name="description" content="Application autonome de préparation au CE1D 2027 : cours, exercices et suivi.">
+<link rel="manifest" href="manifest.webmanifest">
+<title>Cap CE1D 2027</title>
+<style>
+:root{--ink:#172b27;--muted:#63736e;--bg:#f4f7f5;--card:#fff;--green:#1d6254;--green2:#e7f2ed;--line:#dce6e1;--gold:#f2c66d;--red:#a64040;--shadow:0 8px 26px rgba(20,50,42,.07)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+button{font:inherit;cursor:pointer}header{background:linear-gradient(130deg,#183b35,#286c5d);color:white;padding:22px max(18px,calc((100vw - 980px)/2));padding-bottom:26px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{font-weight:800;letter-spacing:.2px}.pill{font-size:12px;border:1px solid #ffffff66;border-radius:99px;padding:5px 10px}
+h1{font-size:clamp(27px,5vw,38px);line-height:1.12;margin:24px 0 7px}header p{margin:0;color:#d9ebe4;max-width:620px}
+main{max-width:980px;margin:0 auto;padding:22px 18px 56px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:-3px}
+.stat,.panel,.subject,.chapter,.lesson,.question,.result{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}
+.stat{padding:13px}.stat b{display:block;font-size:23px}.stat span{font-size:12px;color:var(--muted)}
+.section-title{display:flex;align-items:end;justify-content:space-between;gap:10px;margin:26px 0 12px}.section-title h2{font-size:20px;margin:0}.section-title small{color:var(--muted)}
+.subjects{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.subject{padding:16px;text-align:left;color:var(--ink);transition:.15s;border-width:2px}.subject:hover,.subject.active{border-color:var(--green);transform:translateY(-1px)}.subject .emoji{font-size:25px}.subject strong{display:block;margin:7px 0 2px}.subject small{color:var(--muted)}
+.progress{height:7px;background:#e8eeeb;border-radius:10px;overflow:hidden;margin-top:12px}.progress i{display:block;height:100%;background:var(--green);width:0}
+.panel{padding:18px;margin-top:16px}.panel-head{display:flex;align-items:center;justify-content:space-between;gap:12px}.panel h2{font-size:22px;margin:0}.muted{color:var(--muted)}
+.chapter-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:14px}.chapter{padding:14px;box-shadow:none;text-align:left;color:var(--ink)}.chapter strong{display:block}.chapter small{color:var(--muted)}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin:15px 0}.btn{border:1px solid var(--line);background:#fff;color:var(--ink);padding:10px 14px;border-radius:11px;font-weight:650}.btn.primary{background:var(--green);color:white;border-color:var(--green)}.btn.soft{background:var(--green2);border-color:#cfe3d9;color:var(--green)}.btn:disabled{opacity:.45;cursor:not-allowed}
+.lesson{padding:20px;box-shadow:none;margin-top:14px}.lesson h3{margin:0 0 10px}.lesson h4{margin:18px 0 6px}.lesson ul{padding-left:22px}.formula{background:#f1f6f3;padding:12px;border-radius:10px;font-weight:650;overflow-wrap:anywhere}
+.question{padding:18px;box-shadow:none;margin-top:14px}.qmeta{display:flex;justify-content:space-between;color:var(--muted);font-size:13px}.qtext{font-size:18px;font-weight:700;margin:14px 0}.choices{display:grid;gap:9px}.choice{padding:12px;border:1px solid var(--line);border-radius:11px;background:white;text-align:left;color:var(--ink)}.choice.selected{border:2px solid var(--green);background:var(--green2);padding:11px}.choice:disabled{cursor:default}
+.feedback{margin-top:14px;padding:14px;border-radius:12px;background:#f1f6f3;border:1px solid var(--line)}.feedback.good{background:#e8f4ec;border-color:#c6e4ce}.feedback.bad{background:#fff2ef;border-color:#f0d1ca}
+.result{padding:20px;margin-top:14px}.score{font-size:38px;font-weight:850;color:var(--green)}.hidden{display:none!important}.back{background:none;border:0;color:var(--green);font-weight:700;padding:4px 0}
+footer{max-width:980px;margin:auto;padding:0 18px 28px;color:var(--muted);font-size:12px}
+@media(max-width:700px){.subjects{grid-template-columns:repeat(2,1fr)}.chapter-grid{grid-template-columns:1fr}.stats{gap:7px}.stat{padding:10px}.stat b{font-size:20px}}
+@media(min-width:701px){main{padding-top:26px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="top"><div class="brand">🌱 CAP CE1D 2027</div><span class="pill">Mon espace de révision</span></div>
+ <h1>J'apprends à mon rythme.</h1>
+ <p>Des explications claires, des exercices progressifs et des corrections pour comprendre chaque erreur.</p>
+</header>
+<main>
+ <div class="stats">
+  <div class="stat"><b id="totalDone">0</b><span>exercices terminés</span></div>
+  <div class="stat"><b id="average">—</b><span>réussite moyenne</span></div>
+  <div class="stat"><b id="bestSubject">—</b><span>matière la plus forte</span></div>
+ </div>
+ <div class="section-title"><h2>Choisis ta matière</h2><small>4 matières au programme</small></div>
+ <div class="subjects" id="subjects"></div>
+ <section class="panel" id="workspace">
+  <div class="panel-head"><div><div class="muted" id="subjectEyebrow">TON PARCOURS</div><h2 id="subjectTitle">Bienvenue !</h2></div><span id="subjectIcon" style="font-size:30px">📚</span></div>
+  <p class="muted" id="subjectIntro">Choisis une matière ci-dessus pour découvrir ses chapitres.</p>
+  <div class="chapter-grid" id="chapters"></div>
+ </section>
+ <section id="activity" class="hidden"></section>
+</main>
+<footer>Application de révision personnelle. Exercices originaux inspirés des compétences travaillées au CE1D ; ils ne constituent pas des épreuves officielles. Les résultats sont enregistrés localement dans ce navigateur.</footer>
+<script>
+const DATA = {"fr": {"intro": "Lire, comprendre, analyser et rédiger avec méthode.", "chapters": [{"id": "lecture", "title": "Comprendre un texte", "level": "Fondamental", "theory": "<h3>La méthode en 5 étapes<\/h3><ol><li>Lis une première fois le texte pour comprendre le sujet général.<\/li><li>Lis la question et souligne les mots importants.<\/li><li>Retourne au texte pour retrouver l'indice qui permet de répondre.<\/li><li>Réponds avec une phrase complète si la question le demande.<\/li><li>Justifie ton interprétation avec un élément du texte.<\/li><\/ol><h4>Attention aux pièges<\/h4><p>Ne confonds pas ce que tu imagines avec ce que le texte dit réellement. Une réponse doit être justifiée par des indices.<\/p><div class='formula'>Astuce : question → mot-clé → passage du texte → réponse justifiée.<\/div>", "questions": [{"prompt": "Lis : « Nora avait pris son parapluie. En sortant, elle remarqua que les trottoirs brillaient et que les passants accéléraient le pas. » Quelle météo est la plus probable ?", "choices": ["Il neige", "Il pleut ou vient de pleuvoir", "Il fait très chaud", "Il y a du brouillard"], "answer": 1, "points": 1, "explanation": "Les trottoirs brillants, le parapluie et les passants pressés sont des indices qui suggèrent la pluie. Il faut déduire la réponse à partir du texte."}, {"prompt": "Dans le même texte, quel indice montre que les passants veulent probablement éviter la pluie ?", "choices": ["Ils accélèrent le pas", "Ils portent des lunettes", "Ils s'assoient", "Ils ouvrent les fenêtres"], "answer": 0, "points": 1, "explanation": "Le texte précise que les passants accélèrent le pas. C'est l'indice directement présent."}]}, {"id": "grammaire", "title": "Classes grammaticales", "level": "Fondamental", "theory": "<h3>Nature et fonction : deux notions différentes<\/h3><p>La <strong>nature<\/strong> indique ce qu'est un mot : nom, verbe, adjectif, déterminant, pronom, adverbe, préposition ou conjonction.<\/p><p>La <strong>fonction<\/strong> indique son rôle dans la phrase : sujet, complément direct, complément indirect, complément circonstanciel, attribut…<\/p><h4>Exemple<\/h4><p>Dans « Le petit chat dort paisiblement », <em>chat<\/em> est un nom et le noyau du groupe sujet ; <em>petit<\/em> est un adjectif ; <em>dort<\/em> est un verbe.<\/p><div class='formula'>Astuce : nature = identité du mot ; fonction = rôle dans la phrase.<\/div>", "questions": [{"prompt": "Dans « Les élèves attentifs écoutent », quelle est la nature du mot « attentifs » ?", "choices": ["Un verbe", "Un adjectif", "Un déterminant", "Un adverbe"], "answer": 1, "points": 1, "explanation": "« Attentifs » donne une caractéristique aux élèves : c'est un adjectif qualificatif."}, {"prompt": "Dans « Demain, nous partirons tôt », quel mot est le verbe conjugué ?", "choices": ["Demain", "Nous", "Partirons", "Tôt"], "answer": 2, "points": 1, "explanation": "« Partirons » exprime l'action et est conjugué au futur simple, à la première personne du pluriel."}]}]}, "math": {"intro": "Comprendre les nombres, choisir une méthode et expliquer son raisonnement.", "chapters": [{"id": "pourcentages", "title": "Fractions et pourcentages", "level": "Fondamental", "theory": "<h3>Comprendre un pourcentage<\/h3><p>Un pourcentage est une proportion exprimée sur 100. Ainsi, 25 % signifie 25 sur 100, soit un quart.<\/p><h4>Calculer p % d'une quantité<\/h4><div class='formula'>Quantité × pourcentage ÷ 100<\/div><p>Exemple : 15 % de 80 € = 80 × 15 ÷ 100 = 12 €.<\/p><h4>Calculer un prix après réduction<\/h4><p>On calcule d'abord le montant de la réduction, puis on le soustrait au prix initial. Pour 80 € avec 15 % de réduction : 80 − 12 = 68 €.<\/p><h4>Fractions utiles<\/h4><p>1/2 = 50 % ; 1/4 = 25 % ; 3/4 = 75 % ; 1/10 = 10 %.<\/p>", "questions": [{"prompt": "Combien représentent 15 % de 200 € ?", "choices": ["15 €", "20 €", "30 €", "45 €"], "answer": 2, "points": 1, "explanation": "200 × 15 ÷ 100 = 30. On peut aussi calculer 10 % (20 €) puis 5 % (10 €), soit 30 €."}, {"prompt": "Un article coûte 60 €. Il bénéficie d'une réduction de 25 %. Quel est son nouveau prix ?", "choices": ["15 €", "35 €", "45 €", "50 €"], "answer": 2, "points": 2, "explanation": "25 % de 60 = 60 ÷ 4 = 15 €. Le prix réduit est 60 − 15 = 45 €."}]}, {"id": "proportion", "title": "Proportionnalité", "level": "Intermédiaire", "theory": "<h3>Reconnaître une situation proportionnelle<\/h3><p>Deux grandeurs sont proportionnelles lorsqu'on passe toujours de l'une à l'autre en multipliant par le même nombre : le coefficient de proportionnalité.<\/p><h4>Exemple<\/h4><p>3 cahiers coûtent 6 €. Un cahier coûte 6 ÷ 3 = 2 €. Pour 5 cahiers : 5 × 2 = 10 €.<\/p><div class='formula'>Valeur recherchée = valeur connue × coefficient adapté.<\/div><p>Un tableau de proportionnalité permet d'organiser les données et de vérifier les calculs.<\/p>", "questions": [{"prompt": "4 cahiers coûtent 10 €. Combien coûtent 8 cahiers au même prix unitaire ?", "choices": ["12 €", "16 €", "20 €", "24 €"], "answer": 2, "points": 1, "explanation": "8 est le double de 4. Le prix double aussi : 10 × 2 = 20 €."}, {"prompt": "Une voiture parcourt 150 km en 2 heures à vitesse constante. Quelle distance parcourt-elle en 4 heures ?", "choices": ["200 km", "250 km", "300 km", "600 km"], "answer": 2, "points": 1, "explanation": "4 heures représentent le double de 2 heures. La distance est donc doublée : 150 × 2 = 300 km."}]}]}, "sci": {"intro": "Observer, formuler une hypothèse, analyser des résultats et conclure.", "chapters": [{"id": "demarche", "title": "La démarche scientifique", "level": "Fondamental", "theory": "<h3>Les étapes d'une expérience<\/h3><ol><li><strong>Question :<\/strong> ce que l'on cherche à comprendre.<\/li><li><strong>Hypothèse :<\/strong> une réponse possible à vérifier.<\/li><li><strong>Protocole :<\/strong> les étapes et le matériel utilisés.<\/li><li><strong>Résultats :<\/strong> les observations et mesures.<\/li><li><strong>Conclusion :<\/strong> ce que les résultats permettent d'affirmer.<\/li><\/ol><h4>Variable étudiée<\/h4><p>Lorsqu'on compare deux situations, on fait varier un facteur et on essaie de garder les autres identiques. Cela aide à interpréter le résultat.<\/p><div class='formula'>Une conclusion doit être justifiée par les résultats observés.<\/div>", "questions": [{"prompt": "Deux plantes identiques reçoivent la même quantité d'eau. Une seule reçoit de la lumière. Quelle variable est étudiée ?", "choices": ["La lumière", "La quantité d'eau", "La forme du pot", "La quantité de terre"], "answer": 0, "points": 1, "explanation": "La lumière est le facteur qui change entre les deux situations. C'est donc la variable étudiée."}, {"prompt": "Pourquoi utilise-t-on deux plantes aussi semblables que possible au départ ?", "choices": ["Pour gagner du temps", "Pour limiter les différences autres que la lumière", "Pour éviter de mesurer", "Pour obtenir forcément le même résultat"], "answer": 1, "points": 2, "explanation": "Si les plantes sont comparables au départ, on peut mieux attribuer les différences observées au facteur étudié : ici, la lumière."}]}, {"id": "graphiques", "title": "Lire un tableau et un graphique", "level": "Fondamental", "theory": "<h3>Lire des données avec précision<\/h3><p>Avant de répondre, lis le titre, les unités, les légendes et les axes. Vérifie si les valeurs sont exprimées en grammes, minutes, degrés ou pourcentages.<\/p><h4>Comparer<\/h4><p>Pour calculer un écart, soustrais la plus petite valeur de la plus grande. Pour calculer un total, additionne les valeurs demandées.<\/p><h4>Interpréter<\/h4><p>Décris ce que montrent les données sans inventer une explication qui n'est pas démontrée.<\/p>", "questions": [{"prompt": "Un graphique indique 12 élèves dans le groupe A et 18 dans le groupe B. Combien d'élèves y a-t-il au total ?", "choices": ["6", "18", "30", "36"], "answer": 2, "points": 1, "explanation": "On additionne les deux groupes : 12 + 18 = 30 élèves."}, {"prompt": "Avec les mêmes données, combien d'élèves de plus y a-t-il dans le groupe B ?", "choices": ["4", "6", "12", "18"], "answer": 1, "points": 1, "explanation": "On calcule la différence : 18 − 12 = 6 élèves."}]}]}, "nl": {"intro": "Oefen woordenschat, grammatica en tekstbegrip stap voor stap.", "chapters": [{"id": "present", "title": "Het werkwoord in de tegenwoordige tijd", "level": "Basis", "theory": "<h3>De tegenwoordige tijd – le présent<\/h3><p>Bij veel regelmatige werkwoorden neem je de stam en voeg je de juiste uitgang toe.<\/p><p>Voorbeeld: <strong>werken<\/strong> → stam: <em>werk<\/em>.<\/p><ul><li>ik werk<\/li><li>jij werkt<\/li><li>hij/zij werkt<\/li><li>wij werken<\/li><li>jullie werken<\/li><li>zij werken<\/li><\/ul><h4>Let op!<\/h4><p>In een gewone vraag staat de persoonsvorm meestal vóór het onderwerp: <em>Werk jij vandaag?<\/em><\/p><div class='formula'>ik = stam · jij/hij/zij = stam + t · wij/jullie/zij = infinitief<\/div><p>Il existe des verbes irréguliers : zijn (ik ben), hebben (ik heb), gaan (ik ga).<\/p>", "questions": [{"prompt": "Vul aan: « Mijn broer ... in Brussel. » (wonen)", "choices": ["woon", "woont", "wonen", "woontt"], "answer": 1, "points": 1, "explanation": "« Mijn broer » correspond à hij. On utilise la forme stam + t : woont."}, {"prompt": "Choisis la bonne question : « Tu travailles aujourd'hui ? »", "choices": ["Jij werkt vandaag?", "Werkt jij vandaag?", "Werk jij vandaag?", "Vandaag jij werk?"], "answer": 2, "points": 1, "explanation": "Dans une question fermée, le verbe conjugué vient généralement avant le sujet : Werk jij vandaag?"}]}, {"id": "lezen", "title": "Tekstbegrip – comprendre un texte", "level": "Basis", "theory": "<h3>Een tekst begrijpen<\/h3><p>Lis d'abord le texte en entier. Cherche ensuite les mots-clés dans les questions et retourne au passage correspondant.<\/p><h4>Les mots interrogatifs<\/h4><ul><li><strong>Wie?<\/strong> Qui ?<\/li><li><strong>Wat?<\/strong> Quoi ?<\/li><li><strong>Waar?<\/strong> Où ?<\/li><li><strong>Wanneer?<\/strong> Quand ?<\/li><li><strong>Waarom?<\/strong> Pourquoi ?<\/li><li><strong>Hoe?<\/strong> Comment ?<\/li><\/ul><p>Réponds avec une phrase complète quand c'est demandé. Attention aux petits mots de négation : <em>niet<\/em> et <em>geen<\/em>.<\/p>", "questions": [{"prompt": "Lees: « Emma woont in Brussel en gaat elke ochtend met de bus naar school. » Waar woont Emma?", "choices": ["In Antwerpen", "In Brussel", "In Gent", "In Luik"], "answer": 1, "points": 1, "explanation": "Le texte dit explicitement « Emma woont in Brussel ». La réponse est donc : in Brussel."}, {"prompt": "Dans la phrase « Ik heb geen broer », que signifie « geen » ?", "choices": ["Toujours", "Pas de / aucun", "Beaucoup", "Demain"], "answer": 1, "points": 1, "explanation": "« Geen » est une négation utilisée devant un nom indéfini : « Je n'ai pas de frère »."}]}]}};
+const $ = s => document.querySelector(s);
+let currentSubject=null, currentChapter=null, mode="theory", qIndex=0, selected=null, score=0, answered=0;
+const labels={fr:"Français",math:"Mathématiques",sci:"Sciences",nl:"Néerlandais"};
+const icons={fr:"📚",math:"➗",sci:"🔬",nl:"🇳🇱"};
+const storageKey="cap-ce1d-2027-progress-v1";
+function loadProgress(){try{return JSON.parse(localStorage.getItem(storageKey))||{attempts:[],chapters:{}}}catch(e){return {attempts:[],chapters:{}}}}
+function saveProgress(p){localStorage.setItem(storageKey,JSON.stringify(p));renderStats();renderSubjects()}
+function renderStats(){
+ const p=loadProgress(), a=p.attempts; $("#totalDone").textContent=a.length;
+ $("#average").textContent=a.length?Math.round(a.reduce((s,x)=>s+x.percent,0)/a.length)+"%":"—";
+ let sums={};a.forEach(x=>{sums[x.subject]??=[];sums[x.subject].push(x.percent)});
+ let best=Object.keys(sums).sort((x,y)=>sums[y].reduce((a,b)=>a+b,0)/sums[y].length-sums[x].reduce((a,b)=>a+b,0)/sums[x].length)[0];
+ $("#bestSubject").textContent=best?labels[best]:"—";
+}
+function renderSubjects(){
+ const p=loadProgress();
+ $("#subjects").innerHTML=Object.keys(DATA).map(k=>{
+  const chapters=DATA[k].chapters, done=chapters.filter(c=>p.chapters[k+"-"+c.id]).length, pct=Math.round(done/chapters.length*100);
+  return `<button class="subject ${currentSubject===k?'active':''}" data-sub="${k}"><span class="emoji">${icons[k]}</span><strong>${labels[k]}</strong><small>${done}/${chapters.length} chapitres travaillés</small><div class="progress"><i style="width:${pct}%"></i></div></button>`
+ }).join("");
+ document.querySelectorAll("[data-sub]").forEach(b=>b.onclick=()=>selectSubject(b.dataset.sub));
+}
+function selectSubject(k){
+ currentSubject=k;currentChapter=null;$("#activity").classList.add("hidden");$("#workspace").classList.remove("hidden");
+ $("#subjectEyebrow").textContent="MATIÈRE SÉLECTIONNÉE";$("#subjectTitle").textContent=labels[k];$("#subjectIcon").textContent=icons[k];$("#subjectIntro").textContent=DATA[k].intro;
+ $("#chapters").innerHTML=DATA[k].chapters.map(c=>`<button class="chapter" data-ch="${c.id}"><strong>${c.title}</strong><small>${c.level} · ${c.questions.length} exercices</small></button>`).join("");
+ document.querySelectorAll("[data-ch]").forEach(b=>b.onclick=()=>openChapter(b.dataset.ch));
+ renderSubjects();
+}
+function openChapter(id){
+ currentChapter=DATA[currentSubject].chapters.find(c=>c.id===id);mode="theory";
+ $("#workspace").classList.add("hidden");$("#activity").classList.remove("hidden");showTheory();
+}
+function shell(){return `<button class="back" id="back">← Retour aux chapitres</button><div class="section-title"><h2>${currentChapter.title}</h2><small>${labels[currentSubject]}</small></div><div class="actions"><button class="btn ${mode==='theory'?'primary':'soft'}" id="theoryBtn">📖 Théorie</button><button class="btn ${mode==='exercise'?'primary':'soft'}" id="exerciseBtn">✏️ Exercices</button></div>`}
+function bindNav(){ $("#back").onclick=()=>{ $("#activity").classList.add("hidden");$("#workspace").classList.remove("hidden");renderSubjects()};$("#theoryBtn").onclick=()=>{mode="theory";showTheory()};$("#exerciseBtn").onclick=()=>{mode="exercise";startQuiz()};}
+function showTheory(){
+ $("#activity").innerHTML=shell()+`<article class="lesson">${currentChapter.theory}</article><div class="actions"><button class="btn primary" id="goQuiz">J'ai compris, je m'entraîne →</button></div>`;
+ bindNav();$("#goQuiz").onclick=()=>{mode="exercise";startQuiz()};
+}
+function startQuiz(){qIndex=0;selected=null;score=0;answered=0;renderQuestion()}
+function renderQuestion(){
+ const qs=currentChapter.questions;
+ if(qIndex>=qs.length){finishQuiz();return}
+ const q=qs[qIndex];
+ $("#activity").innerHTML=shell()+`<div class="question"><div class="qmeta"><span>Question ${qIndex+1}/${qs.length}</span><span>${q.points} point${q.points>1?'s':''}</span></div><div class="qtext">${q.prompt}</div><div class="choices">${q.choices.map((c,i)=>`<button class="choice" data-choice="${i}">${String.fromCharCode(65+i)}. ${c}</button>`).join("")}</div><div id="feedback"></div><div class="actions"><button class="btn primary" id="check" disabled>Vérifier</button><button class="btn soft hidden" id="next">${qIndex===qs.length-1?'Voir mon résultat':'Question suivante →'}</button></div></div>`;
+ bindNav();document.querySelectorAll("[data-choice]").forEach(b=>b.onclick=()=>{selected=Number(b.dataset.choice);document.querySelectorAll("[data-choice]").forEach(x=>x.classList.toggle("selected",Number(x.dataset.choice)===selected));$("#check").disabled=false});
+ $("#check").onclick=()=>{
+  const ok=selected===q.answer;if(ok)score+=q.points;answered++;
+  document.querySelectorAll("[data-choice]").forEach((b,i)=>{b.disabled=true;if(i===q.answer)b.style.borderColor="#23804d";if(i===selected&&!ok)b.style.borderColor="#b34b43"});
+  $("#feedback").innerHTML=`<div class="feedback ${ok?'good':'bad'}"><strong>${ok?'Bravo, bonne réponse !':'On reprend ensemble.'}</strong><p>${q.explanation}</p><p><strong>Réponse attendue :</strong> ${q.choices[q.answer]}</p></div>`;
+  $("#check").classList.add("hidden");$("#next").classList.remove("hidden");
+ };
+ $("#next").onclick=()=>{qIndex++;renderQuestion()};
+}
+function finishQuiz(){
+ const qs=currentChapter.questions,total=qs.reduce((s,q)=>s+q.points,0),percent=Math.round(score/total*100);
+ const p=loadProgress();p.attempts.push({date:new Date().toISOString(),subject:currentSubject,chapter:currentChapter.id,percent,score,total});
+ p.chapters[currentSubject+"-"+currentChapter.id]=true;saveProgress(p);
+ $("#activity").innerHTML=shell()+`<div class="result"><div class="muted">RÉSULTAT DE TON ENTRAÎNEMENT</div><div class="score">${percent}%</div><h2>${percent>=70?'Très beau travail !':percent>=60?'Tu progresses !':'Chaque erreur est une occasion d’apprendre.'}</h2><p>Tu as obtenu <strong>${score} / ${total}</strong> points.</p><p class="muted">Relis les corrections, puis refais ce chapitre quelques jours plus tard pour vérifier que tu as retenu la méthode.</p><div class="actions"><button class="btn primary" id="again">Refaire les exercices</button><button class="btn soft" id="review">Revoir la théorie</button></div></div>`;
+ bindNav();$("#again").onclick=()=>startQuiz();$("#review").onclick=()=>{mode="theory";showTheory()};
+}
+renderStats();renderSubjects();
+</script>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./service-worker.js').catch(()=>{}));}</script>
+</body></html>
