@@ -1,60 +1,82 @@
-# Cap CE1D 2027 – Version 6.0.0
+# Cap CE1D 2027 – Version 6.1.0
 
-## V6 : comptes parent et familles séparées
+## Modèle de comptes
 
-- Chaque parent s'inscrit avec son propre compte Supabase Auth.
-- Une famille est créée automatiquement à l'inscription.
-- Un parent peut créer, renommer, réinitialiser et supprimer plusieurs profils enfants.
-- Chaque enfant possède sa propre progression et ses temps de travail.
-- Les données sont synchronisées entre iPad, ordinateur et autres appareils.
-- Les politiques RLS limitent l'accès aux enfants de la famille du parent connecté.
-- Le cache local est remplacé par les données de la famille à chaque connexion : il n'est plus fusionné avec les données d'un autre compte.
-- Le service worker ne met jamais en cache les réponses Supabase Auth / Data API, afin d'éviter les données périmées ou croisées.
+- Un compte parent Supabase Auth par famille.
+- Un parent peut créer et gérer plusieurs profils enfants.
+- Chaque enfant conserve sa progression et ses temps de travail.
+- Le parent peut activer un compte élève individuel pour chaque profil.
+- L'élève se connecte avec un code élève aléatoire de 8 caractères et un PIN de 4 à 6 chiffres.
+- Le PIN est haché côté serveur (PBKDF2-SHA-256 avec sel individuel) et n'est jamais stocké en clair.
+- Chaque élève dispose d'un utilisateur Supabase Auth distinct.
+- Les politiques RLS limitent l'élève à son propre profil et à sa propre progression.
+- Le parent peut changer le PIN en le reconfigurant ou désactiver l'accès ; le parcours reste conservé.
 
-## Déploiement
+## Déploiement propre
 
-1. Dans Supabase, ouvre **SQL Editor**.
-2. Copie et exécute `supabase-v6-migration.sql` (script idempotent).
-3. Vérifie que les tables `families`, `students` et `student_progress` sont créées.
-4. Le script crée une famille pour les comptes Auth déjà existants.
-5. Le script migre les anciennes données de `ce1d_progress` vers un profil « Maya » dans la famille correspondante. Ne supprime pas l'ancienne table avant d'avoir vérifié les données.
-6. Remplace les fichiers du dépôt GitHub par ceux de cette archive.
-7. Conserve `supabase-config.js` avec l'URL et la clé `sb_publishable_...` du projet.
-8. Commit et Push. Recharge l'application ; le service worker V6 remplace le cache précédent.
+### 1. Migration V6
 
-## Première connexion
+Si ce n'est pas déjà fait, exécuter `supabase-v6-migration.sql` dans Supabase SQL Editor.
 
-- Le bouton « Créer un compte parent » crée un compte Supabase Auth.
-- Selon le paramétrage Supabase, une confirmation de l'adresse e-mail peut être demandée avant la première connexion.
-- Connecte-toi ensuite et crée les profils enfants depuis l'espace parent.
-- Pour les comptes existants, la progression historique de Maya est migrée par le script SQL.
+### 2. Migration V6.1
 
-## Réinitialiser le parcours d'un enfant
+Exécuter `supabase-v6.1-student-access.sql` dans Supabase SQL Editor. Elle ajoute les champs d'accès et les politiques RLS pour les élèves.
 
-Dans l'espace parent, sélectionne l'enfant puis utilise « Réinitialiser son parcours ». Cette action supprime ses tentatives, chapitres validés et temps de travail, mais conserve son compte enfant. Une confirmation est demandée.
+### 3. Déployer la fonction Edge
 
-La suppression d'un profil enfant supprime aussi sa progression associée.
+Le dossier `supabase/functions/student-access/` doit être placé à la racine du projet Supabase local.
 
-## Diagnostic de progression fantôme
+Avec Supabase CLI :
+```bash
+supabase login
+supabase link --project-ref uybznxcgqruwymvbrxsa
+supabase functions deploy student-access --no-verify-jwt
+```
+Remplacer le project-ref par l'identifiant exact du projet affiché dans Supabase (sans espaces). La fonction utilise automatiquement `SUPABASE_URL`, `SUPABASE_ANON_KEY` et `SUPABASE_SERVICE_ROLE_KEY` côté serveur. Le paramètre `--no-verify-jwt` est nécessaire car l'action de connexion élève doit accepter une requête sans session préalable ; la fonction vérifie elle-même le jeton parent pour les actions `set_pin` et `disable`. Ne jamais placer la clé `service_role` dans le site GitHub.
 
-La V5 stockait les profils dans le `localStorage` partagé par le navigateur. Les profils pouvaient donc être fusionnés lors d'une connexion avec un autre compte parent. La V6 ne fusionne plus les profils locaux avec les données cloud à la connexion. Les données cloud du compte authentifié sont la source de vérité. Les réponses Supabase ne sont plus mises en cache par le service worker.
+Alternative : créer une Edge Function `student-access` dans le Dashboard Supabase et coller le contenu de `supabase/functions/student-access/index.ts`, puis déployer.
 
-Si un ancien résultat erroné subsiste déjà dans Supabase, connecte-toi au bon compte parent, sélectionne le bon enfant et utilise « Réinitialiser son parcours ». Ne fais cela qu'après avoir confirmé qu'il s'agit bien d'un profil de test et non des résultats réels de Maya.
+### 4. Publier le site
 
-## Sécurité et limites
+Remplacer les fichiers statiques du dépôt GitHub par ceux de l'archive V6.1. Conserver `supabase-config.js` avec l'URL et la clé publishable du projet. Commit + Push.
 
-- La clé `sb_publishable_...` peut être utilisée côté navigateur ; ne jamais publier une clé `service_role` ou une clé secrète.
-- La protection des données repose sur les politiques RLS du script SQL.
-- La V6 fournit des comptes parents et des profils enfants gérés par le parent. Les enfants n'ont pas encore de compte Auth autonome.
-- La V6.1 ajoutera les groupes d'étude, invitations et défis entre amis, avec partage limité aux données explicitement choisies.
-- Les contenus pédagogiques restent à enrichir dans une version ultérieure.
+## Première activation d'un accès élève
 
-## Fichiers
+1. Connecte-toi avec le compte parent.
+2. Dans « Gestion des profils élèves », choisis « Activer accès élève + PIN ».
+3. Définis puis confirme un PIN de 4 à 6 chiffres.
+4. L'application affiche un code élève aléatoire de 8 caractères.
+5. Transmets le code et le PIN à l'enfant de manière privée.
+6. Sur un autre appareil, l'enfant ouvre le site, saisit le code élève et son PIN.
+7. Sa progression se charge depuis Supabase. Elle se synchronise lorsqu'il travaille.
 
-- `index.html` : application.
-- `supabase-config.js` : URL et clé publishable du projet.
-- `supabase-v6-migration.sql` : schéma multi-familles et migration des données existantes.
-- `supabase-setup.sql` : copie du script de migration V6.
-- `service-worker.js` : cache V6 sans mise en cache des API Supabase.
-- `maya-avatar.jpg` : avatar actuel.
-- `manifest.webmanifest` : métadonnées PWA.
+L'élève ne voit pas le tableau de bord parent et ne peut pas sélectionner les profils de ses frères/sœurs. Le parent garde le contrôle de l'activation, de la désactivation et du parcours.
+
+## Désactivation et réinitialisation
+
+- « Désactiver l'accès élève » révoque le compte Auth élève et conserve son profil et sa progression.
+- « Réinitialiser son parcours » efface uniquement les exercices, chapitres et temps de travail, pas l'identifiant élève.
+- Supprimer un profil enfant supprime ses données associées. Si l'accès élève était activé, son code n'est plus reconnu par le service de connexion.
+
+## Protection contre les PIN devinés
+
+Le service limite les essais : après 5 tentatives erronées, le code élève est bloqué pendant 15 minutes. Utiliser un PIN non évident et ne pas le partager publiquement. Pour une sécurité accrue, préférer 6 chiffres.
+
+## Sécurité
+
+- La clé `sb_publishable_...` peut être utilisée côté navigateur.
+- La clé `service_role` reste exclusivement dans l'environnement serveur Supabase.
+- La validation du PIN, son hachage et la création de session sont effectués dans la fonction Edge.
+- Les règles RLS isolent les progressions des enfants.
+- Les identifiants élèves sont distincts des comptes parents.
+- La connexion élève est une authentification simplifiée adaptée à un usage familial/scolaire ; ne pas la considérer comme un système d'identité à assurance élevée.
+
+## Contenu de l'archive
+
+- `index.html` : application web.
+- `supabase-config.js` : URL et clé publishable.
+- `supabase-v6-migration.sql` : schéma multi-familles V6.
+- `supabase-v6.1-student-access.sql` : migration accès élève.
+- `supabase/functions/student-access/index.ts` : fonction Edge à déployer.
+- `service-worker.js` : cache statique V6.1, sans cache des API Supabase.
+- `maya-avatar.jpg` et `manifest.webmanifest`.
