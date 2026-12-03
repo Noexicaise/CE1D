@@ -1,6 +1,6 @@
-// Configuration publique Supabase. Ne jamais mettre la clé service_role ici.
-// Remplace les deux valeurs par Project URL et anon/publishable key du projet Supabase.
+// Clé Publishable : prévue pour l'utilisation côté navigateur.
+// Ne jamais utiliser ici une clé Secret / service_role.
 window.CE1D_SUPABASE_CONFIG = {
-  url: "VOTRE_SUPABASE_PROJECT_URL",
-  anonKey: "VOTRE_SUPABASE_ANON_OU_PUBLISHABLE_KEY"
+  url: "https://uybznxcgqruwymvbrxsa.supabase.co",
+  anonKey: "sb_publishable_x4-nlOdPWa93T-2RphLE6g_YL73ppze"
 };
