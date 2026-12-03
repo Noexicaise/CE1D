@@ -364,7 +364,7 @@ async function configureStudentLogin(id){
  const x=profiles.find(p=>p.id===id);if(!x)return;
  const pin=prompt("Choisis un PIN de 4 à 6 chiffres pour "+x.name+". Ne réutilise pas un code important.");
  if(pin===null)return;
- if(!/^\\d{4,6}$/.test(pin)){toast("Le PIN doit contenir 4 à 6 chiffres.");return}
+ if(!/^\d{4,6}$/.test(pin)){toast("Le PIN doit contenir 4 à 6 chiffres.");return}
  const confirmPin=prompt("Confirme le PIN de "+x.name+".");
  if(pin!==confirmPin){toast("Les deux codes ne correspondent pas.");return}
  try{
