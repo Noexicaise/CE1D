@@ -108,3 +108,11 @@ Aucune migration SQL n'est nécessaire. Cette version ne modifie ni les tables, 
 ## Mise à niveau V8.0.3
 
 Aucune migration SQL n'est nécessaire. La progression est calculée à partir des réponses déjà stockées dans `student_progress.progress`. Conserve le `supabase-config.js` actuel.
+
+
+## Migration V8.1 — Communication et modération
+1. Ouvre Supabase > SQL Editor.
+2. Exécute le fichier `supabase-v8.1-communication.sql` après la migration V8.0 sociale.
+3. Vérifie que le résultat indique `Success`.
+4. Déploie ensuite les fichiers de l'application.
+Cette migration ajoute les tables de messages, réactions, blocages, signalements et journal de modération, les politiques RLS et les fonctions RPC contrôlées. Elle ajoute aussi le réglage `messaging_enabled` aux préférences sociales. Elle ne modifie pas les données de progression. Conserve le `supabase-config.js` actuel.

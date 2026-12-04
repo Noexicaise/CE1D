@@ -165,3 +165,15 @@ Limite pédagogique : les questions existantes restent celles de la V7.0. Le mot
 - Les examens blancs restent séparés de la couverture des exercices.
 - Les chapitres maîtrisés et les statistiques de réussite restent affichés.
 - Aucun changement de schéma Supabase : les réponses déjà enregistrées sont utilisées.
+
+
+## V8.1.0 — Communication encadrée et modération
+- Messagerie textuelle dans les groupes privés, réservée aux membres actifs.
+- Limite de 500 caractères et refus des liens, adresses e-mail et numéros de téléphone.
+- Réactions prédéfinies : 👍 👏 💪 ⭐ 😊.
+- Signalement d'un message avec motif et précision facultative.
+- Blocage individuel : les messages du membre bloqué ne sont plus affichés au demandeur.
+- Outils du responsable de groupe : retrait de messages, retrait de membres et traitement des signalements.
+- Réglage parental indépendant pour activer/désactiver la messagerie.
+- Aucun média, fichier joint, recherche publique ou message privé entre élèves.
+- Nouvelle migration SQL `supabase-v8.1-communication.sql`.

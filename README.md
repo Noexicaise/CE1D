@@ -151,3 +151,10 @@ Finitions responsive et navigation pédagogique précédent/suivant entre chapit
 ## Version 8.0.3
 
 Affiche la progression réelle en comptant les questions différentes déjà traitées, globalement et par matière, séparément du taux de réussite. Aucune migration SQL n'est nécessaire.
+
+
+## Version 8.1.0 — Communication encadrée
+Après avoir appliqué `supabase-v8.1-communication.sql` dans Supabase, les membres actifs des groupes peuvent échanger des messages textuels courts et réagir avec des émojis prédéfinis. Les liens et coordonnées personnelles sont refusés. Les messages peuvent être signalés ou masqués par blocage individuel. Le responsable du groupe dispose d'outils de modération. Le parent peut désactiver la messagerie séparément des groupes et défis.
+
+
+**Important V8.1 :** la messagerie nécessite l'exécution préalable du script `supabase-v8.1-communication.sql` dans le SQL Editor Supabase. Sans cette migration, les groupes et défis restent disponibles mais la messagerie ne fonctionnera pas.
