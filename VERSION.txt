@@ -1,12 +1,5 @@
-Cap CE1D 2027 – Version 6.1.0
-Accès parent + accès élève individuel
+Cap CE1D 2027
+Version : 6.2.0
+Date : 04/12/2026
 
-- Compte parent Supabase : gestion des familles et des profils enfants.
-- Chaque parent peut activer un accès élève individuel par profil.
-- Code élève aléatoire de 8 caractères + PIN de 4 à 6 chiffres.
-- PIN haché côté serveur (PBKDF2-SHA-256, sel unique), jamais stocké en clair.
-- Auth Supabase distincte pour chaque élève.
-- L'élève ne peut lire/modifier que sa propre progression via RLS.
-- 5 tentatives erronées déclenchent un blocage de 15 minutes.
-- Le parent peut désactiver l'accès sans effacer le parcours.
-- Synchronisation multi-appareils.
+Correctifs : restauration de session parent, identification fiable du profil élève avant lecture de la famille, en-tête neutre avant connexion, avatars par profil (photo importée ou avatar prédéfini).

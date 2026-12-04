@@ -1,4 +1,4 @@
-# Cap CE1D 2027 – Version 6.1.0
+# Cap CE1D 2027 – Version 6.2.0
 
 ## Modèle de comptes
 
@@ -18,7 +18,7 @@
 
 Si ce n'est pas déjà fait, exécuter `supabase-v6-migration.sql` dans Supabase SQL Editor.
 
-### 2. Migration V6.1
+### 2. Migration V6.2
 
 Exécuter `supabase-v6.1-student-access.sql` dans Supabase SQL Editor. Elle ajoute les champs d'accès et les politiques RLS pour les élèves.
 
@@ -38,7 +38,7 @@ Alternative : créer une Edge Function `student-access` dans le Dashboard Supaba
 
 ### 4. Publier le site
 
-Remplacer les fichiers statiques du dépôt GitHub par ceux de l'archive V6.1. Conserver `supabase-config.js` avec l'URL et la clé publishable du projet. Commit + Push.
+Remplacer les fichiers statiques du dépôt GitHub par ceux de l'archive V6.2. Conserver `supabase-config.js` avec l'URL et la clé publishable du projet. Commit + Push.
 
 ## Première activation d'un accès élève
 
@@ -78,5 +78,5 @@ Le service limite les essais : après 5 tentatives erronées, le code élève es
 - `supabase-v6-migration.sql` : schéma multi-familles V6.
 - `supabase-v6.1-student-access.sql` : migration accès élève.
 - `supabase/functions/student-access/index.ts` : fonction Edge à déployer.
-- `service-worker.js` : cache statique V6.1, sans cache des API Supabase.
+- `service-worker.js` : cache statique V6.2, sans cache des API Supabase.
 - `maya-avatar.jpg` et `manifest.webmanifest`.
