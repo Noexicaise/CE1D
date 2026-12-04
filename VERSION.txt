@@ -1,3 +1,1 @@
-Cap CE1D 2027
-Version 6.3.1
-Mise à jour : 04/12/2026
+Cap CE1D 2027\nVersion 6.3.2\nMise à jour : 04/12/2026\n

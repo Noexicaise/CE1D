@@ -1,4 +1,4 @@
-# Cap CE1D 2027 – Version 6.3.1
+# Cap CE1D 2027 – Version 6.3.2
 
 Application web de préparation au CE1D, avec espaces séparés pour les parents et les élèves.
 
@@ -17,7 +17,9 @@ Application web de préparation au CE1D, avec espaces séparés pour les parents
 
 ## Mise à jour depuis la V6.3
 
-La version 6.3.1 ajuste l'écran initial : le raccourci supérieur « Espace Parent » est masqué avant connexion et les deux parcours de connexion sont mieux espacés.
+La version 6.3.2 améliore l'identification du profil actif, clarifie le choix d'avatar, remonte le bloc « TON PARCOURS » et rend la déconnexion élève accessible depuis l'en-tête.
+
+Consulte `CHANGELOG.md` pour l'historique des évolutions connues.
 
 **Aucune nouvelle migration SQL et aucun redéploiement de la fonction Edge `student-access` ne sont nécessaires** si la base V6/V6.1 et la fonction Edge sont déjà installées et opérationnelles.
 
@@ -85,7 +87,7 @@ Alternative : créer une fonction Edge nommée `student-access` dans le Dashboar
 
 ## Fichiers principaux
 
-- `index.html` : application web.
+- `index.html` : application web.\n- `CHANGELOG.md` : historique des versions et fonctionnalités.
 - `supabase-config.js` : URL Supabase et clé publishable.
 - `supabase-v6-migration.sql` : migration multi-familles V6.
 - `supabase-v6.1-student-access.sql` : migration de l'accès élève.

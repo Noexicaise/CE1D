@@ -39,7 +39,7 @@ main{max-width:1060px;margin:auto;padding:20px 16px 54px}.stats{display:grid;gri
 }
 
 </style></head><body>
-<header><div class="top"><div class="brand">🌱 CAP CE1D 2027</div><button class="tag hidden" id="parentBtn" type="button">Espace Parent</button></div><div class="hero hidden" id="identityHeader"><img class="avatar" id="headerAvatar" src="" alt="Avatar du profil"><div><h1 id="heroName">Bienvenue !</h1><p id="heroSubtitle">Chaque petit pas te rapproche de ton objectif.</p></div></div><div class="profilebar hidden"><label for="studentSelect">Profil élève</label><select id="studentSelect" aria-label="Choisir le profil élève"></select><span class="tag" id="profileCloudStatus">Profil familial</span></div><div class="header-actions hidden" id="connectedHeaderActions"><button id="homeBtn">🏡 Mon parcours</button><button id="examBtn">📝 Examens blancs</button></div></header>
+<header><div class="top"><div class="brand">🌱 CAP CE1D 2027</div><button class="tag hidden" id="parentBtn" type="button">Espace Parent</button></div><div class="hero hidden" id="identityHeader"><img class="avatar" id="headerAvatar" src="" alt="Avatar du profil"><div><h1 id="heroName">Bienvenue !</h1><p id="heroSubtitle">Chaque petit pas te rapproche de ton objectif.</p></div></div><div class="profilebar hidden"><label for="studentSelect">Profil élève</label><select id="studentSelect" aria-label="Choisir le profil élève"></select><span class="tag" id="profileCloudStatus">Profil familial</span></div><div class="header-actions hidden" id="connectedHeaderActions"><button id="homeBtn">🏡 Mon parcours</button><button id="examBtn">📝 Examens blancs</button><button class="hidden" id="studentHeaderLogout" type="button">↪ Se déconnecter</button></div></header>
 <main>
 <div id="authLanding">
  <section class="panel auth-landing-panel"><h2>Bienvenue sur Cap CE1D 2027</h2><p class="muted">Connecte-toi pour retrouver ton parcours et tes résultats. Choisis ton espace ci-dessous.</p><div id="authCards" class="auth-student-wrap"></div><div class="auth-parent-entry"><div><strong>Tu es parent ?</strong><p class="muted">Accède à la gestion des profils et au suivi des progrès.</p></div><button class="btn soft" id="portalParentBtn" type="button">Ouvrir l’espace parent</button></div></section>
@@ -54,7 +54,7 @@ main{max-width:1060px;margin:auto;padding:20px 16px 54px}.stats{display:grid;gri
     <input id="studentPin" class="field" style="max-width:180px" type="password" inputmode="numeric" autocomplete="current-password" maxlength="6" placeholder="Code PIN (4 à 6 chiffres)">
     <button class="btn primary" id="studentLoginBtn">Se connecter</button>
    </div>
-   <p class="muted" id="studentLoginStatus">La connexion élève est facultative et doit être activée par le parent.</p>
+   <p class="muted" id="studentLoginStatus">Connecte-toi avec le code élève et le PIN fournis par ton parent.</p>
   </div>
   <div id="studentSessionInfo" class="hidden">
    <strong id="studentSessionName">Espace élève connecté</strong>
@@ -62,6 +62,7 @@ main{max-width:1060px;margin:auto;padding:20px 16px 54px}.stats{display:grid;gri
    <button class="btn soft" id="studentLogoutBtn">Se déconnecter</button>
   </div>
  </section>
+ <section class="panel" id="workspace"><div class="panel-head"><div><div class="muted" id="subjectEyebrow">TON PARCOURS</div><h2 id="subjectTitle">Bienvenue !</h2></div><span id="subjectIcon" style="font-size:30px">📚</span></div><p class="muted" id="subjectIntro">Choisis une matière pour découvrir tes chapitres.</p><div class="chapter-grid" id="chapters"></div><div class="actions"><button class="btn soft" id="subjectPdfBtn">📄 Télécharger les fiches de cette matière</button></div></section>
  <div class="stats"><div class="stat"><b id="totalDone">0</b><span>exercices terminés</span></div><div class="stat"><b id="average">—</b><span>réussite moyenne</span></div><div class="stat"><b id="totalTime">0 min</b><span>temps de révision</span></div><div class="stat"><b id="streak">0</b><span>jours actifs</span></div></div>
  <div class="section-title"><h2>Mes progrès par matière</h2><small>Mes résultats récents</small></div><div class="admin-grid" id="homeSubjectStats"></div>
  <div class="section-title"><h2>Choisis ta matière</h2><small>4 matières à travailler régulièrement</small></div><div class="subjects" id="subjects"></div>
@@ -69,7 +70,7 @@ main{max-width:1060px;margin:auto;padding:20px 16px 54px}.stats{display:grid;gri
  <div class="feature-card"><h3>🎯 Mon objectif de la semaine</h3><p class="muted" id="weeklyGoalText">0 / 90 minutes de révision</p><div class="weekbar"><i id="weeklyGoalBar" style="width:0%"></i></div><p class="muted" style="font-size:12px">Un peu de régularité chaque semaine fait la différence.</p></div>
  <div class="feature-card"><h3>🏅 Mes réussites</h3><div class="badges" id="achievementBadges"><span class="muted">Tes premiers badges arrivent bientôt !</span></div><div class="actions"><button class="btn soft" id="adaptiveBtn">✨ Mon entraînement personnalisé</button><button class="btn" id="theoryPdfBtn">📄 Fiches théorie en PDF</button></div></div>
 </section>
-<section class="panel" id="workspace"><div class="panel-head"><div><div class="muted" id="subjectEyebrow">TON PARCOURS</div><h2 id="subjectTitle">Bienvenue Maya !</h2></div><span id="subjectIcon" style="font-size:30px">📚</span></div><p class="muted" id="subjectIntro">Choisis une matière pour découvrir tes chapitres.</p><div class="chapter-grid" id="chapters"></div><div class="actions"><button class="btn soft" id="subjectPdfBtn">📄 Télécharger les fiches de cette matière</button></div></section>
+
  <section id="activity" class="hidden"></section><section class="panel" id="examPanel"><div class="section-title" style="margin-top:0"><h2>Examens blancs</h2><small>Mini-simulations chronométrées</small></div><p class="muted">Entraîne-toi sans aide, puis découvre ton résultat et les explications à la fin.</p><div class="chapter-grid" id="examChoices"></div></section>
 </div>
 <div id="adminView" class="hidden">
@@ -122,7 +123,7 @@ let activeProfileId="maya", profiles=[];
 const AVATAR_EMOJI={avatar1:"🙂",avatar2:"🦊",avatar3:"🐼",avatar4:"🐱",avatar5:"🐸",avatar6:"🦉",avatar7:"🐬",avatar8:"🦄"};
 function avatarData(key){const emoji=AVATAR_EMOJI[key]||AVATAR_EMOJI.avatar1;const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256"><rect width="256" height="256" rx="128" fill="#e8f3ed"/><text x="128" y="170" text-anchor="middle" font-size="142">${emoji}</text></svg>`;return "data:image/svg+xml;charset=UTF-8,"+encodeURIComponent(svg)}
 function profileAvatar(x){return x?.avatar||(x?.name?.trim().toLowerCase()==="maya"?"maya-avatar.jpg":avatarData("avatar1"))}
-function renderIdentity(){const x=activeProfile();const header=$("#identityHeader");if(!header)return;const visible=!!(parentUnlocked||studentMode);header.classList.toggle("hidden",!visible);$("#connectedHeaderActions")?.classList.toggle("hidden",!visible);document.querySelector(".profilebar")?.classList.toggle("hidden",!visible||studentMode||profiles.length<2);if(!visible)return;$("#heroName").textContent=x?"Bonjour "+x.name+" ! 👋":"Espace parent";$("#heroSubtitle").textContent=x?"Chaque petit pas te rapproche de ton objectif.":"Gère les profils élèves et suis leurs progrès.";$("#headerAvatar").src=profileAvatar(x);$("#headerAvatar").alt=x?"Avatar de "+x.name:"Illustration Cap CE1D";}
+function renderIdentity(){const x=activeProfile();const header=$("#identityHeader");if(!header)return;const visible=!!(parentUnlocked||studentMode);header.classList.toggle("hidden",!visible);$("#connectedHeaderActions")?.classList.toggle("hidden",!visible);document.querySelector(".profilebar")?.classList.toggle("hidden",!visible||studentMode||profiles.length<2);if(!visible)return;$("#heroName").textContent=x?"Bonjour "+x.name+" ! 👋":"Espace parent";$("#heroSubtitle").textContent=x?"Chaque petit pas te rapproche de ton objectif.":"Gère les profils élèves et suis leurs progrès.";if(!currentSubject&&$("#subjectTitle"))$("#subjectTitle").textContent=x?"Bienvenue "+x.name+" !":"Bienvenue dans ton espace !";$("#headerAvatar").src=profileAvatar(x);$("#headerAvatar").alt=x?"Avatar de "+x.name:"Illustration Cap CE1D";}
 function readProfiles(){
  try{profiles=JSON.parse(localStorage.getItem(PROFILE_KEY)||"[]")}catch(e){profiles=[]}
  if(!profiles.length){
@@ -182,7 +183,7 @@ async function addStudentProfile(name,avatar){
 }
 function renderProfileManager(){
  const el=$("#studentProfileList");if(!el)return;
- el.innerHTML=profiles.map(x=>`<div style="padding:10px 0;border-bottom:1px solid var(--line)"><div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap"><span><strong>${escapeHtml(x.name)}</strong> ${x.id===activeProfileId?'· profil actif':''} · ${(x.progress?.attempts||[]).length} exercices</span><button class="btn soft" data-delete-student="${x.id}" type="button">Supprimer</button></div><div class="actions" style="margin-top:8px"><label class="btn soft" for="avatar-file-${x.id}">📷 Changer l’avatar</label><input id="avatar-file-${x.id}" data-avatar-file="${x.id}" type="file" accept="image/*" class="hidden"><select class="field" style="max-width:180px" data-avatar-choice="${x.id}" aria-label="Choisir un avatar"><option value="">Avatar prédéfini…</option><option value="avatar1">🙂 Classique</option><option value="avatar2">🦊 Renard</option><option value="avatar3">🐼 Panda</option><option value="avatar4">🐱 Chat</option><option value="avatar5">🐸 Grenouille</option><option value="avatar6">🦉 Hibou</option><option value="avatar7">🐬 Dauphin</option><option value="avatar8">🦄 Licorne</option></select><span class="muted">${x.loginEnabled?'Accès élève activé · code : '+escapeHtml(x.loginCode||'disponible'):'Accès élève désactivé'}</span>${x.loginEnabled?`<button class="btn soft" data-disable-student-login="${x.id}" type="button">Désactiver l’accès élève</button>`:`<button class="btn soft" data-enable-student-login="${x.id}" type="button">Activer accès élève + PIN</button>`}</div></div>`).join("")||'<p class="muted">Aucun enfant créé pour cette famille.</p>';
+ el.innerHTML=profiles.map(x=>`<div style="padding:10px 0;border-bottom:1px solid var(--line)"><div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap"><span><strong>${escapeHtml(x.name)}</strong> ${x.id===activeProfileId?'· profil actif':''} · ${(x.progress?.attempts||[]).length} exercices</span><button class="btn soft" data-delete-student="${x.id}" type="button">Supprimer</button></div><div class="actions" style="margin-top:8px"><label class="btn soft" for="avatar-file-${x.id}">📷 Changer l’avatar</label><input id="avatar-file-${x.id}" data-avatar-file="${x.id}" type="file" accept="image/*" class="hidden"><select class="field" style="max-width:180px" data-avatar-choice="${x.id}" aria-label="Choisir un avatar"><option value="" disabled>Choisir un avatar…</option>${["avatar1","avatar2","avatar3","avatar4","avatar5","avatar6","avatar7","avatar8"].map((key,i)=>`<option value="${key}" ${x.avatar===avatarData(key)?"selected":""}>${["🙂 Classique","🦊 Renard","🐼 Panda","🐱 Chat","🐸 Grenouille","🦉 Hibou","🐬 Dauphin","🦄 Licorne"][i]}</option>`).join("")}</select><small class="muted" style="align-self:center">${x.avatar==="maya-avatar.jpg"?"Photo de Maya actuellement utilisée":(x.avatar?.startsWith("data:image/")&&["avatar1","avatar2","avatar3","avatar4","avatar5","avatar6","avatar7","avatar8"].some(key=>x.avatar===avatarData(key))?"Avatar actuellement sélectionné":"Photo personnalisée actuellement utilisée")}</small><span class="muted">${x.loginEnabled?'Accès élève activé · code : '+escapeHtml(x.loginCode||'disponible'):'Accès élève désactivé'}</span>${x.loginEnabled?`<button class="btn soft" data-disable-student-login="${x.id}" type="button">Désactiver l’accès élève</button>`:`<button class="btn soft" data-enable-student-login="${x.id}" type="button">Activer accès élève + PIN</button>`}</div></div>`).join("")||'<p class="muted">Aucun enfant créé pour cette famille.</p>';
  el.querySelectorAll("[data-delete-student]").forEach(b=>b.onclick=()=>deleteStudentProfile(b.dataset.deleteStudent));
  el.querySelectorAll("[data-avatar-file]").forEach(inp=>inp.onchange=async()=>{const f=inp.files?.[0];if(f)await updateProfileAvatar(inp.dataset.avatarFile,f);inp.value=""});
  el.querySelectorAll("[data-avatar-choice]").forEach(sel=>sel.onchange=async()=>{if(sel.value)await updateProfileAvatar(sel.dataset.avatarChoice, null, sel.value)});
@@ -389,7 +390,7 @@ function setStudentModeUI(enabled,name=""){
  const parentBtn=$("#parentBtn");if(parentBtn){parentBtn.classList.toggle("hidden",!(enabled||parentUnlocked));parentBtn.textContent="Espace Parent";}
  $("#studentLoginForm")?.classList.toggle("hidden",enabled);
  $("#studentSessionInfo")?.classList.toggle("hidden",!enabled);
- if(enabled){$("#studentSessionName").textContent="Connecté : "+name;}
+ if(enabled){$("#studentSessionName").textContent="Connecté : "+name;}$("#studentHeaderLogout")?.classList.toggle("hidden",!enabled);
  renderIdentity();
 }
 async function studentLogin(){
@@ -563,7 +564,7 @@ async function signupParent(){
  }catch(e){setSyncStatus("Création du compte impossible : "+e.message)}
 }
 document.getElementById("studentLoginBtn").onclick=studentLogin;
-document.getElementById("studentLogoutBtn").onclick=studentLogout;
+document.getElementById("studentLogoutBtn").onclick=studentLogout;document.getElementById("studentHeaderLogout").onclick=studentLogout;
 document.getElementById("parentLogin").onclick=loginParent;
 document.getElementById("parentSignup").onclick=signupParent;
 document.getElementById("resetStudentBtn").onclick=resetActiveStudent;
