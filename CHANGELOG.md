@@ -1,18 +1,31 @@
 # Historique des versions — Cap CE1D 2027
 
-Ce document récapitule les évolutions connues du projet. Les versions antérieures à la V6 ne sont pas détaillées ici lorsque leur contenu exact n'est pas documenté dans les fichiers du projet ou dans l'historique disponible.
+Les changements ci-dessous sont établis à partir des fichiers et notes de versions disponibles dans le projet. Les versions antérieures à V6 ne sont pas détaillées lorsque leur contenu exact n'est pas documenté.
+
+## V6.4.0 — 04/12/2026
+### Comptes parents et confirmation e-mail
+- La création d'un compte parent transmet explicitement l'URL publique GitHub Pages comme destination de retour après confirmation.
+- Message de confirmation en français après création du compte.
+- Détection des erreurs de redirection d'authentification et affichage d'un message lisible en cas de lien expiré ou invalide.
+- Documentation des réglages Supabase `Site URL`, `Redirect URLs` et du modèle d'e-mail « Confirm signup ».
+
+### Gestion des profils
+- Le bouton de réinitialisation indique le prénom de l'élève actuellement sélectionné.
+- La confirmation détaille les données effacées et celles qui sont conservées.
+- Le texte d'information destiné aux parents ne mentionne plus Supabase ni de détails techniques.
+
+### Déploiement
+- Version du pied de page et cache du service worker mis à jour en 6.4.0.
+- Aucun changement de schéma SQL ni de fonction Edge requis depuis une installation V6/V6.1 opérationnelle.
 
 ## V6.3.2 — 04/12/2026
 ### Interface et expérience élève
-- Le prénom affiché dans le bloc « TON PARCOURS » suit désormais le profil réellement actif au lieu d'afficher systématiquement Maya.
-- Le bloc « TON PARCOURS » est remonté au début de l'espace élève, avant les statistiques et les indicateurs de progression.
-- L'espace de gestion des profils indique explicitement si le profil utilise la photo de Maya, un avatar prédéfini ou une photo personnalisée.
-- Le menu des avatars présélectionne l'avatar actuellement utilisé lorsqu'il s'agit d'un avatar prédéfini.
-- Le message de connexion élève est reformulé : il indique directement d'utiliser le code et le PIN transmis par le parent.
-- Ajout d'un bouton de déconnexion élève dans l'en-tête de l'espace connecté, en complément du bouton présent dans le panneau de session.
-
-### Documentation
-- Ajout de cet historique des versions.
+- Le prénom affiché dans le bloc « TON PARCOURS » suit le profil réellement actif au lieu d'afficher systématiquement Maya.
+- Le bloc « TON PARCOURS » est remonté au début de l'espace élève.
+- La gestion des profils indique si le profil utilise la photo de Maya, un avatar prédéfini ou une photo personnalisée.
+- Le menu des avatars présélectionne l'avatar actuellement utilisé.
+- Le message de connexion élève est reformulé.
+- Ajout d'un bouton de déconnexion élève dans l'en-tête.
 
 ## V6.3.1 — 04/12/2026
 - Ajustement de l'écran d'accueil avant connexion.
@@ -41,4 +54,4 @@ Ce document récapitule les évolutions connues du projet. Les versions antérie
 - Synchronisation de la progression entre appareils via Supabase.
 
 ## Versions antérieures
-Les versions antérieures ont posé les bases de l'application pédagogique Cap CE1D 2027 (matières, chapitres, exercices, examens blancs et suivi de progression). Le détail version par version n'est pas suffisamment documenté dans les éléments disponibles pour établir un historique fiable sans inventer de changements.
+Les versions antérieures ont posé les bases de l'application pédagogique (matières, chapitres, exercices, examens blancs et suivi de progression). Les fichiers disponibles ne permettent pas d'établir un historique version par version suffisamment fiable.
