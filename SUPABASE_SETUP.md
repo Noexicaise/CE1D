@@ -120,3 +120,8 @@ Cette migration ajoute les tables de messages, réactions, blocages, signalement
 
 ## Mise à jour V8.1.1
 Exécuter à nouveau `supabase-v8.1-communication.sql` dans SQL Editor. Cette réexécution ajoute la fonction sécurisée de lecture des noms des membres actifs du groupe et corrige la politique de lecture des messages. Elle ne supprime pas les groupes, les défis, les comptes ni la progression.
+
+
+## Mise à jour V8.2.0
+
+Aucune nouvelle migration SQL n’est requise pour V8.2.0. La réinitialisation du PIN réutilise l’Edge Function `student-access` déjà déployée et l’action `set_pin`. Le tableau de bord parent actualise désormais ses données depuis le profil actif lors d’un changement d’enfant. Conserve impérativement ton fichier `supabase-config.js` existant et la fonction Edge `student-access` déjà déployée.

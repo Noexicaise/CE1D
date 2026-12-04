@@ -1,4 +1,12 @@
-# Cap CE1D 2027 — Version 8.1.1
+## V8.2.0 — Correctifs parent et ressources officielles
+
+- Le tableau de bord parent se met à jour immédiatement lorsque le profil élève sélectionné change.
+- Le parent peut réinitialiser le PIN d’un accès élève existant.
+- La navigation parent/enfant est explicite et le profil consulté depuis l’espace parent est en lecture seule.
+- Le tableau de bord présente des résultats officiels agrégés pour 2023 et 2024, les repères de compétences de l’application et les dates CE1D 2027 déjà confirmées.
+- Les dates non confirmées ne sont pas estimées.
+
+# Cap CE1D 2027 — Version 8.2.0
 
 ## V8.1.1 — Messagerie de groupe réellement intégrée
 
