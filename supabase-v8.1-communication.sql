@@ -303,3 +303,54 @@ grant execute on function public.ce1d_remove_group_member(uuid,uuid,uuid,text) t
 grant execute on function public.ce1d_review_message_report(uuid,uuid,text,text) to authenticated;
 
 -- Fin V8.1
+
+-- Correctif de politique de lecture : préférence du profil connecté.
+
+create or replace function public.ce1d_can_read_group_messages(p_group_id uuid)
+returns boolean language sql stable security definer
+set search_path=public,pg_temp
+as $$
+ select exists(
+  select 1 from public.group_members gm
+  where gm.group_id=p_group_id and gm.status='active'
+   and public.ce1d_can_access_student(gm.student_id)
+   and public.ce1d_social_is_enabled(gm.student_id)
+   and public.ce1d_messaging_is_enabled(gm.student_id)
+ );
+$$;
+revoke all on function public.ce1d_can_read_group_messages(uuid) from public;
+grant execute on function public.ce1d_can_read_group_messages(uuid) to authenticated;
+drop policy if exists "Group members read visible messages" on public.group_messages;
+create policy "Group members read visible messages" on public.group_messages for select to authenticated using (
+ deleted_at is null and public.ce1d_can_read_group_messages(group_id)
+ and not exists(
+  select 1 from public.group_member_blocks b
+  join public.group_members viewer on viewer.group_id=b.group_id and viewer.status='active'
+  where b.group_id=group_messages.group_id and b.blocker_student_id=viewer.student_id
+   and b.blocked_student_id=group_messages.sender_student_id
+   and public.ce1d_can_access_student(viewer.student_id)
+ )
+);
+
+
+-- Expose uniquement les prénoms/noms d'affichage des membres actifs du même groupe privé.
+-- Les politiques RLS de students restent inchangées.
+create or replace function public.ce1d_group_member_names(p_student_id uuid,p_group_id uuid)
+returns table(student_id uuid,display_name text,role text)
+language plpgsql stable security definer set search_path=public,pg_temp
+as $$
+begin
+ if not public.ce1d_can_access_student(p_student_id)
+  or not exists(select 1 from public.group_members
+   where group_id=p_group_id and student_id=p_student_id and status='active') then
+  raise exception 'Accès au groupe refusé.';
+ end if;
+ return query
+  select s.id,s.display_name,gm.role
+  from public.group_members gm join public.students s on s.id=gm.student_id
+  where gm.group_id=p_group_id and gm.status='active'
+  order by gm.joined_at;
+end;
+$$;
+revoke all on function public.ce1d_group_member_names(uuid,uuid) from public,anon;
+grant execute on function public.ce1d_group_member_names(uuid,uuid) to authenticated;

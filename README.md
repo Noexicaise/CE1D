@@ -1,3 +1,28 @@
+# Cap CE1D 2027 — Version 8.1.1
+
+## V8.1.1 — Messagerie de groupe réellement intégrée
+
+- Messagerie textuelle intégrée dans l'écran de détail de chaque groupe privé.
+- Envoi, actualisation et affichage des 100 derniers messages.
+- Réactions prédéfinies (👍 👏 💪 ⭐ 😊).
+- Signalement d'un message, masquage individuel des messages d'un membre.
+- Modération par le responsable : consultation des signalements, retrait de messages et retrait de membres.
+- Réglage parental indépendant pour autoriser ou désactiver la messagerie.
+- Contrôle d'accès aux noms d'affichage limité aux membres actifs du même groupe privé.
+- Correction de la politique RLS de lecture des messages pour respecter le réglage du profil connecté.
+- Conservation de la progression, des comptes, des groupes et des défis existants.
+
+## Installation V8.1.1
+
+1. Dans Supabase > SQL Editor, exécuter à nouveau `supabase-v8.1-communication.sql`. Le script est conçu pour être rejouable : il met à jour les fonctions et politiques de sécurité sans réinitialiser les données.
+2. Déployer les fichiers du dossier `CE1D-main` sur la branche `main` de GitHub Pages.
+3. Conserver le `supabase-config.js` déjà présent dans le dépôt (la configuration publique propre au projet).
+4. Vider/actualiser le cache du site si l'ancienne interface reste affichée.
+
+La messagerie est limitée aux membres actifs des groupes. Les liens, adresses e-mail et numéros de téléphone sont refusés côté base de données. Il n'y a ni recherche publique d'élèves, ni messages privés individuels, ni pièces jointes. Les signalements sont traités par le responsable du groupe ; cette version ne prétend pas effectuer une modération automatique par IA.
+
+---
+
 # Cap CE1D 2027 — Version 7.5.0
 
 ## Nouveautés de la V7.5.0

@@ -1,3 +1,16 @@
+# Historique des versions — Cap CE1D 2027
+
+## V8.1.1 — 4 décembre 2026
+- Intégration effective de la messagerie dans le détail des groupes.
+- Réactions, signalements, blocage individuel et outils de modération du responsable.
+- Réglage parental indépendant de la messagerie.
+- Affichage des noms limité aux membres actifs du groupe.
+- Mise à jour des politiques RLS et des fonctions RPC.
+
+## V8.1.0
+- Première migration SQL de communication et de modération.
+- Tables de messages, réactions, blocages, signalements et journal de modération.
+
 # Historique des versions
 
 ## V7.5.0 – Illustrations, fiches PDF et expérience utilisateur

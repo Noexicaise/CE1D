@@ -116,3 +116,7 @@ Aucune migration SQL n'est nécessaire. La progression est calculée à partir d
 3. Vérifie que le résultat indique `Success`.
 4. Déploie ensuite les fichiers de l'application.
 Cette migration ajoute les tables de messages, réactions, blocages, signalements et journal de modération, les politiques RLS et les fonctions RPC contrôlées. Elle ajoute aussi le réglage `messaging_enabled` aux préférences sociales. Elle ne modifie pas les données de progression. Conserve le `supabase-config.js` actuel.
+
+
+## Mise à jour V8.1.1
+Exécuter à nouveau `supabase-v8.1-communication.sql` dans SQL Editor. Cette réexécution ajoute la fonction sécurisée de lecture des noms des membres actifs du groupe et corrige la politique de lecture des messages. Elle ne supprime pas les groupes, les défis, les comptes ni la progression.

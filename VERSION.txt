@@ -1,3 +1,3 @@
 Cap CE1D 2027
-Version : 8.1.0
-Communication encadrée dans les groupes privés, réactions prédéfinies, signalements et modération.
+Version : 8.1.1
+Messagerie de groupe intégrée, réactions, signalements, blocage individuel et modération parentale/du responsable.
