@@ -1,3 +1,11 @@
+# Changelog
+
+## V8.3.1
+- Refonte de la page « Mes réussites » : badges plus grands, organisés par catégories et mieux répartis sur la page.
+- Affichage des badges déjà obtenus et des badges encore à débloquer, avec explication de chaque condition.
+- Ajout de nouveaux objectifs : régularité, moyenne, exploration des matières, chapitres maîtrisés et examens blancs.
+- Suppression des raccourcis « Mon entraînement personnalisé » et « Fiches théorie en PDF » de la page des réussites.
+
 # Journal des versions — Cap CE1D 2027
 
 ## V8.3.0 — 4 décembre 2026

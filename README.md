@@ -6,7 +6,11 @@
 - Le tableau de bord présente des résultats officiels agrégés pour 2023 et 2024, les repères de compétences de l’application et les dates CE1D 2027 déjà confirmées.
 - Les dates non confirmées ne sont pas estimées.
 
-# Cap CE1D 2027 — Version 8.3.0
+# Cap CE1D 2027
+
+## V8.3.1
+La page « Mes réussites » présente désormais une collection de badges plus complète, avec conditions d’obtention et objectifs à débloquer.
+ — Version 8.3.0
 
 ## V8.1.1 — Messagerie de groupe réellement intégrée
 
@@ -31,7 +35,7 @@ La messagerie est limitée aux membres actifs des groupes. Les liens, adresses e
 
 ---
 
-# Cap CE1D 2027 — Version 7.5.0
+# Cap CE1D 2027 — Version 8.3.1
 
 ## Nouveautés de la V7.5.0
 

@@ -1,3 +1,2 @@
 Cap CE1D 2027
-Version : 8.3.0
-Navigation parent structurée, affichage responsive des profils, seuil de réussite à 60 % et calendrier CE1D 2027 complet.
+Version: 8.3.1
