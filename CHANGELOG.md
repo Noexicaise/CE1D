@@ -1,3 +1,10 @@
+## Version 6.4.2 — 04/12/2026
+
+- Ajout d’un lien de contact administrateur sur l’écran de connexion parent.
+- Ajout d’un rappel permanent invitant les parents à conserver leurs identifiants.
+- Ajout d’un message de confirmation après création du compte, précisant l’absence d’e-mail et la procédure de contact en cas de perte du mot de passe.
+- Mise à jour du numéro de version et du cache du service worker.
+
 # Historique des versions — Cap CE1D 2027
 
 ## V6.4.1 — 04/12/2026

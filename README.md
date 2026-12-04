@@ -1,4 +1,4 @@
-# Cap CE1D 2027 — Version 6.4.1
+# Cap CE1D 2027 — Version 6.4.2
 
 Application web de préparation au CE1D avec comptes parents, profils élèves et progression synchronisée.
 
@@ -14,6 +14,19 @@ Application web de préparation au CE1D avec comptes parents, profils élèves e
 - Avatar prédéfini ou photo personnalisée.
 - Écran initial sans nom, photo, matière ni statistiques avant authentification.
 - Gestion parentale des profils, des accès élèves et de la réinitialisation du parcours d'un enfant.
+
+## Mise à jour V6.4.1 vers V6.4.2
+
+Cette version améliore l’accompagnement des parents : message de confirmation après inscription, rappel de conserver les identifiants et lien de contact en cas de perte du mot de passe.
+
+### Étapes
+
+1. Remplacer les fichiers de l’application par ceux de cette archive, en conservant `supabase-config.js`.
+2. Publier sur GitHub Pages.
+3. Recharger le site avec un rechargement forcé ou vider le cache du navigateur si l’ancienne version reste affichée.
+4. Vérifier l’affichage du lien de contact sur l’écran parent et tester une inscription avec une adresse de test.
+
+Aucune migration SQL et aucun redéploiement de la fonction Edge `student-access` ne sont nécessaires.
 
 ## Mise à jour V6.4.0 vers V6.4.1
 

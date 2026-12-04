@@ -93,3 +93,8 @@ Ne remplace pas `supabase/functions/student-access/index.ts` et ne redéploie pa
 - Vérifier que les règles RLS sont activées et correctes sur `families`, `students` et `student_progress`.
 - L'accès élève est une authentification simplifiée pour un usage familial/scolaire ; il ne constitue pas un système d'identité à assurance élevée.
 - Privilégier un PIN de 6 chiffres, unique et non évident.
+
+
+## Assistance et mot de passe parent (V6.4.2)
+
+Les mots de passe ne sont jamais affichés en clair dans Supabase. L’administrateur peut consulter les comptes dans Authentication → Users, mais ne peut pas retrouver le mot de passe existant. En cas de perte, contacter l’administrateur à julien.nicaise@gmail.com. Une réinitialisation automatique par e-mail nécessite un flux de récupération correctement configuré et un service d’envoi d’e-mails fiable (SMTP). Sans SMTP configuré, ne pas promettre l’envoi d’un lien de récupération. Pour un petit groupe, l’administrateur peut traiter la demande de manière contrôlée via un outil serveur utilisant l’API Admin Supabase ; ne jamais exposer la clé secret/service_role dans le navigateur ou dans GitHub.
