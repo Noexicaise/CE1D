@@ -155,3 +155,13 @@ Limite pédagogique : les questions existantes restent celles de la V7.0. Le mot
 - Navigation précédent/suivant entre chapitres depuis les leçons et les bilans d'entraînement.
 - Ajustements des largeurs et débordements sur petits écrans.
 - Aucun changement de schéma Supabase ni de données pédagogiques.
+
+
+## V8.0.3 — Progression réelle par matière et globale
+- Ajout d'un indicateur global de couverture des exercices.
+- Ajout d'un pourcentage de progression dans chaque matière, distinct du taux de réussite.
+- La progression compte les questions différentes traitées au moins une fois.
+- Les répétitions d'une même question ne gonflent pas la progression.
+- Les examens blancs restent séparés de la couverture des exercices.
+- Les chapitres maîtrisés et les statistiques de réussite restent affichés.
+- Aucun changement de schéma Supabase : les réponses déjà enregistrées sont utilisées.

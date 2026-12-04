@@ -1,3 +1,3 @@
 Cap CE1D 2027
-Version : 8.0.2
-Finitions responsive, transitions accessibles et navigation précédent/suivant entre chapitres.
+Version : 8.0.3
+Ajout du taux de progression réelle par matière et global, distinct du taux de réussite.

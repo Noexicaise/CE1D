@@ -146,3 +146,8 @@ Refonte de l'espace élève avec navigation hybride : menu latéral sur ordinate
 ## Version 8.0.2
 
 Finitions responsive et navigation pédagogique précédent/suivant entre chapitres. Les transitions respectent le réglage de réduction des animations du système. Aucun nouveau script SQL n'est requis.
+
+
+## Version 8.0.3
+
+Affiche la progression réelle en comptant les questions différentes déjà traitées, globalement et par matière, séparément du taux de réussite. Aucune migration SQL n'est nécessaire.

@@ -103,3 +103,8 @@ Cette version ne nécessite aucune nouvelle migration SQL. Elle conserve les tab
 ## Mise à niveau V8.0.2
 
 Aucune migration SQL n'est nécessaire. Cette version ne modifie ni les tables, ni les fonctions RPC, ni les politiques RLS. Conserve le `supabase-config.js` actuel lors du remplacement des fichiers de l'application.
+
+
+## Mise à niveau V8.0.3
+
+Aucune migration SQL n'est nécessaire. La progression est calculée à partir des réponses déjà stockées dans `student_progress.progress`. Conserve le `supabase-config.js` actuel.
