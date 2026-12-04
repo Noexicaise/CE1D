@@ -1,4 +1,11 @@
-## V8.3.2
+# Journal des modifications
+
+## V8.3.3
+- Extension de la collection de 16 à 40 badges.
+- Ajout de badges liés à la progression, la régularité, la maîtrise des matières, les résultats et les examens blancs.
+- Les conditions sont calculées à partir des données de progression existantes ; aucune migration Supabase n'est nécessaire.
+
+V8.3.2
 - Ajout d'une sous-navigation dans « Groupes & défis » : « Mes groupes » et « Messages ».
 - Affichage d'un compteur de messages non lus, global et par groupe.
 - Détection des nouveaux messages par actualisation automatique toutes les 30 secondes lorsque l'application est visible.

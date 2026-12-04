@@ -303,7 +303,7 @@ main:has(#homeView:not(.hidden)){max-width:1320px}
     <div class="student-page-heading"><div><div class="muted">MES EFFORTS RÉCOMPENSÉS</div><h2>Mes réussites</h2><p class="muted">Chaque étape compte. Continue à débloquer des badges !</p></div></div>
     <div class="achievement-intro panel">
      <div><h3>🏅 Collectionne tes réussites</h3><p class="muted">Chaque badge récompense un effort, une bonne réponse ou une compétence travaillée. Les badges déjà obtenus sont en couleur ; les autres restent visibles pour te donner des objectifs.</p></div>
-     <div class="achievement-counter" id="achievementCounter">0 / 16 badges obtenus</div>
+     <div class="achievement-counter" id="achievementCounter">0 / 40 badges obtenus</div>
     </div>
     <div class="achievement-legend"><span><i class="legend-dot earned"></i> Obtenu</span><span><i class="legend-dot locked"></i> À débloquer</span></div>
     <div class="achievement-collection" id="achievementBadges" aria-live="polite"><span class="muted">Chargement des réussites…</span></div>
@@ -606,6 +606,61 @@ function renderStudentFeatures(){
  add("📝","Premier examen","Terminer un examen blanc.",(p.examHistory||p.exams||[]).length>=1,"Examens");
  add("🥇","Prêt pour le CE1D","Obtenir au moins 80 % à un examen blanc.",(p.examHistory||p.exams||[]).some(a=>a.percent>=80),"Examens");
  add("🌟","Sans abandon","Terminer 10 chapitres différents.",new Set(attempts.map(a=>a.subject+"-"+a.chapter)).size>=10,"Compétences");
+
+ // V8.3.3 — 24 nouveaux badges, calculés à partir des données déjà enregistrées.
+ const chapterKeys=attempts.map(a=>a.subject+"-"+a.chapter);
+ const uniqueChapters=new Set(chapterKeys).size;
+ const highScores=attempts.filter(a=>Number(a.percent)>=90).length;
+ const perfectCount=perfect;
+ const activeDates=new Set(attempts.filter(a=>a.date&&!isNaN(new Date(a.date))).map(a=>new Date(a.date).toDateString()));
+ const subjectAttemptCounts=Object.keys(DATA).map(k=>attempts.filter(a=>a.subject===k).length);
+ const subjectAverages=Object.keys(DATA).map(k=>{
+  const list=attempts.filter(a=>a.subject===k);
+  return list.length?list.reduce((n,a)=>n+(Number(a.percent)||0),0)/list.length:null;
+ }).filter(v=>v!==null);
+ const examList=p.examHistory||p.exams||[];
+ const examScores=examList.map(e=>Number(e.percent)||0);
+ const examBest=examScores.length?Math.max(...examScores):0;
+ const examFirst=examScores.length?examScores[0]:null;
+ const examLast=examScores.length?examScores[examScores.length-1]:null;
+ const sortedAttempts=attempts.filter(a=>a.date&&!isNaN(new Date(a.date))).slice().sort((a,b)=>new Date(a.date)-new Date(b.date));
+ const recentHalf=sortedAttempts.slice(Math.floor(sortedAttempts.length/2));
+ const earlierHalf=sortedAttempts.slice(0,Math.floor(sortedAttempts.length/2));
+ const meanOf=list=>list.length?list.reduce((n,a)=>n+(Number(a.percent)||0),0)/list.length:0;
+ const progressGain=recentHalf.length>=2&&earlierHalf.length>=2?meanOf(recentHalf)-meanOf(earlierHalf):0;
+ const weeksWorked=new Set(attempts.filter(a=>a.date&&!isNaN(new Date(a.date))).map(a=>{
+  const d=new Date(a.date);d.setHours(0,0,0,0);d.setDate(d.getDate()-((d.getDay()+6)%7));return d.toISOString().slice(0,10);
+ })).size;
+ const topSubjectCount=Math.max(0,...subjectAttemptCounts);
+ const subjectBalance=subjectAttemptCounts.length===4&&subjectAttemptCounts.every(n=>n>=5);
+ const tenRecent=attempts.slice(-10);
+ const recentStrong=tenRecent.length===10&&tenRecent.filter(a=>Number(a.percent)>=70).length>=8;
+
+ add("🌳","Arbre de savoirs","Terminer 20 chapitres différents.",uniqueChapters>=20,"Compétences");
+ add("🌲","Forêt des connaissances","Terminer 30 chapitres différents.",uniqueChapters>=30,"Compétences");
+ add("🧭","Curieux de tout","Faire au moins 5 exercices dans chacune des 4 matières.",subjectBalance,"Compétences");
+ add("📖","Lecteur assidu","Terminer 150 exercices.",total>=150,"Progression");
+ add("🎓","Expert en devenir","Terminer 200 exercices.",total>=200,"Progression");
+ add("👑","Légende du CE1D","Terminer 300 exercices.",total>=300,"Progression");
+ add("💎","Diamant","Obtenir au moins 90 % à 10 exercices.",highScores>=10,"Résultats");
+ add("✨","Pluie d'étoiles","Obtenir 100 % à 5 exercices.",perfectCount>=5,"Résultats");
+ add("🌠","Éclatant","Obtenir au moins 90 % à 25 exercices.",highScores>=25,"Résultats");
+ add("🛡️","Solide comme un roc","Obtenir au moins 70 % aux 10 derniers exercices.",recentStrong,"Résultats");
+ add("📈","En pleine progression","Faire progresser sa moyenne d'au moins 15 points entre la première et la seconde moitié des exercices.",progressGain>=15,"Progression");
+ add("🗓️","Une semaine bien remplie","Travailler 5 jours différents.",activeDates.size>=5,"Régularité");
+ add("📆","Rendez-vous avec la réussite","Travailler au moins 10 jours différents.",activeDates.size>=10,"Régularité");
+ add("🧱","Bâtisseur","Réviser au cours de 4 semaines différentes.",weeksWorked>=4,"Régularité");
+ add("⏳","Le temps fait la différence","Cumuler 5 heures de révision.",(loadUsage().sessions||[]).reduce((n,x)=>n+(Number(x.seconds)||0),0)+(loadUsage().currentSeconds||0)>=18000,"Régularité");
+ add("⚡","Sprint de révision","Terminer 10 exercices au cours d'une même journée.",(()=>{const counts={};attempts.forEach(a=>{if(a.date&&!isNaN(new Date(a.date))){const k=new Date(a.date).toDateString();counts[k]=(counts[k]||0)+1;}});return Math.max(0,...Object.values(counts))>=10;})(),"Régularité");
+ add("🔬","Esprit scientifique","Terminer 10 exercices de sciences.",(subjectAttemptCounts[Object.keys(DATA).indexOf("sc")]||0)>=10,"Compétences");
+ add("➗","Ami des nombres","Terminer 10 exercices de mathématiques.",(subjectAttemptCounts[Object.keys(DATA).indexOf("math")]||0)>=10,"Compétences");
+ add("✍️","Plume en herbe","Terminer 10 exercices de français.",(subjectAttemptCounts[Object.keys(DATA).indexOf("fr")]||0)>=10,"Compétences");
+ add("🌍","Citoyen du monde","Terminer 10 exercices de langues modernes.",(subjectAttemptCounts[Object.keys(DATA).indexOf("lm")]||0)>=10,"Compétences");
+ add("🏵️","Polyvalent","Obtenir au moins 75 % de moyenne dans chacune des 4 matières.",subjectAverages.length===4&&subjectAverages.every(v=>v>=75),"Compétences");
+ add("🧩","Maîtrise confirmée","Maîtriser 10 chapitres avec au moins 85 %.",mastered>=10,"Compétences");
+ add("📝","À l'aise en examen","Terminer 2 examens blancs.",examList.length>=2,"Examens");
+ add("🏆","Examen remarquable","Obtenir au moins 90 % à un examen blanc.",examBest>=90,"Examens");
+ add("🔄","Toujours mieux","Améliorer son résultat entre deux examens blancs.",examList.length>=2&&examLast>examFirst,"Examens");
  const earned=badges.filter(b=>b.ok).length;
  const host=$("#achievementBadges");
  if(host){
