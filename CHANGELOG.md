@@ -1,3 +1,13 @@
+## Version 6.4.3 — 04/12/2026
+
+### Parcours parent simplifié
+- Suppression du bandeau technique mentionnant Supabase sur l'écran de connexion parent.
+- Après création ou connexion, le parent arrive directement dans son espace de gestion.
+- Pour une famille sans profil élève, seule la création du premier profil est présentée ; statistiques, rapports et paramètres avancés sont masqués.
+- Après la création du premier profil, les outils de suivi parent sont déverrouillés.
+- Texte du pied de page simplifié et référence technique à Supabase retirée de l'interface visible.
+- Mise à jour du numéro de version et du cache du service worker.
+
 ## Version 6.4.2 — 04/12/2026
 
 - Ajout d’un lien de contact administrateur sur l’écran de connexion parent.

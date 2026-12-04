@@ -1,4 +1,4 @@
-# Cap CE1D 2027 — Version 6.4.2
+# Cap CE1D 2027 — Version 6.4.3
 
 Application web de préparation au CE1D avec comptes parents, profils élèves et progression synchronisée.
 
@@ -14,6 +14,27 @@ Application web de préparation au CE1D avec comptes parents, profils élèves e
 - Avatar prédéfini ou photo personnalisée.
 - Écran initial sans nom, photo, matière ni statistiques avant authentification.
 - Gestion parentale des profils, des accès élèves et de la réinitialisation du parcours d'un enfant.
+
+## Mise à jour V6.4.2 vers V6.4.3
+
+Cette version simplifie le parcours des parents :
+
+- Suppression du bandeau technique faisant référence à Supabase dans l'écran de connexion parent.
+- Après inscription ou connexion parentale, ouverture directe de l'espace parent plutôt que de l'espace d'apprentissage élève.
+- Lorsqu'une famille ne possède encore aucun profil élève, l'écran présente uniquement la création du premier profil. Les statistiques, rapports et paramètres avancés restent masqués.
+- Après la création du premier profil, les fonctions habituelles de suivi parent deviennent disponibles.
+- Le pied de page et le cache du service worker sont mis à jour en 6.4.3.
+
+### Étapes
+
+1. Décompresser l'archive.
+2. Remplacer les fichiers du dépôt GitHub Pages par le contenu du dossier `CE1D_V6_4`.
+3. **Conserver le fichier `supabase-config.js` déjà configuré** (ne pas le remplacer par un fichier vide ou un exemple).
+4. Publier les changements sur GitHub Pages.
+5. Faire un rechargement forcé du site.
+6. Tester avec un compte parent sans profil élève : la gestion des profils doit être le seul contenu fonctionnel présenté. Créer un premier profil : le tableau de bord parent doit alors devenir accessible.
+
+Aucune migration SQL et aucun redéploiement de la fonction Edge `student-access` ne sont nécessaires.
 
 ## Mise à jour V6.4.1 vers V6.4.2
 
