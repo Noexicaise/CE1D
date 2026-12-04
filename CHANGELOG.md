@@ -1,5 +1,14 @@
 # Historique des versions — Cap CE1D 2027
 
+## V6.4.1 — 04/12/2026
+### Inscription parentale sans e-mail
+- Inscription parentale autonome sans confirmation par e-mail, lorsque l'option « Confirm email » est désactivée dans Supabase.
+- Connexion immédiate à l'espace parent si Supabase renvoie une session à la création du compte.
+- Message explicite si la confirmation par e-mail est encore activée côté Supabase.
+- Documentation simplifiée : aucun SMTP, nom de domaine ou modèle d'e-mail n'est requis.
+- Les parents restent responsables de la création, du PIN et de la désactivation des accès élèves.
+- Aucun changement SQL ni Edge Function requis depuis une installation V6/V6.1 opérationnelle.
+
 Les changements ci-dessous sont établis à partir des fichiers et notes de versions disponibles dans le projet. Les versions antérieures à V6 ne sont pas détaillées lorsque leur contenu exact n'est pas documenté.
 
 ## V6.4.0 — 04/12/2026

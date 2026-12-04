@@ -1,13 +1,29 @@
-# Configuration Supabase — Cap CE1D 2027 (V6.4.0)
+# Configuration Supabase — Cap CE1D 2027 (V6.4.1)
 
-Ce guide décrit les réglages Supabase nécessaires à l'application Cap CE1D 2027.
+Cette configuration correspond au fonctionnement retenu : **les parents s'inscrivent eux-mêmes sans confirmation par e-mail** ; chaque parent gère ensuite les codes et PIN des enfants depuis son espace parent.
 
-## 1. URL du site et redirections
+## 1. Désactiver la confirmation par e-mail (indispensable)
 
-Dans le Dashboard Supabase :
+Dans le Dashboard Supabase du projet :
+
+1. Ouvrir **Authentication**.
+2. Aller dans **Sign In / Providers** (le libellé peut apparaître comme « Providers » selon l'interface).
+3. Ouvrir le fournisseur **Email**.
+4. Désactiver l'option **Confirm email** / « Confirm email address ».
+5. Enregistrer les changements.
+
+Avec ce réglage, Supabase crée immédiatement une session après l'inscription. Le parent peut donc accéder à son espace sans recevoir ni cliquer sur un e-mail. **Aucun serveur SMTP, nom de domaine ou modèle d'e-mail personnalisé n'est nécessaire.**
+
+> Important : cette option concerne tous les nouveaux comptes e-mail de ce projet Supabase. Comme l'application ne comporte pas de vérification d'adresse, un utilisateur peut s'inscrire avec une adresse qu'il ne contrôle pas. Utilise un mot de passe unique d'au moins 8 caractères et ne partage pas les identifiants.
+
+Les comptes parents déjà créés restent utilisables. Désactiver la confirmation n'active pas rétroactivement les comptes qui seraient encore en attente de confirmation ; ceux-ci devront être confirmés ou recréés selon leur état dans Authentication → Users.
+
+## 2. URL du site et redirections
+
+Même si la confirmation par e-mail est désactivée, garde l'adresse publique correcte pour les autres flux d'authentification et les éventuelles évolutions :
 
 1. Ouvrir **Authentication → URL Configuration**.
-2. Dans **Site URL**, définir l'adresse canonique de l'application :
+2. Dans **Site URL**, définir :
 
    `https://noexicaise.github.io/CE1D/`
 
@@ -17,71 +33,38 @@ Dans le Dashboard Supabase :
 
 4. Enregistrer.
 
-L'application transmet désormais explicitement cette URL comme `emailRedirectTo` lors de la création d'un compte parent. La confirmation ne doit donc pas renvoyer vers `http://localhost:3000`.
+N'ajoute pas de redirection `http://localhost:3000` pour l'application publiée. N'utilise des URL locales que pour un véritable environnement de développement.
 
-Si tu utilises un domaine personnalisé ou un environnement de test, ajouter chaque URL réellement utilisée à la liste des redirections autorisées. Ne pas ajouter de joker large inutilement.
+## 3. Connexion et création des comptes parents
 
-## 2. Personnaliser l'e-mail de confirmation
+- Chaque parent choisit son adresse e-mail et son mot de passe via **Créer un compte parent**.
+- Avec « Confirm email » désactivé, la session est créée immédiatement et l'espace parent s'ouvre.
+- Les connexions ultérieures se font avec la même adresse et le même mot de passe.
+- Chaque compte parent ne voit et ne gère que les enfants rattachés à sa famille.
 
-Dans **Authentication → Email Templates → Confirm signup** :
+La V6.4.1 affiche un message explicite si Supabase renvoie malgré tout une inscription sans session : cela indique généralement que la confirmation par e-mail est encore activée côté Supabase.
 
-- Objet recommandé : `Confirme ton adresse e-mail – Cap CE1D 2027`
-- Remplacer le contenu anglais par un message en français.
-- Conserver impérativement le lien de confirmation Supabase `{{ .ConfirmationURL }}`.
+## 4. Accès élèves (code + PIN)
 
-Exemple de contenu HTML simple :
+Les parents gèrent les accès de leurs enfants depuis **Gestion des profils élèves** :
 
-```html
-<h2>Bienvenue sur Cap CE1D 2027 !</h2>
-<p>Ton compte parent a bien été créé.</p>
-<p>Pour activer ton espace parent et gérer les profils des élèves de ta famille, confirme ton adresse e-mail en cliquant sur le bouton ci-dessous.</p>
-<p><a href="{{ .ConfirmationURL }}">Confirmer mon adresse e-mail</a></p>
-<p>Après confirmation, tu seras redirigé vers Cap CE1D 2027 pour te connecter.</p>
-<p>Si tu n'es pas à l'origine de cette inscription, tu peux ignorer cet e-mail.</p>
-<p>À bientôt,<br>L'équipe Cap CE1D 2027</p>
-```
+1. Sélectionner le profil de l'enfant.
+2. Activer son accès élève et définir un PIN de 4 à 6 chiffres.
+3. Communiquer à l'enfant son code élève et son PIN par un canal privé.
+4. L'enfant se connecte depuis l'écran d'accueil avec ces deux éléments.
 
-Ne remplace pas `{{ .ConfirmationURL }}` par une URL écrite en dur : Supabase génère un lien unique et temporaire.
-
-## 3. À propos des liens expirés ou déjà utilisés
-
-Un lien de confirmation est temporaire et ne doit être utilisé qu'une fois. Si un outil de sécurité de messagerie ou un aperçu automatique ouvre le lien avant toi, il peut être consommé. En cas d'erreur `otp_expired`, demander un nouvel e-mail de confirmation et ouvrir le nouveau lien rapidement.
-
-Si le problème se reproduit :
-- vérifier que l'adresse publique est bien autorisée dans **Redirect URLs** ;
-- vérifier le modèle `Confirm signup` et la présence de `{{ .ConfirmationURL }}` ;
-- tester avec un nouvel e-mail de confirmation, sans réutiliser l'ancien lien ;
-- vérifier si le système de messagerie ouvre automatiquement les liens pour les analyser.
-
-La V6.4 affiche maintenant un message compréhensible lorsque Supabase renvoie une erreur de lien expiré ou invalide. Cela ne permet toutefois pas de réactiver un lien déjà consommé.
-
-## 4. Authentification parent
-
-L'application utilise Supabase Auth avec :
-- création de compte par e-mail et mot de passe ;
-- confirmation de l'adresse e-mail ;
-- connexion par mot de passe ;
-- session persistante dans le navigateur.
-
-Les sessions peuvent être perdues si l'utilisateur efface les données du site, utilise une navigation privée ou si le navigateur bloque le stockage local.
-
-## 5. Accès élève
-
-L'accès élève est géré par la fonction Edge `student-access`. Le parent active un accès individuel depuis la gestion des profils et communique le code et le PIN à l'élève.
+Aucune adresse e-mail n'est demandée à l'élève. Les données et la progression restent séparées par famille et par profil.
 
 Le PIN est haché côté serveur. Ne jamais le stocker en clair ni exposer une clé `service_role` dans le navigateur.
 
-## 6. Mise à jour V6.3.2 vers V6.4.0
+## 5. Installation initiale Supabase (si elle n'a jamais été réalisée)
 
-Aucune migration SQL supplémentaire et aucun redéploiement de la fonction Edge ne sont requis pour cette version si la configuration V6/V6.1 est déjà opérationnelle.
+Dans le SQL Editor Supabase, exécuter dans cet ordre :
 
-Il suffit de publier les fichiers statiques sur GitHub Pages et de vérifier les réglages des sections 1 et 2 de ce guide.
+1. `supabase-v6-migration.sql`
+2. `supabase-v6.1-student-access.sql`
 
-## 7. Installation initiale (uniquement si elle n'a jamais été réalisée)
-
-1. Exécuter `supabase-v6-migration.sql` dans le SQL Editor.
-2. Exécuter ensuite `supabase-v6.1-student-access.sql`.
-3. Déployer la fonction Edge `student-access` :
+Puis déployer la fonction Edge `student-access` depuis le dossier du projet :
 
 ```bash
 supabase login
@@ -89,12 +72,24 @@ supabase link --project-ref VOTRE_PROJECT_REF
 supabase functions deploy student-access --no-verify-jwt
 ```
 
-Remplacer `VOTRE_PROJECT_REF` par la référence exacte du projet Supabase.
+Remplacer `VOTRE_PROJECT_REF` par la référence exacte du projet Supabase. L'option `--no-verify-jwt` permet à la fonction de recevoir une demande initiale de connexion élève sans session préalable ; la fonction contrôle elle-même l'authentification parentale pour les opérations protégées.
 
-Ne pas redéployer la fonction pour une simple mise à jour de `index.html`, du README ou du service worker.
+## 6. Mise à jour V6.4.0 vers V6.4.1
 
-## 8. Clés et sécurité
+Aucune migration SQL et aucun redéploiement de la fonction Edge ne sont requis si la base V6/V6.1 et la fonction `student-access` sont déjà installées et opérationnelles.
 
-Le fichier `supabase-config.js` contient l'URL du projet et la clé publishable. C'est prévu pour le navigateur. Une clé `service_role` ou une clé secrète ne doit jamais être publiée dans GitHub Pages.
+1. Publier les fichiers statiques de cette archive sur GitHub Pages.
+2. Conserver ton `supabase-config.js` actuel : il contient l'URL du projet et la clé publishable. Ne remplace pas ces valeurs par des exemples.
+3. Désactiver **Confirm email** dans Supabase comme décrit à la section 1.
+4. Recharger le site avec un rechargement forcé.
+5. Tester une inscription avec une nouvelle adresse e-mail, puis vérifier que l'espace parent s'ouvre directement sans e-mail.
 
-Vérifier régulièrement les règles RLS des tables `families`, `students` et `student_progress`.
+Ne remplace pas `supabase/functions/student-access/index.ts` et ne redéploie pas la fonction Edge pour cette mise à jour.
+
+## 7. Sécurité
+
+- La clé publishable Supabase peut être présente dans le navigateur ; ce n'est pas une clé secrète.
+- La clé `service_role` doit rester exclusivement côté serveur.
+- Vérifier que les règles RLS sont activées et correctes sur `families`, `students` et `student_progress`.
+- L'accès élève est une authentification simplifiée pour un usage familial/scolaire ; il ne constitue pas un système d'identité à assurance élevée.
+- Privilégier un PIN de 6 chiffres, unique et non évident.
