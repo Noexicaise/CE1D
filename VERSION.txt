@@ -1,3 +1,3 @@
 Cap CE1D 2027
-Version : 8.0.1
-V8.0.1 : navigation hybride, tableau de bord simplifié et pages dédiées aux matières, examens, progrès, réussites et groupes.
+Version : 8.0.2
+Finitions responsive, transitions accessibles et navigation précédent/suivant entre chapitres.

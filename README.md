@@ -141,3 +141,8 @@ Pour activer les groupes privés et les défis, exécuter `supabase-v8.0-social.
 ## Version 8.0.1
 
 Refonte de l'espace élève avec navigation hybride : menu latéral sur ordinateur et barre de navigation inférieure sur mobile. Les matières, examens, progrès, réussites et groupes disposent maintenant de pages dédiées. Aucun changement de schéma Supabase n'est requis pour cette version.
+
+
+## Version 8.0.2
+
+Finitions responsive et navigation pédagogique précédent/suivant entre chapitres. Les transitions respectent le réglage de réduction des animations du système. Aucun nouveau script SQL n'est requis.

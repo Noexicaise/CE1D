@@ -98,3 +98,8 @@ Le parent peut aussi désactiver toutes les fonctions sociales pour un profil. L
 ## Mise à niveau V8.0.1
 
 Cette version ne nécessite aucune nouvelle migration SQL. Elle conserve les tables, fonctions, politiques RLS et paramètres sociaux installés en V8.0. Remplace les fichiers de l'application par ceux de l'archive V8.0.1, en conservant ton `supabase-config.js` actuel.
+
+
+## Mise à niveau V8.0.2
+
+Aucune migration SQL n'est nécessaire. Cette version ne modifie ni les tables, ni les fonctions RPC, ni les politiques RLS. Conserve le `supabase-config.js` actuel lors du remplacement des fichiers de l'application.

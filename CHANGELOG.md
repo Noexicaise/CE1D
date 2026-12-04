@@ -146,3 +146,12 @@ Limite pédagogique : les questions existantes restent celles de la V7.0. Le mot
 - Espace d'activité séparé pour les leçons, exercices et examens en cours.
 - Page profil élève et navigation cohérente depuis les raccourcis.
 - Conservation des identifiants DOM et des fonctions pédagogiques et Supabase existantes.
+
+
+## V8.0.2 — Finitions de l'interface
+- Renforcement de l'adaptation mobile : espacements, formulaires, cartes, exercices et navigation inférieure.
+- Transitions discrètes entre pages et activités, avec prise en compte de `prefers-reduced-motion`.
+- Amélioration des états de focus clavier pour les principaux contrôles.
+- Navigation précédent/suivant entre chapitres depuis les leçons et les bilans d'entraînement.
+- Ajustements des largeurs et débordements sur petits écrans.
+- Aucun changement de schéma Supabase ni de données pédagogiques.
