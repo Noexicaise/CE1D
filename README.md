@@ -131,3 +131,8 @@ Le suivi des compétences est actuellement effectué au niveau de chaque chapitr
 Chaque chapitre et chaque question est associé à une compétence identifiée. L'élève peut consulter un indice avant de répondre. En cas d'erreur, la correction propose une piste de remédiation. Le bilan conserve les résultats par compétence, en plus du score général et des niveaux de difficulté.
 
 Les données détaillées sont ajoutées aux tentatives de progression existantes. Aucune migration SQL n'est nécessaire : elles sont enregistrées dans le champ `progress` déjà utilisé par l'application.
+
+
+## Version 8.0.0
+
+Pour activer les groupes privés et les défis, exécuter `supabase-v8.0-social.sql` dans le SQL Editor Supabase après les migrations V6/V6.1. Voir `SUPABASE_SETUP.md` pour les étapes détaillées.

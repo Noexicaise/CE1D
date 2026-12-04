@@ -74,3 +74,22 @@ Aucune nouvelle table ni colonne Supabase n’est requise pour le moteur adaptat
 
 ## V7.3.0 – Données de progression
 Aucune migration supplémentaire n'est requise. Les informations de compétences et les réponses détaillées sont conservées dans l'objet `progress` déjà synchronisé pour chaque profil élève. Les anciens historiques restent lisibles ; les détails par compétence apparaissent à mesure que l'élève réalise de nouveaux entraînements.
+
+
+## Mise à niveau V8.0 — groupes privés et défis
+
+Après avoir déployé les fichiers V8.0 sur GitHub Pages :
+
+1. Ouvre le tableau de bord Supabase du projet.
+2. Va dans **SQL Editor** puis crée une nouvelle requête.
+3. Copie le contenu du fichier `supabase-v8.0-social.sql` et exécute-le une seule fois.
+4. Vérifie que l'exécution se termine sans erreur.
+5. Recharge Cap CE1D 2027. Si l'ancienne version reste affichée, vide le cache du navigateur ou recharge complètement la page.
+
+Le script V8.0 s'ajoute aux migrations V6 et V6.1 déjà appliquées. Il ne remplace ni ne supprime les tables de progression existantes.
+
+### Validation parentale facultative
+Par défaut, `require_parent_approval` vaut `false` : un élève connecté peut rejoindre un groupe avec son code d'invitation sans attendre une validation.
+Dans l'espace parent, le réglage **Demander mon approbation avant qu’un élève rejoigne un groupe** permet d'activer cette étape pour le profil sélectionné. Les demandes en attente apparaissent alors dans l'espace parent.
+
+Le parent peut aussi désactiver toutes les fonctions sociales pour un profil. Les groupes restent privés et les accès sont contrôlés par les politiques RLS et les fonctions SQL. V8.0 ne comprend pas encore de messagerie.

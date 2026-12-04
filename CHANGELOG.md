@@ -126,3 +126,14 @@ Les fichiers disponibles ne permettent pas d'établir un historique version par 
 - Aucune modification du schéma Supabase : les informations sont conservées dans les données de progression existantes.
 
 Limite pédagogique : les questions existantes restent celles de la V7.0. Le moteur adapte leur ordre et leur niveau, mais ne crée pas encore de nouvelles questions. Les compétences sont suivies au niveau du chapitre, car les questions de la base actuelle ne comportent pas encore de tags de compétences plus fins.
+
+
+## V8.0.0 — Badges, groupes privés et défis
+- Badges de progression enrichis : régularité, volume d'exercices, maîtrise des chapitres, polyvalence et objectif hebdomadaire.
+- Création de groupes privés et partage par code d'invitation.
+- Possibilité de rejoindre un groupe avec validation parentale facultative (désactivée par défaut).
+- Paramètres parentaux par profil : activer/désactiver les fonctions sociales et exiger une approbation.
+- Demandes d'adhésion en attente et validation/refus par le parent lorsque cette option est activée.
+- Défis collectifs dans les groupes : objectif, unité, durée et suivi individuel de progression.
+- Tables, fonctions contrôlées et politiques RLS dédiées dans `supabase-v8.0-social.sql`.
+- Aucun chat, profil public, recherche d'élèves, photo ou partage de fichier dans cette version.
