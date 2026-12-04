@@ -1,4 +1,31 @@
-# Cap CE1D 2027 — Version 7.0.0
+# Cap CE1D 2027 — Version 7.5.0
+
+## Nouveautés de la V7.5.0
+
+- Illustrations vectorielles pédagogiques dans les fiches de chapitre.
+- Fiches PDF enrichies avec théorie, objectifs, exercices et corrigés.
+- Ajustements de lisibilité et de confort mobile.
+
+## Nouveautés de la V7.4.0
+
+- Évaluations chronométrées par matière et examen blanc complet multi-matières.
+- Bilans de résultats par matière et par compétence, avec corrigé détaillé imprimable.
+- Résultats ajoutés à l’historique de progression.
+
+## Nouveautés de la V7.3.0
+
+- Banque de 300 exercices : 15 exercices pour chacun des 20 chapitres.
+- 220 nouvelles questions avec contextualisation, raisonnement, indices et corrections détaillées.
+- Aucune modification du schéma Supabase ni des comptes existants.
+
+## Nouveautés de la V7.2.0
+
+- Entraînement adaptatif avec ajustement du niveau de difficulté après chaque réponse.
+- Sélection prioritaire des chapitres à découvrir ou à renforcer.
+- Historique enrichi des réponses et des niveaux de difficulté.
+- Corrections avec explication, réponse attendue et rappel méthodologique.
+- Tableau parent de suivi des compétences par chapitre.
+- Aucune migration Supabase requise.
 
 ## Présentation
 
@@ -87,3 +114,20 @@ La V7.0 pose la structure pédagogique et le suivi de maîtrise. Elle ne préten
 ## Sécurité et confidentialité
 
 La désactivation de la confirmation par e-mail signifie que Supabase ne vérifie pas que le parent contrôle l'adresse saisie. Les familles doivent utiliser un mot de passe unique. La clé `service_role` reste exclusivement côté serveur. L'accès élève par code et PIN est conçu pour un usage familial/scolaire et ne remplace pas une authentification forte.
+
+
+## V7.2.0 — Entraînement adaptatif et compétences
+
+Le parcours personnalisé sélectionne en priorité les chapitres non travaillés ou ceux dont les résultats récents sont les plus fragiles. Pendant un entraînement, le niveau de difficulté évolue selon les réponses : une réussite augmente le niveau cible, une erreur le diminue. Chaque tentative conserve les réponses, la difficulté et le score.
+
+Le suivi des compétences est actuellement effectué au niveau de chaque chapitre. Une compétence est considérée comme maîtrisée après au moins deux tentatives et une moyenne d'au moins 80 % sur les trois dernières tentatives. Le parent retrouve ces informations dans « Suivi des compétences ».
+
+**Aucune migration Supabase n'est requise pour la V7.2.0.** Les données supplémentaires sont enregistrées dans le champ de progression déjà synchronisé. Conserver impérativement `supabase-config.js` et la fonction Edge `student-access` de l'installation existante.
+
+**Limite actuelle :** le moteur utilise les questions déjà présentes dans la V7.0. Il ne génère pas automatiquement de nouvelles questions. Le suivi fin par sous-compétence nécessitera l'ajout de tags pédagogiques sur chaque question dans une prochaine version.
+
+
+## Nouveautés V7.2.0 – Suivi des compétences
+Chaque chapitre et chaque question est associé à une compétence identifiée. L'élève peut consulter un indice avant de répondre. En cas d'erreur, la correction propose une piste de remédiation. Le bilan conserve les résultats par compétence, en plus du score général et des niveaux de difficulté.
+
+Les données détaillées sont ajoutées aux tentatives de progression existantes. Aucune migration SQL n'est nécessaire : elles sont enregistrées dans le champ `progress` déjà utilisé par l'application.

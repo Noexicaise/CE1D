@@ -1,6 +1,6 @@
-# Configuration Supabase — Cap CE1D 2027 (V7.0.0)
+# Configuration Supabase — Cap CE1D 2027 (V7.3.0)
 
-La V7.0.0 conserve l'architecture Supabase de la V6.4.4. Elle modifie l'organisation pédagogique dans l'application, mais pas le schéma de base de données ni la fonction Edge d'accès élève.
+La V7.3.0 conserve l'architecture Supabase de la V6.4.4. Elle modifie l'organisation pédagogique dans l'application, mais pas le schéma de base de données ni la fonction Edge d'accès élève.
 
 ## 1. Inscription parentale sans confirmation par e-mail
 
@@ -65,3 +65,12 @@ Remplacer `VOTRE_PROJECT_REF` par la référence exacte du projet Supabase. L'op
 ## 7. Mot de passe parent oublié
 
 Supabase ne permet pas de retrouver un mot de passe existant en clair. L'application V7.0.0 n'ajoute pas de flux automatique de récupération. Pour un petit groupe d'utilisateurs, contacter l'administrateur à `julien.nicaise@gmail.com`. Ne jamais demander aux parents de communiquer leur ancien mot de passe.
+
+
+## V7.3.0 — Compatibilité
+
+Aucune nouvelle table ni colonne Supabase n’est requise pour le moteur adaptatif. Les détails des réponses et les indicateurs de compétences sont stockés dans le champ JSON de progression déjà utilisé par l’application. Ne remplace pas `supabase-config.js` et ne redéploie pas la fonction Edge `student-access` pour cette mise à jour.
+
+
+## V7.3.0 – Données de progression
+Aucune migration supplémentaire n'est requise. Les informations de compétences et les réponses détaillées sont conservées dans l'objet `progress` déjà synchronisé pour chaque profil élève. Les anciens historiques restent lisibles ; les détails par compétence apparaissent à mesure que l'élève réalise de nouveaux entraînements.

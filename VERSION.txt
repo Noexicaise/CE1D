@@ -1,4 +1,3 @@
 Cap CE1D 2027
-Version : 7.0.0
-Mise à jour : 04/12/2026
-Base technique : V6.4.4
+Version : 7.5.0
+V7.4 evaluations et examens blancs ; V7.5 illustrations et fiches PDF enrichies

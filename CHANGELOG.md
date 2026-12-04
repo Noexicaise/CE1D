@@ -1,3 +1,37 @@
+# Historique des versions
+
+## V7.5.0 – Illustrations, fiches PDF et expérience utilisateur
+- Ajout d’illustrations vectorielles pédagogiques dans les fiches de chapitre.
+- Export PDF enrichi : objectif, compétences, théorie, conseil de méthode, trois exercices et corrigé.
+- Améliorations de la lisibilité et de l’affichage mobile des illustrations et des examens.
+- Préférence de réduction des animations respectée.
+
+## V7.4.0 – Évaluations, examens blancs et bilans de compétences
+- Évaluations chronométrées par matière (15 questions, 25 minutes).
+- Examen blanc complet multi-matières (40 questions, 90 minutes).
+- Bilan de l’examen par matière et par compétence.
+- Corrigé détaillé et impression du bilan.
+- Enregistrement des résultats dans l’historique de progression existant.
+- Aucune migration Supabase requise.
+
+
+## V7.3.0 – Banque de 300 exercices
+- 15 exercices par chapitre pour les 20 chapitres, soit 300 exercices au total.
+- Ajout de 220 nouvelles questions contextualisées en français, mathématiques, sciences et néerlandais.
+- Progression de difficulté intégrée aux questions, avec davantage de situations d'application et de raisonnement.
+- Chaque nouvelle question comporte une correction expliquée, un indice et une piste de remédiation.
+- Conservation du format QCM actuel, des identifiants de compétences et du stockage de progression existant.
+- Aucune migration Supabase requise.
+
+
+## V7.2.0 – Banque enrichie et suivi par compétence
+- Identification explicite des compétences travaillées dans chaque chapitre et chaque question.
+- Indices facultatifs avant réponse.
+- Corrections avec pistes de remédiation ciblées en cas d'erreur.
+- Résultats détaillés par compétence dans le bilan d'entraînement.
+- Conservation des réponses et compétences dans l'historique de progression.
+- Compatibilité avec les anciennes tentatives V7.0/V7.1.
+
 # Historique des versions — Cap CE1D 2027
 
 ## Version 7.0.0 — 04/12/2026
@@ -78,3 +112,17 @@
 
 ## Versions antérieures
 Les fichiers disponibles ne permettent pas d'établir un historique version par version suffisamment fiable. Les versions antérieures ont posé les bases de l'application pédagogique : matières, chapitres, exercices, examens blancs et suivi de progression.
+
+
+## Version 7.1.0 — Moteur adaptatif et suivi des compétences
+
+- Remplacement du simple raccourci vers le chapitre le moins bien noté par un véritable entraînement personnalisé.
+- Ajustement du niveau de difficulté (1 à 3) après chaque réponse : progression en cas de réussite, retour à un niveau plus accessible en cas d'erreur.
+- Sélection du chapitre prioritaire à partir des résultats récents ; les chapitres non encore travaillés sont proposés en premier.
+- Conservation du détail des réponses, du niveau de difficulté et du caractère adaptatif dans l'historique des tentatives.
+- Corrections enrichies à chaque question : explication, réponse attendue et rappel de la méthode.
+- Suivi des compétences par chapitre à partir des trois dernières tentatives. La maîtrise nécessite au moins deux tentatives et une moyenne récente d'au moins 80 %.
+- Nouveau tableau parent « Suivi des compétences ».
+- Aucune modification du schéma Supabase : les informations sont conservées dans les données de progression existantes.
+
+Limite pédagogique : les questions existantes restent celles de la V7.0. Le moteur adapte leur ordre et leur niveau, mais ne crée pas encore de nouvelles questions. Les compétences sont suivies au niveau du chapitre, car les questions de la base actuelle ne comportent pas encore de tags de compétences plus fins.
