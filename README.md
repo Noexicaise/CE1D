@@ -1,3 +1,9 @@
+## V8.3.2 — Navigation et notifications des groupes
+- Sous-menu « Mes groupes » / « Messages » avec badge du nombre de messages non lus.
+- Compteur par groupe et actualisation automatique toutes les 30 secondes lorsque l'application est ouverte et visible.
+- Le compteur est remis à jour à l'ouverture du groupe et à l'actualisation de la conversation.
+- Les dates de dernière lecture sont conservées dans le stockage local du navigateur, par profil et par groupe. Il ne s'agit donc pas encore d'un état de lecture synchronisé entre plusieurs appareils.
+
 ## V8.3.0 — Correctifs parent et ressources officielles
 
 - Le tableau de bord parent se met à jour immédiatement lorsque le profil élève sélectionné change.

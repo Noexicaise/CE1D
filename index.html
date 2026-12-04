@@ -331,7 +331,11 @@ main:has(#homeView:not(.hidden)){max-width:1320px}
      <p class="muted" style="font-size:12px">Le code est communiqué par un membre du groupe.</p>
     </div>
    </div>
-   <div class="section-title"><h3>Mes groupes</h3><button class="btn soft" id="refreshGroupsBtn" type="button">↻ Actualiser</button></div>
+   <div class="section-title"><h3>Mes espaces</h3><button class="btn soft" id="refreshGroupsBtn" type="button">↻ Actualiser</button></div>
+   <nav class="actions" aria-label="Navigation des groupes" style="gap:8px;margin:10px 0 16px">
+    <button class="btn primary" id="socialTabGroups" type="button" aria-current="page">👥 Mes groupes</button>
+    <button class="btn" id="socialTabUnread" type="button">💬 Messages <span id="socialUnreadTotal" class="badge" style="display:none">0</span></button>
+   </nav>
    <div id="socialGroups" class="chapter-grid"><p class="muted">Chargement…</p></div>
    <div id="socialGroupDetail" class="hidden"></div>
   </div>
@@ -1257,6 +1261,9 @@ async function refreshSocialUI(){
   workspace.classList.remove("hidden");
   socialNotice("Groupes privés uniquement · aucun profil public · validation parentale facultative.");
   await loadSocialGroups();
+  document.getElementById("socialTabGroups")?.addEventListener("click",()=>{socialGroupView="groups";renderSocialGroupList();});
+  document.getElementById("socialTabUnread")?.addEventListener("click",()=>{socialGroupView="unread";renderSocialGroupList();});
+  if(!socialUnreadTimer){socialUnreadTimer=setInterval(()=>{if(document.visibilityState!=="hidden")socialRefreshUnread();},30000);}
   await refreshSocialParentControls(setting||{social_enabled:true,require_parent_approval:false});
  }catch(e){
   workspace?.classList.add("hidden");
@@ -1300,6 +1307,60 @@ async function reviewSocialRequest(groupId,approve){
   await refreshSocialUI();
  }catch(e){toast("Action impossible : "+e.message);}
 }
+const SOCIAL_READ_PREFIX="capce1d_social_read_v1:";
+let socialGroupUnreadCounts={};
+let socialGroupListCache=[];
+let socialGroupView="groups";
+let socialUnreadTimer=null;
+function socialReadKey(groupId){return SOCIAL_READ_PREFIX+(socialActiveStudent()?.id||"anonymous")+":"+groupId;}
+function socialLastRead(groupId){try{return localStorage.getItem(socialReadKey(groupId))||"1970-01-01T00:00:00.000Z";}catch(_){return "1970-01-01T00:00:00.000Z";}}
+function socialSetRead(groupId,at=new Date().toISOString()){try{localStorage.setItem(socialReadKey(groupId),at);}catch(_){}}
+function socialUpdateUnreadBadge(){
+ const total=Object.values(socialGroupUnreadCounts).reduce((a,b)=>a+b,0);
+ const badge=document.getElementById("socialUnreadTotal");
+ if(badge){badge.textContent=String(total);badge.style.display=total?"inline-flex":"none";}
+ const tab=document.getElementById("socialTabUnread");
+ if(tab)tab.innerHTML=`💬 Messages ${total?`<span class="badge">${total}</span>`:""}`;
+}
+async function socialRefreshUnread(){
+ const profile=socialActiveStudent();if(!profile||!sbClient)return;
+ try{
+  const {data:members,error}=await sbClient.from("group_members").select("group_id,status").eq("student_id",profile.id).eq("status","active");
+  if(error)throw error;
+  const ids=(members||[]).map(x=>x.group_id);
+  socialGroupUnreadCounts={};
+  if(ids.length){
+   const {data:messages,error:messageError}=await sbClient.from("group_messages")
+    .select("group_id,created_at,sender_student_id").in("group_id",ids).is("deleted_at",null)
+    .neq("sender_student_id",profile.id).order("created_at",{ascending:false}).limit(500);
+   if(messageError)throw messageError;
+   for(const msg of (messages||[])){
+    if(new Date(msg.created_at)>new Date(socialLastRead(msg.group_id)))
+     socialGroupUnreadCounts[msg.group_id]=(socialGroupUnreadCounts[msg.group_id]||0)+1;
+   }
+  }
+  socialUpdateUnreadBadge();
+  if(socialGroupView==="unread")renderSocialGroupList();
+ }catch(e){console.warn("Notifications de groupe indisponibles",e);}
+}
+function renderSocialGroupList(){
+ const host=document.getElementById("socialGroups");if(!host)return;
+ const rows=socialGroupListCache.filter(g=>socialGroupView!=="unread"||(socialGroupUnreadCounts[g.id]||0)>0);
+ const groupsMarkup=rows.map(g=>{
+  const unread=socialGroupUnreadCounts[g.id]||0;
+  return `<div class="feature-card">
+   <div class="section-title"><h3>👥 ${socialEsc(g.name)}</h3>${unread?`<span class="badge" style="background:#dff3e8;color:#176353">${unread} nouveau${unread>1?"x":""}</span>`:""}</div>
+   <p class="muted">${socialEsc(g.description||"Groupe privé de révision")}</p>
+   <p><strong>Code d’invitation :</strong> <code>${socialEsc(g.invite_code)}</code></p>
+   <button class="btn primary" data-open-social-group="${socialEsc(g.id)}" type="button">Ouvrir le groupe${unread?` · ${unread} non lu${unread>1?"s":""}`:""}</button>
+  </div>`;
+ }).join("");
+ host.innerHTML=groupsMarkup||(socialGroupView==="unread"?'<p class="muted">Aucun nouveau message pour le moment.</p>':'<p class="muted">Tu ne fais encore partie d’aucun groupe. Crée un groupe ou saisis un code d’invitation.</p>');
+ host.querySelectorAll("[data-open-social-group]").forEach(b=>b.onclick=()=>openSocialGroup(b.dataset.openSocialGroup));
+ const groupsTab=document.getElementById("socialTabGroups"),unreadTab=document.getElementById("socialTabUnread");
+ if(groupsTab){groupsTab.classList.toggle("primary",socialGroupView==="groups");groupsTab.classList.toggle("soft",socialGroupView!=="groups");groupsTab.setAttribute("aria-current",socialGroupView==="groups"?"page":"false");}
+ if(unreadTab){unreadTab.classList.toggle("primary",socialGroupView==="unread");unreadTab.classList.toggle("soft",socialGroupView!=="unread");unreadTab.setAttribute("aria-current",socialGroupView==="unread"?"page":"false");}
+}
 async function loadSocialGroups(){
  const host=document.getElementById("socialGroups");
  const profile=socialActiveStudent();if(!host||!profile)return;
@@ -1309,21 +1370,16 @@ async function loadSocialGroups(){
  if(error)throw error;
  const active=(members||[]).filter(x=>x.status==="active");
  const pending=(members||[]).filter(x=>x.status==="pending");
- if(!active.length){
-  host.innerHTML='<p class="muted">Tu ne fais encore partie d’aucun groupe. Crée un groupe ou saisis un code d’invitation.</p>'+
-    (pending.length?`<p class="notice">⏳ ${pending.length} demande(s) en attente de validation parentale.</p>`:"");
-  return;
+ socialGroupListCache=[];
+ if(active.length){
+  const ids=active.map(x=>x.group_id);
+  const {data:groups,error:groupError}=await sbClient.from("private_groups")
+   .select("id,name,description,invite_code,created_at").in("id",ids).order("created_at",{ascending:false});
+  if(groupError)throw groupError;
+  socialGroupListCache=groups||[];
  }
- const ids=active.map(x=>x.group_id);
- const {data:groups,error:groupError}=await sbClient.from("private_groups")
-  .select("id,name,description,invite_code,created_at").in("id",ids).order("created_at",{ascending:false});
- if(groupError)throw groupError;
- host.innerHTML=(groups||[]).map(g=>`<div class="feature-card">
-  <h3>👥 ${socialEsc(g.name)}</h3><p class="muted">${socialEsc(g.description||"Groupe privé de révision")}</p>
-  <p><strong>Code d’invitation :</strong> <code>${socialEsc(g.invite_code)}</code></p>
-  <button class="btn primary" data-open-social-group="${socialEsc(g.id)}" type="button">Ouvrir le groupe</button>
- </div>`).join("");
- host.querySelectorAll("[data-open-social-group]").forEach(b=>b.onclick=()=>openSocialGroup(b.dataset.openSocialGroup));
+ await socialRefreshUnread();
+ renderSocialGroupList();
  if(pending.length)host.insertAdjacentHTML("beforeend",`<p class="notice">⏳ ${pending.length} demande(s) en attente de validation parentale.</p>`);
 }
 async function createSocialGroup(){
@@ -1409,11 +1465,14 @@ async function openSocialGroup(groupId){
   </div>`;
   document.getElementById("closeSocialGroup").onclick=()=>{host.classList.add("hidden");socialCurrentGroupId=null;};
   document.getElementById("createChallengeBtn").onclick=()=>createSocialChallenge(groupId);
-  document.getElementById("refreshGroupChatBtn")?.addEventListener("click",()=>loadGroupChat(groupId));
+  document.getElementById("refreshGroupChatBtn")?.addEventListener("click",async()=>{await loadGroupChat(groupId);socialSetRead(groupId);await socialRefreshUnread();renderSocialGroupList();});
   document.getElementById("sendGroupMessageBtn")?.addEventListener("click",()=>sendGroupMessage(groupId));
   document.getElementById("groupChatInput")?.addEventListener("input",e=>{document.getElementById("groupChatCount").textContent=e.target.value.length+" / 500";});
   document.getElementById("groupChatInput")?.addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();sendGroupMessage(groupId);}});
   await loadGroupChat(groupId);
+  socialSetRead(groupId);
+  await socialRefreshUnread();
+  renderSocialGroupList();
   await loadGroupModeration(groupId);
   host.querySelectorAll("[data-join-challenge]").forEach(b=>b.onclick=()=>joinSocialChallenge(b.dataset.joinChallenge,groupId));
   host.querySelectorAll("[data-progress-challenge]").forEach(b=>b.onclick=()=>advanceSocialChallenge(b.dataset.progressChallenge,groupId));
@@ -1457,7 +1516,7 @@ async function loadGroupChat(groupId){
 }
 async function sendGroupMessage(groupId){
  const input=document.getElementById("groupChatInput"),body=input?.value.trim();if(!body)return;
- try{await socialRpc("ce1d_send_group_message",{p_student_id:socialActiveStudent().id,p_group_id:groupId,p_body:body});input.value="";document.getElementById("groupChatCount").textContent="0 / 500";await loadGroupChat(groupId);}
+ try{await socialRpc("ce1d_send_group_message",{p_student_id:socialActiveStudent().id,p_group_id:groupId,p_body:body});input.value="";document.getElementById("groupChatCount").textContent="0 / 500";await loadGroupChat(groupId);socialSetRead(groupId);await socialRefreshUnread();renderSocialGroupList();}
  catch(e){toast("Message non envoyé : "+e.message);}
 }
 async function reportGroupMessage(messageId,groupId){

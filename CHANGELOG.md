@@ -1,3 +1,10 @@
+## V8.3.2
+- Ajout d'une sous-navigation dans « Groupes & défis » : « Mes groupes » et « Messages ».
+- Affichage d'un compteur de messages non lus, global et par groupe.
+- Détection des nouveaux messages par actualisation automatique toutes les 30 secondes lorsque l'application est visible.
+- Les messages d'un groupe sont marqués comme lus lorsque l'élève ouvre le groupe ou actualise la conversation.
+- Les repères de lecture sont stockés localement sur l'appareil et par profil élève ; aucun changement SQL n'est requis.
+
 # Changelog
 
 ## V8.3.1
