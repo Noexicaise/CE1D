@@ -1,4 +1,4 @@
-## V8.2.0 — Correctifs parent et ressources officielles
+## V8.3.0 — Correctifs parent et ressources officielles
 
 - Le tableau de bord parent se met à jour immédiatement lorsque le profil élève sélectionné change.
 - Le parent peut réinitialiser le PIN d’un accès élève existant.
@@ -6,7 +6,7 @@
 - Le tableau de bord présente des résultats officiels agrégés pour 2023 et 2024, les repères de compétences de l’application et les dates CE1D 2027 déjà confirmées.
 - Les dates non confirmées ne sont pas estimées.
 
-# Cap CE1D 2027 — Version 8.2.0
+# Cap CE1D 2027 — Version 8.3.0
 
 ## V8.1.1 — Messagerie de groupe réellement intégrée
 
@@ -191,3 +191,8 @@ Après avoir appliqué `supabase-v8.1-communication.sql` dans Supabase, les memb
 
 
 **Important V8.1 :** la messagerie nécessite l'exécution préalable du script `supabase-v8.1-communication.sql` dans le SQL Editor Supabase. Sans cette migration, les groupes et défis restent disponibles mais la messagerie ne fonctionnera pas.
+
+
+## V8.3.0
+
+- Menu structuré dans l’espace parent, mise en page responsive des profils, seuil de réussite à 60 % mis en évidence et calendrier CE1D 2027 complet.

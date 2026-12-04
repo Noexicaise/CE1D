@@ -1,3 +1,3 @@
 Cap CE1D 2027
-Version : 8.2.0
-Correctifs multi-profils parent, réinitialisation du PIN élève, navigation parent/enfant, résultats officiels historiques, repères de compétences et calendrier CE1D 2027.
+Version : 8.3.0
+Navigation parent structurée, affichage responsive des profils, seuil de réussite à 60 % et calendrier CE1D 2027 complet.

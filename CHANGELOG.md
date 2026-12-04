@@ -1,5 +1,14 @@
 # Journal des versions — Cap CE1D 2027
 
+## V8.3.0 — 4 décembre 2026
+
+- Réorganisation de l’espace parent avec un menu dédié : vue d’ensemble, résultats et compétences, historiques, référentiel/calendrier, paramètres et sauvegarde.
+- Présentation des profils élèves revue en lignes/cartes responsive : code, avatar et actions ne se chevauchent plus ; accès direct à la réinitialisation du PIN conservé.
+- Correction du référentiel : seuil de réussite affiché en **gras à 60 %**.
+- Calendrier CE1D 2027 complété : langues modernes écrit le 18 juin, oral du 18 au 24 juin, mathématiques le 21 juin, français le 22 juin et sciences le 23 juin.
+- Conservation de la navigation parent/enfant et des corrections multi-profils de V8.2.0.
+
+
 ## V8.2.0 — 4 décembre 2026
 
 - Correction du rafraîchissement du tableau de bord parent lors du changement d’élève : statistiques, résultats par matière, compétences et historiques sont recalculés à partir du profil actif.
