@@ -1,4 +1,11 @@
-# Cap CE1D 2027 — Version 6.4.3
+# Cap CE1D 2027 — Version 6.4.4
+
+## Nouveautés de cette version
+- Le lien de retour de l’espace parent est générique et ne mentionne plus Maya.
+- À la création d’un profil élève, le parent peut cocher « Activer tout de suite l’accès élève (code + PIN) ». Il définit alors le PIN en deux saisies et reçoit le code élève à transmettre à l’enfant.
+- Cette activation immédiate est facultative ; elle reste également disponible plus tard dans la gestion des profils.
+
+# Cap CE1D 2027 — Version 6.4.4
 
 Application web de préparation au CE1D avec comptes parents, profils élèves et progression synchronisée.
 

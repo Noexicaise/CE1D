@@ -1,3 +1,13 @@
+## Version 6.4.4 — 04/12/2026
+
+### Finitions de l’espace parent et création des profils
+- Remplacement du lien codé en dur « Retour à l’espace Maya » par un libellé générique « Retour à l’accueil », adapté aux familles et profils multiples.
+- Ajout d’une option lors de la création d’un profil pour activer immédiatement son accès élève.
+- Si cette option est cochée, le parent définit puis confirme le PIN après la création du profil ; le code élève est ensuite communiqué à l’écran pour être transmis à l’enfant.
+- L’activation reste facultative : le parent peut aussi créer le profil sans accès élève et l’activer ultérieurement depuis la liste des profils.
+- Mise à jour du numéro de version et du cache du service worker.
+- Aucun changement SQL ni Edge Function requis.
+
 ## Version 6.4.3 — 04/12/2026
 
 ### Parcours parent simplifié
