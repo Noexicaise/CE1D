@@ -1,82 +1,100 @@
-# Cap CE1D 2027 – Version 6.1.0
+# Configuration Supabase — Cap CE1D 2027 (V7.3.0)
 
-## Modèle de comptes
+La V7.3.0 conserve l'architecture Supabase de la V6.4.4. Elle modifie l'organisation pédagogique dans l'application, mais pas le schéma de base de données ni la fonction Edge d'accès élève.
 
-- Un compte parent Supabase Auth par famille.
-- Un parent peut créer et gérer plusieurs profils enfants.
-- Chaque enfant conserve sa progression et ses temps de travail.
-- Le parent peut activer un compte élève individuel pour chaque profil.
-- L'élève se connecte avec un code élève aléatoire de 8 caractères et un PIN de 4 à 6 chiffres.
-- Le PIN est haché côté serveur (PBKDF2-SHA-256 avec sel individuel) et n'est jamais stocké en clair.
-- Chaque élève dispose d'un utilisateur Supabase Auth distinct.
-- Les politiques RLS limitent l'élève à son propre profil et à sa propre progression.
-- Le parent peut changer le PIN en le reconfigurant ou désactiver l'accès ; le parcours reste conservé.
+## 1. Inscription parentale sans confirmation par e-mail
 
-## Déploiement propre
+Dans le Dashboard Supabase :
 
-### 1. Migration V6
+1. Ouvrir **Authentication**.
+2. Aller dans **Sign In / Providers**.
+3. Dans le fournisseur **Email**, désactiver **Confirm email**.
+4. Enregistrer.
 
-Si ce n'est pas déjà fait, exécuter `supabase-v6-migration.sql` dans Supabase SQL Editor.
+Avec ce réglage, les parents peuvent créer leur compte et ouvrir immédiatement leur espace sans SMTP ni e-mail de confirmation. En contrepartie, Supabase ne vérifie pas que l'adresse saisie appartient au parent. Conseiller un mot de passe unique et robuste.
 
-### 2. Migration V6.1
+## 2. URL du site
 
-Exécuter `supabase-v6.1-student-access.sql` dans Supabase SQL Editor. Elle ajoute les champs d'accès et les politiques RLS pour les élèves.
+Dans **Authentication → URL Configuration** :
 
-### 3. Déployer la fonction Edge
+- Site URL : `https://noexicaise.github.io/CE1D/`
+- Redirect URLs : `https://noexicaise.github.io/CE1D/`
 
-Le dossier `supabase/functions/student-access/` doit être placé à la racine du projet Supabase local.
+Ne pas utiliser `http://localhost:3000` pour l'application publiée.
 
-Avec Supabase CLI :
+## 3. Accès élèves
+
+Le parent crée les profils et peut activer immédiatement ou ultérieurement un accès élève par code et PIN. L'enfant n'a pas besoin d'adresse e-mail. Le PIN est haché côté serveur ; ne jamais le stocker en clair.
+
+## 4. Mise à jour depuis la V6.4.4 vers la V7.0.0
+
+**Aucune opération Supabase n'est requise pour cette mise à jour.**
+
+- Ne pas exécuter à nouveau les migrations SQL.
+- Ne pas supprimer ou recréer les tables.
+- Ne pas remplacer `supabase-config.js` : conserver l'URL du projet et la clé publishable existantes.
+- Ne pas remplacer `supabase/functions/student-access/index.ts`.
+- Ne pas redéployer la fonction Edge `student-access`.
+
+La V7.0.0 conserve les mêmes clés de progression et identifiants de chapitres pour assurer la continuité des données.
+
+## 5. Installation initiale uniquement
+
+Si Supabase n'a jamais été configuré pour ce projet, et seulement dans ce cas, exécuter dans le SQL Editor :
+
+1. `supabase-v6-migration.sql`
+2. `supabase-v6.1-student-access.sql`
+
+Puis déployer la fonction Edge depuis le dossier du projet :
+
 ```bash
 supabase login
-supabase link --project-ref uybznxcgqruwymvbrxsa
+supabase link --project-ref VOTRE_PROJECT_REF
 supabase functions deploy student-access --no-verify-jwt
 ```
-Remplacer le project-ref par l'identifiant exact du projet affiché dans Supabase (sans espaces). La fonction utilise automatiquement `SUPABASE_URL`, `SUPABASE_ANON_KEY` et `SUPABASE_SERVICE_ROLE_KEY` côté serveur. Le paramètre `--no-verify-jwt` est nécessaire car l'action de connexion élève doit accepter une requête sans session préalable ; la fonction vérifie elle-même le jeton parent pour les actions `set_pin` et `disable`. Ne jamais placer la clé `service_role` dans le site GitHub.
 
-Alternative : créer une Edge Function `student-access` dans le Dashboard Supabase et coller le contenu de `supabase/functions/student-access/index.ts`, puis déployer.
+Remplacer `VOTRE_PROJECT_REF` par la référence exacte du projet Supabase. L'option `--no-verify-jwt` permet à la fonction de recevoir une demande initiale de connexion élève sans session préalable ; la fonction contrôle elle-même les opérations parentales protégées.
 
-### 4. Publier le site
+## 6. Sécurité
 
-Remplacer les fichiers statiques du dépôt GitHub par ceux de l'archive V6.1. Conserver `supabase-config.js` avec l'URL et la clé publishable du projet. Commit + Push.
+- La clé publishable peut être présente dans le navigateur ; ce n'est pas une clé secrète.
+- La clé `service_role` ou toute clé secrète doit rester exclusivement côté serveur.
+- Vérifier que RLS est activé et que les politiques des tables `families`, `students` et `student_progress` sont en place.
+- L'accès élève par code et PIN est conçu pour un usage familial/scolaire et ne constitue pas une authentification à assurance élevée.
 
-## Première activation d'un accès élève
+## 7. Mot de passe parent oublié
 
-1. Connecte-toi avec le compte parent.
-2. Dans « Gestion des profils élèves », choisis « Activer accès élève + PIN ».
-3. Définis puis confirme un PIN de 4 à 6 chiffres.
-4. L'application affiche un code élève aléatoire de 8 caractères.
-5. Transmets le code et le PIN à l'enfant de manière privée.
-6. Sur un autre appareil, l'enfant ouvre le site, saisit le code élève et son PIN.
-7. Sa progression se charge depuis Supabase. Elle se synchronise lorsqu'il travaille.
+Supabase ne permet pas de retrouver un mot de passe existant en clair. L'application V7.0.0 n'ajoute pas de flux automatique de récupération. Pour un petit groupe d'utilisateurs, contacter l'administrateur à `julien.nicaise@gmail.com`. Ne jamais demander aux parents de communiquer leur ancien mot de passe.
 
-L'élève ne voit pas le tableau de bord parent et ne peut pas sélectionner les profils de ses frères/sœurs. Le parent garde le contrôle de l'activation, de la désactivation et du parcours.
 
-## Désactivation et réinitialisation
+## V7.3.0 — Compatibilité
 
-- « Désactiver l'accès élève » révoque le compte Auth élève et conserve son profil et sa progression.
-- « Réinitialiser son parcours » efface uniquement les exercices, chapitres et temps de travail, pas l'identifiant élève.
-- Supprimer un profil enfant supprime ses données associées. Si l'accès élève était activé, son code n'est plus reconnu par le service de connexion.
+Aucune nouvelle table ni colonne Supabase n’est requise pour le moteur adaptatif. Les détails des réponses et les indicateurs de compétences sont stockés dans le champ JSON de progression déjà utilisé par l’application. Ne remplace pas `supabase-config.js` et ne redéploie pas la fonction Edge `student-access` pour cette mise à jour.
 
-## Protection contre les PIN devinés
 
-Le service limite les essais : après 5 tentatives erronées, le code élève est bloqué pendant 15 minutes. Utiliser un PIN non évident et ne pas le partager publiquement. Pour une sécurité accrue, préférer 6 chiffres.
+## V7.3.0 – Données de progression
+Aucune migration supplémentaire n'est requise. Les informations de compétences et les réponses détaillées sont conservées dans l'objet `progress` déjà synchronisé pour chaque profil élève. Les anciens historiques restent lisibles ; les détails par compétence apparaissent à mesure que l'élève réalise de nouveaux entraînements.
 
-## Sécurité
 
-- La clé `sb_publishable_...` peut être utilisée côté navigateur.
-- La clé `service_role` reste exclusivement dans l'environnement serveur Supabase.
-- La validation du PIN, son hachage et la création de session sont effectués dans la fonction Edge.
-- Les règles RLS isolent les progressions des enfants.
-- Les identifiants élèves sont distincts des comptes parents.
-- La connexion élève est une authentification simplifiée adaptée à un usage familial/scolaire ; ne pas la considérer comme un système d'identité à assurance élevée.
+## Mise à niveau V8.0 — groupes privés et défis
 
-## Contenu de l'archive
+Après avoir déployé les fichiers V8.0 sur GitHub Pages :
 
-- `index.html` : application web.
-- `supabase-config.js` : URL et clé publishable.
-- `supabase-v6-migration.sql` : schéma multi-familles V6.
-- `supabase-v6.1-student-access.sql` : migration accès élève.
-- `supabase/functions/student-access/index.ts` : fonction Edge à déployer.
-- `service-worker.js` : cache statique V6.1, sans cache des API Supabase.
-- `maya-avatar.jpg` et `manifest.webmanifest`.
+1. Ouvre le tableau de bord Supabase du projet.
+2. Va dans **SQL Editor** puis crée une nouvelle requête.
+3. Copie le contenu du fichier `supabase-v8.0-social.sql` et exécute-le une seule fois.
+4. Vérifie que l'exécution se termine sans erreur.
+5. Recharge Cap CE1D 2027. Si l'ancienne version reste affichée, vide le cache du navigateur ou recharge complètement la page.
+
+Le script V8.0 s'ajoute aux migrations V6 et V6.1 déjà appliquées. Il ne remplace ni ne supprime les tables de progression existantes.
+
+### Validation parentale facultative
+Par défaut, `require_parent_approval` vaut `false` : un élève connecté peut rejoindre un groupe avec son code d'invitation sans attendre une validation.
+Dans l'espace parent, le réglage **Demander mon approbation avant qu’un élève rejoigne un groupe** permet d'activer cette étape pour le profil sélectionné. Les demandes en attente apparaissent alors dans l'espace parent.
+
+Le parent peut aussi désactiver toutes les fonctions sociales pour un profil. Les groupes restent privés et les accès sont contrôlés par les politiques RLS et les fonctions SQL. V8.0 ne comprend pas encore de messagerie.
+
+
+## Mise à niveau V8.0.1
+
+Cette version ne nécessite aucune nouvelle migration SQL. Elle conserve les tables, fonctions, politiques RLS et paramètres sociaux installés en V8.0. Remplace les fichiers de l'application par ceux de l'archive V8.0.1, en conservant ton `supabase-config.js` actuel.

@@ -1,82 +1,143 @@
-# Cap CE1D 2027 – Version 6.1.0
+# Cap CE1D 2027 — Version 7.5.0
 
-## Modèle de comptes
+## Nouveautés de la V7.5.0
 
-- Un compte parent Supabase Auth par famille.
-- Un parent peut créer et gérer plusieurs profils enfants.
-- Chaque enfant conserve sa progression et ses temps de travail.
-- Le parent peut activer un compte élève individuel pour chaque profil.
-- L'élève se connecte avec un code élève aléatoire de 8 caractères et un PIN de 4 à 6 chiffres.
-- Le PIN est haché côté serveur (PBKDF2-SHA-256 avec sel individuel) et n'est jamais stocké en clair.
-- Chaque élève dispose d'un utilisateur Supabase Auth distinct.
-- Les politiques RLS limitent l'élève à son propre profil et à sa propre progression.
-- Le parent peut changer le PIN en le reconfigurant ou désactiver l'accès ; le parcours reste conservé.
+- Illustrations vectorielles pédagogiques dans les fiches de chapitre.
+- Fiches PDF enrichies avec théorie, objectifs, exercices et corrigés.
+- Ajustements de lisibilité et de confort mobile.
 
-## Déploiement propre
+## Nouveautés de la V7.4.0
 
-### 1. Migration V6
+- Évaluations chronométrées par matière et examen blanc complet multi-matières.
+- Bilans de résultats par matière et par compétence, avec corrigé détaillé imprimable.
+- Résultats ajoutés à l’historique de progression.
 
-Si ce n'est pas déjà fait, exécuter `supabase-v6-migration.sql` dans Supabase SQL Editor.
+## Nouveautés de la V7.3.0
 
-### 2. Migration V6.1
+- Banque de 300 exercices : 15 exercices pour chacun des 20 chapitres.
+- 220 nouvelles questions avec contextualisation, raisonnement, indices et corrections détaillées.
+- Aucune modification du schéma Supabase ni des comptes existants.
 
-Exécuter `supabase-v6.1-student-access.sql` dans Supabase SQL Editor. Elle ajoute les champs d'accès et les politiques RLS pour les élèves.
+## Nouveautés de la V7.2.0
 
-### 3. Déployer la fonction Edge
+- Entraînement adaptatif avec ajustement du niveau de difficulté après chaque réponse.
+- Sélection prioritaire des chapitres à découvrir ou à renforcer.
+- Historique enrichi des réponses et des niveaux de difficulté.
+- Corrections avec explication, réponse attendue et rappel méthodologique.
+- Tableau parent de suivi des compétences par chapitre.
+- Aucune migration Supabase requise.
 
-Le dossier `supabase/functions/student-access/` doit être placé à la racine du projet Supabase local.
+## Présentation
 
-Avec Supabase CLI :
-```bash
-supabase login
-supabase link --project-ref uybznxcgqruwymvbrxsa
-supabase functions deploy student-access --no-verify-jwt
-```
-Remplacer le project-ref par l'identifiant exact du projet affiché dans Supabase (sans espaces). La fonction utilise automatiquement `SUPABASE_URL`, `SUPABASE_ANON_KEY` et `SUPABASE_SERVICE_ROLE_KEY` côté serveur. Le paramètre `--no-verify-jwt` est nécessaire car l'action de connexion élève doit accepter une requête sans session préalable ; la fonction vérifie elle-même le jeton parent pour les actions `set_pin` et `disable`. Ne jamais placer la clé `service_role` dans le site GitHub.
+Cap CE1D 2027 est une application web de préparation au CE1D. La V7.0 inaugure une refonte de l'organisation pédagogique, tout en conservant la base technique et les comptes de la V6.4.4.
 
-Alternative : créer une Edge Function `student-access` dans le Dashboard Supabase et coller le contenu de `supabase/functions/student-access/index.ts`, puis déployer.
+## Nouveautés pédagogiques de la V7.0
 
-### 4. Publier le site
+- Organisation explicite des quatre matières en domaines, puis en chapitres.
+- Chaque chapitre présente désormais un objectif d'apprentissage, les compétences travaillées, une durée indicative et un conseil de méthode.
+- Parcours de chapitre rendu visible : découvrir, comprendre, s'entraîner, vérifier.
+- Les chapitres sont regroupés sous des domaines pédagogiques avec une courte description.
+- Le suivi distingue désormais un chapitre simplement essayé d'un chapitre maîtrisé : le seuil de maîtrise affiché est fixé à 80 %.
+- Les corrections immédiates existantes sont conservées ; les résultats et les tentatives continuent d'être enregistrés dans le parcours individuel.
+- Les identifiants historiques des matières et chapitres ainsi que les clés de progression sont conservés pour préserver les données locales et synchronisées.
 
-Remplacer les fichiers statiques du dépôt GitHub par ceux de l'archive V6.1. Conserver `supabase-config.js` avec l'URL et la clé publishable du projet. Commit + Push.
+### Structure pédagogique actuelle
 
-## Première activation d'un accès élève
+| Matière | Domaines | Chapitres |
+|---|---:|---:|
+| Français | 3 | 5 |
+| Mathématiques | 3 | 5 |
+| Sciences | 3 | 5 |
+| Néerlandais | 3 | 5 |
+| **Total** | **12** | **20** |
 
-1. Connecte-toi avec le compte parent.
-2. Dans « Gestion des profils élèves », choisis « Activer accès élève + PIN ».
-3. Définis puis confirme un PIN de 4 à 6 chiffres.
-4. L'application affiche un code élève aléatoire de 8 caractères.
-5. Transmets le code et le PIN à l'enfant de manière privée.
-6. Sur un autre appareil, l'enfant ouvre le site, saisit le code élève et son PIN.
-7. Sa progression se charge depuis Supabase. Elle se synchronise lorsqu'il travaille.
+Chaque chapitre de cette base contient actuellement 4 questions, soit 80 questions au total. Les contenus existants ont été conservés et mieux structurés ; ils constituent une première base de travail et doivent encore être enrichis et vérifiés par rapport au référentiel CE1D applicable et aux apprentissages effectivement vus en classe.
 
-L'élève ne voit pas le tableau de bord parent et ne peut pas sélectionner les profils de ses frères/sœurs. Le parent garde le contrôle de l'activation, de la désactivation et du parcours.
+## Fonctionnalités conservées
 
-## Désactivation et réinitialisation
+- Inscription autonome des parents par adresse e-mail et mot de passe, sans confirmation par e-mail si l'option correspondante est désactivée dans Supabase.
+- Un compte parent par famille et plusieurs profils élèves par famille.
+- Progression et temps de travail distincts pour chaque élève.
+- Accès individuel élève activable par le parent avec code élève et PIN.
+- PIN haché côté serveur ; aucun PIN en clair dans la base.
+- Utilisateur Supabase Auth distinct pour chaque accès élève et politiques RLS.
+- Avatar prédéfini ou photo personnalisée.
+- Gestion parentale des profils, des accès élèves et de la réinitialisation du parcours.
+- Examens blancs, statistiques, historique des exercices et export imprimable des fiches.
 
-- « Désactiver l'accès élève » révoque le compte Auth élève et conserve son profil et sa progression.
-- « Réinitialiser son parcours » efface uniquement les exercices, chapitres et temps de travail, pas l'identifiant élève.
-- Supprimer un profil enfant supprime ses données associées. Si l'accès élève était activé, son code n'est plus reconnu par le service de connexion.
+## Installation / mise à jour depuis la V6.4.4
 
-## Protection contre les PIN devinés
+1. Télécharger et décompresser l'archive V7.0.0.
+2. Publier le contenu du dossier `CE1D-main` à la racine du dépôt GitHub Pages.
+3. **Conserver le fichier `supabase-config.js` actuellement configuré** : il contient l'URL de ton projet Supabase et sa clé publishable.
+4. Ne pas supprimer ni recréer les tables Supabase.
+5. Aucune migration SQL n'est nécessaire pour la V7.0.0.
+6. Aucun redéploiement de la fonction Edge `student-access` n'est nécessaire.
+7. Après publication, ouvrir le site et effectuer un rechargement forcé. Le nom du cache du service worker a été changé pour forcer le renouvellement des fichiers statiques.
 
-Le service limite les essais : après 5 tentatives erronées, le code élève est bloqué pendant 15 minutes. Utiliser un PIN non évident et ne pas le partager publiquement. Pour une sécurité accrue, préférer 6 chiffres.
+### Vérifications recommandées après publication
 
-## Sécurité
+- Se connecter avec un compte parent existant.
+- Vérifier que les profils élèves sont présents.
+- Ouvrir chacune des quatre matières et vérifier les domaines et les chapitres.
+- Ouvrir un chapitre, lire le cours et effectuer les quatre questions.
+- Vérifier qu'un score inférieur à 80 % indique « à consolider » et qu'un score d'au moins 80 % indique « maîtrisé ».
+- Vérifier la synchronisation avec un autre appareil et avec un accès élève.
+- Vérifier qu'un ancien historique d'exercices reste visible.
 
-- La clé `sb_publishable_...` peut être utilisée côté navigateur.
-- La clé `service_role` reste exclusivement dans l'environnement serveur Supabase.
-- La validation du PIN, son hachage et la création de session sont effectués dans la fonction Edge.
-- Les règles RLS isolent les progressions des enfants.
-- Les identifiants élèves sont distincts des comptes parents.
-- La connexion élève est une authentification simplifiée adaptée à un usage familial/scolaire ; ne pas la considérer comme un système d'identité à assurance élevée.
+## Configuration Supabase
 
-## Contenu de l'archive
+La configuration Supabase existante de la V6.4.4 reste valable. Pour les détails de l'inscription parentale, de l'accès élève, des URL autorisées et du déploiement initial, consulter `SUPABASE_SETUP.md`.
 
-- `index.html` : application web.
-- `supabase-config.js` : URL et clé publishable.
-- `supabase-v6-migration.sql` : schéma multi-familles V6.
-- `supabase-v6.1-student-access.sql` : migration accès élève.
-- `supabase/functions/student-access/index.ts` : fonction Edge à déployer.
-- `service-worker.js` : cache statique V6.1, sans cache des API Supabase.
-- `maya-avatar.jpg` et `manifest.webmanifest`.
+**Important :** ne remplace pas `supabase-config.js` par un exemple et ne publie jamais une clé `service_role` ou une clé secrète dans GitHub ou dans le navigateur.
+
+## Limites connues et étapes suivantes
+
+La V7.0 pose la structure pédagogique et le suivi de maîtrise. Elle ne prétend pas encore fournir un moteur adaptatif complet : les questions ne sont pas encore sélectionnées dynamiquement à partir d'un diagnostic fin des compétences. La banque de questions doit aussi être étoffée, avec des niveaux gradués, des exercices variés, des textes et documents supports, des corrections plus approfondies et des examens blancs couvrant le référentiel.
+
+- **V7.1 envisagée :** banque d'exercices enrichie, niveaux de difficulté, diagnostic par compétence et entraînement adaptatif.
+- **V7.2 envisagée :** cours illustrés, schémas, documents sources et corrections pas à pas.
+- **V7.3 envisagée :** examens blancs complets, barèmes, bilans de compétences et recommandations de révision.
+- **V7.4 envisagée :** fiches de synthèse PDF améliorées et finitions du suivi parent/élève.
+
+## Fichiers principaux
+
+- `index.html` : application web, contenus et interface.
+- `README.md` : présentation et procédure de mise à jour.
+- `CHANGELOG.md` : historique des versions documentées.
+- `SUPABASE_SETUP.md` : configuration Supabase.
+- `supabase-config.js` : URL Supabase et clé publishable.
+- `supabase-v6-migration.sql` et `supabase-v6.1-student-access.sql` : migrations historiques.
+- `supabase/functions/student-access/index.ts` : fonction Edge d'accès élève.
+- `service-worker.js` : cache de l'application.
+
+## Sécurité et confidentialité
+
+La désactivation de la confirmation par e-mail signifie que Supabase ne vérifie pas que le parent contrôle l'adresse saisie. Les familles doivent utiliser un mot de passe unique. La clé `service_role` reste exclusivement côté serveur. L'accès élève par code et PIN est conçu pour un usage familial/scolaire et ne remplace pas une authentification forte.
+
+
+## V7.2.0 — Entraînement adaptatif et compétences
+
+Le parcours personnalisé sélectionne en priorité les chapitres non travaillés ou ceux dont les résultats récents sont les plus fragiles. Pendant un entraînement, le niveau de difficulté évolue selon les réponses : une réussite augmente le niveau cible, une erreur le diminue. Chaque tentative conserve les réponses, la difficulté et le score.
+
+Le suivi des compétences est actuellement effectué au niveau de chaque chapitre. Une compétence est considérée comme maîtrisée après au moins deux tentatives et une moyenne d'au moins 80 % sur les trois dernières tentatives. Le parent retrouve ces informations dans « Suivi des compétences ».
+
+**Aucune migration Supabase n'est requise pour la V7.2.0.** Les données supplémentaires sont enregistrées dans le champ de progression déjà synchronisé. Conserver impérativement `supabase-config.js` et la fonction Edge `student-access` de l'installation existante.
+
+**Limite actuelle :** le moteur utilise les questions déjà présentes dans la V7.0. Il ne génère pas automatiquement de nouvelles questions. Le suivi fin par sous-compétence nécessitera l'ajout de tags pédagogiques sur chaque question dans une prochaine version.
+
+
+## Nouveautés V7.2.0 – Suivi des compétences
+Chaque chapitre et chaque question est associé à une compétence identifiée. L'élève peut consulter un indice avant de répondre. En cas d'erreur, la correction propose une piste de remédiation. Le bilan conserve les résultats par compétence, en plus du score général et des niveaux de difficulté.
+
+Les données détaillées sont ajoutées aux tentatives de progression existantes. Aucune migration SQL n'est nécessaire : elles sont enregistrées dans le champ `progress` déjà utilisé par l'application.
+
+
+## Version 8.0.0
+
+Pour activer les groupes privés et les défis, exécuter `supabase-v8.0-social.sql` dans le SQL Editor Supabase après les migrations V6/V6.1. Voir `SUPABASE_SETUP.md` pour les étapes détaillées.
+
+
+## Version 8.0.1
+
+Refonte de l'espace élève avec navigation hybride : menu latéral sur ordinateur et barre de navigation inférieure sur mobile. Les matières, examens, progrès, réussites et groupes disposent maintenant de pages dédiées. Aucun changement de schéma Supabase n'est requis pour cette version.
