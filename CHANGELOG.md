@@ -1,5 +1,15 @@
 # Changelog
 
+## V10.11.0 — Stabilisation des examens blancs de mathématiques
+
+- Audit de la représentation des neuf chapitres, des formats, des niveaux et des questions multi-étapes.
+- Normalisation des types à partir de la taxonomie ; correction du rendu des QCM sans champ `type` et des questions de justification.
+- Équilibrage des formats et des niveaux selon la disponibilité réelle des questions.
+- Historique des questions des cinq derniers examens et exclusion prioritaire des deux examens précédents.
+- Enregistrement des identifiants et types réels dans les résultats d'examen.
+- Barèmes critériés maintenus pour les réponses rédigées ; aucune modification de schéma Supabase.
+
+
 ## V10.10.0 — Audit et fiabilisation de la banque mathématique
 
 - Audit des 255 questions réellement présentes dans les neuf modules de mathématiques.
@@ -206,6 +216,14 @@
 - Les fiches imprimables présentent les nouvelles questions avec des cases à cocher ou des espaces de réponse.
 - Conservation de la structure V9.1.0, des priorités CE1D et des fonctionnalités des autres matières.
 # Journal des modifications
+
+## V10.12.0 — Format long et consigne calculatrice
+
+- Ajout d’un examen mathématique long de 41 questions, en plus des formats courts existants.
+- Affichage du total de points calculé depuis les barèmes réels des questions sélectionnées ; aucun gonflement artificiel pour afficher 130 points.
+- Étiquette « Calculatrice autorisée » sur l’exercice de pourcentages successifs concerné.
+- Vérification de l’organisation CE1D 2026 à partir des livrets fournis : 14 + 54 + 62 = 130 points ; calculatrice interdite au Livret 1 et autorisée aux livrets 2 et 3.
+- Version, pied de page, manifeste et cache applicatif synchronisés. Aucun changement Supabase ni suppression de données.
 
 ## V8.3.3
 - Extension de la collection de 16 à 40 badges.

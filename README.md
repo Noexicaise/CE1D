@@ -1,4 +1,26 @@
-# Cap CE1D 2027 — Version 10.10.0
+# Cap CE1D 2027 — Version 10.12.0
+
+## V10.12.0 — Format long et consigne calculatrice
+
+- Ajout d'une session mathématiques longue de 41 questions, en complément des formats 8, 12 et 18 questions. La sélection conserve la couverture des neuf chapitres, la diversité des formats, l'équilibre des niveaux et l'évitement prioritaire des questions récemment utilisées.
+- Affichage du nombre de points réellement associé à la sélection générée : le total est calculé depuis les barèmes des questions et n'est pas artificiellement présenté comme un total officiel de 130 points.
+- Ajout d'une étiquette explicite « Calculatrice autorisée » à l'exercice de pourcentages successifs signalé par l'utilisateur. Les consignes propres à chaque épreuve restent prioritaires.
+- Référence CE1D Mathématiques 2026 vérifiée dans les livrets fournis : Livret 1 sans calculatrice (/14), Livret 2 calculatrice autorisée (/54), Livret 3 calculatrice autorisée (/62), soit 130 points au total.
+- Aucun changement Supabase/SQL, aucune migration et aucune suppression de données.
+- Mise à jour du pied de page, de VERSION.txt, du README, du CHANGELOG, du manifeste et du cache du service worker.
+
+## V10.11.0 — Stabilisation des examens blancs de mathématiques
+
+## V10.11.0 — Stabilisation des examens blancs de mathématiques
+
+- Vérification de la couverture des neuf chapitres, des huit formats, des trois niveaux et des neuf problèmes multi-étapes.
+- Correction de la normalisation des types depuis la taxonomie : les QCM sans champ `type` et les questions de justification sont correctement rendus.
+- Sélection équilibrée des formats et des difficultés, avec couverture des neuf chapitres.
+- Historique des identifiants de questions des cinq derniers examens ; exclusion prioritaire des deux examens précédents pour réduire les répétitions.
+- Enregistrement des identifiants et types réels dans le bilan.
+- Barèmes critériés des réponses rédigées conservés ; la notation partielle est une auto-évaluation guidée.
+- Aucun changement Supabase/SQL et aucune suppression de données.
+- Détails et simulations : `AUDIT_COUVERTURE_MATHEMATIQUES.md`.
 
 ## V10.10.0 — Audit et fiabilisation de la banque mathématique
 
