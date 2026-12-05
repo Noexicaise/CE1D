@@ -1,5 +1,22 @@
 # Changelog
 
+## V10.10.0 — Audit et fiabilisation de la banque mathématique
+
+- Audit des 255 questions réellement présentes dans les neuf modules de mathématiques.
+- Identifiants taxonomiques dupliqués corrigés ; thèmes manquants complétés pour 13 questions.
+- Répartition des formats et effectifs recalculés depuis les données de l'application.
+- Documentation pédagogique dédoublonnée et chiffres obsolètes remplacés.
+- Aucun changement Supabase, aucune migration et aucune suppression de données.
+
+## V10.9.0 — Géométrie interactive et statistiques
+
+- Ajout de 3 exercices de construction sur repère : rectangle, symétrie axiale par rapport à l’axe des ordonnées et triangle avec calcul de longueurs.
+- Ajout de 3 exercices statistiques à compléter : effectifs et moyenne pondérée, effectif manquant et pourcentages, minimum/maximum/étendue/moyenne.
+- Les exercices utilisent les composants existants de placement de points et de tableaux à compléter ; aucun nouveau mécanisme de réponse n’est introduit.
+- Taxonomie complétée : thèmes, niveau, priorité CE1D, type d’exercice et compétence.
+- README, audit, pied de page, VERSION.txt, CHANGELOG, manifeste et cache service worker alignés sur 10.9.0.
+- Aucun changement Supabase et aucune suppression de données.
+
 ## V10.8.0 — Problèmes multi-étapes et barèmes critériés
 
 - Ajout de 9 problèmes originaux à plusieurs étapes, un par module de mathématiques, avec contextualisation, raisonnement explicite et correction détaillée.
@@ -47,6 +64,15 @@
 - Mise à jour de VERSION.txt, README.md, CHANGELOG.md, du manifeste et du cache applicatif.
 
 # Changelog
+
+## V10.9.0 — Géométrie interactive et statistiques
+
+- Ajout de 3 exercices de construction sur repère : rectangle, symétrie axiale par rapport à l’axe des ordonnées et triangle avec calcul de longueurs.
+- Ajout de 3 exercices statistiques à compléter : effectifs et moyenne pondérée, effectif manquant et pourcentages, minimum/maximum/étendue/moyenne.
+- Les exercices utilisent les composants existants de placement de points et de tableaux à compléter ; aucun nouveau mécanisme de réponse n’est introduit.
+- Taxonomie complétée : thèmes, niveau, priorité CE1D, type d’exercice et compétence.
+- README, audit, pied de page, VERSION.txt, CHANGELOG, manifeste et cache service worker alignés sur 10.9.0.
+- Aucun changement Supabase et aucune suppression de données.
 
 ## V10.8.0 — Problèmes multi-étapes et barèmes critériés
 
@@ -194,6 +220,15 @@ V8.3.2
 - Les repères de lecture sont stockés localement sur l'appareil et par profil élève ; aucun changement SQL n'est requis.
 
 # Changelog
+
+## V10.9.0 — Géométrie interactive et statistiques
+
+- Ajout de 3 exercices de construction sur repère : rectangle, symétrie axiale par rapport à l’axe des ordonnées et triangle avec calcul de longueurs.
+- Ajout de 3 exercices statistiques à compléter : effectifs et moyenne pondérée, effectif manquant et pourcentages, minimum/maximum/étendue/moyenne.
+- Les exercices utilisent les composants existants de placement de points et de tableaux à compléter ; aucun nouveau mécanisme de réponse n’est introduit.
+- Taxonomie complétée : thèmes, niveau, priorité CE1D, type d’exercice et compétence.
+- README, audit, pied de page, VERSION.txt, CHANGELOG, manifeste et cache service worker alignés sur 10.9.0.
+- Aucun changement Supabase et aucune suppression de données.
 
 ## V10.8.0 — Problèmes multi-étapes et barèmes critériés
 

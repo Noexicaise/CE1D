@@ -1,52 +1,58 @@
-# Audit de couverture pédagogique — Mathématiques
+# Audit de fiabilité pédagogique — Mathématiques
 
-## État après V10.8.0
+## État vérifié après V10.10.0
 
-La banque comprend **249 questions** réparties dans les neuf modules. La V10.8.0 ajoute neuf problèmes originaux à plusieurs étapes, un par module, avec correction explicitée et barème critérié.
+La banque intégrée contient **255 questions** réparties dans neuf modules. Les chiffres ci-dessous sont recalculés directement à partir des données embarquées dans `index.html` (type principal déclaré dans la taxonomie).
+
+| Module | Questions |
+|---|---:|
+| nombres — Nombres, numération et divisibilité | 23 |
+| calcul — Calcul numérique et priorités opératoires | 24 |
+| algebre — Calcul littéral et équations | 23 |
+| geometrie — Géométrie plane et transformations | 46 |
+| solides — Solides, vues, patrons et volumes | 34 |
+| proportion — Grandeurs, mesures et proportionnalité | 26 |
+| fractions — Fractions et nombres rationnels | 22 |
+| donnees — Statistiques et traitement de données | 37 |
+| probabilites — Probabilités et expériences aléatoires | 20 |
+| **Total** | **255** |
+
+### Répartition des formats
 
 | Format | Questions | Part |
 |---|---:|---:|
-| QCM | 120 | 48,2 % |
-| Réponse numérique | 45 | 18,1 % |
-| Réponse construite (texte) | 33 | 13,3 % |
-| Réponse rédigée avec barème | 22 | 8,8 % |
-| Tableau à compléter | 12 | 4,8 % |
-| Choix multiples | 10 | 4,0 % |
-| Construction sur repère | 7 | 2,8 % |
+| QCM | 120 | 47.1 % |
+| Construction géométrique | 10 | 3.9 % |
+| Justification | 5 | 2.0 % |
+| Choix multiples | 10 | 3.9 % |
+| Réponse numérique | 45 | 17.6 % |
+| Tableau à compléter | 15 | 5.9 % |
+| Réponse construite | 24 | 9.4 % |
+| Réponse rédigée avec barème | 26 | 10.2 % |
 
-## Nouveaux problèmes multi-étapes
+## Contrôles automatisés effectués
 
-| Module | Compétences mobilisées | Barème |
-|---|---|---:|
-| MATH-01 — Nombres et numération | Multiplication, division, partage et vérification | 5 points |
-| MATH-02 — Calcul numérique | Enchaînement d'opérations et gestion de données contextualisées | 6 points |
-| MATH-03 — Algèbre | Expression littérale, substitution et résolution d'équation | 6 points |
-| MATH-04 — Géométrie plane | Aire d'une surface intérieure et justification des dimensions | 5 points |
-| MATH-05 — Géométrie dans l'espace | Volume d'un pavé droit et conversion cm³/L | 5 points |
-| MATH-06 — Grandeurs et proportionnalité | Rapport, partage proportionnel et contrôle du total | 5 points |
-| MATH-07 — Fractions | Fraction d'une quantité et fractions successives | 5 points |
-| MATH-08 — Statistiques | Effectifs, total pondéré, moyenne et pourcentage | 6 points |
-| MATH-09 — Probabilités | Équiprobabilité et tirages successifs avec remise | 5 points |
+- Comptage des questions par module et par type principal.
+- Présence des champs `prompt`, `points`, `difficulty`, `explanation`, `hint` et `remediation`.
+- Contrôle des réponses indexées pour les QCM et des listes de réponses pour les choix multiples.
+- Unicité des identifiants de taxonomie.
+- Présence des champs de classification nécessaires aux filtres futurs.
+- Vérification de la cohérence des neuf problèmes multi-étapes ajoutés en V10.8.0, notamment des résultats numériques, des unités et des étapes de calcul.
 
-Les critères des barèmes attribuent des points partiels aux étapes de raisonnement, aux calculs intermédiaires, aux unités, à la justification ou à la conclusion selon la tâche. Les barèmes sont auto-évalués par l'élève : ils ne constituent pas une correction automatique de la qualité du texte libre.
+### Anomalies corrigées en V10.10.0
 
-## Sources et méthode de pondération
+- Plusieurs questions partageaient un identifiant de taxonomie, ce qui pouvait rendre les futures recherches ou statistiques ambiguës. Les identifiants en doublon ont été rendus uniques.
+- Treize questions rédigées ne disposaient pas de thèmes taxonomiques exploitables ; leurs thèmes et libellés ont été complétés.
+- Les anciens documents annonçaient 249 questions et une répartition de formats obsolète. Les chiffres ont été recalculés depuis la banque réellement intégrée.
+- Les répétitions de sections V10.9.0 dans l'audit et la documentation ont été supprimées.
 
-Le périmètre documentaire reste limité aux épreuves officielles 2022, 2023, 2024, 2025 et 2026 ainsi qu'au Socle de compétences fourni dans le projet. La pondération de référence est décroissante : 2026, puis 2025, 2024, 2023 et 2022. Aucune session antérieure à 2022 n'est utilisée.
+## Limites de cet audit
 
-Les nouveaux exercices sont des créations pédagogiques originales inspirées de structures de tâches récurrentes observées dans ces documents (calculs à étapes, interprétation de tableaux et graphiques, proportionnalité, géométrie, volumes, statistiques). Ils ne sont pas des reproductions d'items officiels et ne prétendent pas annoncer le contenu du prochain CE1D.
-
-## Diagnostic et limites restantes
-
-- La diversité des formats progresse, mais les QCM représentent encore 48,2 % de la banque.
-- Sept constructions interactives sur repère ne remplacent pas les constructions instrumentales à la règle, à l'équerre, au compas et au rapporteur.
-- Les réponses rédigées avec barème passent de 13 à 22 ; leur proportion reste modeste (8,8 %).
-- Les graphiques doivent encore être renforcés, notamment la construction et l'interprétation de représentations de données.
-- Les exercices doivent continuer à être relus au regard du programme effectivement vu en classe par l'élève.
+Cet audit automatisé ne remplace pas une relecture pédagogique humaine exhaustive des 255 énoncés, schémas et corrections. Il ne prouve pas non plus une couverture exhaustive du Socle ou une prédiction des sujets du CE1D. Les priorités CE1D restent des estimations pédagogiques fondées sur le périmètre documentaire retenu (épreuves 2022–2026, pondération décroissante de 2026 à 2022) et le Socle fourni. Aucune session antérieure à 2022 n'est utilisée.
 
 ## Suite recommandée
 
-1. Ajouter des tâches géométriques de construction et de justification, en distinguant clairement ce qui est simulable à l'écran de ce qui nécessite des instruments.
-2. Renforcer les graphiques et tableaux à partir de documents contextualisés.
-3. Vérifier systématiquement l'équilibre des examens blancs (domaines, niveaux, priorités et types de réponses), et contrôler que les problèmes rédigés ne deviennent pas surreprésentés dans les formats courts.
-4. Effectuer un audit final item par item du Socle et des cinq sessions retenues avant de déclarer la matière stabilisée.
+1. Relecture pédagogique approfondie des questions à réponses construites et des barèmes.
+2. Contrôle visuel des constructions et tableaux interactifs dans le navigateur.
+3. Vérification de l'équilibre réel des examens blancs à partir des 255 questions.
+4. Stabilisation des mathématiques avant d'appliquer la même méthode au français, aux sciences et au néerlandais.

@@ -1,4 +1,12 @@
-# Cap CE1D 2027 — Version 10.8.0
+# Cap CE1D 2027 — Version 10.10.0
+
+## V10.10.0 — Audit et fiabilisation de la banque mathématique
+
+- Banque vérifiée : 255 questions dans neuf modules.
+- Répartition recalculée depuis les données intégrées, et non depuis les anciennes statistiques documentaires.
+- Identifiants taxonomiques rendus uniques ; thèmes manquants complétés pour 13 questions.
+- Audit de couverture réécrit pour supprimer les chiffres périmés et les sections répétées.
+- Aucun changement Supabase, aucune migration et aucune suppression de données.
 
 ## V10.8.0 — Problèmes multi-étapes et barèmes critériés
 
@@ -16,26 +24,6 @@
 - Sauvegarde automatique après chaque réponse et reprise des sessions interrompues.
 - Présentation des leçons simplifiée, sans répétition du code module dans le titre principal.
 - Aucun changement de schéma Supabase ; la progression locale existante est conservée.
-
-## État de couverture des mathématiques — revue V10.8.0
-
-La banque mathématique comprend 249 questions réparties dans neuf modules après l’ajout de 9 problèmes multi-étapes. Répartition des formats :
-
-| Format | Questions | Part |
-|---|---:|---:|
-| QCM | 120 | 48.2 % |
-| Réponse numérique | 45 | 18.1 % |
-| Réponse construite (texte) | 33 | 13.3 % |
-| Réponse rédigée avec barème | 22 | 8.8 % |
-| Tableau à compléter | 12 | 4.8 % |
-| Choix multiples | 10 | 4.0 % |
-| Construction sur repère | 7 | 2.8 % |
-
-Les neuf modules sont associés aux quatre domaines du Socle fourni : nombres, solides et figures, grandeurs, traitement de données. Les quatre compétences transversales (2.1 à 2.4) sont également référencées dans les données des chapitres.
-
-**Appréciation pédagogique :** la banque couvre un spectre étendu de notions et de formats, mais elle ne peut pas encore être déclarée exhaustive ni parfaitement représentative du CE1D. La moitié des questions restent des QCM ; les constructions géométriques interactives sont encore peu nombreuses et ne remplacent pas les tracés instrumentaux ; les réponses rédigées avec barème critérié restent minoritaires. Les exercices de probabilités contribuent à la couverture du traitement de données du Socle, mais leur présence doit rester distinguée de leur récurrence dans les épreuves récentes.
-
-Les épreuves utilisées pour l'analyse sont limitées aux sessions 2022, 2023, 2024, 2025 et 2026, conformément à la règle du projet. Les priorités suivantes restent : problèmes multi-étapes contextualisés, justifications écrites, constructions géométriques instrumentales et exploitation de documents/tableaux/graphiques.
 
 ## V10.6.0 — Examens blancs multi-formats et statistiques
 
@@ -422,3 +410,18 @@ Correctif V10.5.2 : l'accès au portail parent est maintenant raccordé après l
 ## Enrichissement des problèmes rédigés — V10.8.0
 
 Neuf nouveaux problèmes contextualisés couvrent les neuf modules : numération et partage, calculs en chaîne, modélisation algébrique, aire d’une zone intérieure, volume et conversion, partage proportionnel, fractions successives, moyenne et pourcentage à partir d’effectifs, probabilités de tirages avec remise. Chaque correction détaille les étapes et chaque barème explicite les points partiels. Ces exercices sont des créations pédagogiques originales inspirées des formes de tâches observées dans les sessions officielles 2022–2026 ; ils ne sont pas présentés comme des reproductions d’items officiels.
+
+
+## Ajouts V10.9.0
+
+Six exercices originaux complètent les chapitres de géométrie plane et de statistiques. Les constructions exploitent le repère interactif déjà présent dans l’application ; les exercices statistiques utilisent le tableau à cases de réponse. Les nouveaux contenus sont des exercices d’entraînement originaux, non des reproductions de questions officielles.
+
+
+## Ajouts V10.9.0
+
+Six exercices originaux complètent les chapitres de géométrie plane et de statistiques. Les constructions exploitent le repère interactif déjà présent dans l’application ; les exercices statistiques utilisent le tableau à cases de réponse. Les nouveaux contenus sont des exercices d’entraînement originaux, non des reproductions de questions officielles.
+
+
+## Ajouts V10.9.0
+
+Six exercices originaux complètent les chapitres de géométrie plane et de statistiques. Les constructions exploitent le repère interactif déjà présent dans l’application ; les exercices statistiques utilisent le tableau à cases de réponse. Les nouveaux contenus sont des exercices d’entraînement originaux, non des reproductions de questions officielles.
