@@ -1,4 +1,4 @@
-const CACHE = "cap-ce1d-2027-v10-35-0";
+const CACHE = "cap-ce1d-2027-v10-38-0";
 const FILES = ["./", "./index.html", "./manifest.webmanifest", "./supabase-config.js", "./maya-avatar.jpg"];
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES)));
