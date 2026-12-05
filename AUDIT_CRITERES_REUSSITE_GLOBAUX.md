@@ -50,3 +50,10 @@ Les valeurs 75 % et 85 % restent des seuils de suivi paramétrables, et non des 
 - Aucune migration SQL et aucune modification du schéma Supabase.
 - Aucun effacement ni recalcul destructif de l'historique ; les anciens indicateurs sont simplement recalculés à l'affichage à partir des tentatives existantes.
 - Les tentatives d'examen restent dans l'historique, mais sont exclues des moyennes d'entraînement et de la maîtrise par chapitre.
+
+## Revue complémentaire V10.23.0
+
+- Les réglages parentaux restent communs aux 35 compétences : seuil de 75 % ou 85 %, minimum de 2 ou 3 tentatives et moyenne pondérée des trois derniers essais.
+- Les chapitres d’expression orale néerlandaise `spreken` et `interactie` ne sont plus présentés comme une maîtrise pleinement confirmée sur la seule base des exercices écrits de préparation. Lorsque les critères chiffrés sont atteints, l’état devient **« À vérifier à l’oral »**. Une validation humaine reste nécessaire, car l’application ne mesure pas la prononciation ni la spontanéité réelle de l’échange.
+- Les compétences orales restent dans l’audit et dans les filtres ; elles ne sont ni supprimées ni exclues du programme. Elles ne déclenchent simplement pas une réussite certifiée automatiquement.
+- Les seuils configurables restent des indicateurs de suivi et non des seuils officiels du CE1D.

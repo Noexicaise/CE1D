@@ -1,4 +1,15 @@
-# Cap CE1D 2027 — Version 10.22.0
+# Cap CE1D 2027 — Version 10.23.0
+
+## V10.23.0 — Audit pédagogique global, cours de néerlandais et filtres avancés
+
+- Ajout d’un parcours théorique approfondi pour les 10 chapitres de néerlandais : toutes les consignes, règles, explications, méthodes, pièges et exemples guidés sont présentés en français ; les exemples néerlandais restent accompagnés de leur traduction.
+- Ajout de schémas de synthèse aux 10 chapitres de néerlandais et aux 9 chapitres de mathématiques ; les cartes visuelles existantes du français et des sciences sont conservées.
+- Ajout de filtres avancés dans les matières : recherche textuelle, état de progression (à découvrir / à consolider / maîtrisé), domaine, niveau et taille de la banque d’activités. Les états de maîtrise utilisent les critères parentaux unifiés.
+- Ajout d’un audit pédagogique global dans l’espace parent : profondeur cumulée des leçons, nombre de sections, couverture des exercices, schémas, langue d’explication du néerlandais et cohérence des critères.
+- Les deux compétences d’expression orale néerlandaise affichent « À vérifier à l’oral » lorsque les exercices préparatoires atteignent le seuil ; elles ne sont pas certifiées automatiquement sans évaluation de la prise de parole.
+- Enrichissement de l’accueil élève avec les compétences récemment confirmées, les badges débloqués et une prochaine étape de révision directement accessible.
+- Aucun changement du schéma Supabase, aucune migration SQL, aucune remise à zéro et aucune suppression de progression.
+
 
 ## V10.22.0 — Schémas visuels pour les cours de français et sciences
 

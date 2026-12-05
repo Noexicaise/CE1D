@@ -1,3 +1,15 @@
+# Changelog
+
+## V10.23.0 — Audit pédagogique global et dernière phase de consolidation
+
+- Théorie néerlandaise enrichie dans les 10 chapitres avec explications, consignes, méthodes, pièges, indices et corrections en français ; exemples néerlandais conservés et traduits.
+- Schémas de synthèse ajoutés aux 10 chapitres de néerlandais et aux 9 chapitres de mathématiques ; schémas français et sciences conservés.
+- Filtres avancés par recherche, état de maîtrise, domaine, type d’activité, priorité CE1D, niveau et nombre d’activités.
+- Audit pédagogique transversal : profondeur cumulée, sections structurées, volume d’exercices, schémas et langue d’explication.
+- Accueil élève enrichi : compétences récemment confirmées, badges débloqués et prochaine étape de révision.
+- Les compétences d’expression orale néerlandaise nécessitent une vérification humaine et ne sont pas certifiées automatiquement par des exercices écrits.
+- Aucun changement Supabase, aucune migration SQL et aucune suppression de données.
+
 ## V10.22.0 — Schémas visuels pour les cours de français et sciences
 
 - Ajout de cartes visuelles didactiques dans les 8 chapitres de français et les 8 chapitres de sciences : étapes de compréhension, structure de phrase, repères temporels, chaîne des accords, rédaction, écoute, cohérence et lexique ; démarche scientifique, besoins du vivant, états de la matière, transferts d’énergie, fonctions du corps, cycle de l’eau, écosystèmes et construction des connaissances.
