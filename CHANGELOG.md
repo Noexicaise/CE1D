@@ -1,5 +1,28 @@
 # Changelog
 
+## V10.14.0 — Audit approfondi et fidélité des examens blancs de mathématiques
+
+- Le format long de 41 questions reprend l’organisation officielle 2026 : livret 1 (questions 1–5, 15 min maximum, sans calculatrice), livret 2 (questions 6–21, 85 min, calculatrice autorisée) et livret 3 (questions 22–41, 100 min, calculatrice autorisée).
+- Les cinq questions du premier livret sont sélectionnées exclusivement parmi les items du domaine « Nombres » ; les 36 autres questions couvrent les neuf chapitres.
+- Ajout des chronomètres propres à chaque bloc et d’une pause entre les livrets 2 et 3 ; la pause ne consomme pas le temps de passation.
+- Les règles de calculatrice sont affectées explicitement à chaque question du format long et conservées dans le détail du résultat.
+- Simulation de 1 000 examens : 41 questions uniques, couverture des neuf chapitres dans 100 % des examens, répartition vérifiée des formats et des difficultés.
+- Simulation de 200 séries de cinq examens successifs : aucune répétition d’identifiant entre deux examens consécutifs grâce à l’exclusion des deux examens précédents.
+- Correction du moteur de réponses textuelles : la réponse de référence et les variantes acceptées sont toutes reconnues ; normalisation du signe de multiplication et des exposants usuels.
+- Remplacement d’un doublon exact dans le chapitre Algèbre par une équation distincte ; contrôle des 255 réponses, explications, points et barèmes critériés.
+- Les 22 questions rédigées disposent d’un barème dont la somme correspond au nombre de points annoncé. La notation reste une auto-évaluation guidée, et non une correction automatique du raisonnement libre.
+- Aucun changement Supabase/SQL, aucune migration et aucune suppression de données. VERSION, README, CHANGELOG, pied de page, manifeste et cache service worker synchronisés.
+
+## V10.13.0 — Durée officielle du format long et audit de cohérence
+
+- Correction du chronométrage de l'examen blanc de mathématiques en format long : 200 minutes effectives au lieu de 82 minutes.
+- La durée de 200 minutes correspond à l'épreuve CE1D 2026 : blocs de 15, 85 et 100 minutes, avec pause entre les deux derniers.
+- Le format long reste une sélection pédagogique aléatoire de 41 activités issues de la banque ; il ne prétend pas reproduire l'ordre, les livrets, les sous-questions ni le barème officiel de 130 points.
+- L'étiquette du format long affiche désormais sa durée ; le bilan conserve le total réel des points des questions sélectionnées.
+- Correction de la documentation : README et CHANGELOG sont alignés sur la version réellement livrée.
+- Aucun changement Supabase/SQL, aucune migration et aucune suppression de données.
+
+
 ## V10.11.0 — Stabilisation des examens blancs de mathématiques
 
 - Audit de la représentation des neuf chapitres, des formats, des niveaux et des questions multi-étapes.

@@ -1,4 +1,30 @@
-# Cap CE1D 2027 — Version 10.12.0
+# Cap CE1D 2027 — Version 10.14.0
+
+## V10.14.0 — Audit approfondi et fidélité des examens blancs de mathématiques
+
+Le format long de mathématiques suit désormais les trois blocs officiels du CE1D 2026 :
+
+- **Livret 1 :** questions 1 à 5, 15 minutes maximum, calculatrice interdite ; les cinq items sont choisis dans le domaine « Nombres ».
+- **Livret 2 :** questions 6 à 21, 85 minutes, calculatrice autorisée.
+- **Livret 3 :** questions 22 à 41, 100 minutes, calculatrice autorisée, après une pause non comptabilisée.
+
+Le chronométrage passe automatiquement au bloc suivant lorsque le temps est écoulé ; l’élève peut aussi terminer un bloc plus tôt. Les règles de calculatrice sont visibles sur chaque question et enregistrées dans le résultat de l’examen.
+
+Une simulation de 1 000 examens confirme la sélection de 41 questions uniques et la présence des neuf chapitres dans chaque examen. La couverture, les formats, les niveaux de difficulté, les politiques de calculatrice, les répétitions successives et les barèmes sont détaillés dans `AUDIT_COUVERTURE_MATHEMATIQUES.md`.
+
+Le total de points affiché demeure celui des activités sélectionnées. Il ne prétend pas reproduire le barème officiel de 130 points : les 41 questions de l’application restent des activités pédagogiques autonomes, et non les sous-questions exactes des trois livrets officiels.
+
+Le moteur de correction textuelle reconnaît maintenant la réponse de référence ainsi que les variantes acceptées. Un doublon exact du chapitre Algèbre a été remplacé par une question distincte. Aucun changement de schéma Supabase, aucune migration et aucune suppression de progression.
+
+## V10.13.0 — Durée officielle du format long et audit de cohérence
+
+- Correction du chronométrage de l'examen blanc de mathématiques en format long : 200 minutes effectives au lieu de 82 minutes.
+- La durée de 200 minutes correspond à l'épreuve CE1D 2026 : blocs de 15, 85 et 100 minutes, avec pause entre les deux derniers.
+- Le format long reste une sélection pédagogique aléatoire de 41 activités issues de la banque ; il ne prétend pas reproduire l'ordre, les livrets, les sous-questions ni le barème officiel de 130 points.
+- L'étiquette du format long affiche désormais sa durée ; le bilan conserve le total réel des points des questions sélectionnées.
+- Correction de la documentation : README et CHANGELOG sont alignés sur la version réellement livrée.
+- Aucun changement Supabase/SQL, aucune migration et aucune suppression de données.
+
 
 ## V10.12.0 — Format long et consigne calculatrice
 
@@ -8,8 +34,6 @@
 - Référence CE1D Mathématiques 2026 vérifiée dans les livrets fournis : Livret 1 sans calculatrice (/14), Livret 2 calculatrice autorisée (/54), Livret 3 calculatrice autorisée (/62), soit 130 points au total.
 - Aucun changement Supabase/SQL, aucune migration et aucune suppression de données.
 - Mise à jour du pied de page, de VERSION.txt, du README, du CHANGELOG, du manifeste et du cache du service worker.
-
-## V10.11.0 — Stabilisation des examens blancs de mathématiques
 
 ## V10.11.0 — Stabilisation des examens blancs de mathématiques
 
