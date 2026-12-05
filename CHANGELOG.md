@@ -1,3 +1,12 @@
+## V10.16.0 — Français : variété des questions et correction IA facultative
+
+- 9 activités originales supplémentaires : associations, mises en ordre, réponses courtes et productions longues.
+- La banque française compte désormais 208 activités réparties dans 8 chapitres.
+- Ajout de deux sujets de rédaction (argumentation et récit) avec critères détaillés.
+- Correction IA facultative via une fonction Supabase Edge sécurisée, pour les exercices de rédaction et les productions du bilan d’examen.
+- Confirmation explicite avant transmission du texte ; clé API conservée côté serveur ; retour structuré par critères et score indicatif.
+- Aucun changement de schéma Supabase, aucune migration, aucune suppression de données.
+
 ## V10.15.0 — Consolidation pédagogique du français
 
 - Passage de 5 à 8 chapitres français et enrichissement à 199 exercices originaux.

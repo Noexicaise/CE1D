@@ -1,18 +1,27 @@
-# Cap CE1D 2027 — Version 10.15.0
+# Cap CE1D 2027 — Version 10.16.0
+
+## V10.16.0 — Français : variété des réponses et correction IA facultative
+
+- Banque française portée à **208 activités** : 168 QCM, 9 réponses courtes, 3 associations, 2 mises en ordre et 26 productions écrites avec barème.
+- Ajout de tâches de mise en ordre, d’association et de réponses construites en lecture, cohérence des textes et vocabulaire.
+- Ajout de deux nouvelles productions longues (argumentation et récit) avec grilles critériées.
+- Ajout d’une correction IA facultative pour les productions libres, en entraînement et dans le bilan de l’examen blanc français.
+- La correction IA passe par une fonction Supabase Edge côté serveur ; aucune clé OpenAI n’est exposée dans le navigateur. Le texte n’est transmis qu’après confirmation explicite.
+- Le score IA reste indicatif et ne remplace ni le barème officiel ni une correction enseignante.
+- Aucune migration SQL et aucune modification du schéma Supabase ; les historiques et les autres matières sont conservés.
+- Déploiement de la fonction `correct-writing` et configuration de la clé API nécessaires pour activer la correction IA. Sans cette configuration, l’auto-évaluation guidée continue de fonctionner.
+- Voir `AUDIT_PEDAGOGIQUE_FRANCAIS.md` et `SUPABASE_SETUP.md` pour les limites et la procédure d’activation.
+
 
 ## V10.15.0 — Consolidation pédagogique du français
 
-- Le français passe de 5 à 8 chapitres : compréhension de lecture, grammaire, conjugaison, orthographe, production écrite, compréhension à l’écoute, organisation/cohérence des textes et vocabulaire/lexique.
-- Banque française portée à 199 exercices originaux, avec réponses QCM, réponses courtes et productions écrites à auto-évaluation critériée.
-- Théorie réécrite et approfondie selon les Socles de compétences, niveau III : lecture et élaboration de significations, structures textuelles, cohérence/anaphores, unités grammaticales et lexicales, production écrite, parole et écoute.
-- Les contenus s’inspirent prioritairement des compétences et formats récents CE1D 2025–2026. Les anciennes épreuves servent de références complémentaires ; elles ne sont pas reproduites.
-- Ajout d’un examen blanc français de 40 questions en deux blocs de 100 minutes séparés par une pause : écoute et récit de fiction, puis dossier informatif et écriture. Les scripts d’écoute doivent être lus à voix haute par un adulte ou une fonction de lecture vocale ; ils ne constituent pas une piste audio native.
-- Les barèmes de production écrite sont critériés et permettent une auto-évaluation partielle ; ils ne prétendent pas remplacer une correction humaine.
-- Détail de couverture des Socles, des formats et des simulations : `AUDIT_PEDAGOGIQUE_FRANCAIS.md`.
-- Aucun changement Supabase/SQL, aucune migration, aucune suppression ou réinitialisation de données. Les autres matières et leurs contenus sont conservés.
-- VERSION, README, CHANGELOG, pied de page, manifeste et cache du service worker alignés sur 10.15.0.
+- Passage de 5 à 8 chapitres français et enrichissement à 199 exercices originaux.
+- Ajout de compétences de compréhension à l’écoute, d’analyse de l’organisation et de la cohérence, et de lexique/vocabulaire.
+- Théorie alignée sur les Socles de compétences – niveau III, avec des exemples, méthodes et erreurs à éviter.
+- Ajout de réponses courtes et de productions écrites à barème critérié.
+- Ajout d’un examen blanc français de 40 questions en deux blocs de 100 minutes, avec pause. Les contenus d’écoute utilisent un script à faire lire à voix haute ; aucune piste audio native n’est fournie.
+- Aucun changement Supabase/SQL, aucune migration et aucune suppression de progression.
 
-# Historique des versions précédentes
 
 ## V10.14.0 — Audit approfondi et fidélité des examens blancs de mathématiques
 

@@ -125,3 +125,33 @@ Exécuter à nouveau `supabase-v8.1-communication.sql` dans SQL Editor. Cette r�
 ## Mise à jour V8.2.0
 
 Aucune nouvelle migration SQL n’est requise pour V8.2.0. La réinitialisation du PIN réutilise l’Edge Function `student-access` déjà déployée et l’action `set_pin`. Le tableau de bord parent actualise désormais ses données depuis le profil actif lors d’un changement d’enfant. Conserve impérativement ton fichier `supabase-config.js` existant et la fonction Edge `student-access` déjà déployée.
+
+
+## Activation facultative de la correction IA des productions françaises (V10.16.0)
+
+Cette fonction est indépendante des tables de progression et ne nécessite **aucune migration SQL**. Elle utilise une fonction Edge Supabase qui conserve la clé OpenAI côté serveur.
+
+1. Vérifie que le projet Supabase est bien lié au dépôt (`supabase link --project-ref ...`).
+2. Ajoute la clé API OpenAI comme secret Supabase, jamais dans `supabase-config.js` ni dans le code du navigateur :
+
+```bash
+supabase secrets set OPENAI_API_KEY="ta-cle-api"
+```
+
+3. Déploie la fonction avec la vérification JWT activée (comportement par défaut) :
+
+```bash
+supabase functions deploy correct-writing
+```
+
+4. Facultatif : définir un modèle différent du modèle par défaut (`gpt-4o-mini`) :
+
+```bash
+supabase secrets set OPENAI_MODEL="gpt-4o-mini"
+```
+
+5. Connecte-toi avec un compte parent dans l’application, puis teste une production d’écriture. L’application demande une confirmation avant de transmettre le texte. La fonction refuse les appels non authentifiés grâce à la vérification JWT de Supabase.
+
+**Données et limites :** le texte et la consigne sont transmis à l’API OpenAI pour obtenir un retour formatif. Ne pas inclure de nom, d’adresse ou d’autre donnée personnelle. Consulte les règles de confidentialité et de conservation du compte API utilisé. Le score proposé par l’IA est indicatif, peut comporter des erreurs et ne remplace pas l’évaluation humaine. Les frais d’utilisation de l’API sont à la charge du titulaire du compte OpenAI ; surveille les limites et la consommation dans son tableau de bord.
+
+Si la fonction n’est pas déployée, si le secret manque ou si l’élève ne dispose pas d’une session parent authentifiée, la correction IA n’est pas disponible ; l’exercice et l’auto-évaluation par grille restent utilisables.
