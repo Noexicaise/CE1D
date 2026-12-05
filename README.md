@@ -1,4 +1,23 @@
-# Cap CE1D 2027 — Version 10.24.0
+# Cap CE1D 2027 — Version 10.26.0
+
+## V10.26.0 — Illustrations dans les 35 chapitres
+
+- Extension des supports visuels à l’ensemble des 35 chapitres des quatre matières.
+- Conservation des six schémas détaillés existants (écosystème, cycle de l’eau, matière, relations alimentaires, grammaire et conjugaison).
+- Ajout d’illustrations vectorielles de synthèse aux autres chapitres : repères visuels différenciés pour la lecture, l’écriture, la langue, les nombres, les fractions, la géométrie, les statistiques, l’énergie, le corps humain et les compétences en néerlandais.
+- Les schémas reprennent les étapes et notions déjà présentées dans chaque leçon ; ils sont intégrés aux fiches PDF, accessibles avec une description et adaptés aux petits écrans.
+- Les explications et consignes de néerlandais restent en français.
+- Aucun changement des banques d’exercices, des critères de réussite, des filtres, de Supabase ou des données de progression.
+
+## V10.25.0 — Priorités CE1D harmonisées dans les quatre matières
+
+- Les repères « Priorité très haute », « Priorité élevée » et « Priorité importante » sont désormais visibles dans les parcours de français, mathématiques, sciences et néerlandais.
+- Les cartes de chapitres, les leçons et la légende des filtres affichent les mêmes niveaux de priorité.
+- Le filtre « Priorité CE1D » s’appuie maintenant sur la priorité pédagogique du chapitre, et non sur les étiquettes parfois absentes ou « non évaluées » des questions individuelles.
+- Chaque chapitre non mathématique dispose d’une justification expliquant pourquoi la compétence mérite une attention particulière.
+- Les priorités sont des repères pédagogiques indicatifs : aucun classement officiel de notions par niveau de priorité n’est publié par la Fédération Wallonie-Bruxelles. Elles ne prédisent pas le contenu d’une future épreuve.
+- Aucun changement des banques d’activités, des critères de réussite, des données de progression ou du schéma Supabase.
+
 
 ## V10.24.0 — Illustrations scientifiques et repères visuels enrichis
 

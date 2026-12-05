@@ -1,3 +1,20 @@
+## V10.26.0 — Illustrations pédagogiques dans les 35 chapitres
+
+- Supports visuels SVG ajoutés aux 35 chapitres des quatre matières.
+- Six schémas détaillés conservés ; 29 illustrations de synthèse supplémentaires créées à partir des objectifs et étapes de chaque leçon.
+- Couleurs, pictogrammes et repères adaptés à la matière ; légendes et explications textuelles maintenues.
+- Affichage responsive et impression PDF pris en charge.
+- Explications du néerlandais toujours en français.
+- Aucun changement des données, des banques d’exercices, de Supabase, des filtres ou des critères de réussite.
+
+## V10.25.0 — Priorités CE1D harmonisées dans les quatre matières
+
+- Repères de priorité affichés dans les parcours, les cartes de chapitres et les leçons des quatre matières.
+- Filtre de priorité aligné sur le niveau du chapitre, pour éviter que des questions marquées « non évaluées » masquent la priorité réelle du chapitre.
+- Justification pédagogique accessible au survol et dans la leçon.
+- Mention explicite du caractère indicatif et non officiel de ce classement.
+- Aucun changement Supabase, aucune migration, aucune remise à zéro et aucune modification des résultats élève.
+
 # Changelog
 
 ## V10.24.0 — Illustrations pédagogiques enrichies
