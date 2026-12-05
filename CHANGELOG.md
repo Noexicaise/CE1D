@@ -1,4 +1,26 @@
-## V10.19.1 — Diagnostic de la correction IA
+## V10.21.0 — Renforcement des cours de français et sciences
+
+- Leçons approfondies structurées dans les 8 chapitres de français et les 8 chapitres de sciences.
+- Ajout d’exemples guidés, pièges à éviter, méthodes et pauses actives.
+- Correction de l’affichage des chapitres Énergie et Matière en sciences.
+- Lecture vocale des scripts d’écoute en français via la synthèse vocale du navigateur.
+- Rectification du contenu sur la photosynthèse selon les Socles fournis.
+
+## V10.20.0 — Harmonisation des critères de réussite globaux
+
+- Alignement des indicateurs de maîtrise des chapitres, des résultats d’exercice, des vues par matière et de l’audit parental sur une seule règle : trois dernières tentatives pondérées, seuil et minimum d’essais configurés par compétence.
+- Séparation des moyennes d’entraînement et des résultats d’examens blancs ; les deux restent visibles dans l’historique.
+- Fiabilisation des badges globaux : exercices uniquement pour les moyennes, cinq exercices minimum par matière pour « Polyvalent », et lecture des examens depuis les tentatives réellement enregistrées.
+- Aucun changement de schéma Supabase, aucune migration SQL, aucune remise à zéro.
+
+# Changelog
+
+## V10.19.2 — Correction IA avec Gemini
+
+- Migration de la fonction Supabase Edge `correct-writing` vers l’API Gemini (`gemini-3.8-flash` par défaut).
+- Ajout d’un avertissement permanent et d’une confirmation détaillée avant l’envoi du texte, de la consigne et du barème à Google. L’avertissement indique les conditions de l’offre gratuite, notamment l’utilisation possible des contenus pour améliorer les produits Google et l’examen possible de certains échanges.
+- Clé `GEMINI_API_KEY` conservée côté serveur. Les erreurs Gemini (clé refusée, quota, réponse vide) sont journalisées sans enregistrer le texte de l’élève ni la clé.
+- Aucun changement de base de données, aucune migration SQL, aucune remise à zéro.
 
 - Amélioration du diagnostic des erreurs de correction IA : l’application lit désormais le message renvoyé par la fonction Edge au lieu d’afficher uniquement « Edge Function returned a non-2xx status code ».
 - La fonction Edge distingue les erreurs de configuration, les refus de l’API OpenAI et les erreurs internes ; elle journalise le statut et le message technique sans journaliser le texte de l’élève ni la clé API.

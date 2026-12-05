@@ -1,4 +1,29 @@
-# Cap CE1D 2027 — Version 10.19.1
+# Cap CE1D 2027 — Version 10.21.0
+
+## V10.21.0 — Renforcement des cours de français et sciences
+
+- Leçons approfondies structurées dans les 8 chapitres de français et les 8 chapitres de sciences.
+- Ajout d’exemples guidés, pièges à éviter, méthodes et pauses actives.
+- Correction des chapitres Énergie et Matière qui n’apparaissaient pas dans le parcours sciences.
+- Lecture vocale des scripts de compréhension à l’écoute en français via la voix du navigateur.
+- Alignement des contenus scientifiques sur les Socles fournis, notamment la photosynthèse non exigible au niveau III.
+
+## V10.20.0 — Harmonisation des critères de réussite globaux
+
+- Toutes les vues de maîtrise des chapitres utilisent désormais les critères configurés dans l’audit parental : seuil 75/85 %, minimum 2/3 tentatives et moyenne pondérée des trois derniers essais.
+- Le résultat de fin d’exercice affiche le même statut et les mêmes critères que l’audit parental ; les examens blancs ne sont pas pris en compte dans la maîtrise d’un chapitre.
+- Les moyennes générales et par matière distinguent les exercices d’entraînement des examens blancs. Les historiques conservent les deux types de résultats.
+- Les badges de moyenne reposent sur les exercices ; le badge « Polyvalent » exige au moins cinq exercices dans chacune des quatre matières avant de vérifier le seuil de 75 %.
+- Les badges d’examen lisent désormais les examens réellement enregistrés dans l’historique des tentatives.
+- Aucun changement de schéma Supabase, aucune migration SQL et aucune remise à zéro.
+
+## V10.19.2 — Migration de la correction IA vers Gemini
+
+- Remplacement de l’appel OpenAI par l’API Gemini côté serveur dans la fonction Edge `correct-writing`. Modèle par défaut : `gemini-3.8-flash` (modifiable par secret `GEMINI_MODEL`).
+- La clé `GEMINI_API_KEY` reste exclusivement dans les secrets Supabase ; aucune clé n’est exposée dans le navigateur.
+- Ajout d’un avertissement visible et d’une confirmation explicite avant transmission : l’offre API gratuite de Google peut utiliser les contenus pour améliorer ses produits et certains échanges peuvent être examinés.
+- Aucun texte d’élève ni clé API n’est inscrit dans les journaux. Aucun changement de schéma Supabase, aucune migration SQL et aucune remise à zéro.
+- Déploiement de `correct-writing` et ajout du secret `GEMINI_API_KEY` requis. L’ancien secret `OPENAI_API_KEY` peut rester en place, il n’est plus utilisé par cette version.
 
 ## V10.19.1 — Diagnostic de la correction IA
 
@@ -21,7 +46,7 @@
 - Ajout de 30 activités d’audition avec messages originaux lus par la synthèse vocale du navigateur ; la transcription se débloque après deux écoutes. La disponibilité d’une voix néerlandaise dépend de l’appareil. Les pistes audio officielles ne sont pas redistribuées.
 - Ajout de textes fonctionnels, de productions écrites de 60 mots ou plus, de préparations à l’oral et de jeux de rôle inspirés des situations récentes du CE1D. Les tâches orales sont préparées par écrit puis prononcées par l’élève ; aucune reconnaissance vocale ni notation de la prononciation n’est intégrée.
 - Examen blanc écrit de 22 questions : 10 d’audition, 10 de lecture et 2 productions écrites d’au moins 60 mots, en deux blocs de 100 et 50 minutes avec pause. L’oral reste entraîné séparément. Le barème est propre aux questions sélectionnées.
-- Extension de la fonction Edge `correct-writing` aux productions en néerlandais A2- ; retour en français, critères et score indicatif. Déploiement de la fonction mise à jour et clé OpenAI côté serveur requis.
+- Extension de la fonction Edge `correct-writing` aux productions en néerlandais A2- ; retour en français, critères et score indicatif. Déploiement de la fonction mise à jour et clé Gemini (`GEMINI_API_KEY`) côté serveur requise.
 - Aucune migration SQL, aucun changement de schéma Supabase et aucune remise à zéro de progression. Voir `AUDIT_PEDAGOGIQUE_LANGUES_MODERNES.md`.
 
 ## V10.17.0 — Consolidation pédagogique des Sciences
@@ -41,7 +66,7 @@
 - Ajout de tâches de mise en ordre, d’association et de réponses construites en lecture, cohérence des textes et vocabulaire.
 - Ajout de deux nouvelles productions longues (argumentation et récit) avec grilles critériées.
 - Ajout d’une correction IA facultative pour les productions libres, en entraînement et dans le bilan de l’examen blanc français.
-- La correction IA passe par une fonction Supabase Edge côté serveur ; aucune clé OpenAI n’est exposée dans le navigateur. Le texte n’est transmis qu’après confirmation explicite.
+- La correction IA passe par une fonction Supabase Edge côté serveur ; aucune clé fournisseur n’est exposée dans le navigateur. Le texte n’est transmis qu’après confirmation explicite.
 - Le score IA reste indicatif et ne remplace ni le barème officiel ni une correction enseignante.
 - Aucune migration SQL et aucune modification du schéma Supabase ; les historiques et les autres matières sont conservés.
 - Déploiement de la fonction `correct-writing` et configuration de la clé API nécessaires pour activer la correction IA. Sans cette configuration, l’auto-évaluation guidée continue de fonctionner.

@@ -38,9 +38,9 @@ Le format long comprend 22 activités originales : 10 d’audition, 10 de lectur
 
 ## Correction IA des productions
 
-La fonction Edge `correct-writing` est fournie dans `supabase/functions/correct-writing/index.ts`. Elle prend en charge `language: "fr"` et `language: "nl"`. Pour le néerlandais, elle évalue le texte au niveau A2- et formule le retour en français. Elle vérifie la session Supabase côté serveur, conserve la clé OpenAI dans les secrets et utilise une sortie structurée. La demande n’est envoyée qu’après confirmation explicite. Le score reste indicatif et doit être vérifié.
+La fonction Edge `correct-writing` est fournie dans `supabase/functions/correct-writing/index.ts`. Depuis V10.19.2, elle utilise l’API Gemini, prend en charge `language: "fr"` et `language: "nl"`, évalue le néerlandais au niveau A2- et formule le retour en français. Elle vérifie la session Supabase côté serveur, conserve la clé `GEMINI_API_KEY` dans les secrets et utilise une sortie structurée. La demande n’est envoyée qu’après avertissement et confirmation explicite. Sur le niveau gratuit, Google peut utiliser les contenus pour améliorer ses produits ; ne pas transmettre de données personnelles. Le score reste indicatif et doit être vérifié.
 
-Le déploiement de la fonction mise à jour et le secret `OPENAI_API_KEY` sont nécessaires. Sans eux, les grilles d’auto-évaluation restent disponibles. Aucun changement de schéma SQL n’est requis.
+Le déploiement de la fonction mise à jour et le secret `GEMINI_API_KEY` sont nécessaires. Sans eux, les grilles d’auto-évaluation restent disponibles. Aucun changement de schéma SQL n’est requis.
 
 ## Contrôles de cohérence
 
