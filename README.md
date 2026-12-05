@@ -1,4 +1,11 @@
-# Cap CE1D 2027 — Version 10.21.0
+# Cap CE1D 2027 — Version 10.22.0
+
+## V10.22.0 — Schémas visuels pour les cours de français et sciences
+
+- Ajout de cartes visuelles didactiques dans les 8 chapitres de français et les 8 chapitres de sciences : étapes de compréhension, structure de phrase, repères temporels, chaîne des accords, rédaction, écoute, cohérence et lexique ; démarche scientifique, besoins du vivant, états de la matière, transferts d’énergie, fonctions du corps, cycle de l’eau, écosystèmes et construction des connaissances.
+- Schémas responsives composés de blocs colorés, lisibles sur mobile et dans les fiches PDF ; chaque schéma est accompagné d’un conseil de mémorisation.
+- Correction du contexte matière lors de la génération des fiches PDF : les schémas et étiquettes utilisent désormais la matière du chapitre imprimé, et non la matière actuellement ouverte dans l’application.
+- Les contenus des exercices, critères de réussite, paramètres Gemini et données Supabase sont inchangés. Aucune migration SQL, aucune remise à zéro et aucune suppression de progression.
 
 ## V10.21.0 — Renforcement des cours de français et sciences
 
