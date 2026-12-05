@@ -1,3 +1,93 @@
+# Changelog
+
+## V10.5.0 — Problèmes multi-étapes et barèmes partiels
+
+- 12 problèmes originaux à réponse rédigée répartis dans les chapitres de mathématiques.
+- Corrigés détaillés, étapes de calcul et vérifications explicites.
+- Auto-évaluation critériée permettant d’attribuer les points partiels.
+- Score partiel comptabilisé dans le résultat de l’entraînement.
+- Archive de déploiement sans script de génération Python.
+
+## 10.4.0 — 5 décembre 2026
+
+- Renforcement du chapitre Solides : 10 exercices supplémentaires, soit 32 questions.
+- Ajout de schémas SVG pour les vues orthogonales et l’analyse de patrons de cube.
+- Travail sur les éléments des prismes et pyramides, la perspective cavalière et les patrons de cylindre.
+- Ajout de conversions dm³/L et d’un problème contextualisé d’aquarium en plusieurs étapes.
+- Théorie complétée : vues orthogonales, perspective cavalière et démarche de résolution de volume.
+- Audit des compétences et décompte des exercices mis à jour.
+
+## Version 10.2.0 — Graphiques et traitement de données
+
+- Ajout de 8 exercices sur la lecture de diagrammes, l'interprétation de conclusions, les moyennes, l'étendue, le passage des fréquences aux effectifs et la construction d'un graphique en ligne.
+- Ajout de deux diagrammes SVG intégrés aux questions.
+- Utilisation de l'outil de construction sur repère déjà disponible pour placer les points d'un graphique.
+- Enrichissement de la leçon de statistiques : lecture des axes, échelle, unités, construction et justification d'une conclusion.
+- Actualisation de l'audit de couverture et des métadonnées Socles.
+- Mise à jour de VERSION.txt, README.md, CHANGELOG.md, du manifeste et du cache applicatif.
+
+## Version 10.1.0 — Audit de couverture et renforcement des compétences
+
+- Audit initial de la banque à partir des Socles de compétences (pages 22 à 29) et des épreuves CE1D 2022–2026.
+- Ajout de 17 questions ciblant notamment la décomposition en facteurs premiers, les priorités opératoires avec justification, les équations, la modélisation littérale, les transformations, les propriétés des diagonales, les volumes, les patrons, la proportionnalité, les pourcentages, les fractions, les fréquences, les moyennes et les probabilités.
+- Renforcement des réponses numériques, rédigées, des justifications et des tableaux à compléter.
+- Ajout d'un audit de couverture structuré dans les données mathématiques, avec constats et priorités de développement.
+- Les constats de couverture ne prétendent pas établir la fréquence statistique des compétences dans les examens : ils identifient les modalités et thèmes à renforcer dans la banque existante.
+- Mise à jour des fichiers de version et de documentation.
+
+## Version 10.0.0 — Référentiel Socles de compétences
+
+- Intégration du Socle de compétences en mathématiques fourni (références 2.1 à 2.4 et 3.1 à 3.4, pages 23 à 29 du document).
+- Chaque chapitre de mathématiques est désormais associé à son domaine, aux références du Socle et à une liste de compétences ciblées.
+- Chaque question reçoit des métadonnées structurées : domaine du Socle, références, compétences associées et démarches transversales mobilisées.
+- Ajout des quatre compétences transversales : analyser et comprendre ; résoudre, raisonner et argumenter ; appliquer et généraliser ; structurer et synthétiser.
+- Les métadonnées sont prévues pour alimenter ultérieurement les filtres par domaine, compétence, démarche, type d'exercice et priorité CE1D.
+- Les priorités CE1D restent distinctes de la certification du Socle : elles sont estimées à partir des épreuves 2022–2026 et ne constituent pas une garantie de présence à l'examen.
+- Banque mathématique conservée ; aucune question existante supprimée.
+- Mise à jour de VERSION.txt, README.md, CHANGELOG.md, du manifeste et du cache applicatif.
+
+## Version 9.9.0 — Figures et lignes remarquables
+
+- Atelier géométrique étendu avec construction interactive de triangles et quadrilatères.
+- Ajout de la médiane d'un triangle, construite depuis un sommet vers le milieu du côté opposé.
+- Ajout de la hauteur issue d'un sommet, perpendiculaire à la droite support du côté opposé.
+- Ajout de la bissectrice d'un angle, construite à partir du sommet et de deux points définissant ses côtés.
+- Les outils conservent les fonctions d'annulation et de remise à zéro.
+- Banque de mathématiques maintenue à 182 questions.
+- Mise à jour des fichiers de version, de la documentation et du cache applicatif.
+
+## Version 9.8.0 — Atelier de géométrie interactif
+
+- Ajout d'un atelier manipulable dans la leçon de géométrie plane.
+- Outil règle : tracer un segment en choisissant deux points.
+- Outil compas : construire un cercle à partir de son centre et d'un point définissant le rayon.
+- Outil médiatrice : afficher la médiatrice d'un segment, passant par son milieu et perpendiculaire au segment.
+- Outil rapporteur : construire deux demi-droites et mesurer l'angle formé.
+- Commandes pour annuler le dernier point et recommencer une construction.
+- Explications contextualisées après chaque construction.
+- Banque de mathématiques maintenue à 182 questions ; aucun exercice existant n'a été supprimé.
+- Mise à jour du numéro de version, du manifeste et du cache applicatif.
+
+## Version 9.7.0 — Géométrie, justifications et données
+
+- Banque mathématique portée de 172 à 182 questions (+10 exercices originaux).
+- Construction géométrique sur repère enrichie : tracé visible et fermeture automatique des figures construites point par point.
+- Ajout de constructions de parallélogramme et de losange, avec repérage des sommets et validation automatique des coordonnées.
+- Ajout de questions de vocabulaire et de raisonnement sur la médiatrice, la bissectrice, les angles d'un triangle et les propriétés du parallélogramme.
+- Ajout d'exercices contextualisés sur le volume du cylindre, l'effet d'un changement de hauteur et les fréquences statistiques.
+- Exercices créés à partir des formats repérés dans les épreuves officielles CE1D 2022–2026 ; les constructions interactives sur repère constituent un entraînement numérique et ne remplacent pas le tracé instrumental au compas, à la règle ou au rapporteur.
+- Mise à jour des métadonnées de version et du cache applicatif.
+
+## Version 9.6.0 — Enrichissement de la banque d'exercices de mathématiques
+
+- Banque mathématique portée de 141 à 182 questions (+41 exercices originaux), répartis sur les neuf modules.
+- Ajout de formats variés inspirés des épreuves officielles CE1D 2022–2026 : calculs avec étapes expliquées, réponses numériques, justifications courtes, tableaux à compléter, lecture de graphiques, problèmes contextualisés et QCM de raisonnement.
+- Ajout d'une construction interactive sur repère : placement successif de points, avec correction automatique dans les entraînements et les examens blancs.
+- Répartition des nouvelles activités sur les neuf modules de mathématiques ; difficulté graduée (découverte, application, approfondissement) et rattachement aux compétences et à la taxonomie existante.
+- Corrections pédagogiques détaillées : démarche attendue, explication, indice et piste de remédiation.
+- Les exercices sont des créations d'entraînement inspirées des formats et compétences observés dans les sujets officiels 2022–2026 ; ils ne sont pas présentés comme des questions officielles reproduites.
+- Mise à jour des métadonnées de version et du cache applicatif.
+
 ## Version 9.5.0 — Taxonomie et étiquettes filtrables
 
 - Mise en place d'un référentiel de taxonomie versionné (`DATA.taxonomy`) avec huit dimensions : matière, domaine, thème, niveau, priorité CE1D, type d'exercice, type de théorie et étape pédagogique.
@@ -100,3 +190,24 @@ V8.3.2
 - Ajout d’étiquettes de priorité CE1D à la théorie et aux questions de mathématiques, avec légende et avertissement sur leur caractère estimatif.
 - Ajout d’exercices à réponse numérique libre dans les neuf modules de mathématiques, avec correction et tolérance de saisie.
 - Compatibilité des réponses numériques avec les évaluations chronométrées et les examens blancs.
+
+## 10.3.0 — 5 décembre 2026
+- Ajout de 10 exercices de géométrie variés, dont deux constructions sur repère avec contraintes explicites.
+- Renforcement du raisonnement sur les triangles, les quadrilatères, les diagonales et Pythagore.
+- Audit de couverture et répartition des types d’exercices recalculés.
+
+
+## V10.5.1 — Correctif connexion et démarrage (05/12/2026)
+- Suppression d’un fragment de données dupliqué et invalide placé après l’objet DATA, qui interrompait l’exécution du script principal.
+- Rétablissement de l’affichage de la carte de connexion élève sur l’écran d’accueil.
+- Raccordement explicite des deux boutons d’accès parent à l’ouverture de la connexion parentale.
+- Pied de page synchronisé sur la version 10.5.1.
+- Incrément du cache du service worker pour forcer le renouvellement des fichiers.
+
+
+## V10.5.2 — Correctif initialisation et authentification (05/12/2026)
+
+- Corrige une référence anticipée à `openParentGate` dans le script principal, qui interrompait l'initialisation avant la fin des branchements d'événements.
+- Raccorde le bouton d'accès parent après la déclaration de la fonction de portail.
+- La connexion élève transmet désormais les erreurs réelles de synchronisation au message de statut au lieu de les masquer derrière une erreur générique.
+- Version du pied de page, manifeste et cache service worker synchronisés sur 10.5.2.
