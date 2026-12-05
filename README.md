@@ -1,4 +1,33 @@
-# Cap CE1D 2027 — Version 10.6.0
+# Cap CE1D 2027 — Version 10.7.0
+
+## V10.7.0 — Examens équilibrés et entraînements flexibles
+
+- Évaluations mathématiques en 8, 12 ou 18 questions.
+- Examens et entraînements mélangés aléatoirement, avec diversification des formats et couverture équilibrée des chapitres.
+- Entraînements par chapitre en 5, 10, 15 questions ou en version complète.
+- Sauvegarde automatique après chaque réponse et reprise des sessions interrompues.
+- Présentation des leçons simplifiée, sans répétition du code module dans le titre principal.
+- Aucun changement de schéma Supabase ; la progression locale existante est conservée.
+
+## État de couverture des mathématiques — revue V10.7.0
+
+La banque mathématique comprend 240 questions réparties dans neuf modules. Répartition des formats :
+
+| Format | Questions | Part |
+|---|---:|---:|
+| QCM | 120 | 50,0 % |
+| Réponse numérique | 45 | 18,8 % |
+| Réponse construite (texte) | 33 | 13,8 % |
+| Réponse rédigée avec barème | 13 | 5,4 % |
+| Tableau à compléter | 12 | 5,0 % |
+| Choix multiples | 10 | 4,2 % |
+| Construction sur repère | 7 | 2,9 % |
+
+Les neuf modules sont associés aux quatre domaines du Socle fourni : nombres, solides et figures, grandeurs, traitement de données. Les quatre compétences transversales (2.1 à 2.4) sont également référencées dans les données des chapitres.
+
+**Appréciation pédagogique :** la banque couvre un spectre étendu de notions et de formats, mais elle ne peut pas encore être déclarée exhaustive ni parfaitement représentative du CE1D. La moitié des questions restent des QCM ; les constructions géométriques interactives sont encore peu nombreuses et ne remplacent pas les tracés instrumentaux ; les réponses rédigées avec barème critérié restent minoritaires. Les exercices de probabilités contribuent à la couverture du traitement de données du Socle, mais leur présence doit rester distinguée de leur récurrence dans les épreuves récentes.
+
+Les épreuves utilisées pour l'analyse sont limitées aux sessions 2022, 2023, 2024, 2025 et 2026, conformément à la règle du projet. Les priorités suivantes restent : problèmes multi-étapes contextualisés, justifications écrites, constructions géométriques instrumentales et exploitation de documents/tableaux/graphiques.
 
 ## V10.6.0 — Examens blancs multi-formats et statistiques
 

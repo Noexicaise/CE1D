@@ -1,4 +1,17 @@
-## V10.6.0 — Examens blancs multi-formats et tableau de bord statistique
+# Changelog
+
+## V10.7.0 — Examens équilibrés et sessions courtes
+
+- Les évaluations de mathématiques proposent trois formats : Express (8 questions), Standard (12) et Complète (18), avec une durée adaptée.
+- Les sélections d’examen sont désormais aléatoires à chaque lancement, sans doublon dans une même session, avec une couverture des chapitres aussi équilibrée que possible.
+- La sélection cherche à diversifier les types de questions disponibles (QCM, numérique, réponses construites/rédigées, tableaux, choix multiples et constructions).
+- Les entraînements de chapitre proposent 5, 10, 15 questions ou le chapitre complet.
+- Les questions sont mélangées et réparties pour éviter de retrouver toujours les mêmes en premier.
+- La progression d’une session d’exercice est sauvegardée après chaque réponse ; une session interrompue peut être reprise au même endroit.
+- Le titre des leçons est simplifié : le nom pédagogique devient le titre principal ; le code du module et le numéro de leçon passent en repère secondaire.
+- Pied de page, VERSION.txt, README.md, CHANGELOG.md, manifeste et cache du service worker alignés sur 10.7.0.
+- Aucune modification Supabase et aucune suppression de données.
+
 
 - Refonte de la sélection des questions d’examen : couverture des chapitres, alternance des formats disponibles et limitation des répétitions de QCM lorsque la banque propose d’autres modalités.
 - Les examens de mathématiques intègrent désormais plus systématiquement les réponses numériques, réponses construites, tableaux, choix multiples et constructions géométriques présents dans la banque.
