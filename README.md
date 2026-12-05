@@ -206,3 +206,8 @@ Après avoir appliqué `supabase-v8.1-communication.sql` dans Supabase, les memb
 ## V8.3.0
 
 - Menu structuré dans l’espace parent, mise en page responsive des profils, seuil de réussite à 60 % mis en évidence et calendrier CE1D 2027 complet.
+
+
+## V9.0.0 — Première livraison Mathématiques
+
+La matière Mathématiques a été reconstruite autour de neuf chapitres correspondant aux neuf modules pédagogiques. Cette livraison comprend des cours détaillés et 108 questions d’entraînement corrigées. Les trois autres matières conservent leur contenu existant à ce stade. L’évaluation Mathématiques couvre les neuf chapitres ; l’examen blanc multi-matières est passé à 48 questions afin de conserver deux questions par chapitre.

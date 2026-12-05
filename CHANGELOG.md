@@ -51,3 +51,13 @@ V8.3.2
 
 - Communication encadrée dans les groupes privés.
 - Modération, signalement et contrôle parental des fonctionnalités sociales.
+
+## V9.0.0 — Refonte pédagogique Mathématiques (première livraison)
+
+- Remplacement du contenu mathématique existant par 9 modules structurés : nombres, calcul numérique, calcul littéral, géométrie plane, solides, grandeurs/proportionnalité, fractions, statistiques et probabilités.
+- Cours théoriques enrichis, méthodes, propriétés, formules et erreurs à surveiller.
+- 108 questions originales de type CE1D avec réponses, explications, niveaux de difficulté, compétences, indices et remédiation.
+- Évaluation mathématique équilibrée sur les 9 chapitres (18 questions, 35 minutes).
+- Examen blanc complet ajusté à 48 questions sur les 4 matières (100 minutes), deux questions par chapitre.
+- Conservation des identifiants historiques des cinq anciens chapitres mathématiques : nombres, fractions, proportion, géométrie et données. Le chapitre proportionnalité est remplacé par le chapitre plus large grandeurs, mesures et proportionnalité, en conservant l’identifiant historique `proportion` pour préserver les progressions.
+- Aucune modification du schéma Supabase ni de la configuration du projet.
