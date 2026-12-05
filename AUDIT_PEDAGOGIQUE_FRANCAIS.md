@@ -34,7 +34,7 @@ Le référentiel fourni fixe à la fin du premier degré un repère de **90 % de
 
 ## 3. Architecture pédagogique livrée
 
-La matière français comprend désormais 8 chapitres et 208 exercices :
+La matière français comprend 8 chapitres et 208 exercices au total dans l’application exécutée : 199 questions présentes dans l’objet de données principal, auxquelles s’ajoutent 9 activités complémentaires injectées par le module de variété.
 
 | Chapitre | Exercices | Compétence principale |
 |---|---:|---|
@@ -105,6 +105,18 @@ Contrôles structurels sur les 208 exercices :
 - La banque reste plus riche en QCM qu’en réponses construites. Une prochaine passe devra renforcer les réponses ouvertes en lecture et les tâches d’analyse de documents composites.
 - Les exercices de langue (grammaire, conjugaison, orthographe) servent à consolider les outils linguistiques, mais l’examen blanc principal privilégie les tâches intégrées de lecture, d’écoute et d’écriture, conformément à la structure récente de l’épreuve.
 - Les filtres avancés et l’audit des réussites restent reportés jusqu’à la consolidation des quatre matières, conformément à la consigne du projet.
+
+## 7.1 Vérification du comptage et enrichissement V10.30.0
+
+Le comptage doit être effectué après l’exécution du module `FR_VARIETY_QUESTIONS` : celui-ci ajoute 9 activités à la banque principale (3 associations, 2 mises en ordre, 2 réponses construites et 2 productions écrites). Le total réellement proposé dans l’application est donc **208**, et non 199. Le chiffre 199 correspond uniquement au tableau `DATA.fr.chapters` avant l’ajout de ces activités complémentaires.
+
+Répartition effective après injection : 168 QCM, 9 réponses construites, 26 productions écrites avec barème, 3 associations et 2 mises en ordre. La banque demeure donc majoritairement composée de QCM (environ 80,8 %), ce qui constitue un axe d’amélioration explicite plutôt qu’un indicateur de diversité suffisante.
+
+En V10.30.0, les cours de grammaire et de conjugaison sont complétés par :
+- les expansions du nom (épithète, complément du nom, apposition) et l’analyse fonctionnelle des pronoms relatifs ;
+- les accords des participes passés des verbes pronominaux, avec comparaison de cas où le pronom est COD, COI ou où un COD suit le verbe.
+
+Ces ajouts sont des compléments didactiques ciblés. Ils ne constituent pas, à eux seuls, une attestation exhaustive de couverture du programme officiel.
 
 ## 8. Intégrité technique
 

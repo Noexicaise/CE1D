@@ -1,4 +1,28 @@
-# Cap CE1D 2027 — Version 10.28.0
+## V10.31.0 — Approfondissement des sciences et schémas ciblés
+
+- Sciences – Énergie : ajout d’une section guidée sur la conduction, la convection et le rayonnement, avec exemples de la vie quotidienne.
+- Sciences – Corps humain : ajout d’une section sur le système locomoteur et la coordination des mouvements par le système nerveux.
+- Sciences – Air, eau et sol : approfondissement de la masse, du volume, de la compressibilité et de la pression de l’air, avec une expérience à la seringue.
+- Nouveaux schémas dédiés : chaîne énergétique, coopération des systèmes du corps et lecture d’une trace fossile ; conservation du schéma du cycle de l’eau existant.
+- Les schémas sont intégrés dans le bloc visuel existant afin d’éviter la répétition de rangées de cartes déjà corrigée en V10.28.0.
+- Aucun changement des banques de questions, des critères de réussite, des filtres, de Supabase ou des données de progression.
+
+# Cap CE1D 2027 — Version 10.31.0
+
+## V10.30.0 — Audit français et approfondissement ciblé
+
+- Correction du comptage des activités françaises : 199 activités du tableau principal + 9 activités complémentaires injectées = 208 activités réellement disponibles.
+- Total des quatre matières corrigé : 840 activités (208 français, 255 mathématiques, 151 sciences, 226 néerlandais).
+- Grammaire : ajout des expansions du nom, de l’apposition et de l’analyse des pronoms relatifs dans les propositions subordonnées.
+- Conjugaison : approfondissement de l’accord du participe passé des verbes pronominaux, avec cas COD, COI et COD placé après le verbe.
+- Aucun changement des tentatives, des critères de réussite, des filtres, de Supabase ou des données élève.
+
+## V10.29.0 — Correction de la recommandation adaptative
+
+- Correction d’un appel qui transmettait l’objet chapitre au lieu de son identifiant lors de la recherche des compétences à réviser.
+- Le tableau de bord peut désormais retrouver correctement les chapitres à consolider et proposer une prochaine étape ; le parcours adaptatif peut sélectionner une compétence active.
+- Aucun changement des scores, des seuils, des tentatives, des banques d’exercices ou de la synchronisation.
+
 
 ## V10.28.0 — Nettoyage des doublons visuels
 

@@ -1,3 +1,26 @@
+## V10.31.0 — Approfondissement des sciences et schémas ciblés
+
+- Énergie : transfert de chaleur par conduction, convection et rayonnement, avec exemples concrets.
+- Corps humain : rôles complémentaires du squelette, des articulations, des muscles et du système nerveux.
+- Air, eau et sol : approfondissement de la compressibilité et de la pression de l’air à partir d’une seringue bouchée.
+- Ajout de schémas SVG dédiés à la chaîne énergétique, aux systèmes du corps et à la méthode de lecture des fossiles.
+- Maintien des illustrations déjà présentes sur les autres chapitres ; aucun doublon de rangée de cartes réintroduit.
+- Pas de changement aux banques d’exercices, aux résultats, aux filtres, aux critères de réussite ou à Supabase.
+
+## V10.30.0 — Audit français et approfondissement ciblé
+
+- Correction du comptage réel : 208 activités françaises (199 dans le tableau principal + 9 ajoutées par le module de variété), soit 840 activités dans les quatre matières.
+- Enrichissement de la théorie de grammaire : expansions du nom, apposition et propositions relatives avec fonction du pronom relatif.
+- Enrichissement de la théorie de conjugaison : accords du participe passé des verbes pronominaux selon la fonction de « se » et la place du COD.
+- Mise à jour des rapports d’audit pour distinguer le comptage statique de la banque principale du comptage à l’exécution.
+- Aucun changement des données de progression, des critères, des filtres, de Supabase ou des historiques.
+
+## V10.29.0 — Correction du parcours adaptatif
+
+- Correction de `weakChapterCandidates()` : passage de `chapter.id` à `chapterCompetency()` au lieu de l’objet chapitre complet.
+- Rétablissement de la sélection des chapitres à travailler dans l’accueil et le parcours adaptatif.
+- Aucun changement aux résultats enregistrés, aux critères de réussite ou à Supabase.
+
 ## V10.28.0 — Suppression des doublons visuels
 
 - Retrait de la rangée de cartes redondante sous les schémas de synthèse.
