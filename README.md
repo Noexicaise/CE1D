@@ -1,4 +1,12 @@
-# Cap CE1D 2027 — Version 10.7.0
+# Cap CE1D 2027 — Version 10.8.0
+
+## V10.8.0 — Problèmes multi-étapes et barèmes critériés
+
+- Ajout de 9 problèmes rédigés multi-étapes, un dans chacun des neuf modules de mathématiques.
+- Corrections détaillées avec barèmes critériés et attribution de points partiels.
+- Étiquettes complètes : matière, domaine, thèmes, niveau, priorité, type de question et compétence.
+- Les examens blancs peuvent sélectionner ces nouveaux formats dans leur recherche de diversité.
+- Aucun changement Supabase et aucune suppression de données.
 
 ## V10.7.0 — Examens équilibrés et entraînements flexibles
 
@@ -9,19 +17,19 @@
 - Présentation des leçons simplifiée, sans répétition du code module dans le titre principal.
 - Aucun changement de schéma Supabase ; la progression locale existante est conservée.
 
-## État de couverture des mathématiques — revue V10.7.0
+## État de couverture des mathématiques — revue V10.8.0
 
-La banque mathématique comprend 240 questions réparties dans neuf modules. Répartition des formats :
+La banque mathématique comprend 249 questions réparties dans neuf modules après l’ajout de 9 problèmes multi-étapes. Répartition des formats :
 
 | Format | Questions | Part |
 |---|---:|---:|
-| QCM | 120 | 50,0 % |
-| Réponse numérique | 45 | 18,8 % |
-| Réponse construite (texte) | 33 | 13,8 % |
-| Réponse rédigée avec barème | 13 | 5,4 % |
-| Tableau à compléter | 12 | 5,0 % |
-| Choix multiples | 10 | 4,2 % |
-| Construction sur repère | 7 | 2,9 % |
+| QCM | 120 | 48.2 % |
+| Réponse numérique | 45 | 18.1 % |
+| Réponse construite (texte) | 33 | 13.3 % |
+| Réponse rédigée avec barème | 22 | 8.8 % |
+| Tableau à compléter | 12 | 4.8 % |
+| Choix multiples | 10 | 4.0 % |
+| Construction sur repère | 7 | 2.8 % |
 
 Les neuf modules sont associés aux quatre domaines du Socle fourni : nombres, solides et figures, grandeurs, traitement de données. Les quatre compétences transversales (2.1 à 2.4) sont également référencées dans les données des chapitres.
 
@@ -409,3 +417,8 @@ Correctif V10.5.1 : cette livraison corrige le chargement du script principal, r
 
 
 Correctif V10.5.2 : l'accès au portail parent est maintenant raccordé après la déclaration de sa fonction, afin d'éviter une interruption du script principal. La connexion élève affiche aussi l'erreur de synchronisation précise si Supabase refuse le chargement du profil.
+
+
+## Enrichissement des problèmes rédigés — V10.8.0
+
+Neuf nouveaux problèmes contextualisés couvrent les neuf modules : numération et partage, calculs en chaîne, modélisation algébrique, aire d’une zone intérieure, volume et conversion, partage proportionnel, fractions successives, moyenne et pourcentage à partir d’effectifs, probabilités de tirages avec remise. Chaque correction détaille les étapes et chaque barème explicite les points partiels. Ces exercices sont des créations pédagogiques originales inspirées des formes de tâches observées dans les sessions officielles 2022–2026 ; ils ne sont pas présentés comme des reproductions d’items officiels.

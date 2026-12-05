@@ -1,63 +1,52 @@
-# Audit de couverture — Mathématiques — Cap CE1D 2027
+# Audit de couverture pédagogique — Mathématiques
 
-## Périmètre et méthode
+## État après V10.8.0
 
-- Socle de compétences en mathématiques fourni par l’utilisateur, notamment les domaines 3.1 à 3.4 et les compétences transversales 2.1 à 2.4.
-- Épreuves CE1D et corrigés des sessions 2022 à 2026 uniquement. Aucune session antérieure à 2022 n’est utilisée.
-- Analyse de la structure de la banque intégrée à la version 10.6.0, puis revue lors de la V10.7.0.
+La banque comprend **249 questions** réparties dans les neuf modules. La V10.8.0 ajoute neuf problèmes originaux à plusieurs étapes, un par module, avec correction explicitée et barème critérié.
 
-## Banque actuelle
+| Format | Questions | Part |
+|---|---:|---:|
+| QCM | 120 | 48,2 % |
+| Réponse numérique | 45 | 18,1 % |
+| Réponse construite (texte) | 33 | 13,3 % |
+| Réponse rédigée avec barème | 22 | 8,8 % |
+| Tableau à compléter | 12 | 4,8 % |
+| Choix multiples | 10 | 4,0 % |
+| Construction sur repère | 7 | 2,8 % |
 
-- 9 modules ; 240 questions.
-- Nombres et numération : 22 ; calcul numérique : 23 ; calcul littéral : 22 ; géométrie plane : 42 ; solides : 33 ; grandeurs et proportionnalité : 25 ; fractions : 21 ; statistiques : 33 ; probabilités : 19.
+## Nouveaux problèmes multi-étapes
 
-| Format | Nombre |
-|---|---:|
-| QCM | 120 |
-| Réponse numérique | 45 |
-| Réponse construite | 33 |
-| Réponse rédigée avec barème | 13 |
-| Tableau | 12 |
-| Choix multiples | 10 |
-| Construction interactive sur repère | 7 |
+| Module | Compétences mobilisées | Barème |
+|---|---|---:|
+| MATH-01 — Nombres et numération | Multiplication, division, partage et vérification | 5 points |
+| MATH-02 — Calcul numérique | Enchaînement d'opérations et gestion de données contextualisées | 6 points |
+| MATH-03 — Algèbre | Expression littérale, substitution et résolution d'équation | 6 points |
+| MATH-04 — Géométrie plane | Aire d'une surface intérieure et justification des dimensions | 5 points |
+| MATH-05 — Géométrie dans l'espace | Volume d'un pavé droit et conversion cm³/L | 5 points |
+| MATH-06 — Grandeurs et proportionnalité | Rapport, partage proportionnel et contrôle du total | 5 points |
+| MATH-07 — Fractions | Fraction d'une quantité et fractions successives | 5 points |
+| MATH-08 — Statistiques | Effectifs, total pondéré, moyenne et pourcentage | 6 points |
+| MATH-09 — Probabilités | Équiprobabilité et tirages successifs avec remise | 5 points |
 
-## Correspondance au Socle
+Les critères des barèmes attribuent des points partiels aux étapes de raisonnement, aux calculs intermédiaires, aux unités, à la justification ou à la conclusion selon la tâche. Les barèmes sont auto-évalués par l'élève : ils ne constituent pas une correction automatique de la qualité du texte libre.
 
-| Domaine du Socle | Modules associés | Références intégrées |
-|---|---|---|
-| Nombres | Numération, calcul, calcul littéral, fractions | 3.1.1, 3.1.2, 3.1.3 ; fractions également 3.3.2 |
-| Solides et figures | Géométrie plane, solides | 3.2.1, 3.2.2, 3.2.3 |
-| Grandeurs | Grandeurs, mesures et proportionnalité | 3.3.1, 3.3.2 |
-| Traitement de données | Statistiques, probabilités | 3.4 |
+## Sources et méthode de pondération
 
-Les quatre compétences transversales sont associées aux modules : analyser et comprendre (2.1), résoudre/raisonner/argumenter (2.2), appliquer/généraliser (2.3), structurer/synthétiser (2.4). Cette association dans les métadonnées ne signifie pas que chaque question mesure également les quatre compétences : un audit question par question reste nécessaire.
+Le périmètre documentaire reste limité aux épreuves officielles 2022, 2023, 2024, 2025 et 2026 ainsi qu'au Socle de compétences fourni dans le projet. La pondération de référence est décroissante : 2026, puis 2025, 2024, 2023 et 2022. Aucune session antérieure à 2022 n'est utilisée.
 
-## Diagnostic
+Les nouveaux exercices sont des créations pédagogiques originales inspirées de structures de tâches récurrentes observées dans ces documents (calculs à étapes, interprétation de tableaux et graphiques, proportionnalité, géométrie, volumes, statistiques). Ils ne sont pas des reproductions d'items officiels et ne prétendent pas annoncer le contenu du prochain CE1D.
 
-**Points solides**
-- Les quatre domaines du Socle sont présents et structurés en neuf modules.
-- La banque ne se limite plus au QCM : 120 questions relèvent d’autres modalités.
-- Géométrie plane, solides, statistiques et grandeurs disposent de volumes de questions substantiels.
-- Les formats de réponse rédigée, numérique, tableaux et construction permettent de travailler plusieurs démarches de résolution.
+## Diagnostic et limites restantes
 
-**Écarts et limites**
-- Les QCM représentent encore 50 % de la banque : la diversité des formats doit continuer à progresser.
-- Les 7 constructions interactives sur repère ne couvrent pas à elles seules les constructions instrumentales attendues (règle, équerre, compas, rapporteur).
-- Les 13 questions avec barème rédigé restent insuffisantes pour considérer la justification écrite et les problèmes multi-étapes comme pleinement consolidés.
-- Les formats de lecture/construction de graphiques ne disposent pas encore d’un type dédié distinct ; certains sont encodés comme construction, tableau ou réponse construite.
-- Le module probabilités complète la couverture du domaine 3.4 du Socle ; sa présence dans le référentiel ne doit pas être confondue avec une fréquence constatée dans les épreuves 2022–2026.
+- La diversité des formats progresse, mais les QCM représentent encore 48,2 % de la banque.
+- Sept constructions interactives sur repère ne remplacent pas les constructions instrumentales à la règle, à l'équerre, au compas et au rapporteur.
+- Les réponses rédigées avec barème passent de 13 à 22 ; leur proportion reste modeste (8,8 %).
+- Les graphiques doivent encore être renforcés, notamment la construction et l'interprétation de représentations de données.
+- Les exercices doivent continuer à être relus au regard du programme effectivement vu en classe par l'élève.
 
-## Décision pour les examens blancs
+## Suite recommandée
 
-- Mathématiques : 8 questions (express), 12 (standard), 18 (complète).
-- La sélection couvre des chapitres distincts autant que possible, puis équilibre les formats disponibles et mélange l’ordre.
-- Le format 18 questions permet une première question par module, puis un second passage réparti selon les formats et les chapitres.
-- Les examens complets conservent 18 questions de mathématiques ; leur ordre global est mélangé entre matières.
-
-## Priorités pédagogiques restantes
-
-1. Augmenter les problèmes contextualisés à plusieurs étapes, avec étapes de calcul et points partiels.
-2. Augmenter les justifications écrites et les critères de correction explicites.
-3. Renforcer les constructions instrumentales et la lecture de figures annotées.
-4. Augmenter les exercices d’exploitation et de construction de tableaux/graphes, avec questions d’interprétation et de critique.
-5. Réaliser un audit question par question des compétences 2.1 à 2.4 et des références 3.1 à 3.4.
+1. Ajouter des tâches géométriques de construction et de justification, en distinguant clairement ce qui est simulable à l'écran de ce qui nécessite des instruments.
+2. Renforcer les graphiques et tableaux à partir de documents contextualisés.
+3. Vérifier systématiquement l'équilibre des examens blancs (domaines, niveaux, priorités et types de réponses), et contrôler que les problèmes rédigés ne deviennent pas surreprésentés dans les formats courts.
+4. Effectuer un audit final item par item du Socle et des cinq sessions retenues avant de déclarer la matière stabilisée.

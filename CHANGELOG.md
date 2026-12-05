@@ -1,5 +1,15 @@
 # Changelog
 
+## V10.8.0 — Problèmes multi-étapes et barèmes critériés
+
+- Ajout de 9 problèmes originaux à plusieurs étapes, un par module de mathématiques, avec contextualisation, raisonnement explicite et correction détaillée.
+- Chaque nouveau problème comporte un barème critérié avec points partiels ; les critères couvrent les étapes de calcul, la justification, les unités et la conclusion selon la tâche.
+- Les nouveaux exercices sont classés par matière, domaine, thèmes, niveau, priorité CE1D, type « Réponse rédigée avec barème » et compétence afin de rester compatibles avec les filtres futurs.
+- Les examens équilibrés peuvent désormais intégrer davantage de réponses rédigées grâce à l’enrichissement de ce format dans les neuf modules.
+- Correction de l’intitulé du type d’exercice « Réponse rédigée avec barème » dans les étiquettes.
+- Pied de page, VERSION.txt, README.md, CHANGELOG.md, manifeste et cache du service worker alignés sur 10.8.0.
+- Aucun changement de schéma Supabase et aucune suppression de données.
+
 ## V10.7.0 — Examens équilibrés et sessions courtes
 
 - Les évaluations de mathématiques proposent trois formats : Express (8 questions), Standard (12) et Complète (18), avec une durée adaptée.
@@ -37,6 +47,16 @@
 - Mise à jour de VERSION.txt, README.md, CHANGELOG.md, du manifeste et du cache applicatif.
 
 # Changelog
+
+## V10.8.0 — Problèmes multi-étapes et barèmes critériés
+
+- Ajout de 9 problèmes originaux à plusieurs étapes, un par module de mathématiques, avec contextualisation, raisonnement explicite et correction détaillée.
+- Chaque nouveau problème comporte un barème critérié avec points partiels ; les critères couvrent les étapes de calcul, la justification, les unités et la conclusion selon la tâche.
+- Les nouveaux exercices sont classés par matière, domaine, thèmes, niveau, priorité CE1D, type « Réponse rédigée avec barème » et compétence afin de rester compatibles avec les filtres futurs.
+- Les examens équilibrés peuvent désormais intégrer davantage de réponses rédigées grâce à l’enrichissement de ce format dans les neuf modules.
+- Correction de l’intitulé du type d’exercice « Réponse rédigée avec barème » dans les étiquettes.
+- Pied de page, VERSION.txt, README.md, CHANGELOG.md, manifeste et cache du service worker alignés sur 10.8.0.
+- Aucun changement de schéma Supabase et aucune suppression de données.
 
 ## V10.5.0 — Problèmes multi-étapes et barèmes partiels
 
@@ -174,6 +194,16 @@ V8.3.2
 - Les repères de lecture sont stockés localement sur l'appareil et par profil élève ; aucun changement SQL n'est requis.
 
 # Changelog
+
+## V10.8.0 — Problèmes multi-étapes et barèmes critériés
+
+- Ajout de 9 problèmes originaux à plusieurs étapes, un par module de mathématiques, avec contextualisation, raisonnement explicite et correction détaillée.
+- Chaque nouveau problème comporte un barème critérié avec points partiels ; les critères couvrent les étapes de calcul, la justification, les unités et la conclusion selon la tâche.
+- Les nouveaux exercices sont classés par matière, domaine, thèmes, niveau, priorité CE1D, type « Réponse rédigée avec barème » et compétence afin de rester compatibles avec les filtres futurs.
+- Les examens équilibrés peuvent désormais intégrer davantage de réponses rédigées grâce à l’enrichissement de ce format dans les neuf modules.
+- Correction de l’intitulé du type d’exercice « Réponse rédigée avec barème » dans les étiquettes.
+- Pied de page, VERSION.txt, README.md, CHANGELOG.md, manifeste et cache du service worker alignés sur 10.8.0.
+- Aucun changement de schéma Supabase et aucune suppression de données.
 
 ## V8.3.1
 - Refonte de la page « Mes réussites » : badges plus grands, organisés par catégories et mieux répartis sur la page.
