@@ -61,3 +61,9 @@ V8.3.2
 - Examen blanc complet ajusté à 48 questions sur les 4 matières (100 minutes), deux questions par chapitre.
 - Conservation des identifiants historiques des cinq anciens chapitres mathématiques : nombres, fractions, proportion, géométrie et données. Le chapitre proportionnalité est remplacé par le chapitre plus large grandeurs, mesures et proportionnalité, en conservant l’identifiant historique `proportion` pour préserver les progressions.
 - Aucune modification du schéma Supabase ni de la configuration du projet.
+
+## 9.1.0 – Refonte pédagogique et interface Mathématiques
+- Refonte visuelle des parcours matières : domaines mieux hiérarchisés, cartes structurées et états de progression visibles.
+- Ajout d’étiquettes de priorité CE1D à la théorie et aux questions de mathématiques, avec légende et avertissement sur leur caractère estimatif.
+- Ajout d’exercices à réponse numérique libre dans les neuf modules de mathématiques, avec correction et tolérance de saisie.
+- Compatibilité des réponses numériques avec les évaluations chronométrées et les examens blancs.
