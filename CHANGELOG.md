@@ -1,3 +1,21 @@
+# V10.47.0 — Suppression de la tuile Sciences en double
+
+- Correction de `renderExamChoices()` : Sciences était généré une première fois par la boucle générique des matières, puis ajouté une seconde fois avec ses choix de formats.
+- La boucle générique ignore maintenant `sci` ; la carte dédiée Sciences reste seule et conserve les boutons Entraînement (15 questions) et Examen blanc (30 questions).
+- Les cartes Français, Mathématiques, Néerlandais et Examen complet CE1D ne sont pas modifiées. Aucun changement de données, de scores, de progressions ou de Supabase.
+
+# V10.46.0 — Relecture grammaire, conjugaison et orthographe
+
+- `conjugaison-q005` : la consigne « Hier, nous … au musée » ne précisait pas le genre du groupe sujet. Comme le choix attendu était « sommes allés », la question précise désormais qu’il s’agit d’un groupe de garçons ; l’explication rappelle l’accord du participe passé avec le sujet lorsque l’auxiliaire est être.
+- Relecture ciblée des 23 questions de grammaire, 23 de conjugaison et 23 d’orthographe : les autres réponses et explications examinées ne présentaient pas d’erreur certaine nécessitant une modification. Les points dépendant du contexte grammatical ou d’une formulation à discuter sont consignés dans le rapport.
+- Aucun changement des points, des tentatives, des progressions ou du schéma Supabase.
+
+# V10.45.0 — Relecture de la compréhension à l’écoute
+
+- `fr-ecoute-q026-2` : reformulation de la question « Comment les échanges sont-ils suivis ? », qui présupposait un suivi alors que le script précise qu’aucun emprunt n’est enregistré. La question demande maintenant ce que le message indique au sujet de l’enregistrement des emprunts. Le corrigé (réponse : aucun emprunt n’est enregistré) et les choix restent cohérents.
+- Relecture ciblée des scripts d’écoute associés aux séries examinées : les réponses contrôlées correspondent aux informations des scripts. Les autres points à valider sont consignés dans le rapport d’audit.
+- Aucun changement des points, des tentatives, des progressions ou du schéma Supabase.
+
 # V10.44.0 — Relecture pédagogique ciblée du français
 
 - `fr-orthographe-q020` : précision de l’explication sur la formation de « malheureusement » (féminin « malheureuse » + suffixe `-ment`). La réponse attendue reste inchangée.
