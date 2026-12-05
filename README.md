@@ -1,3 +1,11 @@
+## Correctif V10.5.3 — Synchronisation et affichage des espaces élève
+
+- Une demande de synchronisation simultanée attend désormais la requête en cours au lieu de retourner immédiatement. Cela évite qu'une connexion élève poursuive son initialisation avant le chargement effectif du profil.
+- Les vues « Mes matières », « Mes réussites », « Mes progrès » et « Examens blancs » sont réactualisées à leur ouverture à partir du profil actuellement sélectionné. Cela fiabilise notamment le retour vers le profil enfant depuis l'espace parent.
+- Aucun changement de schéma SQL, de politique RLS, de fonction Supabase ou de donnée distante n'est requis par ce correctif.
+- La version, le manifeste et le cache du service worker sont synchronisés en 10.5.3.
+- À vérifier après déploiement : connexion élève par code/PIN, ouverture parentale, sélection d'un enfant, affichage des matières et des badges, puis actualisation du navigateur.
+
 ## Version 10.4.0 — Solides et géométrie dans l’espace
 
 - 227 exercices de mathématiques au total.

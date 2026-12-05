@@ -1,3 +1,10 @@
+## V10.5.3 — Correctif synchronisation et vues élève
+
+- Les appels concurrents à la synchronisation partagent désormais la même promesse ; une connexion élève attend la fin du chargement du profil au lieu de recevoir un retour prématuré.
+- Réactualisation des matières, réussites, progrès et examens à chaque ouverture de ces vues, notamment après sélection d'un profil enfant depuis l'espace parent.
+- Aucun changement Supabase/SQL et aucune suppression de données.
+- Mise à jour de VERSION.txt, README.md, CHANGELOG.md, du manifeste et du cache applicatif.
+
 # Changelog
 
 ## V10.5.0 — Problèmes multi-étapes et barèmes partiels
