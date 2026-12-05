@@ -1,4 +1,14 @@
-# Cap CE1D 2027 — Version 10.17.0
+# Cap CE1D 2027 — Version 10.18.0
+
+## V10.18.0 — Consolidation des langues modernes (néerlandais)
+
+- Passage de 5 à **10 chapitres et 226 activités** en néerlandais, couvrant les cinq compétences CE1D : compréhension à l’audition, compréhension à la lecture, expression écrite, expression orale sans interaction et expression orale en interaction.
+- Répartition : **87 QCM (38.5 %)**, 50 réponses construites, 68 productions rédigées avec barème et 21 associations.
+- Ajout de 30 activités d’audition avec messages originaux lus par la synthèse vocale du navigateur ; la transcription se débloque après deux écoutes. La disponibilité d’une voix néerlandaise dépend de l’appareil. Les pistes audio officielles ne sont pas redistribuées.
+- Ajout de textes fonctionnels, de productions écrites de 60 mots ou plus, de préparations à l’oral et de jeux de rôle inspirés des situations récentes du CE1D. Les tâches orales sont préparées par écrit puis prononcées par l’élève ; aucune reconnaissance vocale ni notation de la prononciation n’est intégrée.
+- Examen blanc écrit de 22 questions : 10 d’audition, 10 de lecture et 2 productions écrites d’au moins 60 mots, en deux blocs de 100 et 50 minutes avec pause. L’oral reste entraîné séparément. Le barème est propre aux questions sélectionnées.
+- Extension de la fonction Edge `correct-writing` aux productions en néerlandais A2- ; retour en français, critères et score indicatif. Déploiement de la fonction mise à jour et clé OpenAI côté serveur requis.
+- Aucune migration SQL, aucun changement de schéma Supabase et aucune remise à zéro de progression. Voir `AUDIT_PEDAGOGIQUE_LANGUES_MODERNES.md`.
 
 ## V10.17.0 — Consolidation pédagogique des Sciences
 

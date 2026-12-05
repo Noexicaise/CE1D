@@ -127,9 +127,9 @@ Exécuter à nouveau `supabase-v8.1-communication.sql` dans SQL Editor. Cette r�
 Aucune nouvelle migration SQL n’est requise pour V8.2.0. La réinitialisation du PIN réutilise l’Edge Function `student-access` déjà déployée et l’action `set_pin`. Le tableau de bord parent actualise désormais ses données depuis le profil actif lors d’un changement d’enfant. Conserve impérativement ton fichier `supabase-config.js` existant et la fonction Edge `student-access` déjà déployée.
 
 
-## Activation facultative de la correction IA des productions françaises (V10.16.0)
+## Activation facultative de la correction IA des productions françaises et néerlandaises (V10.18.0)
 
-Cette fonction est indépendante des tables de progression et ne nécessite **aucune migration SQL**. Elle utilise une fonction Edge Supabase qui conserve la clé OpenAI côté serveur.
+Cette fonction est indépendante des tables de progression et ne nécessite **aucune migration SQL**. Elle utilise la fonction Edge `correct-writing` fournie dans `supabase/functions/correct-writing/index.ts`. La même fonction prend en charge les productions en français et en néerlandais (A2-), sans migration SQL.
 
 1. Vérifie que le projet Supabase est bien lié au dépôt (`supabase link --project-ref ...`).
 2. Ajoute la clé API OpenAI comme secret Supabase, jamais dans `supabase-config.js` ni dans le code du navigateur :
@@ -138,7 +138,7 @@ Cette fonction est indépendante des tables de progression et ne nécessite **au
 supabase secrets set OPENAI_API_KEY="ta-cle-api"
 ```
 
-3. Déploie la fonction avec la vérification JWT activée (comportement par défaut) :
+3. Déploie la fonction mise à jour avec la vérification JWT activée (comportement par défaut). Cela remplace la version précédente et ajoute l’évaluation du néerlandais :
 
 ```bash
 supabase functions deploy correct-writing
@@ -150,8 +150,14 @@ supabase functions deploy correct-writing
 supabase secrets set OPENAI_MODEL="gpt-4o-mini"
 ```
 
-5. Connecte-toi avec un compte parent dans l’application, puis teste une production d’écriture. L’application demande une confirmation avant de transmettre le texte. La fonction refuse les appels non authentifiés grâce à la vérification JWT de Supabase.
+5. Facultatif : limite les appels du navigateur à ton domaine en définissant `APP_ORIGIN` avec l’origine exacte de l’application :
 
-**Données et limites :** le texte et la consigne sont transmis à l’API OpenAI pour obtenir un retour formatif. Ne pas inclure de nom, d’adresse ou d’autre donnée personnelle. Consulte les règles de confidentialité et de conservation du compte API utilisé. Le score proposé par l’IA est indicatif, peut comporter des erreurs et ne remplace pas l’évaluation humaine. Les frais d’utilisation de l’API sont à la charge du titulaire du compte OpenAI ; surveille les limites et la consommation dans son tableau de bord.
+```bash
+supabase secrets set APP_ORIGIN="https://ton-domaine.example"
+```
+
+6. Connecte-toi avec un compte parent dans l’application, puis teste une production en français et une en néerlandais. L’application demande une confirmation avant de transmettre le texte. La fonction vérifie la session Supabase et refuse les appels non authentifiés.
+
+**Données et limites :** le texte et la consigne sont transmis à l’API OpenAI pour obtenir un retour formatif. Ne pas inclure de nom, d’adresse ou d’autre donnée personnelle. Consulte les règles de confidentialité et de conservation du compte API utilisé. Pour le néerlandais, le texte est évalué en néerlandais au niveau A2- ; le retour est rédigé en français. Le score proposé par l’IA est indicatif, peut comporter des erreurs et ne remplace pas l’évaluation humaine. Les frais d’utilisation de l’API sont à la charge du titulaire du compte OpenAI ; surveille les limites et la consommation dans son tableau de bord.
 
 Si la fonction n’est pas déployée, si le secret manque ou si l’élève ne dispose pas d’une session parent authentifiée, la correction IA n’est pas disponible ; l’exercice et l’auto-évaluation par grille restent utilisables.
