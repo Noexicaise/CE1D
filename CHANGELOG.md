@@ -1,3 +1,13 @@
+## V10.27.0 — Approfondissement pédagogique ciblé
+
+- 18 sections guidées supplémentaires : une dans chacun des 8 chapitres de sciences et des 10 chapitres de néerlandais. Les sciences comptent désormais 6 ou 7 sections par chapitre ; le néerlandais en compte 5.
+- Sciences : protocoles expérimentaux, classification, lecture de graphiques, transferts d’énergie, fonctions des organes, cycle de l’eau, équilibre des écosystèmes et lecture des traces du passé.
+- Néerlandais : consolidation de la langue en contexte, avec toutes les explications en français et des exemples néerlandais traduits.
+- La recherche de chapitre parcourt désormais aussi le contenu des leçons et leurs aides méthodologiques.
+- Filtre complémentaire par difficulté des activités (découverte, application, approfondissement).
+- L’audit pédagogique exige désormais 350 mots cumulés, 5 sections guidées et 8 activités comme repères minimaux de structure.
+- Aucun changement de schéma Supabase, aucune migration, aucune remise à zéro et aucune réécriture des résultats.
+
 ## V10.26.0 — Illustrations pédagogiques dans les 35 chapitres
 
 - Supports visuels SVG ajoutés aux 35 chapitres des quatre matières.
