@@ -1,3 +1,13 @@
+# Changelog
+
+## V10.5.0 — Problèmes multi-étapes et barèmes partiels
+
+- 12 problèmes originaux à réponse rédigée répartis dans les chapitres de mathématiques.
+- Corrigés détaillés, étapes de calcul et vérifications explicites.
+- Auto-évaluation critériée permettant d’attribuer les points partiels.
+- Score partiel comptabilisé dans le résultat de l’entraînement.
+- Archive de déploiement sans script de génération Python.
+
 ## 10.4.0 — 5 décembre 2026
 
 - Renforcement du chapitre Solides : 10 exercices supplémentaires, soit 32 questions.

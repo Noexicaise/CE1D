@@ -342,3 +342,8 @@ La matière Mathématiques a été reconstruite autour de neuf chapitres corresp
 ## Version 10.3.0 — Renforcement géométrie
 - 10 nouveaux exercices : constructions contraintes, triangles, quadrilatères, diagonales, inégalité triangulaire et Pythagore.
 - Métadonnées Socles conservées sur chaque nouvel exercice.
+
+
+## V10.5.0 — Réponses rédigées
+
+Les exercices de type « réponse rédigée » demandent à l’élève de présenter sa démarche. Après rédaction, l’élève compare son travail au corrigé détaillé et coche les critères effectivement réussis. Chaque critère vaut un nombre de points défini ; les points partiels sont comptabilisés dans le score. Cette auto-évaluation accompagne l’apprentissage et ne remplace pas une correction externe en situation d’examen.
