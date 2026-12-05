@@ -1,4 +1,19 @@
-# Cap CE1D 2027 — Version 10.42.0
+# Cap CE1D 2027 — Version 10.44.0
+
+## V10.44.0 — Relecture pédagogique ciblée du français
+
+- Correction de l’explication de `fr-orthographe-q020` : « malheureusement » est formé sur le féminin « malheureuse » auquel s’ajoute `-ment`.
+- Relecture ciblée des 8 chapitres de français et contrôle des barèmes des productions écrites.
+- Les points discutables, notamment la distinction entre témoignage et fait observé dans `lecture-q009`, sont consignés dans `AUDIT_PEDAGOGIQUE_FRANCAIS_V10.44.0.md` plutôt que modifiés sans certitude.
+
+
+## V10.43.0 — Harmonisation graphique de l’écran des examens blancs
+
+- Alignement des cartes d’examens : contenu ancré en haut, espacements et hauteurs harmonisés, marges de grille cohérentes.
+- La carte Sciences reprend la même présentation que les autres matières et propose clairement l’entraînement de 15 questions ainsi que le format long de 30 questions.
+- La carte « Examen blanc complet CE1D » affiche désormais un appel à l’action visible.
+- Les libellés des boutons peuvent revenir à la ligne proprement sans déformer les cartes. Aucun contenu de progression ni schéma Supabase modifié.
+
 
 ## V10.42.0 — Correctif bloquant : rétablissement de l’accès aux mathématiques
 

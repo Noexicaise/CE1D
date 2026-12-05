@@ -1,3 +1,17 @@
+# V10.44.0 — Relecture pédagogique ciblée du français
+
+- `fr-orthographe-q020` : précision de l’explication sur la formation de « malheureusement » (féminin « malheureuse » + suffixe `-ment`). La réponse attendue reste inchangée.
+- Relecture ciblée des 8 chapitres de français et contrôle des barèmes des productions écrites ; aucun autre changement de contenu sans erreur certaine identifiée.
+- Ajout du rapport `AUDIT_PEDAGOGIQUE_FRANCAIS_V10.44.0.md`, qui distingue la correction certaine des points à faire valider par un enseignant.
+- Aucun changement Supabase, aucune migration et aucune réinitialisation des progressions.
+
+# V10.43.0 — Harmonisation graphique de l’écran des examens blancs
+
+- Cartes de matières alignées en haut et espacements harmonisés dans la grille des examens.
+- Sciences présente les formats entraînement (15 questions) et examen long (30 questions), avec une carte cohérente avec les autres matières.
+- Ajout d’un appel à l’action visible sur la carte de l’examen complet CE1D.
+- Aucun changement des données, des scores, des progressions ou de Supabase.
+
 # V10.42.0 — Correctif bloquant : rétablissement de l’accès aux mathématiques
 
 - `priorityForChapter()` appelait `mathPriority()`, fonction inexistante ; la table déclarée `MATH_PRIORITY` est maintenant utilisée directement.
