@@ -1,4 +1,18 @@
-# Cap CE1D 2027 — Version 10.18.0
+# Cap CE1D 2027 — Version 10.19.1
+
+## V10.19.1 — Diagnostic de la correction IA
+
+- Affichage du message détaillé renvoyé par la fonction Edge en cas d’échec de la correction IA.
+- Journalisation serveur du statut et de la cause technique, sans enregistrer le texte de l’élève ni la clé API.
+- Redéploiement de `correct-writing` nécessaire ; aucune migration SQL ni réinitialisation.
+
+## V10.19.0 — Audit transversal des réussites
+
+- Audit parental des 35 compétences des quatre matières. Inclusion/retrait, seuil de 75 % ou 85 %, minimum de 2 ou 3 tentatives.
+- Réussite confirmée calculée sur les trois dernières tentatives, pondérées en faveur de la plus récente.
+- Section élève « Compétences reconnues », distincte des badges de motivation. Gestion parentale des badges : masquer/réactiver, ajouter des réussites personnalisées et les supprimer.
+- Paramètres enregistrés dans la progression du profil et conservés lors de la synchronisation. Aucune migration SQL ni remise à zéro.
+- Détails : `AUDIT_REUSSITES_TRANSVERSAL.md`.
 
 ## V10.18.0 — Consolidation des langues modernes (néerlandais)
 

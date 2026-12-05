@@ -161,3 +161,14 @@ supabase secrets set APP_ORIGIN="https://ton-domaine.example"
 **Données et limites :** le texte et la consigne sont transmis à l’API OpenAI pour obtenir un retour formatif. Ne pas inclure de nom, d’adresse ou d’autre donnée personnelle. Consulte les règles de confidentialité et de conservation du compte API utilisé. Pour le néerlandais, le texte est évalué en néerlandais au niveau A2- ; le retour est rédigé en français. Le score proposé par l’IA est indicatif, peut comporter des erreurs et ne remplace pas l’évaluation humaine. Les frais d’utilisation de l’API sont à la charge du titulaire du compte OpenAI ; surveille les limites et la consommation dans son tableau de bord.
 
 Si la fonction n’est pas déployée, si le secret manque ou si l’élève ne dispose pas d’une session parent authentifiée, la correction IA n’est pas disponible ; l’exercice et l’auto-évaluation par grille restent utilisables.
+
+
+### Diagnostic des erreurs IA (V10.19.1)
+
+Après mise à jour de l’application, redéploie la fonction pour activer les messages de diagnostic :
+
+```bash
+supabase functions deploy correct-writing
+```
+
+En cas d’échec, l’application affichera désormais le message serveur (par exemple secret `OPENAI_API_KEY` manquant, session invalide ou refus de l’API OpenAI avec son statut HTTP). Les détails sont également visibles dans les journaux de la fonction Edge. Le texte de l’élève et la clé API ne sont pas écrits dans les journaux.

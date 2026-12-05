@@ -1,3 +1,20 @@
+## V10.19.1 — Diagnostic de la correction IA
+
+- Amélioration du diagnostic des erreurs de correction IA : l’application lit désormais le message renvoyé par la fonction Edge au lieu d’afficher uniquement « Edge Function returned a non-2xx status code ».
+- La fonction Edge distingue les erreurs de configuration, les refus de l’API OpenAI et les erreurs internes ; elle journalise le statut et le message technique sans journaliser le texte de l’élève ni la clé API.
+- Aucun changement de schéma Supabase, aucune migration et aucune remise à zéro. **La fonction Edge `correct-writing` doit être redéployée** pour bénéficier des diagnostics côté serveur.
+
+## V10.19.0 — Audit transversal des réussites
+
+- Ajout d’un audit parental des **35 compétences/champs de révision** des quatre matières (Français 8, Mathématiques 9, Sciences 8, Néerlandais 10).
+- Chaque compétence peut être incluse ou retirée du suivi des réussites, avec un seuil réglable à **75 % ou 85 %** et un minimum de **2 ou 3 tentatives**. Le retrait du suivi ne supprime aucune question ni aucun résultat.
+- Harmonisation de la maîtrise : calcul pondéré sur les **trois dernières tentatives**, avec davantage de poids pour la plus récente ; une réussite n’est confirmée qu’après le nombre minimal d’essais et l’atteinte du seuil choisi.
+- Ajout dans l’espace élève d’une section « Compétences reconnues », distincte des badges de motivation. Les badges « maîtrise confirmée » tiennent désormais compte des critères actifs.
+- Gestion parentale des badges : masquer/réactiver les badges prédéfinis, créer des réussites personnalisées (exercices, moyenne, matière, jours actifs, examens) et supprimer les objectifs personnalisés.
+- Correction de deux références de codes matière dans les badges Sciences et Langues modernes (`sci` et `nl`), qui empêchaient leur décompte correct. Correction de l’affichage du chapitre prioritaire dans le bilan imprimable.
+- Les critères personnalisés sont stockés dans l’objet de progression du profil et préservés lors de la fusion locale/Supabase. **Aucune migration SQL et aucune réinitialisation de données**.
+- Voir `AUDIT_REUSSITES_TRANSVERSAL.md` pour la méthode, les limites et les contrôles.
+
 ## V10.18.0 — Consolidation des langues modernes (néerlandais)
 
 - Passage de 5 à **10 chapitres et 226 activités** en néerlandais, couvrant les cinq compétences CE1D : compréhension à l’audition, compréhension à la lecture, expression écrite, expression orale sans interaction et expression orale en interaction.
