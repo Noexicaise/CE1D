@@ -1,3 +1,25 @@
+## Version 9.4.0 — Refonte des tuiles et théorie enrichie
+- Correction du conteneur de domaines qui héritait à tort de la grille de cartes `chapter-grid`, cause du chevauchement visible sur la page Matières.
+- Grille de modules stabilisée avec colonnes `minmax(0,1fr)`, largeur maximale, retours à la ligne et adaptation mobile.
+- Nouvelle bannière de leçon inspirée de la référence fournie : code du module, numéro, titre, pastilles thématiques colorées et priorité CE1D.
+- Développement pédagogique des neuf chapitres : explications structurées, exemples guidés, pièges fréquents, méthodes et mini-questions interactives avec feedback.
+- Contenus enrichis inclus dans les fiches imprimables.
+- Questions conservées à l'identique (141 au total) pour isoler et valider cette évolution de l'interface et de la théorie.
+- Version, README et cache service worker synchronisés.
+
+## Version 9.3.0 — Mathématiques : tableaux interactifs
+- Ajout de six exercices à tableau multi-cellules dans MATH-04, MATH-06 et MATH-08.
+- Correction automatique des cellules numériques avec tolérance décimale.
+- Ajout de schémas SVG pour les coordonnées et la lecture d'un diagramme statistique.
+- Prise en charge du nouveau format dans les entraînements et les examens chronométrés.
+- Mise à jour de VERSION.txt, README.md et du cache du service worker.
+
+
+## Version 9.2.0 — Mathématiques : formats de réponse variés
+- Ajout de 18 activités originales dans les 9 modules de mathématiques : sélection multiple et réponse construite.
+- Le moteur corrige désormais les réponses QCM, numériques, textuelles normalisées et les sélections multiples, dans les entraînements et les examens chronométrés.
+- Les fiches imprimables présentent les nouvelles questions avec des cases à cocher ou des espaces de réponse.
+- Conservation de la structure V9.1.0, des priorités CE1D et des fonctionnalités des autres matières.
 # Journal des modifications
 
 ## V8.3.3

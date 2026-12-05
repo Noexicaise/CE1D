@@ -1,3 +1,39 @@
+# Cap CE1D 2027
+
+## Version 9.4.0 — Refonte des tuiles et leçons de mathématiques
+
+- Correction de la structure de la page Matières : le conteneur `#chapters` ne réutilise plus la grille des cartes, ce qui supprimait le placement accidentel des domaines en colonnes imbriquées.
+- Mise en page responsive des neuf modules : colonnes `minmax(0, 1fr)`, cartes à largeur contrainte, contenu autorisé à revenir à la ligne et bascule en une colonne sur petit écran.
+- Refonte de l’en-tête de chaque leçon : nomenclature explicite MATH-01 à MATH-09, numéro de leçon, titre, notions-clés en pastilles colorées et repère de priorité CE1D.
+- Enrichissement des neuf cours avec des explications pas à pas, exemples guidés, erreurs fréquentes, conseils de méthode et mini-vérifications interactives.
+- Les nouveaux contenus sont également repris dans les fiches imprimables/PDF.
+- Aucun changement aux 141 questions de mathématiques de la V9.3.0 dans cette livraison : l'enrichissement des exercices constitue l'étape suivante.
+- Mise à jour de `VERSION.txt`, `README.md`, `CHANGELOG.md` et du cache du service worker.
+
+### Mise à jour
+1. Décompresser l’archive et remplacer les fichiers de l’application.
+2. Conserver votre `supabase-config.js` propre à votre installation si sa configuration diffère.
+3. Déployer le contenu du dossier `CE1D-main` sur la branche publiée (par exemple `main` pour GitHub Pages).
+4. Recharger l’application. Le cache du service worker est renouvelé par la version 9.4.0.
+5. Aucune migration SQL Supabase n’est requise.
+
+---
+
+## Version 9.3.0 — Mathématiques : tableaux interactifs et repères visuels
+
+- Ajout de 6 exercices de type « tableau à compléter » dans les modules MATH-04, MATH-06 et MATH-08 : transformations et coordonnées, angles, proportionnalité, pourcentages, statistiques et fréquences.
+- Les exercices utilisent des champs numériques indépendants, une validation automatique des cellules et une tolérance d'arrondi pour les résultats décimaux.
+- Ajout de schémas SVG intégrés à certains énoncés (repère cartésien et diagramme en bâtons).
+- Le nouveau format est pris en charge dans les entraînements et les examens chronométrés, avec affichage des réponses attendues dans le corrigé.
+- Le parcours de mathématiques compte désormais 141 questions réparties dans les 9 chapitres MATH-01 à MATH-09.
+- Mise à jour du numéro de version, du journal des modifications et du cache du service worker afin que les navigateurs récupèrent la nouvelle version.
+
+### Mise à jour
+1. Remplacer les fichiers de l'application par ceux de cette archive en conservant le fichier `supabase-config.js` propre à votre installation.
+2. Déployer le contenu du dossier `CE1D-main` sur la branche publiée (par exemple `main` pour GitHub Pages).
+3. Recharger l'application. Le cache du service worker est renouvelé par la version 9.3.0.
+4. Aucune migration SQL Supabase n'est requise pour cette évolution pédagogique.
+
 ## V8.3.2 — Navigation et notifications des groupes
 - Sous-menu « Mes groupes » / « Messages » avec badge du nombre de messages non lus.
 - Compteur par groupe et actualisation automatique toutes les 30 secondes lorsque l'application est ouverte et visible.
