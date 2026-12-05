@@ -1,5 +1,14 @@
 # Changelog
 
+## V10.24.0 — Illustrations pédagogiques enrichies
+
+- Schémas illustrés originaux ajoutés aux leçons de sciences : écosystème, cycle de l’eau, états de la matière et relations alimentaires.
+- Visuels explicatifs ajoutés en français pour la grammaire (sujet, verbe, complément) et la conjugaison (passé, présent, futur).
+- Légendes et explications textuelles associées aux illustrations ; affichage responsive et intégration à l’export PDF.
+- Conservation des 35 cartes de synthèse, du contenu théorique approfondi, des exercices, des critères de réussite, de l’audit et des filtres avancés.
+- Aucun changement Supabase, aucune migration SQL, aucune remise à zéro ni modification des données élève.
+
+
 ## V10.23.0 — Audit pédagogique global et dernière phase de consolidation
 
 - Théorie néerlandaise enrichie dans les 10 chapitres avec explications, consignes, méthodes, pièges, indices et corrections en français ; exemples néerlandais conservés et traduits.

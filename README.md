@@ -1,4 +1,13 @@
-# Cap CE1D 2027 — Version 10.23.0
+# Cap CE1D 2027 — Version 10.24.0
+
+## V10.24.0 — Illustrations scientifiques et repères visuels enrichis
+
+- Ajout de schémas illustrés originaux dans les leçons de sciences : écosystème, cycle de l’eau, états et changements d’état, relations alimentaires.
+- Ajout de visuels explicatifs en français : analyse d’une phrase (sujet, verbe, complément) et frise passé / présent / futur.
+- Les schémas sont accompagnés d’une légende et d’une explication en français ; les couleurs sont doublées de libellés pour rester compréhensibles et accessibles.
+- Les cartes de synthèse, les explications détaillées, les exemples guidés, les pièges, les méthodes et les pauses actives sont conservés.
+- Les illustrations sont intégrées aux fiches de révision imprimables.
+- Aucun changement des banques d’exercices, des critères de réussite, des filtres, de Supabase ou des données de progression.
 
 ## V10.23.0 — Audit pédagogique global, cours de néerlandais et filtres avancés
 
