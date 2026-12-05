@@ -1,3 +1,9 @@
+# Cap CE1D 2027 — Version 10.5.4
+
+Correctif ciblé : séparation explicite des matières pédagogiques et des métadonnées de taxonomie. La taxonomie n’est plus parcourue comme une matière dans les calculs de progression, statistiques, réussites et examens. Les données de progression et d’usage sont normalisées à leur lecture afin de tolérer les collections absentes dans d’anciens profils ou dans une réponse cloud partielle.
+
+Aucune migration Supabase n’est nécessaire pour cette version.
+
 ## Correctif V10.5.3 — Synchronisation et affichage des espaces élève
 
 - Une demande de synchronisation simultanée attend désormais la requête en cours au lieu de retourner immédiatement. Cela évite qu'une connexion élève poursuive son initialisation avant le chargement effectif du profil.

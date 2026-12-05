@@ -1,3 +1,10 @@
+## V10.5.4 — Correctif des collections de matières et du profil élève
+
+- Correction de l’origine de l’erreur `reduce` pendant la connexion élève : l’objet `taxonomy` était parcouru comme s’il s’agissait d’une matière et ne possède pas de collection `chapters`.
+- Introduction d’une liste explicite des quatre matières réelles (français, mathématiques, sciences et néerlandais) pour les statistiques, les badges, les examens et les bilans.
+- Normalisation défensive des données de progression et d’usage chargées depuis le stockage local ou Supabase : `attempts`, `chapters`, `examHistory` et `sessions` disposent toujours de structures compatibles.
+- Aucun changement de schéma SQL, aucune modification requise dans Supabase et aucune suppression de données.
+
 ## V10.5.3 — Correctif synchronisation et vues élève
 
 - Les appels concurrents à la synchronisation partagent désormais la même promesse ; une connexion élève attend la fin du chargement du profil au lieu de recevoir un retour prématuré.
