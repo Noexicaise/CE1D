@@ -1,3 +1,14 @@
+## V10.6.0 — Examens blancs multi-formats et tableau de bord statistique
+
+- Refonte de la sélection des questions d’examen : couverture des chapitres, alternance des formats disponibles et limitation des répétitions de QCM lorsque la banque propose d’autres modalités.
+- Les examens de mathématiques intègrent désormais plus systématiquement les réponses numériques, réponses construites, tableaux, choix multiples et constructions géométriques présents dans la banque.
+- Les examens blancs complets sélectionnent deux questions par chapitre en privilégiant la diversité des types d’exercice disponibles.
+- Intégration du barème critérié dans les examens pour les réponses rédigées : auto-évaluation guidée et attribution de points partiels, avec détail dans le corrigé final.
+- Enregistrement des types d’exercices dans l’historique pour alimenter les statistiques futures.
+- Nouveau tableau de bord visuel : couverture réelle par matière, temps de travail par matière, diversité des formats travaillés et repères de régularité. Les anciennes tentatives sans détail de type restent prises en compte lorsqu’une question peut être identifiée.
+- Pied de page, VERSION.txt, README.md, CHANGELOG.md, manifeste et cache du service worker alignés sur la version 10.6.0.
+- Aucun changement de schéma Supabase et aucune suppression de données.
+
 ## V10.5.4 — Correctif des collections de matières et du profil élève
 
 - Correction de l’origine de l’erreur `reduce` pendant la connexion élève : l’objet `taxonomy` était parcouru comme s’il s’agissait d’une matière et ne possède pas de collection `chapters`.

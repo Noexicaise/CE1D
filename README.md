@@ -1,4 +1,17 @@
-# Cap CE1D 2027 — Version 10.5.4
+# Cap CE1D 2027 — Version 10.6.0
+
+## V10.6.0 — Examens blancs multi-formats et statistiques
+
+Les examens blancs sélectionnent désormais les questions en couvrant les chapitres et en diversifiant les formats réellement présents dans la banque. En mathématiques, cela permet de faire apparaître plus régulièrement les réponses numériques, réponses construites, tableaux, choix multiples et constructions géométriques, en plus des QCM. Les examens blancs complets couvrent les chapitres des quatre matières et privilégient les formats alternatifs lorsqu’ils existent dans le chapitre.
+
+Les questions de type « réponse rédigée » avec barème critérié proposent une auto-évaluation guidée pendant l’examen. Les points partiels sont comptabilisés et explicités dans le corrigé.
+
+La page « Mes progrès » comprend maintenant des graphiques de couverture des questions par matière, de temps consacré à chaque matière et de répartition des types d’exercices. Les types sont enregistrés pour les nouvelles tentatives ; les anciennes tentatives sont classées lorsque leur index de question permet de retrouver le format d’origine.
+
+Les filtres avancés ne sont pas encore activés : les métadonnées existantes sont conservées afin de les rendre disponibles après consolidation des quatre matières.
+
+Aucun changement Supabase/SQL n’est requis. Les données existantes sont conservées.
+
 
 Correctif ciblé : séparation explicite des matières pédagogiques et des métadonnées de taxonomie. La taxonomie n’est plus parcourue comme une matière dans les calculs de progression, statistiques, réussites et examens. Les données de progression et d’usage sont normalisées à leur lecture afin de tolérer les collections absentes dans d’anciens profils ou dans une réponse cloud partielle.
 
