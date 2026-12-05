@@ -1,3 +1,14 @@
+## V10.15.0 — Consolidation pédagogique du français
+
+- Passage de 5 à 8 chapitres français et enrichissement à 199 exercices originaux.
+- Ajout de compétences de compréhension à l’écoute, d’analyse de l’organisation et de la cohérence, et de lexique/vocabulaire.
+- Théorie alignée sur les Socles de compétences – niveau III, avec des exemples, méthodes et erreurs à éviter.
+- Ajout de réponses courtes et de productions écrites à barème critérié.
+- Ajout d’un examen blanc français de 40 questions en deux blocs de 100 minutes, avec pause. Les contenus d’écoute utilisent un script à faire lire à voix haute ; aucune piste audio native n’est fournie.
+- Priorité de sélection modérée aux contenus récents 2025–2026 et aux Socles ; les références explicitement anciennes 2022–2023 sont moins pondérées.
+- Aucun changement Supabase/SQL, aucune migration et aucune suppression de progression.
+- README, CHANGELOG, VERSION, pied de page, manifeste et cache service worker synchronisés.
+
 # Changelog
 
 ## V10.14.0 — Audit approfondi et fidélité des examens blancs de mathématiques

@@ -1,4 +1,18 @@
-# Cap CE1D 2027 — Version 10.14.0
+# Cap CE1D 2027 — Version 10.15.0
+
+## V10.15.0 — Consolidation pédagogique du français
+
+- Le français passe de 5 à 8 chapitres : compréhension de lecture, grammaire, conjugaison, orthographe, production écrite, compréhension à l’écoute, organisation/cohérence des textes et vocabulaire/lexique.
+- Banque française portée à 199 exercices originaux, avec réponses QCM, réponses courtes et productions écrites à auto-évaluation critériée.
+- Théorie réécrite et approfondie selon les Socles de compétences, niveau III : lecture et élaboration de significations, structures textuelles, cohérence/anaphores, unités grammaticales et lexicales, production écrite, parole et écoute.
+- Les contenus s’inspirent prioritairement des compétences et formats récents CE1D 2025–2026. Les anciennes épreuves servent de références complémentaires ; elles ne sont pas reproduites.
+- Ajout d’un examen blanc français de 40 questions en deux blocs de 100 minutes séparés par une pause : écoute et récit de fiction, puis dossier informatif et écriture. Les scripts d’écoute doivent être lus à voix haute par un adulte ou une fonction de lecture vocale ; ils ne constituent pas une piste audio native.
+- Les barèmes de production écrite sont critériés et permettent une auto-évaluation partielle ; ils ne prétendent pas remplacer une correction humaine.
+- Détail de couverture des Socles, des formats et des simulations : `AUDIT_PEDAGOGIQUE_FRANCAIS.md`.
+- Aucun changement Supabase/SQL, aucune migration, aucune suppression ou réinitialisation de données. Les autres matières et leurs contenus sont conservés.
+- VERSION, README, CHANGELOG, pied de page, manifeste et cache du service worker alignés sur 10.15.0.
+
+# Historique des versions précédentes
 
 ## V10.14.0 — Audit approfondi et fidélité des examens blancs de mathématiques
 
