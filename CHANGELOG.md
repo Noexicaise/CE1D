@@ -1,3 +1,10 @@
+## V10.28.0 — Suppression des doublons visuels
+
+- Retrait de la rangée de cartes redondante sous les schémas de synthèse.
+- Conservation des illustrations détaillées et des schémas spécifiques aux chapitres.
+- Détection de la présence visuelle fondée sur le conteneur didactique, et non uniquement sur la présence d’un SVG.
+- Aucun changement fonctionnel aux exercices, aux filtres avancés, aux critères de réussite ou à la persistance Supabase.
+
 ## V10.27.0 — Approfondissement pédagogique ciblé
 
 - 18 sections guidées supplémentaires : une dans chacun des 8 chapitres de sciences et des 10 chapitres de néerlandais. Les sciences comptent désormais 6 ou 7 sections par chapitre ; le néerlandais en compte 5.

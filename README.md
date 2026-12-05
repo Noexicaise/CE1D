@@ -1,8 +1,15 @@
-# Cap CE1D 2027 — Version 10.27.0
+# Cap CE1D 2027 — Version 10.28.0
+
+## V10.28.0 — Nettoyage des doublons visuels
+
+- Suppression de la seconde rangée de cartes qui répétait les mêmes étapes déjà présentes dans le schéma principal de chaque leçon.
+- Conservation des schémas spécifiques, des illustrations SVG générées, des légendes et des conseils pédagogiques.
+- Audit visuel ajusté : un support `lesson-diagram` est désormais reconnu même lorsqu’il s’agit d’une illustration HTML didactique plutôt que d’un SVG.
+- Aucun changement des banques d’exercices, des critères de réussite, des filtres, de Supabase ou des données élève.
 
 ## V10.27.0 — Approfondissement des cours de sciences et de néerlandais
 
-- Ajout d’une une étape guidée supplémentaire dans chacun des 8 chapitres de sciences et des 10 chapitres de néerlandais.
+- Ajout d’une étape guidée supplémentaire dans chacun des 8 chapitres de sciences et des 10 chapitres de néerlandais.
 - Explications supplémentaires sur la démarche expérimentale, les relations écologiques, les transformations de la matière, les transferts d’énergie, le corps humain, le cycle de l’eau et l’interprétation de documents scientifiques.
 - En néerlandais : conjugaison en contexte, mémorisation du vocabulaire, ordre des mots, stratégies de lecture et d’écoute, rédaction, prise de parole et interaction. Les consignes et explications restent en français.
 - Recherche avancée étendue au contenu des leçons, aux exemples, aux méthodes et aux pièges à éviter.
