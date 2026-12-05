@@ -1,3 +1,31 @@
+# V10.42.0 — Correctif bloquant : rétablissement de l’accès aux mathématiques
+
+- `priorityForChapter()` appelait `mathPriority()`, fonction inexistante ; la table déclarée `MATH_PRIORITY` est maintenant utilisée directement.
+- Ajout d’une priorité de repli pour éviter qu’un identifiant de chapitre non répertorié ne bloque l’affichage.
+- Rétablissement de l’ouverture des chapitres de mathématiques et des filtres/tri qui évaluent la priorité CE1D.
+- Aucun contenu pédagogique, exercice, corrigé, score ou progression modifié ; aucun changement Supabase. Rapport : `CORRECTIF_ACCES_MATHEMATIQUES_V10.42.0.md`.
+
+# V10.41.0 — Corrections ciblées en algèbre, géométrie et problèmes
+
+- `algebre-q011` : reformulation d’une consigne ambiguë ; la lecture attendue est désormais « le double d’un nombre, puis diminuer le résultat de 5 ».
+- `geometrie-q018` : correction de la réponse attendue de « rectangle en B » vers « rectangle en A », conformément aux coordonnées A(2 ; 1), B(7 ; 1) et C(2 ; 5).
+- `math-calcul-multi-001` : clarification de la consigne pour demander le solde restant après paiement, et non une somme « restant à payer ».
+- Ajout du rapport `AUDIT_MATHEMATIQUES_ALGEBRE_GEOMETRIE_PROBLEMES_V10.41.0.md`. Aucun changement Supabase, aucune migration et aucune réinitialisation des progressions.
+
+# V10.40.0 — Relecture des fractions, probabilités et statistiques
+
+- `fractions-q008` : retrait d’une option équivalente à la réponse attendue, afin de rendre le QCM non ambigu.
+- `probabilites-q014` : correction de la liste des bonnes réponses ; les événements « nombre pair », « nombre supérieur à 3 » et « nombre inférieur à 4 » ont chacun une probabilité de 1/2 sur un dé équilibré.
+- Ajout du rapport `AUDIT_MATHEMATIQUES_FRACTIONS_DONNEES_V10.40.0.md`.
+- Aucun changement des barèmes, des progressions ou de Supabase.
+
+# V10.39.0 — Clarification des consignes et barèmes en mathématiques
+
+- Géométrie (`geometrie-q031`) : la propriété des diagonales du losange est désormais formulée dans le cadre d’un parallélogramme.
+- Construction (`math-geo-construct-003`) : retrait des demandes de calcul et de conclusion non saisies par l’interface de construction ; le corrigé conserve l’explication complémentaire.
+- Problème (`calcul-q022-v2`) : explicitation du quotient entier et du reste (25 par groupe, 2 restants).
+- Ajout du rapport d’audit des consignes et des réponses géométriques/problèmes. Aucun changement Supabase, aucune migration et aucune réinitialisation des progressions.
+
 # V10.38.0 — Relecture des corrigés de mathématiques
 
 - Correction du corrigé de `nombres-q018` : la réponse correcte est 4 128, car 4 + 1 + 2 + 8 = 15, multiple de 3. La réponse cochée désignait auparavant 4 126.

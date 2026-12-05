@@ -1,6 +1,43 @@
-# Cap CE1D 2027 — Version 10.38.0
+# Cap CE1D 2027 — Version 10.42.0
+
+## V10.42.0 — Correctif bloquant : rétablissement de l’accès aux mathématiques
+
+- Correction de `priorityForChapter()` : le parcours mathématique appelait une fonction inexistante (`mathPriority`) alors que la table des priorités est déclarée sous le nom `MATH_PRIORITY`.
+- La fonction utilise désormais directement `MATH_PRIORITY[chapterId]`, avec une priorité de repli explicite pour tout chapitre non répertorié.
+- Le correctif rétablit l’ouverture des mathématiques et le fonctionnement des filtres/du tri par priorité, qui appellent tous cette fonction.
+- Aucun contenu, exercice, corrigé, résultat ou historique élève n’est modifié. Aucun changement Supabase, aucune migration et aucune réinitialisation.
+- Ajout du rapport `CORRECTIF_ACCES_MATHEMATIQUES_V10.42.0.md`.
+
+L’application reste en environnement de test.
 
 
+## V10.41.0 — Corrections ciblées en algèbre, géométrie et problèmes
+
+- Algèbre (`algebre-q011`) : reformulation d’une consigne ambiguë afin de distinguer clairement le double d’un nombre diminué de 5 de l’expression du double de la différence.
+- Géométrie (`geometrie-q018`) : correction du corrigé ; les coordonnées donnent un angle droit en A, et non en B.
+- Problème multi-étapes (`math-calcul-multi-001`) : clarification de la question, qui demandait une somme « restant à payer » alors que le calcul déterminait le solde positif après paiement.
+- Ajout du rapport `AUDIT_MATHEMATIQUES_ALGEBRE_GEOMETRIE_PROBLEMES_V10.41.0.md`. Aucun changement des points, des tentatives, de la progression ou du schéma Supabase.
+
+
+## V10.40.0 — Relecture des fractions, probabilités et statistiques
+
+- Fractions (`fractions-q008`) : suppression d’une deuxième proposition équivalente à la bonne réponse dans un QCM. La réponse 2/3 reste la seule réponse attendue.
+- Probabilités (`probabilites-q014`) : ajout de la troisième réponse correcte. Sur un dé équilibré, obtenir un nombre inférieur à 4 correspond aussi à 3 issues sur 6, donc à une probabilité de 1/2.
+- Contrôle ciblé des exercices de fractions, proportionnalité, pourcentages, statistiques et probabilités ; les calculs vérifiés et les limites de cette passe sont détaillés dans le rapport d’audit.
+- Aucun changement des points, des tentatives, de la progression ou du schéma Supabase ; aucune migration ni réinitialisation.
+
+L’application reste en environnement de test.
+
+
+## V10.39.0 — Clarification des consignes et barèmes en mathématiques
+
+- Géométrie (`geometrie-q031`) : reformulation de la question sur les diagonales du losange. La propriété est désormais demandée dans le cadre d’un parallélogramme, ce qui évite de demander une propriété « supplémentaire » après avoir déjà donné que les quatre côtés sont égaux.
+- Construction (`math-geo-construct-003`) : retrait de la demande de calcul de longueurs et de conclusion sur le caractère isocèle, car l’interface de réponse ne permet que de placer les trois points. Le calcul des distances reste expliqué dans le corrigé comme approfondissement, mais n’est plus présenté comme une tâche à remettre.
+- Problème (`calcul-q022-v2`) : la consigne et la réponse attendue précisent maintenant les 25 élèves par groupe et les 2 élèves restants après la division euclidienne.
+- Ajout du rapport `AUDIT_MATHEMATIQUES_GEOMETRIE_PROBLEMES_V10.39.0.md`.
+- Historique cumulatif conservé ; aucun changement Supabase, aucune migration et aucune réinitialisation des progressions.
+
+L’application reste en environnement de test.
 
 ## V10.38.0 — Relecture des corrigés de mathématiques
 
