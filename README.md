@@ -1,4 +1,15 @@
-# Cap CE1D 2027 — Version 10.16.0
+# Cap CE1D 2027 — Version 10.17.0
+
+## V10.17.0 — Consolidation pédagogique des Sciences
+
+- Passage à **8 chapitres et 151 activités Sciences**, couvrant les six domaines des Socles de compétences.
+- Ajout des domaines air/eau/sol, environnement et histoire de la vie et des sciences, jusque-là insuffisamment représentés.
+- Banque Sciences équilibrée entre **75 QCM et 76 activités non-QCM** : réponses courtes, raisonnements rédigés avec barème, associations, mises en ordre, choix multiples et tableaux numériques.
+- Les mises en ordre et associations sont mélangées ; les productions rédigées utilisent des grilles d’auto-évaluation critériées.
+- Ajout d’un examen blanc Sciences de 30 questions en deux blocs de 100 et 50 minutes, séparés par une pause, inspiré de l’organisation des épreuves officielles récentes.
+- Priorisation pédagogique fondée sur les guides de correction 2023–2026 (2026 ×5, 2025 ×4, 2024 ×3, 2023 ×2). Les domaines environnement et histoire restent couverts même sans part autonome dans les tableaux de points récents.
+- Voir `AUDIT_PEDAGOGIQUE_SCIENCES.md` pour les sources, la couverture et les limites.
+- Aucun changement de schéma Supabase, aucune migration et aucune remise à zéro de progression.
 
 ## V10.16.0 — Français : variété des réponses et correction IA facultative
 
