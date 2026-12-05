@@ -195,3 +195,11 @@ V8.3.2
 - Ajout de 10 exercices de géométrie variés, dont deux constructions sur repère avec contraintes explicites.
 - Renforcement du raisonnement sur les triangles, les quadrilatères, les diagonales et Pythagore.
 - Audit de couverture et répartition des types d’exercices recalculés.
+
+
+## V10.5.1 — Correctif connexion et démarrage (05/12/2026)
+- Suppression d’un fragment de données dupliqué et invalide placé après l’objet DATA, qui interrompait l’exécution du script principal.
+- Rétablissement de l’affichage de la carte de connexion élève sur l’écran d’accueil.
+- Raccordement explicite des deux boutons d’accès parent à l’ouverture de la connexion parentale.
+- Pied de page synchronisé sur la version 10.5.1.
+- Incrément du cache du service worker pour forcer le renouvellement des fichiers.

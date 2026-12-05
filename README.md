@@ -347,3 +347,6 @@ La matière Mathématiques a été reconstruite autour de neuf chapitres corresp
 ## V10.5.0 — Réponses rédigées
 
 Les exercices de type « réponse rédigée » demandent à l’élève de présenter sa démarche. Après rédaction, l’élève compare son travail au corrigé détaillé et coche les critères effectivement réussis. Chaque critère vaut un nombre de points défini ; les points partiels sont comptabilisés dans le score. Cette auto-évaluation accompagne l’apprentissage et ne remplace pas une correction externe en situation d’examen.
+
+
+Correctif V10.5.1 : cette livraison corrige le chargement du script principal, rétablit les accès élève et parent depuis l’écran d’accueil et synchronise la version affichée. Après déploiement, recharger l’application sans cache si elle était déjà installée.
