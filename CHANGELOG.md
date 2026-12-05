@@ -1,3 +1,14 @@
+## Version 9.5.0 — Taxonomie et étiquettes filtrables
+
+- Mise en place d'un référentiel de taxonomie versionné (`DATA.taxonomy`) avec huit dimensions : matière, domaine, thème, niveau, priorité CE1D, type d'exercice, type de théorie et étape pédagogique.
+- Ajout de métadonnées structurées sur les 24 chapitres, les 366 questions et les sections détaillées de théorie.
+- Classification des exercices par compétence, thèmes, difficulté et format de réponse (QCM, numérique, réponse construite, choix multiples, tableau, etc.).
+- Classification des contenus théoriques par nature pédagogique : notion/vocabulaire, explication, règle/propriété, méthode, exemple guidé, erreur fréquente et élément à mémoriser.
+- Ajout de pastilles colorées sur les cartes de chapitres, les bandeaux de leçon, les sections de théorie et les questions.
+- Chaque pastille porte `data-filter-dimension` et `data-filter-value` : les futurs filtres pourront exploiter directement ces identifiants stables, sans analyser les libellés affichés.
+- Les priorités CE1D restent renseignées pour les modules mathématiques selon la classification existante ; les autres matières portent la valeur `unrated` plutôt qu'une priorité inventée.
+- Aucun filtre interactif n'est activé dans cette version : le modèle de données et les marqueurs d'interface sont préparés pour leur ajout ultérieur.
+
 ## Version 9.4.0 — Refonte des tuiles et théorie enrichie
 - Correction du conteneur de domaines qui héritait à tort de la grille de cartes `chapter-grid`, cause du chevauchement visible sur la page Matières.
 - Grille de modules stabilisée avec colonnes `minmax(0,1fr)`, largeur maximale, retours à la ligne et adaptation mobile.
