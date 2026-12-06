@@ -1,0 +1,10 @@
+﻿Famille;Réussites;Règle auditée;Source de calcul;Résultats écrits IA inclus
+Volume;Premier pas / En mouvement / Persévérant / Champion du travail / Centenaire;Nombre de questions terminées;exerciseUnits.length;Oui
+Résultats;Précision / Sans faute / Diamant / Pluie d'étoiles / Éclatant;Score individuel par question, points obtenus / possibles;exerciseUnits.percent;Oui
+Moyenne;80 % de moyenne sur 5 exercices / Polyvalent;"Moyenne pondérée par les points ; minimum 5 questions";earned / possible;Oui
+Matières;Esprit scientifique / Ami des nombres / Plume en herbe / Citoyen du monde;Nombre de questions terminées dans la matière;exerciseUnits.subject;Oui
+Récence;Solide comme un roc;8 des 10 dernières questions à >= 70 %;10 dernières unités-question;Oui
+Compétences;Connaisseur des chapitres / Maîtrise confirmée;Critères de maîtrise configurés, compétences toutes confirmées;chapterCompetency().mastered;Oui
+Régularité;Assidu / Objectif hebdo / Bâtisseur / etc.;Jours, semaines ou temps de travail;dates / usage;Sans rapport
+Examens;Premier examen / Examen remarquable / Toujours mieux;Tentatives d'examens blancs distinctes;getExamAttempts();Sans rapport
+Personnalisées;Nombre / moyenne / matière;"Nombre = questions ; moyennes pondérées par points";exerciseUnits;Oui

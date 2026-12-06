@@ -1,0 +1,80 @@
+﻿code_matiere;matiere;competency_id;questions;niveaux_et_repartition;nombre_niveaux;formats_et_repartition;nombre_formats;etapes_apprentissage;signaux
+fr;Français;fr_lecture_inferer;10;"1:4; 2:3; 3:3";3;choice:10;1;practice:10;un seul format déclaré | practice uniquement
+fr;Français;fr_lecture_justifier;4;"2:2; 3:2";2;"choice:3; written:1";2;practice:4;practice uniquement
+fr;Français;fr_lecture_coherence;9;2:9;1;"choice:8; text:1";2;practice:9;un seul niveau déclaré | practice uniquement
+fr;Français;fr_lecture_prelever;6;"1:4; 2:1; 3:1";3;choice:6;1;practice:6;un seul format déclaré | practice uniquement
+fr;Français;fr_lecture_documents;6;"2:2; 3:4";2;choice:6;1;practice:6;un seul format déclaré | practice uniquement
+fr;Français;fr_grammaire;23;"1:8; 2:11; 3:4";3;"choice:21; text:1; written:1";3;practice:23;practice uniquement
+fr;Français;fr_conj_accords;8;"1:2; 2:4; 3:2";3;"choice:7; written:1";2;practice:8;practice uniquement | 1 paire(s) lexicalement proche(s)
+fr;Français;fr_conj_formes;9;"1:5; 2:4";2;"choice:8; text:1";2;practice:9;practice uniquement
+fr;Français;fr_conj_temps;6;"2:4; 3:2";2;choice:6;1;practice:6;un seul format déclaré | practice uniquement
+fr;Français;fr_orthographe;23;"1:8; 2:10; 3:5";3;"choice:21; text:1; written:1";3;practice:23;practice uniquement
+fr;Français;fr_redaction_cohesion;6;"1:2; 2:4";2;choice:6;1;practice:6;un seul format déclaré | practice uniquement
+fr;Français;fr_redaction_organiser;10;"1:2; 2:4; 3:4";3;"choice:7; written:3";2;practice:10;practice uniquement
+fr;Français;fr_redaction_reviser;4;"2:2; 3:2";2;"choice:3; written:1";2;practice:4;practice uniquement
+fr;Français;fr_redaction_adapter;6;"1:2; 2:1; 3:3";3;"choice:3; written:3";2;practice:6;practice uniquement
+fr;Français;fr_redaction_developper;9;"1:1; 2:1; 3:7";3;"choice:2; written:7";2;practice:9;practice uniquement
+fr;Français;fr_ecoute_global;5;"1:1; 2:2; 3:2";3;choice:5;1;practice:5;un seul format déclaré | practice uniquement
+fr;Français;fr_ecoute_prelever;15;"1:2; 2:12; 3:1";3;choice:15;1;practice:15;un seul format déclaré | practice uniquement | 2 paire(s) lexicalement proche(s)
+fr;Français;fr_ecoute_strategie;5;"1:2; 2:1; 3:2";3;"choice:2; text:1; written:2";3;practice:5;practice uniquement
+fr;Français;fr_ecoute_inferer;5;"2:2; 3:3";2;"choice:4; written:1";2;practice:5;practice uniquement
+fr;Français;fr_organisation_structurer;5;"1:2; 2:3";2;choice:5;1;practice:5;un seul format déclaré | practice uniquement
+fr;Français;fr_organisation_liens;6;"1:3; 2:2; 3:1";3;"choice:4; text:1; written:1";3;practice:6;practice uniquement
+fr;Français;fr_organisation_cohesion;4;2:4;1;"choice:3; written:1";2;practice:4;un seul niveau déclaré | practice uniquement
+fr;Français;fr_vocabulaire_sens;6;"1:1; 2:3; 3:2";3;"choice:5; written:1";2;practice:6;practice uniquement
+fr;Français;fr_vocabulaire_formation;4;"1:2; 2:2";2;"choice:3; text:1";2;practice:4;practice uniquement
+fr;Français;fr_vocabulaire_intention;5;"1:2; 2:1; 3:2";3;choice:5;1;practice:5;un seul format déclaré | practice uniquement
+math;Mathématiques;math_nombres_relatifs;9;"1:3; 2:6";2;"choice:7; multi:1; numeric:1";3;practice:9;practice uniquement
+math;Mathématiques;math_numeration;10;"1:4; 2:4; 3:2";3;"choice:6; numeric:1; text:2; written:1";4;practice:10;practice uniquement
+math;Mathématiques;math_divisibilite;5;"1:1; 2:2; 3:2";3;"numeric:1; text:1; written:3";3;practice:5;practice uniquement
+math;Mathématiques;math_calcul_relatifs;10;"1:5; 2:5";2;"choice:6; numeric:2; table:1; text:1";4;practice:10;practice uniquement
+math;Mathématiques;math_calcul_operations;15;"1:2; 2:9; 3:4";3;"choice:7; justification:1; multi:1; numeric:2; written:4";5;practice:15;practice uniquement | 1 paire(s) lexicalement proche(s)
+math;Mathématiques;math_algebre_expressions;22;"1:5; 2:14; 3:3";3;"choice:14; multi:1; numeric:3; text:2; written:2";5;practice:22;practice uniquement | 9 paire(s) lexicalement proche(s)
+math;Mathématiques;math_algebre_equations;6;"1:1; 2:2; 3:3";3;"numeric:1; text:2; written:3";3;practice:6;practice uniquement
+math;Mathématiques;math_geometrie_angles;27;"1:7; 2:12; 3:8";3;"choice:10; construction:4; multi:1; numeric:2; table:1; text:6; written:3";7;practice:27;practice uniquement | 4 paire(s) lexicalement proche(s)
+math;Mathématiques;math_geometrie_figures;15;"1:1; 2:7; 3:7";3;"choice:4; construction:3; justification:1; multi:1; numeric:3; text:2; written:1";7;practice:15;practice uniquement
+math;Mathématiques;math_geometrie_transformations_reperage;9;"2:6; 3:3";2;"choice:2; construction:2; numeric:1; table:3; written:1";5;practice:9;practice uniquement
+math;Mathématiques;math_solides_reconnaissance;21;"1:5; 2:15; 3:1";3;"choice:12; multi:1; numeric:5; text:3";4;practice:21;practice uniquement | 3 paire(s) lexicalement proche(s)
+math;Mathématiques;math_solides_representations;8;"1:1; 2:5; 3:2";3;"choice:5; text:3";2;practice:8;practice uniquement
+math;Mathématiques;math_solides_mesures;5;"1:1; 2:1; 3:3";3;"numeric:2; written:3";2;practice:5;practice uniquement | 1 paire(s) lexicalement proche(s)
+math;Mathématiques;math_grandeurs_conversions;14;"1:6; 2:8";2;"choice:10; numeric:3; table:1";3;practice:14;practice uniquement
+math;Mathématiques;math_grandeurs_proportion;16;"1:1; 2:9; 3:6";3;"choice:2; multi:1; numeric:2; table:3; text:1; written:7";6;practice:16;practice uniquement | 1 paire(s) lexicalement proche(s)
+math;Mathématiques;math_grandeurs_echelles;2;"2:1; 3:1";2;written:2;1;practice:2;échantillon très faible | un seul format déclaré | practice uniquement
+math;Mathématiques;math_grandeurs_agrandissements;2;3:2;1;written:2;1;practice:2;échantillon très faible | un seul niveau déclaré | un seul format déclaré | practice uniquement
+math;Mathématiques;math_fractions_comprendre;20;"1:4; 2:13; 3:3";3;"choice:12; justification:1; multi:1; numeric:2; table:1; text:2; written:1";7;practice:20;practice uniquement
+math;Mathématiques;math_fractions_calculer;4;"2:2; 3:2";2;"text:2; written:2";2;practice:4;practice uniquement
+math;Mathématiques;math_stats_lire;24;"1:8; 2:12; 3:4";3;"choice:9; multi:1; numeric:4; table:6; text:2; written:2";6;practice:24;practice uniquement
+math;Mathématiques;math_stats_indicateurs;10;"1:1; 2:6; 3:3";3;"choice:3; justification:1; numeric:2; table:1; written:3";5;practice:10;practice uniquement | 1 paire(s) lexicalement proche(s)
+math;Mathématiques;math_stats_representer;6;"1:1; 2:4; 3:1";3;"choice:1; construction:1; justification:1; numeric:3";4;practice:6;practice uniquement
+math;Mathématiques;math_prob_hasard;11;"1:5; 2:5; 3:1";3;"choice:7; numeric:3; written:1";3;practice:11;practice uniquement | 1 paire(s) lexicalement proche(s)
+math;Mathématiques;math_prob_calculs;6;"1:2; 2:3; 3:1";3;"choice:3; multi:1; numeric:1; written:1";4;practice:6;practice uniquement
+math;Mathématiques;math_prob_evenement;4;"1:2; 2:2";2;"choice:3; text:1";2;practice:4;practice uniquement
+sci;Sciences;sci_dem_protocole;9;"1:3; 2:4; 3:2";3;"choice:6; written:3";2;practice:9;practice uniquement
+sci;Sciences;sci_dem_analyse;6;"1:1; 2:3; 3:2";3;"choice:3; matching:1; multi:1; ordering:1";4;practice:6;practice uniquement
+sci;Sciences;sci_dem_mesure;8;"1:3; 2:4; 3:1";3;"choice:4; construction:1; multi:1; text:1; written:1";5;practice:8;practice uniquement
+sci;Sciences;sci_vivant_organismes;9;"1:5; 2:4";2;"choice:8; multi:1";2;practice:9;practice uniquement
+sci;Sciences;sci_vivant_ecosystemes;9;"1:3; 2:3; 3:3";3;"choice:7; written:2";2;practice:9;practice uniquement
+sci;Sciences;sci_vivant_adaptation;6;"2:4; 3:2";2;"matching:1; ordering:1; text:2; written:2";4;practice:6;practice uniquement
+sci;Sciences;sci_matiere_etats;8;"1:4; 2:2; 3:2";3;"choice:6; text:1; written:1";3;practice:8;practice uniquement
+sci;Sciences;sci_matiere_melanges;11;"1:3; 2:5; 3:3";3;"choice:7; ordering:1; written:3";3;practice:11;practice uniquement
+sci;Sciences;sci_matiere_transformations;4;"1:1; 2:1; 3:2";3;"choice:1; matching:1; written:2";3;practice:4;practice uniquement
+sci;Sciences;sci_energie_electricite;14;"1:7; 2:4; 3:3";3;"choice:9; matching:2; written:3";3;practice:14;practice uniquement
+sci;Sciences;sci_energie_chaleur;4;"2:3; 3:1";2;"choice:3; written:1";2;practice:4;practice uniquement
+sci;Sciences;sci_energie_forces;5;"2:4; 3:1";2;"choice:2; text:1; written:2";3;practice:5;practice uniquement
+sci;Sciences;sci_corps_digestif;8;"1:3; 2:3; 3:2";3;"choice:4; matching:1; written:3";3;practice:8;practice uniquement
+sci;Sciences;sci_corps_respiration;8;"1:3; 2:4; 3:1";3;"choice:4; ordering:1; table:1; text:1; written:1";5;practice:8;practice uniquement
+sci;Sciences;sci_corps_sante;7;"1:3; 2:3; 3:1";3;"choice:5; multi:1; written:1";3;practice:7;practice uniquement
+sci;Sciences;sci_air-eau-sol;12;"1:2; 2:7; 3:3";3;"matching:2; multi:3; ordering:1; text:3; written:3";5;practice:12;practice uniquement
+sci;Sciences;sci_environnement;12;"1:2; 2:2; 3:8";3;"matching:1; multi:1; text:2; written:8";4;practice:12;practice uniquement
+sci;Sciences;sci_histoire;12;"1:4; 2:4; 3:4";3;"matching:2; multi:2; ordering:1; table:1; text:3; written:3";6;practice:12;practice uniquement
+nl;Néerlandais;nl_present;15;"1:7; 2:7; 3:1";3;"choice:12; text:3";2;practice:15;practice uniquement
+nl;Néerlandais;nl_woordenschat;15;"1:7; 2:7; 3:1";3;"choice:12; text:3";2;practice:15;practice uniquement
+nl;Néerlandais;nl_zinsbouw;15;"1:7; 2:7; 3:1";3;"choice:12; text:3";2;practice:15;practice uniquement
+nl;Néerlandais;nl_lezen;15;"1:7; 2:7; 3:1";3;"choice:12; text:3";2;practice:15;practice uniquement
+nl;Néerlandais;nl_schrijven;15;"1:7; 2:7; 3:1";3;"choice:12; text:3";2;practice:15;practice uniquement
+nl;Néerlandais;nl_luisteren;30;"1:11; 2:17; 3:2";3;"choice:5; text:10; written:15";3;practice:30;practice uniquement
+nl;Néerlandais;nl_lezen_docs;15;"1:5; 2:10";2;text:15;1;practice:15;un seul format déclaré | practice uniquement
+nl;Néerlandais;nl_lezen_vocab;21;"1:11; 2:8; 3:2";3;"choice:5; matching:16";2;practice:21;practice uniquement
+nl;Néerlandais;nl_schrijven-a2;30;"1:5; 2:25";2;"choice:5; text:5; written:20";3;practice:30;practice uniquement
+nl;Néerlandais;nl_spreken;25;"1:5; 2:20";2;"choice:5; written:20";2;practice:25;practice uniquement
+nl;Néerlandais;nl_interactie;30;"1:7; 2:23";2;"choice:7; matching:5; text:5; written:13";4;practice:30;practice uniquement

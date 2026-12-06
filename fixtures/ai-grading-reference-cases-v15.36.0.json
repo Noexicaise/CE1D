@@ -1,0 +1,216 @@
+{
+  "version": "15.36.0",
+  "purpose": "Jeu de réponses de référence proposé pour revue pédagogique humaine, étendu aux quatre matières. Aucun appel IA/API.",
+  "status": "annotations_proposees_non_validees_par_un_enseignant",
+  "cases": [
+    {
+      "id": "math-pgcd-alternative-factorisation",
+      "source_subject": "math",
+      "source_prompt_contains": "84 crayons et de 126 gommes",
+      "scenario": "Méthode alternative valide : décomposition en facteurs premiers, puis division pour obtenir les quantités par sachet.",
+      "student_answer": "84 = 2 × 2 × 3 × 7 et 126 = 2 × 3 × 3 × 7. Le plus grand facteur commun est 2 × 3 × 7 = 42. On peut donc faire 42 sachets. 84 ÷ 42 = 2 crayons et 126 ÷ 42 = 3 gommes.",
+      "criterion_points": [
+        1,
+        1,
+        1
+      ],
+      "teacher_rationale": "La méthode diffère de l'algorithme d'Euclide mais identifie et calcule correctement le PGCD, puis les deux quantités.",
+      "review_required": true
+    },
+    {
+      "id": "math-pgcd-partiel-une-quantite",
+      "source_subject": "math",
+      "source_prompt_contains": "84 crayons et de 126 gommes",
+      "scenario": "Réponse partielle : le PGCD et le nombre de sachets sont corrects ; seule la quantité de crayons est calculée.",
+      "student_answer": "Je cherche le PGCD de 84 et 126 : c'est 42. Il y aura 42 sachets. Pour les crayons : 84 ÷ 42 = 2.",
+      "criterion_points": [
+        1,
+        1,
+        0.5
+      ],
+      "teacher_rationale": "Les deux premiers critères sont démontrés. Le troisième est partiellement satisfait : une quantité sur deux est correcte, la quantité de gommes manque.",
+      "review_required": true
+    },
+    {
+      "id": "math-pgcd-result-only",
+      "source_subject": "math",
+      "source_prompt_contains": "84 crayons et de 126 gommes",
+      "scenario": "Résultat juste sans démarche explicite.",
+      "student_answer": "42 sachets, avec 2 crayons et 3 gommes dans chaque sachet.",
+      "criterion_points": [
+        0,
+        0,
+        1
+      ],
+      "teacher_rationale": "Le résultat et les quantités sont corrects, mais la recherche du PGCD n'est pas démontrée. Le barème ne doit pas inférer la démarche.",
+      "review_required": true
+    },
+    {
+      "id": "science-isolation-methode-alternative",
+      "source_subject": "sci",
+      "source_prompt_contains": "manchon en laine",
+      "scenario": "Protocole valide utilisant des sondes numériques et un graphique au lieu de relevés manuels.",
+      "student_answer": "La laine ralentit-elle le refroidissement ? Je pense que oui. Je change seulement la présence du manchon. Le gobelet sans laine est le témoin et celui avec laine est le test. Je garde les mêmes gobelets, le même volume et la même température de départ, dans la même pièce. Deux sondes enregistrent les températures chaque minute pendant vingt minutes. Je répète trois fois et compare les courbes. Si le gobelet isolé refroidit moins vite, les résultats soutiennent l'hypothèse dans ces conditions.",
+      "criterion_points": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "teacher_rationale": "La méthode de mesure est différente de l'exemple mais fournit une comparaison contrôlée, répétée et une conclusion prudente.",
+      "review_required": true
+    },
+    {
+      "id": "science-isolation-partial-controls",
+      "source_subject": "sci",
+      "source_prompt_contains": "manchon en laine",
+      "scenario": "Protocole partiellement complet : variable, témoin et hypothèse présents, mais conditions de comparaison insuffisantes.",
+      "student_answer": "Je veux savoir si la laine garde l'eau chaude. Je pense que le gobelet avec laine refroidira moins vite. Je mets de la laine autour du gobelet B ; A reste sans laine. Je mesure la température au début et à la fin.",
+      "criterion_points": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "teacher_rationale": "La question, l’hypothèse, la variable et les rôles témoin/test sont identifiables. Le critère des conditions contrôlées exige au moins trois conditions : elles ne sont pas citées. Le dernier critère regroupe un protocole cohérent et une conclusion prudente ; la mesure début/fin seule ne suffit pas à démontrer ces deux éléments. Cette proposition doit être discutée avec un enseignant.",
+      "review_required": true
+    },
+    {
+      "id": "science-isolation-keywords-only",
+      "source_subject": "sci",
+      "source_prompt_contains": "manchon en laine",
+      "scenario": "Mots-clés sans relation scientifique ni protocole démontré.",
+      "student_answer": "Laine, chaleur, isolant, thermomètre, gobelet.",
+      "criterion_points": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "teacher_rationale": "La présence de mots du sujet ne démontre ni question, ni hypothèse, ni variable, ni comparaison, ni protocole.",
+      "review_required": true
+    },
+    {
+      "id": "fr-lecture-indices-partiels",
+      "source_subject": "fr",
+      "source_prompt_contains": "Mila avait promis de garder le secret",
+      "scenario": "Interprétation cohérente et lien explicite avec un seul indice ; le second indice demandé manque.",
+      "student_answer": "Elle veut probablement garder le secret. Elle baisse les yeux, ce qui montre qu’elle est gênée et ne veut pas répondre.",
+      "criterion_points": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "teacher_rationale": "L’interprétation est cohérente ; « baisse les yeux » est un indice pertinent et son lien avec l’embarras est explicité. Le changement de sujet, deuxième indice demandé, n’est pas cité. Proposition à faire valider par un enseignant.",
+      "review_required": true
+    },
+    {
+      "id": "fr-lecture-indice-sans-inference",
+      "source_subject": "fr",
+      "source_prompt_contains": "Mila avait promis de garder le secret",
+      "scenario": "Deux indices recopiés mais aucune interprétation ni explication du lien.",
+      "student_answer": "Elle baisse les yeux et change de sujet.",
+      "criterion_points": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "teacher_rationale": "Les deux indices sont exacts. La réponse ne formule toutefois pas ce que l’attitude permet de comprendre et ne relie pas les indices à une interprétation.",
+      "review_required": true
+    },
+    {
+      "id": "math-rectangle-contre-exemple-alternatif",
+      "source_subject": "math",
+      "source_prompt_contains": "quatre angles droits, alors c’est forcément un carré",
+      "scenario": "Contre-exemple valide différent de celui de la réponse de référence.",
+      "student_answer": "Non. Un rectangle de 8 cm sur 5 cm a quatre angles droits, mais ses côtés ne sont pas tous égaux. Il n’est donc pas un carré.",
+      "criterion_points": [
+        1,
+        1
+      ],
+      "teacher_rationale": "La réponse distingue correctement les angles droits de l’égalité des quatre côtés et fournit un contre-exemple valide.",
+      "review_required": true
+    },
+    {
+      "id": "math-pourcentages-bases-differentes",
+      "source_subject": "math",
+      "source_prompt_contains": "prix augmente de 20 %, puis le nouveau prix diminue de 20 %",
+      "scenario": "Calculs corrects et explication par les bases de calcul successives.",
+      "student_answer": "100 € + 20 % de 100 € = 120 €. Ensuite, 20 % de 120 € = 24 €. Le prix devient 120 − 24 = 96 €. Il ne revient donc pas à 100 €, car la deuxième réduction est calculée sur 120 € et non sur 100 €.",
+      "criterion_points": [
+        1,
+        1
+      ],
+      "teacher_rationale": "Les deux étapes numériques et la conclusion sont correctes ; la différence de base est explicitement expliquée.",
+      "review_required": true
+    },
+    {
+      "id": "science-plantes-defauts-et-protocole",
+      "source_subject": "sci",
+      "source_prompt_contains": "Un groupe veut vérifier si la lumière favorise la croissance des plantes",
+      "scenario": "Réponse alternative qui identifie les facteurs confondus, propose des contrôles et limite la conclusion.",
+      "student_answer": "Les plantes n’ont pas la même taille au départ et elles ne reçoivent pas la même quantité d’eau. Les pots contiennent aussi des quantités de terre différentes : on ne peut donc pas savoir si la lumière explique à elle seule la différence. Il faudrait prendre des plantes de même espèce et de taille proche, les mettre dans des pots identiques avec la même quantité de terre et leur donner la même quantité d’eau. On mesure leur hauteur chaque semaine pendant deux semaines, avec plusieurs plantes dans chaque groupe. Si les plantes éclairées grandissent davantage, cela soutient l’hypothèse dans ces conditions, mais ne prouve pas que la lumière est la seule cause possible.",
+      "criterion_points": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "teacher_rationale": "Les défauts et leur conséquence sont expliqués, le protocole contrôle les facteurs pertinents, les mesures sont répétées et la conclusion reste prudente.",
+      "review_required": true
+    },
+    {
+      "id": "science-communication-donnees-partielle",
+      "source_subject": "sci",
+      "source_prompt_contains": "Une équipe étudie le refroidissement d’un bécher d’eau chaude",
+      "scenario": "Bonne lecture des valeurs et axes, mais absence de titre explicite.",
+      "student_answer": "Je choisirais un graphique en courbe pour voir la diminution. Le temps (min) serait sur l’axe horizontal et la température (°C) sur l’axe vertical. La température passe de 80 °C à 41 °C en huit minutes et vaut 57 °C après quatre minutes.",
+      "criterion_points": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "teacher_rationale": "Le choix est justifié, les axes et unités sont corrects, et le message cite des valeurs exactes sans inventer de cause. Aucun titre n’est proposé : le critère de titre et de présentation lisible n’est donc pas démontré.",
+      "review_required": true
+    },
+    {
+      "id": "nl-audition-sortie-complete",
+      "source_subject": "nl",
+      "source_prompt_contains": "Een uitstap",
+      "scenario": "Notes en français reprenant les informations du message audio.",
+      "student_answer": "Samedi, départ à 8 h en bus pour Bruges. Visite du musée, puis repas dans le parc. Prévoir 5 € pour une boisson.",
+      "criterion_points": [
+        1,
+        1,
+        1
+      ],
+      "teacher_rationale": "Le message indique samedi à huit heures, le bus vers Bruges, la visite du musée, le repas dans le parc et cinq euros pour une boisson. Les trois critères sont couverts.",
+      "review_required": true
+    },
+    {
+      "id": "nl-audition-club-informations-partielles",
+      "source_subject": "nl",
+      "source_prompt_contains": "Een sportclub",
+      "scenario": "Le lieu, le matériel et l’heure de fin sont repris, mais le jour et l’heure de début manquent.",
+      "student_answer": "L’entraînement a lieu dans la petite salle de sport. Il faut apporter ses chaussures de sport et une serviette. Il se termine à 19 h 30.",
+      "criterion_points": [
+        0,
+        1,
+        1
+      ],
+      "teacher_rationale": "La petite salle est correctement identifiée ; les chaussures, la serviette et l’heure de fin à 19 h 30 sont correctement reprises. Le mardi à 18 h 15 n’est pas mentionné.",
+      "review_required": true
+    }
+  ]
+}

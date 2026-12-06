@@ -1,4 +1,306 @@
-# Cap-CE1D 2027 — V15.12.0
+# Cap-CE1D 2027 — V15.53.0
+
+## V15.54.0 — Revue approfondie des défis de transfert mathématiques
+
+- Revue des neuf défis, calculs et corrigés ; alternatives de résolution explicitées dans le rapport.
+- Correction de la consigne du défi des solides : les deux cartons accueillent les 24 boîtes, mais un seul évite les emplacements inutilisés.
+- Précision de l'arrondi au centième pour le calcul de la rampe.
+- Consigne de calculatrice spécifique à chaque défi, visible avant la réponse.
+- Réserves de programme explicites pour le PGCD et l'espérance probabiliste, à confirmer au regard des attendus CE1D 2027.
+- Les défis ne sont toujours pas notés et ne déclenchent aucun appel IA. Les 858 questions restent inchangées.
+
+## V15.53.0 — Défis de transfert en mathématiques
+
+- Neuf défis originaux, un par chapitre de mathématiques, avec situations inédites, réponse libre, correction indicative et critères d'auto-vérification.
+- Les réponses ne sont pas notées et n'alimentent pas les réussites ; les banques de questions et barèmes existants restent inchangés.
+- Rapport : `AUDIT_DEFIS_TRANSFERT_MATHS_V15.53.0.md` ; contrôle : `scripts/audit-math-transfer-v15.53.0.py`.
+
+## V15.52.0 — Parcours pédagogique des mathématiques en cinq étapes
+- Ajout d’un parcours guidé dédié aux chapitres de mathématiques : Découvrir, Comprendre, S’entraîner, Vérifier et Transférer.
+- Découvrir conduit à l’illustration et aux repères initiaux ; Comprendre conduit au cours et à l’exemple guidé.
+- S’entraîner conserve le choix des sessions habituelles ; Vérifier propose une courte session de 5 questions tirées de la banque existante.
+- Transférer était affiché comme étape en préparation, sans faux exercice ni validation artificielle ; les défis dédiés sont désormais ajoutés en V15.53.0.
+- Aucun contenu de question, corrigé, barème, seuil de réussite, mécanisme de correction IA ou historique de progression n’était modifié.
+
+## V15.51.0 — Audit de la classification pédagogique des mathématiques
+- Revue individuelle des 281 questions mathématiques dans les 9 chapitres : consignes, réponses, difficulté, formats, aides et remédiations.
+- Aucun reclassement arbitraire : les 281 items restent `practice`. L’étape d’une question ne peut pas être déduite de sa difficulté, de son format ou de son habillage ; elle dépend aussi du scénario d’activité (guidage, autonomie, conditions de vérification, nouveauté réelle).
+- Recommandation : porter les étapes pédagogiques au niveau de l’activité/session, en conservant la compatibilité des métadonnées actuelles.
+- Ajout du rapport, de la matrice exhaustive CSV et du script de contrôle.
+- Aucun changement des questions, réponses, barèmes, seuils de réussite ou correction IA.
+- Aucun appel API OpenAI/Supabase ; audit statique uniquement.
+
+## V15.50.0
+- Ajout de l’étape pédagogique « Transférer » dans la taxonomie et les parcours de chapitres.
+- Pas de reclassement automatique des exercices : classification à confirmer individuellement.
+- Schéma de taxonomie V1.1 et audit de progression pédagogique.
+
+## V15.49.0 — Audit de la variété cognitive
+
+- Analyse transversale des 858 questions et 79 compétences des quatre matières.
+- 76 compétences sur 79 présentent plusieurs niveaux déclarés ; 12 compétences n’ont qu’un seul format technique déclaré.
+- Les 858 questions sont étiquetées `practice` : la taxonomie ne distingue pas encore découverte, entraînement, réinvestissement et transfert.
+- 24 paires de consignes lexicalement proches sont isolées pour revue humaine ; ce signal ne prouve pas qu’elles évaluent le même raisonnement.
+- Priorités : enrichir les deux compétences mathématiques à deux questions, diversifier les tâches de justification/transfert et clarifier les étapes d’apprentissage.
+- Aucun exercice, corrigé, barème ou compétence n’a été modifié.
+- Rapport : `AUDIT_DIVERSITE_COGNITIVE_V15.49.0.md`.
+- Profils par compétence : `validation/audit-diversite-cognitive-v15.49.0.csv`.
+- Paires à examiner : `validation/paires-proches-v15.49.0.csv`.
+- Contrôle : `scripts/audit-cognitive-diversity-v15.49.0.py`.
+- Aucun appel API OpenAI/Supabase ; audit statique uniquement.
+
+## V15.48.0 — Audit transversal des compétences et de la maîtrise
+
+- Audit des quatre matières : 858 questions, 35 chapitres, 79 identifiants de compétence.
+- Aucun identifiant de question manquant ou dupliqué, aucun singleton, aucune répétition exacte de prompt au sein d’une même compétence.
+- Correction : le contrôle des deux questions distinctes porte maintenant sur les trois tentatives les plus récentes, la même fenêtre que la moyenne de maîtrise.
+- Seuils internes inchangés : 75/85 % et 2/3 tentatives. Aucun contenu d’exercice ou barème modifié.
+- Rapport : `AUDIT_TRANSVERSAL_COMPETENCES_REUSSITES_V15.48.0.md`.
+- Matrice : `validation/audit-transversal-competences-v15.48.0.csv`.
+- Contrôle : `scripts/audit-transversal-competencies-v15.48.0.py`.
+- Aucun appel API OpenAI/Supabase ; audit statique uniquement.
+
+## V15.47.0 — Correspondance des compétences de sciences
+
+- Audit de 152 questions, 8 chapitres et 18 identifiants de compétence.
+- Matrice de correspondance fonctionnelle avec les six domaines des Socles et les familles Appréhender, Investiguer et Structurer.
+- Déséquilibres de couverture signalés, sans fusion automatique des compétences.
+- Aucun contenu d'exercice, barème ou critère IA modifié.
+- Rapport : `AUDIT_CORRESPONDANCE_COMPETENCES_SCIENCES_V15.47.0.md`.
+- Matrice : `validation/correspondance-competences-sciences-v15.47.0.csv`.
+- Contrôle : `scripts/audit-science-competency-crosswalk-v15.47.0.py`.
+
+## V15.47.0 — Correspondance des compétences de français
+
+- Audit de la taxonomie de français : 199 questions, 8 chapitres et 25 identifiants de compétence.
+- Matrice de correspondance fonctionnelle avec les familles officielles lecture, écoute et écriture.
+- Aucun singleton ; les compétences de grammaire et d'orthographe restent trop larges pour un suivi fin et sont signalées sans migration risquée.
+- Aucun exercice, réponse, barème ou critère IA modifié.
+- Rapport : `AUDIT_CORRESPONDANCE_COMPETENCES_FRANCAIS_V15.46.0.md`.
+- Matrice : `validation/correspondance-competences-francais-v15.46.0.csv`.
+- Contrôle : `scripts/audit-french-competency-crosswalk-v15.46.0.py`.
+
+## Nouveautés V15.46.0
+- Les 25 compétences mathématiques internes sont rapprochées des rubriques du Socle (N1/N2/N3, FS1/FS2/FS3, G1/G2, T).
+- Sept sous-compétences auparavant isolées sont regroupées dans leur compétence parente, tout en conservant leur libellé spécifique par question.
+- Les probabilités restent à confirmer par les consignes officielles applicables au CE1D 2027.
+- Aucune question, réponse ni aucun barème n'a été modifié.
+
+## Nouveautés V15.44.0
+- Une compétence exige au moins deux questions distinctes et plusieurs tentatives pour être confirmée.
+- Les identifiants de question sont conservés dans les réponses afin de contrôler la diversité des preuves.
+- Les compétences dont la banque ne contient qu’une question sont signalées comme non certifiables automatiquement.
+- L’alignement exact aux référentiels officiels reste à valider avec les documents de référence.
+
+## Nouveautés V15.43.0
+- Les réussites comptent désormais les questions réellement terminées (une séance peut en contenir plusieurs).
+- Les moyennes de badges sont pondérées par les points possibles et obtenus ; les points partiels de correction IA sont inclus.
+- Les critères de maîtrise des compétences restent distincts des badges de motivation et ne reposent pas sur l’autoévaluation.
+
+## Nouveautés V15.42.0
+- Renforcement du prompt de correction IA des réponses rédigées en français : anti-double pénalisation, séparation contenu/langue, réponses alternatives et neutralité sur la longueur si le barème ne la note pas.
+- Audit statique du traitement serveur : critères inconnus/dupliqués, critères omis, plafonds et recalcul du score.
+- Ajout de six scénarios de référence non exécutés sur le modèle.
+- Aucun changement des questions, réponses de référence ou barèmes.
+- Aucun appel API OpenAI/Supabase.
+
+## Nouveautés V15.41.0
+- Audit des 24 questions françaises à réponse construite et de leurs 106 critères (153 points).
+- Revue des 35 exercices de compréhension de lecture.
+- Trois consignes de production avec longueur chiffrée signalées : la longueur n'est pas explicitement isolée dans leur barème ; arbitrage enseignant requis avant toute modification.
+- Ajout du rapport d'audit et de la matrice détaillée de validation humaine.
+- Aucun changement des points ni des réponses de référence ; aucun appel API OpenAI/Supabase.
+
+
+## Nouveautés V15.36.0
+
+## Nouveautés V15.37.0
+
+## Nouveautés V15.38.0
+
+## Nouveautés V15.39.0
+
+## Nouveautés V15.40.0
+- Audit approfondi des 39 questions de sciences à réponse construite et de leurs 170 critères.
+- Précision du critère d'explication d'un biais expérimental dans `demarche-var07`.
+- Précision du critère de croisement entre données de phosphates et comptage des larves dans `environnement-var03`.
+- Ajout de `scripts/science-rubric-audit.py`, de la matrice `validation/audit-detaille-baremes-sciences-v15.40.0.csv` et du rapport `AUDIT_BAREMES_SCIENCES_V15.40.0.md`.
+- Aucun appel API OpenAI/Supabase ; aucun test navigateur ou E2E.
+
+- Audit approfondi des 44 questions de mathématiques à réponse construite et de leurs 156 critères.
+- Précision du critère de vérification du dosage sirop/eau : contrôle de la somme et du rapport 3/8.
+- Remplacement du critère vague d'interprétation statistique par les résultats et le contexte attendus.
+- Ajout de `scripts/math-rubric-audit.py` et de la matrice détaillée `validation/audit-detaille-baremes-mathematiques-v15.39.0.csv`.
+- Rapport : `AUDIT_BAREMES_MATHEMATIQUES_V15.39.0.md`.
+- Aucun appel API OpenAI/Supabase ; aucun test navigateur ou E2E.
+
+- Audit ciblé des 175 barèmes à réponse construite : 626 critères, sommes des points conformes aux totaux des questions.
+- Précision de 15 critères génériques de production orale en néerlandais, pour expliciter l'information attendue selon chaque question.
+- Acceptation explicite des formulations équivalentes et tolérance aux erreurs mineures qui ne gênent pas la compréhension ; aucune exigence de formulation exacte.
+- Ajout de `scripts/rubric-quality-audit.py` (62/62 contrôles) et du rapport `AUDIT_QUALITE_BAREMES_REPONSES_CONSTRUITES_V15.38.0.md` couvrant les 175 barèmes et 626 critères.
+- Aucun appel API OpenAI/Supabase ; aucune correction réelle ni test E2E.
+
+- Pré-audit pédagogique des 14 cas de référence au regard des critères exacts.
+- Trois propositions de notation rendues plus prudentes ; les critères composites ambigus restent à arbitrer.
+- Grille humaine et synthèse d'audit actualisées.
+- Bilan : 7 cas conformes, 4 conformes sous réserve, 3 à arbitrer.
+- Aucun appel API OpenAI/Supabase.
+
+- Extension à 14 cas du corpus de réponses de référence proposé, couvrant les quatre matières.
+- Ajout d'une grille de validation humaine par critère et d'un guide de revue.
+- Les annotations restent des propositions non validées ; elles ne modifient pas les notes en production.
+- Aucun appel API OpenAI/Supabase.
+
+La V15.34.0 ajoute un jeu de six réponses de référence proposées pour éprouver la correction IA sans appel API. Les annotations restent à valider par un enseignant.
+
+## Nouveautés V15.35.0
+
+- Grille de validation humaine `validation/grille-validation-humaine-correction-IA-v15.35.0.csv` : une ligne par critère, avec proposition, décision, note finale et commentaire enseignant.
+- Guide `validation/GRILLE-VALIDATION-HUMAINE-V15.35.0.md` : consignes de revue et points de vigilance sur les critères composites.
+- Les annotations sont des propositions non validées ; elles ne modifient pas les barèmes ni les notes attribuées par l'application.
+- Aucun appel API effectué.
+
+## Nouveautés V15.34.0
+
+- Jeu de six réponses fictives alignées sur deux barèmes réels : PGCD et protocole scientifique d'isolation thermique.
+- Cas couverts : méthode alternative, réponse partielle, résultat sans démarche, protocole alternatif, conditions expérimentales incomplètes et mots-clés sans raisonnement.
+- Validation structurelle automatisée des maxima, totaux, critères et correspondances avec la banque.
+- Annotations explicitement signalées comme propositions non encore validées par un enseignant.
+- Aucun appel API effectué.
+
+## Nouveautés V15.33.0
+
+- Audit local des cas limites de notation IA : crédit partiel, critères omis, plafonds, doublons et identifiants inconnus.
+- Scénarios fictifs adossés à des barèmes réels de mathématiques et de sciences.
+- 22 contrôles statiques réussis ; aucun appel API effectué.
+- La justesse sémantique du modèle n'est pas certifiée par cet audit.
+
+## Nouveautés V15.32.0
+
+- Renforcement du prompt de correction IA pour les réponses partielles, les méthodes alternatives et les raisonnements en plusieurs étapes.
+- Prise en compte conditionnelle des unités et de la précision ; distinction entre résultat, démarche et justification.
+- Maintien des consignes linguistiques A2- en néerlandais et des plafonds de points côté serveur.
+- Audit statique uniquement : aucun crédit API consommé.
+
+## Nouveautés V15.31.0
+
+- Correction d'un défaut du prompt IA en mode `rubric` : les consignes linguistiques spécifiques à la matière étaient définies mais n'étaient pas intégrées au prompt système de ce mode.
+- Le néerlandais bénéficie désormais explicitement du niveau CE1D A2- : retour pédagogique en français, exemples corrigés en néerlandais et absence d'exigences supérieures au niveau attendu.
+- Ajout de `scripts/rubric-language-instruction-audit.py` pour vérifier que les consignes linguistiques sont effectivement injectées dans le prompt utilisé.
+- Aucun énoncé, corrigé ni barème n'a été modifié.
+
+## Nouveautés V15.30.0
+
+- Correction d’un défaut dans les examens blancs : l’appel IA transmettait le barème et la réponse de l’élève, mais omettait le corrigé attendu et l’explication pédagogique.
+- Alignement du parcours d’examen sur celui de l’entraînement : mode `rubric`, consigne, réponse, barème, maximum, matière, corrigé, explication et langue.
+- Conservation du routage néerlandais (`nl`) et des plafonds de points par critère.
+- Ajout de `scripts/written-ai-contract-audit.py` pour contrôler les champs transmis, leur consommation par le backend et les identifiants de critères.
+- Aucun énoncé, corrigé ou barème de la banque n’a été modifié.
+
+## Nouveautés V15.29.0
+
+- Correction d’un défaut dans le parcours des examens blancs : la langue transmise au correcteur IA dépend désormais de la matière de la question (`nl` pour le néerlandais, `fr` pour les autres matières).
+- Audit de 175 réponses construites : 24 en français, 44 en mathématiques, 39 en sciences et 68 en néerlandais.
+- Vérification des 626 critères : aucun barème absent, aucun total de critères incohérent avec le maximum de la question, aucune description de critère vide et aucun point négatif.
+- Ajout du script reproductible `scripts/written-rubric-audit.py`.
+- Les réponses, barèmes et critères pédagogiques ne sont pas modifiés.
+
+## Nouveautés V15.28.0
+
+
+## Nouveautés V15.28.0
+
+- Audit des familles d’exercices et des consignes répétitives sur les 858 questions.
+- Clarification de quatre consignes néerlandaises : deux formulations génériques (« Kies de juiste zin ») et deux formulations identiques autour de « morgen » ont été rendues plus précises.
+- Les exercices partageant une compétence restent conservés lorsqu’ils entraînent des contextes, des supports ou des réponses différents ; aucune suppression automatique sur la seule base d’une compétence commune.
+
+## Nouveautés V15.27.0
+
+- Pondération de sélection ajustée à 40 % pour l'équilibre des domaines et 60 % pour les profils de tâches.
+- Audit statistique sur 500 simulations du format long de mathématiques.
+- Répartition des tâches complexes et des justifications rapprochée des cibles du guide de référence, sans dégrader sensiblement les proportions par domaine.
+
+## Nouveautés V15.26.0
+
+- Exclusion des exercices `practice-only` dans les examens courts, les examens blancs complets et les sélections communes.
+- Correction du mécanisme de secours, qui pouvait réintroduire des questions réservées à l'entraînement.
+- Conservation de tous les exercices dans la banque d'entraînement.
+- Audit du format long de mathématiques et confirmation de la correction IA obligatoire pour les réponses construites.
+
+## Nouveautés V15.25.0
+
+- Correction de 21 marqueurs `practice-only` manquants dans les métadonnées réellement lues par le générateur d'examens blancs.
+- Les exercices originaux restent disponibles dans l'entraînement, mais sont exclus de la sélection des examens blancs.
+- Aucun contenu, barème ou seuil de réussite modifié.
+
+## Nouveautés V15.24.0
+
+- Suivi détaillé des compétences désormais activé dans les 35 chapitres des quatre matières.
+- Harmonisation du périmètre des réussites sans modifier les seuils ni les barèmes.
+- Les chapitres avec une compétence globale restent suivis globalement ; aucune fausse granularité n'est créée.
+
+## Nouveautés V15.23.0
+
+- Audit transversal des compétences et réussites dans les quatre matières.
+- Correction du calcul des réussites par compétence : pondération par points obtenus/possibles.
+- Recalcul des anciennes tentatives à partir des réponses détaillées lorsqu'elles sont disponibles.
+- Seuils et règles de validation conservés.
+
+## Nouveautés V15.22.0
+
+- Médiane : méthode explicite pour les séries de cardinal impair et pair.
+- Comparaison moyenne/médiane et influence d'une valeur élevée.
+- Distinction entre fréquence expérimentale et probabilité théorique.
+- Trois exercices rédigés originaux avec barèmes critériés et correction IA.
+- Exercices d'entraînement exclus de la sélection automatique des examens blancs.
+
+## Nouveautés V15.21.0
+
+- Équation avec parenthèses : transformation, résolution et vérification.
+- Analyse d’une erreur fréquente de signe dans le développement de −2(3x − 5).
+- Modélisation d’un énoncé qui impose de respecter l’ordre des opérations.
+- Barèmes critériés, corrigés détaillés et profils de nature de tâche.
+- Correction IA prévue pour les réponses rédigées ; auto-évaluation informative, sans attribution autonome de points.
+- Aucun numéro de compétence des Socles n’est inventé lorsque le rattachement direct n’a pas été vérifié.
+- Mise à jour du numéro de version, du pied de page, du manifeste et du cache du service worker.
+
+## Nouveautés V15.17.0
+- Audit des répétitions en géométrie plane, des constructions sur repère et des calculs de volumes.
+- `solides-q029` devient une réponse construite : retrouver la hauteur d’eau à partir de 45 L et d’une base de 60 × 30 cm.
+- Barème critérié de 3 points et analyse IA obligatoire via le parcours de réponses construites.
+- Rapport : `AUDIT_GEOMETRIE_SOLIDES_GRANDEURS_V15.17.0.md`.
+
+## Nouveautés V15.16.0
+- Atelier A4 : triangle isocèle, parallélogramme, trapèze isocèle, aire/périmètre d’une allée et volume d’un prisme triangulaire.
+- Corrigé adulte séparé avec étapes de construction, critères et calculs détaillés.
+- Accès intégré aux chapitres Géométrie, Solides, Grandeurs et Fractions.
+- Rapport : `AUDIT_CONSTRUCTIONS_MESURES_MATHS_V15.16.0.md`.
+
+La V15.15.0 renforce les exercices de géométrie et de grandeurs à partir des tâches observées dans le guide officiel 2026. Deux réponses construites originales sont ajoutées : un raisonnement sur les angles formés par deux parallèles et une sécante, et une comparaison de deux offres à réductions successives. La question sur le théorème de Pythagore reste disponible comme approfondissement, mais n’entre plus dans les examens blancs, car cette notion n’est pas explicitement reprise dans la matrice des compétences CE1D 2026 consultée. La banque compte 841 exercices, dont 264 en mathématiques.
+
+## Nouveautés V15.15.0
+- Deux exercices originaux de 5 points avec critères explicites et analyse IA obligatoire.
+- Renforcement du raisonnement géométrique et de la comparaison de prix après réductions.
+- Exclusion des examens blancs du seul exercice Pythagore identifié comme approfondissement non explicite dans la matrice 2026, tout en le conservant en entraînement.
+- Rapport : `AUDIT_GEOMETRIE_GRANDEURS_MATHS_V15.15.0.md`.
+
+
+La V15.14.0 renforce la justification et l’argumentation en mathématiques. Quatre réponses construites originales (une par domaine) ont été ajoutées, avec barème critérié et analyse IA obligatoire. Elles enrichissent le stock de tâches de justification sans confondre nature pédagogique et format technique. La banque compte désormais 839 exercices, dont 262 en mathématiques.
+
+## Nouveautés V15.14.0
+- Ajout de quatre questions originales de justification, une par domaine mathématique.
+- Barème critérié de 2 points par question ; profil CE1D entièrement affecté à la justification/argumentation.
+- Les questions passent par le parcours IA obligatoire ; l’auto-évaluation informative ne contribue pas au score.
+- Rapport : `AUDIT_JUSTIFICATION_ARGUMENTATION_MATHS_V15.14.0.md`.
+
+
+La V15.13.0 cartographie les 258 questions de mathématiques selon les quatre natures de tâches du guide officiel 2026 : ressources, tâches simples, tâches complexes et justification/argumentation. Le générateur d’examens blancs tient compte de cette ventilation par points, indépendamment du format technique des questions.
+
+## Nouveautés V15.13.0
+- Profils de tâches ventilés par points, une question pouvant combiner plusieurs catégories.
+- Pondération du générateur par domaine mathématique et nature de tâche.
+- Simulation de 1 000 examens et rapport détaillé : `AUDIT_NATURE_TACHES_MATHEMATIQUES_V15.13.0.md`.
+- Banque : 835 exercices, dont 258 en mathématiques.
 
 La V15.12.0 sécurise l’évaluation des réponses construites dans les examens blancs : l’auto-évaluation reste informative, l’analyse IA est obligatoire et son estimation plafonnée est utilisée dans le résultat. Toute modification de la réponse invalide l’estimation précédente. Les scores IA sont conservés dans le brouillon et les réponses sont verrouillées logiquement contre les retours tardifs d’analyse sur une question modifiée. Le générateur de mathématiques a également été fiabilisé : reclassement des fractions en Grandeurs (G2), calcul rédigé de 2 points dans le livret 1, restriction de ce livret aux chapitres Nombres et Calcul, correction de la pondération et réduction des questions quasi identiques. La banque compte désormais 835 exercices, dont 258 en mathématiques.
 
@@ -525,7 +827,16 @@ Les versions antérieures V10.x et V11.x ont donné lieu à de nombreux audits, 
 Les tentatives du chapitre néerlandais `lezen-a2` antérieures à la V14.4.0 restent dans l'historique mais ne sont pas redistribuées artificiellement entre les deux nouvelles compétences ; seules les nouvelles tentatives alimentent le suivi détaillé. Les autres chapitres de néerlandais conservent le suivi global. Les tentatives mathématiques antérieures à la V13.1.0 restent dans l'historique. Les tentatives de sciences antérieures à la V14.3.0 restent également dans l'historique, mais ne sont pas redistribuées artificiellement entre les nouvelles compétences : seules les nouvelles tentatives alimentent le suivi détaillé. Les résultats V13.0.0 qui utilisent les anciennes catégories trop fines ne sont pas automatiquement redistribués dans les nouvelles compétences : une telle conversion ne serait pas suffisamment fiable. Les nouvelles tentatives alimentent les compétences consolidées. Aucune progression ni donnée Supabase n'a été supprimée par cette évolution.
 
 ## Documents de la version courante
+- `AUDIT_DEFIS_TRANSFERT_MATHS_V15.54.0.md` : revue approfondie des neuf défis, calculs, ambiguïtés, consignes calculatrice et réserves de programme.
+- `scripts/audit-math-transfer-v15.54.0.py` : contrôles arithmétiques et structurels des défis.
+- `AUDIT_DEFIS_TRANSFERT_MATHS_V15.53.0.md` : conception, corrigés indicatifs et critères d’auto-vérification des neuf défis de transfert mathématiques.
+- `scripts/audit-math-transfer-v15.53.0.py` : contrôle de présence des neuf défis et de leur intégration sans notation.
+- `AUDIT_PARCOURS_PEDAGOGIQUE_MATHS_V15.52.0.md` : conception et limites du parcours en cinq étapes.
+- `scripts/audit-math-learning-route-v15.52.0.py` : contrôles statiques des étapes, actions et chapitres.
 
+- `AUDIT_CLASSIFICATION_PEDAGOGIQUE_MATHS_V15.51.0.md` : revue des 281 questions mathématiques et justification du maintien prudent à `practice`.
+- `validation/classification-pedagogique-maths-v15.51.0.csv` : matrice exhaustive, une ligne par question.
+- `scripts/audit-math-learning-stages-v15.51.0.py` : contrôle de cohérence et d’exhaustivité.
 - `AUDIT_GRANULARITE_NEERLANDAIS_V14.4.0.md` : audit des dix chapitres de néerlandais et justification du suivi détaillé de `lezen-a2`.
 - `CHANGELOG.md` : journal synthétique des évolutions.
 - `AUDIT_GRANULARITE_NEERLANDAIS_V14.4.0.md`

@@ -32,7 +32,7 @@ def frac(value):
 
 def main():
     data = extract_data(HTML)
-    expected = {'fr':199, 'math':258, 'sci':152, 'nl':226}
+    expected = {'fr':199, 'math':281, 'sci':152, 'nl':226}
     errors=[]; warnings=[]; counts={}; all_ids=[]; prompts=[]; mcq=[]
     for subject, expected_count in expected.items():
         chapters=data.get(subject,{}).get('chapters',[])
@@ -61,8 +61,58 @@ def main():
                     if fa is not None:
                         for j,option in enumerate(choices):
                             if j!=ans and frac(option)==fa: errors.append(f'{qid}: distracteur équivalent à la bonne réponse ({answer_value} / {option})')
+    task_totals=collections.Counter(); task_points=0
+    for ch in data.get('math',{}).get('chapters',[]):
+        for q in ch.get('questions',[]):
+            qid=q.get('taxonomy',{}).get('id') or q.get('id')
+            profile=q.get('taxonomy',{}).get('ce1dTaskProfile')
+            if not isinstance(profile,dict) or set(profile)!={'resources','simple','complex','justification'}:
+                errors.append(f'{qid}: profil officiel de nature de tâche absent ou incomplet')
+                continue
+            values=[profile.get(k) for k in ('resources','simple','complex','justification')]
+            if any(not isinstance(v,(int,float)) or v<0 for v in values):
+                errors.append(f'{qid}: points de nature de tâche invalides')
+                continue
+            points=float(q.get('points') or 1)
+            if abs(sum(values)-points)>0.001: errors.append(f'{qid}: profil de tâche ({sum(values)}) différent du barème ({points})')
+            for k,v in profile.items(): task_totals[k]+=v
+            task_points+=points
+    if sum(task_totals.values()) and abs(sum(task_totals.values())-task_points)>0.001: errors.append('Somme des profils de nature de tâche incohérente')
+    if 'MATH_OFFICIAL_TASK_WEIGHTS' not in HTML or 'taskBalance' not in HTML: errors.append('Pondération pédagogique des examens blancs absente')
     fractions_chapter=next((ch for ch in data.get('math',{}).get('chapters',[]) if ch.get('id')=='fractions'),None)
     if not fractions_chapter or any(q.get('taxonomy',{}).get('socleDomain')!='Grandeurs' for q in fractions_chapter.get('questions',[])): errors.append('Les questions du chapitre Fractions ne sont pas toutes classées dans Grandeurs (G2)')
+    justification_ids=['math-nombres-justif-001','math-geometrie-justif-001','math-grandeurs-justif-001','math-donnees-justif-001']
+    all_math_questions=[q for ch in data.get('math',{}).get('chapters',[]) for q in ch.get('questions',[])]
+    for qid in justification_ids:
+        found=[q for q in all_math_questions if q.get('taxonomy',{}).get('id')==qid]
+        if len(found)!=1:
+            errors.append(f'{qid}: question de justification absente ou dupliquée'); continue
+        q=found[0]; rubric=q.get('rubric',[]); profile=q.get('taxonomy',{}).get('ce1dTaskProfile',{})
+        if q.get('type')!='written' or q.get('points')!=2: errors.append(f'{qid}: type ou barème incorrect')
+        if not rubric or sum(float(x.get('points',0)) for x in rubric)!=2: errors.append(f'{qid}: barème critérié incorrect')
+        if profile.get('justification')!=2 or sum(profile.get(k,0) for k in ('resources','simple','complex','justification'))!=2: errors.append(f'{qid}: profil de justification incorrect')
+    for qid, domain, competency in [('math-geometrie-paralleles-001','Solides et figures','41'),('math-grandeurs-offres-001','Grandeurs','55')]:
+        found=[q for q in all_math_questions if q.get('taxonomy',{}).get('id')==qid]
+        if len(found)!=1: errors.append(f'{qid}: exercice ciblé absent ou dupliqué'); continue
+        q=found[0]; profile=q.get('taxonomy',{}).get('ce1dTaskProfile',{}); rubric=q.get('rubric',[])
+        if q.get('type')!='written' or q.get('points')!=5: errors.append(f'{qid}: type ou barème incorrect')
+        if sum(float(x.get('points',0)) for x in rubric)!=5: errors.append(f'{qid}: barème critérié incorrect')
+        if profile.get('complex')!=3 or profile.get('justification')!=2: errors.append(f'{qid}: profil de tâche incorrect')
+        if q.get('taxonomy',{}).get('socleDomain')!=domain or competency not in q.get('soclesCompetencies',[]): errors.append(f'{qid}: rattachement Socles incorrect')
+    transformation_ids=['geometrie-transform-translation-001','geometrie-transform-rotation-001','geometrie-transform-isometries-001']
+    for qid in transformation_ids:
+        found=[q for q in all_math_questions if q.get('taxonomy',{}).get('id')==qid]
+        if len(found)!=1: errors.append(f'{qid}: exercice de transformation absent ou dupliqué'); continue
+        q=found[0]; tax=q.get('taxonomy',{}); profile=tax.get('ce1dTaskProfile',{})
+        if tax.get('examEligibility')!='practice-only': errors.append(f'{qid}: doit rester hors des examens blancs officiels')
+        if '38' not in q.get('soclesCompetencies',[]): errors.append(f'{qid}: compétence Socles 38 absente')
+        if abs(sum(profile.get(k,0) for k in ('resources','simple','complex','justification'))-float(q.get('points') or 1))>0.001: errors.append(f'{qid}: profil de tâche incohérent')
+    trans=next((q for q in all_math_questions if q.get('taxonomy',{}).get('id')=='geometrie-transform-translation-001'),None)
+    rot=next((q for q in all_math_questions if q.get('taxonomy',{}).get('id')=='geometrie-transform-rotation-001'),None)
+    if trans and trans.get('answer')!=[2,2]: errors.append('Réponse de translation incorrecte')
+    if rot and rot.get('answer')!=[-1,2]: errors.append('Réponse de rotation incorrecte')
+    pythagoras=[q for q in all_math_questions if q.get('taxonomy',{}).get('id')=='geometrie-q040']
+    if len(pythagoras)!=1 or pythagoras[0].get('taxonomy',{}).get('examEligibility')!='practice-only': errors.append('Pythagore doit rester en approfondissement et être exclu des examens blancs')
     step_item=[q for ch in data.get('math',{}).get('chapters',[]) for q in ch.get('questions',[]) if q.get('taxonomy',{}).get('id')=='math-nombres-livret1-steps-001']
     if len(step_item)!=1 or step_item[0].get('type')!='written' or step_item[0].get('points')!=2 or sum(r.get('points',0) for r in step_item[0].get('rubric',[]))!=2: errors.append('Calcul rédigé du livret 1 invalide ou barème incohérent')
     duplicates=[x for x,n in collections.Counter(all_ids).items() if n>1]
@@ -100,6 +150,10 @@ def main():
     if 'earned=Math.max(0,Math.min(max,Number(examAiScores[i])||0))' not in HTML: errors.append('Score examen des réponses construites non lié à l’estimation IA')
     if 'math-nombres-livret1-steps-001' not in HTML: errors.append('Calcul rédigé sans calculatrice absent du livret 1')
     if 'function mathExamTemplateKey' not in HTML or 'templateRepeat' not in HTML: errors.append('Détection des modèles de questions redondants absente')
+    if "examEligibility!=='practice-only'" not in HTML: errors.append('Exclusion des exercices d’approfondissement du générateur officiel absente')
+    if 'filter(q=>q?.taxonomy?.examEligibility!=="practice-only")' not in HTML: errors.append('Filtre practice-only absent de la sélection commune')
+    if 'filter(q=>q?.taxonomy?.examEligibility!=="practice-only").map(q=>' not in HTML: errors.append('Filtre practice-only absent du mécanisme de secours')
+
     if 'Auto-évaluation informative' not in HTML or 'les cases cochées ne rapportent aucun point' not in HTML: errors.append('Auto-évaluation informative absente ou ambiguë')
     if "scoringSource:'ai'" not in HTML or 'analyse ia obligatoire' not in HTML.lower(): errors.append('Attribution IA des points pour les réponses construites absente')
     if 'feedback.criteria.reduce((sum: number, c: any) => sum + c.suggested_points, 0)' not in (ROOT/'supabase/functions/correct-writing/index.ts').read_text(encoding='utf-8'): errors.append('Score serveur non calculé depuis les critères IA')

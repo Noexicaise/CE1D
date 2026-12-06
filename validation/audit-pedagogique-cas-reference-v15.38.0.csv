@@ -1,0 +1,15 @@
+﻿case_id;statut_audit;constat;decision_ou_point_a_arbitrer
+math-pgcd-alternative-factorisation;Conforme sous réserve;Les trois critères sont démontrés : stratégie PGCD, calcul 42 et deux quantités par sachet.;"Aucun point bloquant ; accepter la factorisation comme méthode équivalente."
+math-pgcd-partiel-une-quantite;À arbitrer;"Le critère 3 est composite et exige les deux quantités ; une seule est calculée. Le barème ne définit pas de demi-point.";"Proposition corrigée à 0/1 pour le critère 3 ; confirmer la politique sur les critères composites."
+math-pgcd-result-only;À arbitrer;"Les trois critères sont formulés comme identification/calcul/vérification ; la réponse ne montre que les résultats.";"Proposition corrigée à 0/3 en lecture stricte ; arbitrer si les résultats seuls sont acceptés."
+science-isolation-methode-alternative;Conforme sous réserve;"Les six éléments du protocole sont présents ; sondes et courbes constituent une mesure alternative valable.";"Accepter l'équivalence instrumentale ; contrôler la qualité des mesures comparables."
+science-isolation-partial-controls;Conforme sous réserve;"Question, hypothèse, variable et témoin sont identifiés ; conditions contrôlées/répétitions et conclusion argumentée absentes.";0 aux critères 5 et 6 selon leur formulation actuelle.
+science-isolation-keywords-only;Conforme;Des mots isolés ne démontrent aucun des six critères formulés.;0/6 cohérent.
+fr-lecture-indices-partiels;À arbitrer;"Un seul indice est cité et relié ; le critère 3 et le critère 4 au pluriel ne sont pas pleinement satisfaits.";"Proposition corrigée à [1,1,0,0] ; arbitrer si le lien avec un seul indice peut obtenir un crédit."
+fr-lecture-indice-sans-inference;Conforme;"Les deux indices sont cités ; aucune interprétation ni mise en relation n'est formulée.";[0,1,1,0] cohérent.
+math-rectangle-contre-exemple-alternatif;Conforme;"La distinction entre angle droit et égalité des côtés est expliquée ; rectangle 8 × 5 est un contre-exemple valide.";Accepter l'exemple différent du corrigé modèle.
+math-pourcentages-bases-differentes;Conforme;120 €, réduction de 24 €, prix final 96 € et base de calcul expliqués.;Les deux critères sont démontrés.
+science-plantes-defauts-et-protocole;Conforme sous réserve;Les défauts, facteurs confondus, contrôles, mesures répétées et conclusion prudente sont couverts.;Vérifier que la formulation de la mesure répétée répond à l'attendu de l'enseignant.
+science-communication-donnees-partielle;Conforme;"Choix et justification, axes/unités, valeurs et message sont présents ; le titre manque.";0 au critère 3 cohérent.
+nl-audition-sortie-complete;Conforme;Les informations audio sont correctement restituées en français : samedi 8 h, bus/Bruges, musée/parc et 5 €.;Accepter la restitution en notes, sans exiger une phrase complète.
+nl-audition-club-informations-partielles;Conforme;"Lieu, matériel et fin à 19 h 30 sont présents ; jour et début absents.";[0,1,1] cohérent.

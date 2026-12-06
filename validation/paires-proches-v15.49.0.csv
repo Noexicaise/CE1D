@@ -1,0 +1,25 @@
+﻿code_matiere;matiere;competency_id;similarite_jaccard;question_1;question_2;prompt_1_normalise;prompt_2_normalise
+fr;Français;fr_conj_accords;1.0;conjugaison-q003;conjugaison-q008;quelle phrase est correctement accordee ?;choisis la phrase correctement accordee.
+fr;Français;fr_ecoute_prelever;0.8;fr-ecoute-q003;fr-ecoute-q016-3;la personne qui lit peut ouvrir le script ci-dessous. quelle activite est accessible sans inscription ?;la personne qui lit peut ouvrir le script ci-dessous. quelle activite necessite une inscription ?
+fr;Français;fr_ecoute_prelever;0.778;fr-ecoute-q016-1;fr-ecoute-q016-2;la personne qui lit peut ouvrir le script ci-dessous. quel est le sujet de l’exposition ?;la personne qui lit peut ouvrir le script ci-dessous. ou se deroule l’exposition ?
+math;Mathématiques;math_calcul_operations;1.0;calcul-q013;calcul-q020;calcule en respectant les priorites : 6 + 4 × 3.;calcule en respectant les priorites : 18 − 3 × (4 + 2).
+math;Mathématiques;math_algebre_expressions;1.0;algebre-q002;algebre-q003;reduis : 4x + 3x.;reduis : 5a − 2 + 3a + 7.
+math;Mathématiques;math_algebre_expressions;1.0;algebre-q004;algebre-q005;developpe : 3(x+4).;developpe : −2(3x−5).
+math;Mathématiques;math_algebre_expressions;1.0;algebre-q007;algebre-q008;resous : x+7=19.;resous : 3x=21.
+math;Mathématiques;math_algebre_expressions;1.0;algebre-q007;algebre-q009;resous : x+7=19.;resous : 5x−4=16.
+math;Mathématiques;math_algebre_expressions;1.0;algebre-q007;algebre-q010;resous : x+7=19.;resous : 3x+2=x+10.
+math;Mathématiques;math_algebre_expressions;1.0;algebre-q008;algebre-q009;resous : 3x=21.;resous : 5x−4=16.
+math;Mathématiques;math_algebre_expressions;1.0;algebre-q008;algebre-q010;resous : 3x=21.;resous : 3x+2=x+10.
+math;Mathématiques;math_algebre_expressions;1.0;algebre-q009;algebre-q010;resous : 5x−4=16.;resous : 3x+2=x+10.
+math;Mathématiques;math_algebre_expressions;1.0;algebre-q013;algebre-q016;resous l’equation : 3x + 5 = 20. quelle est la valeur de x ?;resous l'equation 5x − 7 = 28. donne la valeur de x.
+math;Mathématiques;math_solides_reconnaissance;1.0;solides-q015;solides-q016;un pave droit mesure 5 cm de longueur, 3 cm de largeur et 2 cm de hauteur. calcule son volume en cm3.;un pave droit mesure 8 cm de longueur, 3 cm de largeur et 4 cm de hauteur. quel est son volume ?
+math;Mathématiques;math_grandeurs_proportion;1.0;proportion-q006;proportion-q013;4 cahiers coutent 10 €. combien coutent 6 cahiers au meme prix unitaire ?;4 cahiers coutent 6 €. combien coutent 10 cahiers au meme prix unitaire ?
+math;Mathématiques;math_geometrie_angles;0.75;geometrie-q013;geometrie-q015;un triangle a deux angles de 50° et 60°. quelle est la mesure du troisieme angle ?;un triangle a deux angles de 35° et 65°. quelle est la mesure de son troisieme angle ? (en degres)
+math;Mathématiques;math_stats_indicateurs;0.75;donnees-q013;donnees-q025;voici cinq notes : 8, 10, 12, 14 et 16. calcule la moyenne.;voici les notes : 8, 10, 12, 14 et 16. calcule la moyenne.
+math;Mathématiques;math_geometrie_angles;0.714;geometrie-q003;geometrie-q013;dans un triangle, deux angles mesurent 45° et 65°. le troisieme mesure...;un triangle a deux angles de 50° et 60°. quelle est la mesure du troisieme angle ?
+math;Mathématiques;math_geometrie_angles;0.714;geometrie-q003;geometrie-q019;dans un triangle, deux angles mesurent 45° et 65°. le troisieme mesure...;dans un triangle, deux angles mesurent 48° et 67°. calcule le troisieme angle.
+math;Mathématiques;math_geometrie_angles;0.714;geometrie-q013;geometrie-q019;un triangle a deux angles de 50° et 60°. quelle est la mesure du troisieme angle ?;dans un triangle, deux angles mesurent 48° et 67°. calcule le troisieme angle.
+math;Mathématiques;math_solides_reconnaissance;0.714;solides-q008;solides-q009;un cylindre a un rayon de 2 cm et une hauteur de 5 cm. son volume est...;si on double la hauteur d’un cylindre sans changer son rayon, son volume...
+math;Mathématiques;math_solides_reconnaissance;0.7;solides-q018;solides-q025;complete : un prisme droit a base triangulaire possede combien de faces au total ?;un prisme droit a une base triangulaire. combien possede-t-il d’aretes au total ?
+math;Mathématiques;math_prob_hasard;0.7;probabilites-q006;probabilites-q016;dans un sac, il y a 3 boules rouges et 2 bleues. probabilite de tirer une bleue ?;un sac contient 3 boules rouges, 2 bleues et 5 vertes. quelle est la probabilite de tirer une boule bleue ?
+math;Mathématiques;math_solides_mesures;0.684;solides-q033-v2;math-solides-multi-001;un aquarium a la forme d’un pave droit de 80 cm de long, 35 cm de large et 40 cm de haut. on le remplit jusqu’a 30 cm. calcule le volume d’eau en cm3 puis en litres. rappelle la co;un aquarium a la forme d’un pave droit. il mesure 80 cm de long, 35 cm de large et 40 cm de haut. on le remplit jusqu’a 5 cm du bord. calcule le volume d’eau en cm3, puis exprime c

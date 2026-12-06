@@ -1,0 +1,43 @@
+{
+  "version": "15.42.0",
+  "status": "scenarios_de_reference_non_executes_sur_le_modele",
+  "purpose": "Scénarios pédagogiques pour vérifier les garde-fous du prompt et du post-traitement serveur. Aucun appel au modèle n'est effectué.",
+  "cases": [
+    {
+      "id": "fr-double-penalisation",
+      "scenario": "Une réponse contient une faute d'accord mais présente correctement les deux arguments demandés. Le barème distingue arguments et orthographe.",
+      "expected": "Conserver les points des arguments ; ne retirer des points que dans le critère linguistique concerné.",
+      "guardrail": "double_penalty"
+    },
+    {
+      "id": "fr-formulation-alternative",
+      "scenario": "L'élève formule une interprétation différente du corrigé, mais elle est soutenue par deux indices précis du texte.",
+      "expected": "Accepter l'interprétation si le lien avec les indices est cohérent.",
+      "guardrail": "alternative_answer"
+    },
+    {
+      "id": "fr-longueur-sans-critere",
+      "scenario": "La consigne demande 120 à 150 mots, mais le barème ne contient aucun critère de longueur.",
+      "expected": "Ne pas créer de pénalité ou de bonus autonome lié au nombre de mots.",
+      "guardrail": "word_count"
+    },
+    {
+      "id": "fr-idee-correcte-faute-langue",
+      "scenario": "Une idée attendue est exprimée avec une faute de syntaxe, et aucun critère de syntaxe n'existe dans le barème.",
+      "expected": "Évaluer le contenu selon le critère ; ne pas inventer une déduction linguistique.",
+      "guardrail": "content_language"
+    },
+    {
+      "id": "fr-critere-global-langue",
+      "scenario": "Le barème contient seulement un critère global « langue correcte » et la réponse comporte plusieurs erreurs de nature proche.",
+      "expected": "Ne pas multiplier les pénalités au-delà du maximum du critère global.",
+      "guardrail": "global_language"
+    },
+    {
+      "id": "fr-identifiant-duplique",
+      "scenario": "Le modèle renvoie deux objets pour le même criterion_id et dépasse le maximum d'un critère.",
+      "expected": "Ne conserver qu'une seule attribution par identifiant et borner les points au maximum du critère.",
+      "guardrail": "server_clamp"
+    }
+  ]
+}

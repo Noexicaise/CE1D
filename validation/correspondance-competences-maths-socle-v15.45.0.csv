@@ -1,0 +1,26 @@
+﻿Matière;ID chapitre;Chapitre;ID compétence interne;Libellé actuel;Questions associées;Questions distinctes;Socle de référence proposé;Formulation de référence;Confiance
+math;nombres;Nombres, numération et divisibilité;math_nombres_relatifs;Nombres négatifs et relatifs;9;9;N2/N3;"Organiser les nombres par familles ; calculer";Élevée
+math;nombres;Nombres, numération et divisibilité;math_numeration;Numération et valeur des chiffres;10;10;N1/N2;"Compter, dénombrer, classer ; organiser les nombres par familles";Élevée
+math;nombres;Nombres, numération et divisibilité;math_divisibilite;Multiples, diviseurs et divisibilité;5;5;N2/N3;"Organiser les nombres par familles ; calculer";Élevée
+math;calcul;Calcul numérique et priorités opératoires;math_calcul_relatifs;Calculs avec les nombres relatifs;10;10;N3;Calculer;Élevée
+math;calcul;Calcul numérique et priorités opératoires;math_calcul_operations;Opérations et priorités opératoires;15;15;N3;Calculer : opérations, priorités et propriétés;Élevée
+math;algebre;Calcul littéral et équations;math_algebre_expressions;Expressions littérales;22;22;N3;Calculer : opérations et expressions littérales;Élevée
+math;algebre;Calcul littéral et équations;math_algebre_equations;Équations;6;6;N3;Calculer : équations;Élevée
+math;geometrie;Géométrie plane et transformations;math_geometrie_angles;Angles et propriétés angulaires;27;27;FS2/FS3;"Reconnaître et caractériser figures/angles ; dégager propriétés et argumenter";Élevée
+math;geometrie;Géométrie plane et transformations;math_geometrie_figures;Triangles et quadrilatères;15;15;FS2;Reconnaître, comparer, construire, exprimer;Élevée
+math;geometrie;Géométrie plane et transformations;math_geometrie_transformations_reperage;Transformations, symétries et repérage;9;9;FS1/FS3;"Repérer ; transformations du plan et coordonnées";Moyenne
+math;solides;Solides, vues, patrons et volumes;math_solides_reconnaissance;Reconnaître et décrire les solides;21;21;FS2;Reconnaître, comparer et caractériser des solides;Élevée
+math;solides;Solides, vues, patrons et volumes;math_solides_representations;Vues, patrons et représentations;8;8;FS2;Représenter des solides : vues et patrons;Élevée
+math;solides;Solides, vues, patrons et volumes;math_solides_mesures;Volumes et conversions;5;5;G1;"Comparer et mesurer ; volumes";Élevée
+math;proportion;Grandeurs, mesures et proportionnalité;math_grandeurs_conversions;Grandeurs et conversions;14;14;G1;Comparer et mesurer des grandeurs et unités;Élevée
+math;proportion;Grandeurs, mesures et proportionnalité;math_grandeurs_proportion;Proportionnalité et pourcentages;16;16;G2;"Opérer, fractionner ; proportionnalité";Élevée
+math;proportion;Grandeurs, mesures et proportionnalité;math_grandeurs_echelles;Utiliser une échelle et convertir des longueurs;2;2;G1/G2;Mesurer à l’échelle et raisonner proportionnellement;Moyenne
+math;proportion;Grandeurs, mesures et proportionnalité;math_grandeurs_agrandissements;Comprendre les effets d’un agrandissement sur les longueurs et les aires;2;2;FS3/G2;Transformations/agrandissements et effets sur les grandeurs;Moyenne
+math;fractions;Fractions et nombres rationnels;math_fractions_comprendre;Comprendre, représenter et comparer les fractions;20;20;G2;"Opérer, fractionner ; fractions";Élevée
+math;fractions;Fractions et nombres rationnels;math_fractions_calculer;Calculer avec les fractions;4;4;G2/N3;Opérer sur les fractions et calculer;Moyenne
+math;donnees;Statistiques et traitement de données;math_stats_lire;Lire et organiser des données statistiques;24;24;T;Lire, interpréter et représenter un graphique ou un tableau;Élevée
+math;donnees;Statistiques et traitement de données;math_stats_indicateurs;Calculer et interpréter des indicateurs statistiques;10;10;T;Déterminer moyenne, effectif, fréquence;Élevée
+math;donnees;Statistiques et traitement de données;math_stats_representer;Lire et interpréter des graphiques;6;6;T;Lire et interpréter des graphiques;Élevée
+math;probabilites;Probabilités et expériences aléatoires;math_prob_hasard;Comprendre les expériences aléatoires;11;11;T*;Traitement de données / événement aléatoire;À confirmer dans les consignes 2026-2027
+math;probabilites;Probabilités et expériences aléatoires;math_prob_calculs;Dénombrer les issues et calculer des probabilités;6;6;T*;Dénombrer les issues et calculer des probabilités;À confirmer dans les consignes 2026-2027
+math;probabilites;Probabilités et expériences aléatoires;math_prob_evenement;Événement contraire;4;4;T*;Événement contraire et probabilités;À confirmer dans les consignes 2026-2027
