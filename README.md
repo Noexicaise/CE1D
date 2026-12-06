@@ -1,3 +1,19 @@
+# V12.2.0 – Audit historique du chapitre Corps humain et santé
+
+- Audit des 23 activités et des sept sections théoriques, confrontés à la matrice Socles V10.65.0 et à l’épreuve officielle CE1D Sciences 2024.
+- Écart majeur identifié : absence d’entraînement à l’exploitation d’un protocole expérimental de digestion (variables, preuves textuelles, résultats et interprétation), présent dans l’épreuve 2024.
+- Lacunes complémentaires : locomotion, absorption intestinale, excrétion/protection et coordination nerveuse ; redondances entre plusieurs QCM de santé et sur le squelette.
+- Livraison documentaire : aucun exercice, barème, identifiant, progression ou donnée Supabase modifié.
+- Rapport : `AUDIT_HISTORIQUE_23_ACTIVITES_CORPS_HUMAIN_V12.2.0.md`.
+
+# Version 12.1.0 – Audit historique du chapitre Énergie
+
+- Audit des 23 activités au regard des Socles et des épreuves CE1D Sciences 2023–2026.
+- Inventaire des pondérations historiques, des types de tâches et des critères de correction.
+- Recommandations ciblées : question comparative sur la pression force/surface, classement de la conservation de l’énergie en extension (hors savoirs certificatifs des Socles), modération de la priorité masse/poids, maintien de la lumière comme complément.
+- Aucune activité, réponse, barème ou autre matière modifié : livraison d’audit uniquement. Aucune modification Supabase.
+- Rapport : `AUDIT_HISTORIQUE_23_ACTIVITES_ENERGIE_V12.1.0.md`.
+
 # Version 12.0.0
 - Réalignement du chapitre Énergie sur les notions Socles identifiées : masse/poids et pression sur les solides. Théorie complétée avec la relation G = m × g, les unités SI, la pression atmosphérique et les repères météorologiques.
 - `energie-var05` réaffecté au calcul du poids et à la distinction masse/poids ; `energie-q015` réaffecté au calcul de pression ; `energie-q010` réaffecté à la pression atmosphérique ; `energie-var07` recentré sur des repères fondamentaux de lumière, sans réfraction, et classé comme complément de faible priorité.
