@@ -1,5 +1,17 @@
 # CHANGELOG — Cap-CE1D 2027
 
+## V14.7.0 — Temps actif, indices et navigation
+- Refonte du calcul du temps de révision : seules les pages « Mes matières » (leçon/exercice) et « Examens blancs » sont comptabilisées ; les menus et l'accueil sont exclus.
+- Détection de l'inactivité après 90 secondes sans interaction et exclusion des périodes où l'onglet est masqué.
+- Réinitialisation transparente des anciens compteurs de temps, qui mélangeaient navigation et activité pédagogique et ne pouvaient pas être ventilés rétroactivement.
+- Ajout d'un fil d'Ariane avec sélection directe de matière et de chapitre dans les leçons et exercices.
+- Ajout d'un accès au cours lié à l'exercice, avec sauvegarde de la session pour permettre la reprise.
+- Aides méthodologiques rendues plus précises selon le type de question et la matière lorsque l'indice enregistré était générique.
+- Consignes supplémentaires pour les exercices de néerlandais et libellés de réponse adaptés à la langue et au type de tâche.
+- Audit des six questions de mise en ordre : toutes les séquences du référentiel sont cohérentes ; aucune inversion certaine identifiée dans les données V14.6.0.
+- Conservation de la banque de 832 exercices et du moteur de réussites.
+
+
 ## V14.6.0 — Audit fonctionnel et restauration du socle de progression
 - Correction critique : restauration des fonctions de chargement/sauvegarde de progression, profils élèves, identité, temps de session et statistiques qui étaient absentes de V14.5.0.
 - Conservation du moteur de synchronisation Supabase et des parcours d'authentification parent/élève.

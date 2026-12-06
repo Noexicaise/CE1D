@@ -1,13 +1,25 @@
 # Cap-CE1D 2027
 
-## Version 14.6.0 — Audit fonctionnel
+## Version 14.7.0 — Temps actif et navigation pédagogique
 
-Cette version restaure le socle de gestion de progression qui manquait dans V14.5.0 : lecture/écriture locale des tentatives, gestion des profils élèves, identité active, temps de session et fonctions statistiques associées. Elle conserve le moteur de compétences détaillées et la synchronisation Supabase. Le libellé de la matière Sciences dans les badges élèves est également corrigé.
+La V14.7.0 reprend le socle fonctionnel restauré en V14.6.0 et améliore le temps de révision, les indices, les consignes néerlandaises et la navigation pédagogique. Le suivi du temps est désormais limité aux espaces d'apprentissage et aux examens blancs, avec détection de l'inactivité. Un fil d'Ariane permet de changer de matière ou de chapitre sans revenir au portail.
 
-Contrôles réalisés : vérification de la présence des fonctions de base, syntaxe JavaScript des scripts intégrés, banque pédagogique JSON, métadonnées de version et intégrité ZIP. Les tests nécessitant un compte Supabase réel (connexion, RLS, Edge Functions, sauvegarde cloud) restent à effectuer dans l'environnement de déploiement.
+La V14.6.0 avait restauré le chargement et la sauvegarde locale des tentatives, la gestion des profils élèves, l'identité active, le temps de session et les fonctions statistiques, tout en conservant la synchronisation Supabase. Elle avait également corrigé le libellé de la matière Sciences dans les badges élèves.
 
 
-## Version courante : V14.5.0
+### Nouveautés V14.7.0
+
+- Le temps de révision ne comptabilise plus les menus, l'accueil ou les pages de navigation : seuls les espaces « Mes matières » (leçon/exercices) et « Examens blancs » sont éligibles, avec détection d'inactivité et de page masquée.
+- Les anciennes statistiques de temps sont réinitialisées lors de la première ouverture de cette version, car elles mélangeaient temps de travail et navigation et ne peuvent pas être recalculées de façon fiable.
+- Ajout d'un fil d'Ariane dans les leçons et exercices : changement direct de matière ou de chapitre, et retour à toutes les matières.
+- Ajout d'un accès au cours associé depuis chaque exercice ; la session en cours est conservée et peut être reprise après la révision.
+- Remplacement des indices génériques les plus vagues par des aides méthodologiques adaptées au type d'exercice et à la matière.
+- Ajout d'une consigne explicite pour les exercices de néerlandais, selon le chapitre et la compétence travaillée, ainsi que de libellés de réponse néerlandais plus clairs.
+- Audit des six exercices de mise en ordre : les séquences stockées sont cohérentes avec les étapes attendues et l'affichage trie correctement les rangs. Aucun ordre n'a été inversé sans élément permettant de confirmer une erreur.
+
+Contrôles : 832 exercices conservés, banque pédagogique JSON valide, syntaxe des trois scripts intégrés vérifiée, versions et archive contrôlées. Les captures 2 et 3 n'étant pas présentes dans les pièces jointes de ce fil (seule la capture de l'écran des examens est disponible), la question exacte signalée pour l'ordre et celle du néerlandais restent à rapprocher des captures originales.
+
+## Historique des versions précédentes — V14.5.0 et antérieures
 
 ### Audit transversal des réussites et restauration du moteur
 
