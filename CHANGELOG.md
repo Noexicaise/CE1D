@@ -1,3 +1,25 @@
+## V15.12.0 — Fiabilisation de l’évaluation IA et du générateur de mathématiques
+
+- Correction du parcours des examens blancs : les réponses construites ne peuvent plus obtenir de points par simple coche de critères.
+- L’auto-évaluation critériée reste disponible comme outil réflexif, mais elle n’influence jamais le score.
+- L’analyse IA est obligatoire avant de passer à la question suivante ; son estimation plafonnée au barème est utilisée dans le résultat. Une modification ultérieure de la réponse invalide l’estimation et impose une nouvelle analyse.
+- Les scores IA sont conservés dans le brouillon local de l’examen pour permettre une reprise cohérente. Les réponses et indices de question sont capturés au lancement de l’appel afin qu’une réponse tardive ne soit jamais attribuée à une autre question ou à un texte modifié. En cas d’indisponibilité de Supabase/OpenAI, la question ne peut pas être validée.
+- Rectification de taxonomie : les 22 questions du chapitre Fractions sont classées dans « Grandeurs » (G2), conformément aux guides officiels de correction 2025 et 2026, et non dans « Nombres ».
+- Ajout d’un calcul rédigé original de 2 points, sans calculatrice, avec étapes visibles, imposé dans le livret 1 de l’examen long.
+- Livret 1 limité aux chapitres Nombres et Calcul, avec 5 questions, sans calculatrice et sous le plafond de 15 % du barème de l’examen.
+- La sélection des 36 autres questions utilise les cibles officielles pondérées par points ; la fonction de sélection a été corrigée pour ne pas soustraire deux fois le barème initial du livret 1.
+- Ajout d’une pénalité de sélection pour les modèles de consignes redondants (normalisation des nombres et de la ponctuation) afin d’éviter deux variantes quasi identiques dans un même examen.
+- Banque : 835 exercices, dont 258 en mathématiques. Rapport : `AUDIT_GENERATEUR_MATHS_ET_EVALUATION_IA_V15.12.0.md`.
+
+## V15.11.0 — Générateur d’examens blancs de mathématiques conforme au format 2024–2026
+
+- Structuration du format long en 3 livrets de 5, 16 et 20 questions.
+- Livret 1 réservé au domaine Nombres, calculatrice interdite, plafond de 15 % du barème prévisionnel.
+- Livrets 2 et 3 : calculatrice autorisée et sélection pondérée par points selon les proportions officielles 2025–2026 : Nombres 40,8 %, Solides et figures 30 %, Grandeurs 13,8 %, Traitement de données 15,4 %.
+- Ajout d’une normalisation de la taxonomie pour les questions dont le domaine officiel n’est renseigné que dans les champs historiques.
+- Priorité de sélection légère aux sources récentes selon la pondération 2026 > 2025 > 2024 > 2023 > 2022, sans sacrifier la représentativité par domaine.
+- Mise à jour de la consigne de l’examen blanc et conservation des historiques complets.
+
 ## V15.9.0 — Analyse IA comme estimation des réponses construites
 
 - L’ancienne « auto-correction guidée » devient une auto-évaluation informative : cocher un critère ne rapporte plus de point.

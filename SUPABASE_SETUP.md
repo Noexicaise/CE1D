@@ -216,3 +216,8 @@ supabase functions deploy correct-writing
 ```
 
 Les limites d’utilisation et la facturation sont désormais celles du compte OpenAI. La migration `supabase/migrations/20261206_correct_writing_quota.sql` est conservée dans le dépôt uniquement pour l’historique des versions antérieures ; elle n’est plus nécessaire. Si elle a déjà été exécutée, les objets SQL créés ne sont plus appelés.
+
+
+## V15.11.0 — Générateur d’examen blanc de mathématiques
+
+Cette version modifie uniquement la sélection et la présentation des questions de l’examen blanc long de mathématiques dans l’application. Aucun changement de schéma Supabase ni redéploiement de fonction Edge n’est requis pour cette évolution. Les changements IA de la V15.10.0 restent ceux à déployer séparément si cela n’a pas encore été fait.

@@ -1,4 +1,17 @@
-# Cap-CE1D 2027 — V15.10.0
+# Cap-CE1D 2027 — V15.12.0
+
+La V15.12.0 sécurise l’évaluation des réponses construites dans les examens blancs : l’auto-évaluation reste informative, l’analyse IA est obligatoire et son estimation plafonnée est utilisée dans le résultat. Toute modification de la réponse invalide l’estimation précédente. Les scores IA sont conservés dans le brouillon et les réponses sont verrouillées logiquement contre les retours tardifs d’analyse sur une question modifiée. Le générateur de mathématiques a également été fiabilisé : reclassement des fractions en Grandeurs (G2), calcul rédigé de 2 points dans le livret 1, restriction de ce livret aux chapitres Nombres et Calcul, correction de la pondération et réduction des questions quasi identiques. La banque compte désormais 835 exercices, dont 258 en mathématiques.
+
+## Nouveautés V15.12.0
+- Analyse IA obligatoire dans les examens blancs pour les réponses construites ; la grille d’auto-évaluation n’influence jamais la note.
+- Le score IA est enregistré dans le résultat et invalidé si la réponse change.
+- Reclassification des 22 exercices du chapitre Fractions dans le domaine Grandeurs (G2).
+- Livret 1 : cinq questions Nombres issues des chapitres Nombres et Calcul, dont un calcul rédigé de 2 points sans calculatrice ; maximum 15 % du barème.
+- Pondération corrigée sur les points et limitation des modèles de questions redondants.
+- Rapport détaillé : `AUDIT_GENERATEUR_MATHS_ET_EVALUATION_IA_V15.12.0.md`.
+
+La V15.11.0 refond la sélection de l’examen blanc long de mathématiques : les trois livrets sont explicitement structurés (5 + 16 + 20 questions), le premier est strictement réservé au domaine Nombres sans calculatrice et son barème est plafonné à 15 % du total prévisionnel. Les 36 questions suivantes sont sélectionnées en fonction de la pondération officielle par points des quatre domaines (Nombres 40,8 %, Solides et figures 30 %, Grandeurs 13,8 %, Traitement de données 15,4 %), au lieu d’un simple équilibrage par chapitre. La règle de calculatrice et les durées sont affichées pour chaque livret.
+
 
 La V15.10.0 supprime le quota applicatif quotidien des analyses IA. La fonction Edge ne dépend plus de la clé service-role ni de la fonction SQL de quota ; les appels restent authentifiés via la session parent Supabase et protégés par la clé OpenAI conservée côté serveur. Les limites d’utilisation et la facturation sont désormais celles du compte OpenAI. La V15.9.0 modifie le calcul des résultats pour les questions à réponse construite (`written`) : l’analyse IA est désormais obligatoire pour obtenir l’estimation de points utilisée dans le résultat de l’exercice. La grille précédemment appelée « auto-correction guidée » devient une **auto-évaluation informative** ; les cases cochées par l’élève ne sont jamais comptabilisées. Si le service IA est indisponible ou si la session parent n’est pas authentifiée, aucun point n’est attribué à cette question et l’élève peut relancer l’analyse. Les questions à correction déterministe conservent leur auto-correction habituelle.
 

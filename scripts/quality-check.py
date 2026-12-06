@@ -32,7 +32,7 @@ def frac(value):
 
 def main():
     data = extract_data(HTML)
-    expected = {'fr':199, 'math':257, 'sci':152, 'nl':226}
+    expected = {'fr':199, 'math':258, 'sci':152, 'nl':226}
     errors=[]; warnings=[]; counts={}; all_ids=[]; prompts=[]; mcq=[]
     for subject, expected_count in expected.items():
         chapters=data.get(subject,{}).get('chapters',[])
@@ -61,6 +61,10 @@ def main():
                     if fa is not None:
                         for j,option in enumerate(choices):
                             if j!=ans and frac(option)==fa: errors.append(f'{qid}: distracteur équivalent à la bonne réponse ({answer_value} / {option})')
+    fractions_chapter=next((ch for ch in data.get('math',{}).get('chapters',[]) if ch.get('id')=='fractions'),None)
+    if not fractions_chapter or any(q.get('taxonomy',{}).get('socleDomain')!='Grandeurs' for q in fractions_chapter.get('questions',[])): errors.append('Les questions du chapitre Fractions ne sont pas toutes classées dans Grandeurs (G2)')
+    step_item=[q for ch in data.get('math',{}).get('chapters',[]) for q in ch.get('questions',[]) if q.get('taxonomy',{}).get('id')=='math-nombres-livret1-steps-001']
+    if len(step_item)!=1 or step_item[0].get('type')!='written' or step_item[0].get('points')!=2 or sum(r.get('points',0) for r in step_item[0].get('rubric',[]))!=2: errors.append('Calcul rédigé du livret 1 invalide ou barème incohérent')
     duplicates=[x for x,n in collections.Counter(all_ids).items() if n>1]
     if duplicates: errors.append(f'{len(duplicates)} identifiants de question dupliqués: {duplicates[:8]}')
     prompt_counts=collections.Counter(p for _,_,p in prompts)
@@ -92,6 +96,10 @@ def main():
     if f'v{VERSION.replace(".","-")}' not in sw: errors.append('Cache service worker incohérent')
     if 'serviceWorker.register' not in HTML: errors.append('Enregistrement du service worker absent')
     if 'function questionChoiceOrder' not in HTML: errors.append('Mélange QCM absent')
+    if 'examAiScores' not in HTML or 'examSet[qIndex]?.type===\'written\'&&examAiScores[qIndex]==null' not in HTML: errors.append('Analyse IA obligatoire absente du parcours examen')
+    if 'earned=Math.max(0,Math.min(max,Number(examAiScores[i])||0))' not in HTML: errors.append('Score examen des réponses construites non lié à l’estimation IA')
+    if 'math-nombres-livret1-steps-001' not in HTML: errors.append('Calcul rédigé sans calculatrice absent du livret 1')
+    if 'function mathExamTemplateKey' not in HTML or 'templateRepeat' not in HTML: errors.append('Détection des modèles de questions redondants absente')
     if 'Auto-évaluation informative' not in HTML or 'les cases cochées ne rapportent aucun point' not in HTML: errors.append('Auto-évaluation informative absente ou ambiguë')
     if "scoringSource:'ai'" not in HTML or 'analyse ia obligatoire' not in HTML.lower(): errors.append('Attribution IA des points pour les réponses construites absente')
     if 'feedback.criteria.reduce((sum: number, c: any) => sum + c.suggested_points, 0)' not in (ROOT/'supabase/functions/correct-writing/index.ts').read_text(encoding='utf-8'): errors.append('Score serveur non calculé depuis les critères IA')
