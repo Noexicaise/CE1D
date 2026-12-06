@@ -1,0 +1,19 @@
+{
+  "name": "Cap CE1D 2027",
+  "short_name": "Cap CE1D",
+  "lang": "fr-BE",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f7f4",
+  "theme_color": "#183b35",
+  "icons": [
+    {
+      "src": "cap-ce1d-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "version": "10.81.0"
+}
