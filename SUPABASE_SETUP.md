@@ -204,22 +204,15 @@ supabase functions deploy correct-writing
 En cas d’échec, l’application affichera désormais le message serveur (par exemple secret `OPENAI_API_KEY` manquant, session invalide, limite d’utilisation OpenAI atteinte ou clé OpenAI refusée avec son statut HTTP). Les détails sont également visibles dans les journaux de la fonction Edge. Le texte de l’élève et la clé API ne sont pas écrits dans les journaux.
 
 
-## V15.5.0 — Sécurisation de `correct-writing`
+## V15.10.0 — Configuration actuelle de `correct-writing`
 
-La fonction Edge nécessite désormais les secrets suivants :
+La fonction Edge n’applique plus de quota journalier applicatif. Elle ne requiert plus `SUPABASE_SERVICE_ROLE_KEY`, `CORRECT_WRITING_DAILY_LIMIT` ni la migration SQL de quota. L’authentification parent Supabase, le contrôle d’origine `APP_ORIGIN` et la clé `OPENAI_API_KEY` côté serveur restent obligatoires.
 
-- `OPENAI_API_KEY` : clé API OpenAI côté serveur.
-- `OPENAI_MODEL` : `gpt-6-luna` par défaut.
-- `OPENAI_REASONING_EFFORT` : `medium` par défaut.
-- `APP_ORIGIN` : origine HTTPS exacte de l’application (ex. `https://cap-ce1d.example.be`), sans slash final. Les requêtes provenant d’une autre origine sont refusées.
-- `SUPABASE_SERVICE_ROLE_KEY` : clé service role utilisée exclusivement par la fonction Edge pour incrémenter le quota. Ne jamais l’exposer dans le navigateur.
-- `CORRECT_WRITING_DAILY_LIMIT` : quota quotidien par utilisateur, facultatif, défaut 10 et maximum 50.
+Secrets à vérifier : `APP_ORIGIN`, `OPENAI_API_KEY`, ainsi que les secrets Supabase standards `SUPABASE_URL` et `SUPABASE_ANON_KEY` (fournis automatiquement dans l’environnement Edge).
 
-Avant le redéploiement, exécuter le SQL de `supabase/migrations/20261206_correct_writing_quota.sql` dans le SQL Editor Supabase, puis définir les secrets et redéployer :
-
+Redéploiement :
 ```bash
-supabase secrets set APP_ORIGIN=https://votre-domaine-exact.be SUPABASE_SERVICE_ROLE_KEY=votre-cle-service-role CORRECT_WRITING_DAILY_LIMIT=10
 supabase functions deploy correct-writing
 ```
 
-Le quota est atomique et calculé par compte utilisateur et jour UTC. En cas d’indisponibilité du contrôle du quota, la fonction échoue de manière fermée (HTTP 503) et ne transmet pas le texte à OpenAI.
+Les limites d’utilisation et la facturation sont désormais celles du compte OpenAI. La migration `supabase/migrations/20261206_correct_writing_quota.sql` est conservée dans le dépôt uniquement pour l’historique des versions antérieures ; elle n’est plus nécessaire. Si elle a déjà été exécutée, les objets SQL créés ne sont plus appelés.

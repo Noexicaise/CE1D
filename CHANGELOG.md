@@ -1,4 +1,50 @@
+## V15.9.0 — Analyse IA comme estimation des réponses construites
+
+- L’ancienne « auto-correction guidée » devient une auto-évaluation informative : cocher un critère ne rapporte plus de point.
+- Pour les questions `written`, l’analyse IA est obligatoire avant validation et l’estimation produite est celle enregistrée dans le résultat de l’exercice.
+- En cas d’indisponibilité de Supabase/OpenAI ou d’absence de session parent, aucun point n’est attribué à la question ; l’élève peut réessayer.
+- Le score calculé côté serveur correspond à la somme des points attribués aux critères, chacun plafonné à son maximum ; tout critère omis est ramené à zéro.
+- Les questions à correction déterministe ne sont pas modifiées. Les productions écrites déjà corrigées par IA conservent leur flux dédié.
+- Aucune banque de questions, réponse attendue, barème ou progression historique n’est supprimé.
+
+## V15.8.0 — Audit pondéré des mathématiques et produits remarquables
+
+- Confrontation des sujets et guides de passation/correction 2023–2026, avec pondération dégressive des sessions.
+- Confirmation par les guides 2025 et 2026 de la répartition officielle des points : Nombres 53/130 (40,8 %), Solides et figures 39/130 (30 %), Grandeurs 18/130 (13,8 %), Traitement de données 20/130 (15,4 %).
+- Audit quantifié de la banque existante par domaine, sur la base des points d'exercices.
+- Ajout de deux exercices originaux sur les produits remarquables, notion explicitement évaluée dans le CE1D 2026, livret 2, question 17.
+- Mise à jour du contrôle qualité pour 834 exercices au total, dont 257 en mathématiques.
+- Le générateur d'examen long n'est pas encore rééquilibré ; ce chantier est explicitement documenté pour la suite.
+- Aucun autre exercice, profil ou historique de progression n'est modifié.
+
+## V15.7.0 — Pondération temporelle des épreuves officielles
+
+- Formalise une pondération dégressive commune aux audits pédagogiques : 2026 = 40 %, 2025 = 30 %, 2024 = 15 %, 2023 = 10 %, 2022 = 5 %.
+- Le référentiel officiel applicable à 2027 demeure la source normative prioritaire ; la pondération des sujets mesure la pertinence et la récurrence observées, sans déclarer obsolète une notion absente d’une session.
+- Distingue l’évolution des notions, des formats de passation, des consignes et des critères de correction.
+- Documente la transition en mathématiques : deux blocs de 100 minutes en 2022–2023 ; trois blocs de 15, 85 et 100 minutes en 2024–2026, avec un premier livret « Nombres » représentant au maximum 15 % des points et sans calculatrice.
+- Requalifie la conclusion « identités remarquables » de V15.6.0 en signal historique à vérifier dans les sujets récents et le référentiel avant d’ajouter des exercices.
+- Aucun exercice, corrigé, barème, profil ou historique de progression n’est modifié.
+
+## V15.6.0 — Confrontation au corrigé officiel de mathématiques 2022
+
+- Analyse du guide officiel de passation et des grilles de correction 2022 (notamment pp. 7–8 et 20–31).
+- Clarification documentaire : le format 2022 comporte deux blocs de 100 minutes (calculatrice interdite au bloc 1, autorisée au bloc 2) ; il est distinct du format 2026 à trois livrets.
+- Cartographie des attendus 2022 vers les neuf chapitres de mathématiques de la banque.
+- Identification d'une lacune pédagogique prioritaire : les identités remarquables (carré d'une somme/différence et différence de deux carrés) ne sont pas explicitement entraînées dans la banque actuelle.
+- Formalisation des exigences de correction : méthodes équivalentes, crédits partiels, démarche distincte du résultat, constructions évaluées sur le concept et erreurs non pénalisées en cascade.
+- Ajout du rapport `AUDIT_CE1D_MATH_2022_CONFRONTATION_V15.6.0.md`.
+- Aucun exercice, corrigé, barème, profil ou historique de progression n'est modifié dans cette version d'audit.
+
 # Journal des modifications — Cap-CE1D 2027
+
+## V15.10.0 — Suppression du quota quotidien IA
+- Suppression du plafond applicatif de 10 analyses IA par jour et par compte.
+- Retrait de l’appel RPC PostgreSQL `consume_correct_writing_quota` et de la dépendance à `SUPABASE_SERVICE_ROLE_KEY`.
+- Conservation de l’authentification parent Supabase, du CORS strict et de la clé OpenAI côté serveur.
+- Les limites d’utilisation et la facturation relèvent désormais du compte OpenAI.
+- La migration SQL historique du quota reste archivée mais n’est plus requise ni appelée.
+
 
 ## V15.5.0 — Fiabilisation des QCM, examens et correction IA
 

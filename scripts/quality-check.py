@@ -32,7 +32,7 @@ def frac(value):
 
 def main():
     data = extract_data(HTML)
-    expected = {'fr':199, 'math':255, 'sci':152, 'nl':226}
+    expected = {'fr':199, 'math':257, 'sci':152, 'nl':226}
     errors=[]; warnings=[]; counts={}; all_ids=[]; prompts=[]; mcq=[]
     for subject, expected_count in expected.items():
         chapters=data.get(subject,{}).get('chapters',[])
@@ -73,7 +73,7 @@ def main():
         norm=[str(x).strip().casefold() for x in choices]
         preserve=(len(norm)>=2 and all(re.fullmatch('[a-d]',x) for x in norm)) or any(x in ('elles sont égales','elles sont egales','aucune de ces réponses','aucune de ces reponses') for x in norm)
         if preserve: continue
-        for _ in range(100):
+        for _ in range(500):
             trial=order[:];rng.shuffle(trial)
             if typ=='choice': display[len(choices)][trial.index(q['answer'])]+=1
             else:
@@ -92,21 +92,24 @@ def main():
     if f'v{VERSION.replace(".","-")}' not in sw: errors.append('Cache service worker incohérent')
     if 'serviceWorker.register' not in HTML: errors.append('Enregistrement du service worker absent')
     if 'function questionChoiceOrder' not in HTML: errors.append('Mélange QCM absent')
+    if 'Auto-évaluation informative' not in HTML or 'les cases cochées ne rapportent aucun point' not in HTML: errors.append('Auto-évaluation informative absente ou ambiguë')
+    if "scoringSource:'ai'" not in HTML or 'analyse ia obligatoire' not in HTML.lower(): errors.append('Attribution IA des points pour les réponses construites absente')
+    if 'feedback.criteria.reduce((sum: number, c: any) => sum + c.suggested_points, 0)' not in (ROOT/'supabase/functions/correct-writing/index.ts').read_text(encoding='utf-8'): errors.append('Score serveur non calculé depuis les critères IA')
     if 'beforeunload' not in HTML or 'function persistExamDraft' not in HTML or 'function resumeExamDraft' not in HTML: errors.append('Sauvegarde/reprise examen incomplète')
     for qid, expected_answer in [('fractions-q003', 0), ('fractions-q007', 2)]:
         found=[q for subject in data.values() for chapter in subject.get('chapters',[]) for q in chapter.get('questions',[]) if q.get('taxonomy',{}).get('id')==qid]
         if len(found)!=1 or found[0].get('answer')!=expected_answer or 'irréductible' not in found[0].get('prompt','').lower(): errors.append(f'QCM ambigu {qid} non corrigé')
     edge=(ROOT/'supabase/functions/correct-writing/index.ts').read_text(encoding='utf-8')
-    migration=ROOT/'supabase/migrations/20261206_correct_writing_quota.sql'
-    for token in ['APP_ORIGIN','consume_correct_writing_quota','criterion_id','SUPABASE_SERVICE_ROLE_KEY']:
+    for token in ['APP_ORIGIN','criterion_id','OPENAI_API_KEY']:
         if token not in edge: errors.append(f'Fonction Edge : élément manquant {token}')
-    if not migration.exists(): errors.append('Migration SQL du quota absente')
+    for token in ['consume_correct_writing_quota','CORRECT_WRITING_DAILY_LIMIT','SUPABASE_SERVICE_ROLE_KEY']:
+        if token in edge: errors.append(f'Fonction Edge : ancienne dépendance au quota encore présente ({token})')
     if '"name"' not in manifest: errors.append('Manifest web invalide')
     try:
         if json.loads(manifest).get('version') != VERSION: errors.append('Version du manifest incohérente')
     except Exception: errors.append('Manifest JSON invalide')
     print(f'Version: {VERSION}')
-    print(f'Questions: {sum(counts.values())} / 832 — {counts}')
+    print(f'Questions: {sum(counts.values())} / {sum(expected.values())} — {counts}')
     print(f'QCM contrôlés: {len(mcq)}')
     print('Positions simulées par nombre de choix: '+str({n:dict(c) for n,c in display.items()}))
     print(f'Identifiants uniques: {len(all_ids)}')

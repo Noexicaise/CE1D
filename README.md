@@ -1,6 +1,53 @@
-# Cap-CE1D 2027 — V15.5.0
+# Cap-CE1D 2027 — V15.10.0
 
-La V15.5.0 intègre le premier lot de fiabilisation issu de l’audit externe : brassage des choix QCM sans altérer les indices de correction, correction des deux QCM ambigus, tolérance encadrée aux formulations équivalentes, sauvegarde/reprise des examens, avertissement de sortie, enregistrement du service worker et sécurisation renforcée de la fonction Edge de correction OpenAI.
+La V15.10.0 supprime le quota applicatif quotidien des analyses IA. La fonction Edge ne dépend plus de la clé service-role ni de la fonction SQL de quota ; les appels restent authentifiés via la session parent Supabase et protégés par la clé OpenAI conservée côté serveur. Les limites d’utilisation et la facturation sont désormais celles du compte OpenAI. La V15.9.0 modifie le calcul des résultats pour les questions à réponse construite (`written`) : l’analyse IA est désormais obligatoire pour obtenir l’estimation de points utilisée dans le résultat de l’exercice. La grille précédemment appelée « auto-correction guidée » devient une **auto-évaluation informative** ; les cases cochées par l’élève ne sont jamais comptabilisées. Si le service IA est indisponible ou si la session parent n’est pas authentifiée, aucun point n’est attribué à cette question et l’élève peut relancer l’analyse. Les questions à correction déterministe conservent leur auto-correction habituelle.
+
+## Nouveautés V15.10.0
+- Suppression du quota applicatif de 10 analyses IA par jour et par compte.
+- Suppression de la dépendance à `SUPABASE_SERVICE_ROLE_KEY`, à `CORRECT_WRITING_DAILY_LIMIT` et à la RPC PostgreSQL `consume_correct_writing_quota`.
+- Conservation de l’authentification parent Supabase, du contrôle CORS par `APP_ORIGIN` et de la clé `OPENAI_API_KEY` côté serveur.
+- Les limites et coûts relèvent désormais du compte OpenAI ; aucun plafond quotidien n’est appliqué par Cap-CE1D.
+- La migration SQL historique du quota est conservée à titre d’historique, mais n’est plus requise pour le fonctionnement courant. Si elle a déjà été appliquée, la fonction SQL/table éventuellement créée restent simplement inutilisées.
+
+## Nouveautés V15.9.0
+- Séparation explicite entre auto-évaluation formative et attribution des points.
+- Estimation IA utilisée comme score de la question construite, avec maintien du détail critère par critère.
+- Calcul serveur du score à partir de la somme des critères plafonnés ; un critère omis par le modèle est conservé à zéro.
+- L’analyse IA est requise pour valider la question ; en cas d’échec, l’élève peut réessayer sans recevoir de points par défaut.
+- Consentement et avertissement de confidentialité affichés avant transmission ; session parent Supabase conservée.
+- Le score IA reste une estimation pédagogique, et non une note officielle.
+- **Déploiement requis :** redéployer la fonction Supabase avec `supabase functions deploy correct-writing` pour appliquer le calcul serveur du score à partir des critères.
+- Le générateur d’examen blanc mathématique aligné sur les trois livrets 2024–2026 reste le prochain chantier.
+
+# Cap-CE1D 2027 — V15.8.0
+
+La V15.7.0 formalise une pondération dégressive des épreuves officielles 2022–2026 pour tous les audits pédagogiques : 2026 (40 %), 2025 (30 %), 2024 (15 %), 2023 (10 %) et 2022 (5 %). Le référentiel officiel applicable à 2027 reste prioritaire sur la fréquence historique. La conclusion V15.6.0 sur les identités remarquables est traitée comme un signal historique à confronter aux sessions récentes avant toute modification de la banque. Aucun exercice ni aucune donnée de progression n'est modifié.
+
+## Nouveautés V15.8.0
+- Audit de confrontation mathématiques 2023–2026 appliquant la pondération 2026 (40 %), 2025 (30 %), 2024 (15 %), 2023 (10 %), 2022 (5 %).
+- Répartition officielle des points confirmée en 2025 et 2026 : Nombres 40,8 %, Solides et figures 30 %, Grandeurs 13,8 %, Traitement de données 15,4 %.
+- Diagnostic de la couverture actuelle de la banque par domaine et en points d'exercices.
+- Ajout de deux exercices sur les produits remarquables, directement attestés dans le sujet 2026 (Q17) : carré d'une différence et produit de deux conjugués.
+- Banque de mathématiques : 257 exercices ; banque totale : 834 exercices.
+- Le rééquilibrage du générateur d'examen blanc par domaines officiels est identifié comme prochain correctif, mais n'est pas encore appliqué.
+- Rapport : `AUDIT_MATHEMATIQUES_PONDERATION_2023_2026_V15.8.0.md`.
+
+## Nouveautés V15.7.0
+- Pondération commune des sessions officielles pour les audits de toutes les matières : 2026 = 40 %, 2025 = 30 %, 2024 = 15 %, 2023 = 10 %, 2022 = 5 %.
+- Le référentiel officiel applicable à 2027 prévaut toujours sur la fréquence observée dans les sujets.
+- Distinction entre fréquence d'apparition, pertinence au regard du référentiel, évolution des formats et évolution des consignes.
+- Formalisation de la rupture de format en mathématiques : deux blocs en 2022–2023 ; trois blocs en 2024–2026.
+- La lacune « identités remarquables » signalée en V15.6.0 reste à confirmer au regard des sujets 2023–2026 et du référentiel avant toute modification des exercices.
+- Rapport : `METHODOLOGIE_PONDERATION_EPREUVES_CE1D_V15.7.0.md`.
+- Aucun exercice, corrigé, barème ou historique de progression n'est modifié.
+
+## Nouveautés V15.6.0
+- Audit du guide de passation et des grilles officielles 2022.
+- Cartographie thématique vers les neuf chapitres de mathématiques.
+- Priorité de consolidation identifiée : identités remarquables.
+- Rappel des principes officiels : méthodes équivalentes, crédits partiels, maîtrise du concept en construction et absence de pénalisation en cascade.
+- Rapport : `AUDIT_CE1D_MATH_2022_CONFRONTATION_V15.6.0.md`.
+
 
 ## Nouveautés V15.5.0
 - Les propositions des QCM sont mélangées à chaque nouvelle session et dans les examens ; les réponses sont enregistrées avec leur index source, de sorte que la correction reste exacte. Les choix constitués de lettres et les options « Elles sont égales » / « Aucune de ces réponses » conservent leur ordre.
@@ -9,7 +56,7 @@ La V15.5.0 intègre le premier lot de fiabilisation issu de l’audit externe : 
 - Normalisation textuelle renforcée et tolérance lexicale prudente pour les réponses textuelles explicatives courtes ou les justifications ; les formulations alternatives exactes restent acceptées.
 - Brouillon d’examen sauvegardé localement par profil, avec questions sélectionnées, choix mélangés, réponses, critères cochés, question courante et échéance du chronomètre. Reprise disponible depuis la page Examens ; confirmation avant remplacement et avertissement avant fermeture/actualisation.
 - Enregistrement explicite du service worker sur les origines HTTPS ; cache PWA versionné V15.5.0.
-- `correct-writing` : CORS limité à `APP_ORIGIN`, quota atomique quotidien par compte via PostgreSQL (défaut 10/jour), et critères de correction reliés par identifiants stables.
+- `correct-writing` : CORS limité à `APP_ORIGIN`, authentification parent Supabase, sans quota applicatif, et critères de correction reliés par identifiants stables.
 - Ajout de `supabase/migrations/20261206_correct_writing_quota.sql` et du script `scripts/quality-check.py`.
 - Aucun effacement de progression, aucune migration de données élèves et aucun changement des 832 questions hors des deux QCM signalés.
 
@@ -17,12 +64,11 @@ La V15.5.0 intègre le premier lot de fiabilisation issu de l’audit externe : 
 
 Depuis la racine du projet, lancer `python scripts/quality-check.py`. Le script vérifie les volumes par matière, les identifiants, les indices de bonnes réponses, les doublons/options fractionnaires équivalentes, la simulation des positions QCM et la cohérence des versions.
 
-## Configuration Supabase supplémentaire pour V15.5.0
-- Appliquer `supabase/migrations/20261206_correct_writing_quota.sql` dans le SQL Editor Supabase.
-- Configurer les secrets `APP_ORIGIN` (origine HTTPS exacte de l’application, sans slash final), `SUPABASE_SERVICE_ROLE_KEY` (clé serveur uniquement) et facultativement `CORRECT_WRITING_DAILY_LIMIT` (défaut 10, maximum 50).
-- Conserver `OPENAI_API_KEY`, `OPENAI_MODEL=gpt-6-luna` et `OPENAI_REASONING_EFFORT=medium`.
+## Configuration Supabase actuelle
+- Configurer `APP_ORIGIN` (origine HTTPS exacte de l’application, sans slash final) et `OPENAI_API_KEY` côté serveur.
+- Conserver les secrets Supabase standards `SUPABASE_URL` et `SUPABASE_ANON_KEY`, ainsi que `OPENAI_MODEL` et `OPENAI_REASONING_EFFORT` si utilisés.
+- Aucun secret `SUPABASE_SERVICE_ROLE_KEY` ni `CORRECT_WRITING_DAILY_LIMIT` n’est requis par `correct-writing`.
 - Redéployer la fonction : `supabase functions deploy correct-writing`.
-- Ne jamais placer `SUPABASE_SERVICE_ROLE_KEY` dans `supabase-config.js`, `index.html` ou un dépôt public.
 
 ## Nouveautés V15.4.0
 - Revue des 202 questions qui utilisaient encore un ciblage générique par compétence en V15.3.0 : 23 cibles affinées et 179 conservées.
