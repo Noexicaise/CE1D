@@ -117,7 +117,8 @@ main:has(#homeView:not(.hidden)){max-width:1320px}
 .student-page-heading>div{min-width:0}
 .student-nav-link:focus-visible,.btn:focus-visible,.choice:focus-visible,.shortcut-card:focus-visible{outline:3px solid #6aa997;outline-offset:2px}
 .exercise-instruction{margin:10px 0;padding:10px 13px;border-left:4px solid var(--green);border-radius:8px;background:var(--green2)}.exercise-instruction strong{display:block;font-size:13px}.exercise-instruction p{margin:4px 0 0;font-size:14px;line-height:1.45}
-.lesson-breadcrumb{display:flex;align-items:center;gap:9px;flex-wrap:wrap;padding:10px 12px;margin:0 0 12px;background:var(--green2);border:1px solid var(--line);border-radius:13px}.lesson-breadcrumb label{display:flex;align-items:center;gap:7px;font-size:13px;font-weight:700;color:var(--ink)}.lesson-breadcrumb select{max-width:min(42vw,300px);padding:8px 10px;border:1px solid var(--line);border-radius:9px;background:var(--surface);color:var(--ink);font:inherit}.breadcrumb-separator{color:var(--muted)}.breadcrumb-all{margin-left:auto}.question-course-link{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:8px 0 12px}.question-course-link small{font-size:12px}@media(max-width:600px){.lesson-breadcrumb{align-items:stretch}.lesson-breadcrumb label{flex:1 1 100%;justify-content:space-between}.lesson-breadcrumb select{max-width:70%;flex:1}.breadcrumb-all{margin-left:0}.question-course-link{align-items:flex-start}}
+.lesson-breadcrumb{display:flex;align-items:center;gap:9px;flex-wrap:wrap;padding:10px 12px;margin:0 0 12px;background:var(--green2);border:1px solid var(--line);border-radius:13px}.lesson-breadcrumb label{display:flex;align-items:center;gap:7px;font-size:13px;font-weight:700;color:var(--ink)}.lesson-breadcrumb select{max-width:min(42vw,300px);padding:8px 10px;border:1px solid var(--line);border-radius:9px;background:var(--surface);color:var(--ink);font:inherit}.breadcrumb-separator{color:var(--muted)}.breadcrumb-all{margin-left:auto}.course-topic-highlight{outline:3px solid #6bb69a;outline-offset:5px;border-radius:6px;transition:outline .2s ease}
+.question-course-link{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:8px 0 12px}.question-course-link small{font-size:12px}@media(max-width:600px){.lesson-breadcrumb{align-items:stretch}.lesson-breadcrumb label{flex:1 1 100%;justify-content:space-between}.lesson-breadcrumb select{max-width:70%;flex:1}.breadcrumb-all{margin-left:0}.question-course-link{align-items:flex-start}}
 .chapter-pager{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:18px 0 8px;padding:14px;border:1px solid var(--line);border-radius:14px;background:#fff}
 .chapter-pager button{max-width:48%;white-space:normal}
 .chapter-pager .pager-label{min-width:0;text-align:center;color:var(--muted);font-size:12px}
@@ -204,13 +205,16 @@ main:has(#homeView:not(.hidden)){max-width:1320px}
 .legend-dot.earned{background:#1d725f}.legend-dot.locked{background:#c9d2ce}
 .achievement-collection{display:grid;gap:24px}
 .achievement-group h3{margin:0 0 12px;font-size:1.15rem;color:var(--text,#20352f)}
-.achievement-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(265px,1fr));gap:16px}
-.achievement-card{display:flex;align-items:center;gap:18px;min-height:148px;padding:22px;border-radius:20px;border:1px solid #dce8e1;background:#fff;box-shadow:0 8px 24px rgba(29,70,55,.06);transition:transform .18s ease,box-shadow .18s ease}
+.achievement-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(265px,1fr));grid-auto-rows:1fr;align-items:stretch;gap:16px}
+.achievement-card{display:flex;align-items:center;gap:18px;min-height:176px;height:100%;box-sizing:border-box;padding:20px;border-radius:20px;border:1px solid #dce8e1;background:#fff;box-shadow:0 8px 24px rgba(29,70,55,.06);transition:transform .18s ease,box-shadow .18s ease}
 .achievement-card.is-earned{border-color:#b9ddcc;background:linear-gradient(135deg,#fff 0%,#f0f8f3 100%)}
 .achievement-card.is-locked{background:#f7f8f7;border-style:dashed;opacity:.78}
 .achievement-icon{width:82px;height:82px;flex:0 0 82px;display:grid;place-items:center;border-radius:22px;background:#e7f3ec;font-size:2.8rem;filter:none}
 .achievement-card.is-locked .achievement-icon{background:#e9edeb;filter:grayscale(1);opacity:.62}
-.achievement-copy{min-width:0}
+.achievement-copy{min-width:0;min-height:132px;display:flex;flex:1;flex-direction:column;justify-content:center;overflow-wrap:anywhere}
+.achievement-copy h4{line-height:1.28;overflow-wrap:anywhere}
+.achievement-copy p{flex:1;line-height:1.42;overflow-wrap:anywhere}
+.achievement-state{display:block;margin-top:8px;line-height:1.3}
 .achievement-copy h4{margin:0 0 7px;font-size:1.12rem}
 .achievement-copy p{margin:0 0 10px;color:#667970;line-height:1.4;font-size:.94rem}
 .achievement-state{font-size:.82rem;font-weight:800;color:#1d725f}
@@ -232,7 +236,9 @@ main:has(#homeView:not(.hidden)){max-width:1320px}
  .achievement-intro{align-items:flex-start;flex-direction:column;padding:20px}
  .achievement-counter{white-space:normal}
  .achievement-grid{grid-template-columns:1fr}
- .achievement-card{min-height:124px;padding:16px;gap:14px}
+ .achievement-grid{grid-auto-rows:auto}
+ .achievement-card{min-height:132px;height:auto;padding:16px;gap:14px}
+ .achievement-copy{min-height:100px}
  .achievement-icon{width:68px;height:68px;flex-basis:68px;font-size:2.25rem;border-radius:18px}
 }
 
@@ -624,7 +630,7 @@ main:has(#homeView:not(.hidden)){max-width:1320px}
  </div>
  </div>
 </div>
-</main><footer>Cap CE1D 2027 · Version <strong>14.7.0</strong> · Mise à jour : 06/12/2026<br>Contenus pédagogiques originaux, à compléter et vérifier avec les matières effectivement vues en classe. Connexion parent sécurisée ou accès élève individuel activé par le parent. Progression sauvegardée et synchronisée entre les appareils.</footer><div id="toast" class="toast hidden"></div>
+</main><footer>Cap CE1D 2027 · Version <strong>14.8.1</strong> · Mise à jour : 06/12/2026<br>Contenus pédagogiques originaux, à compléter et vérifier avec les matières effectivement vues en classe. Connexion parent sécurisée ou accès élève individuel activé par le parent. Progression sauvegardée et synchronisée entre les appareils.</footer><div id="toast" class="toast hidden"></div>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="supabase-config.js"></script>
 <script>const DATA={
  "fr": {
@@ -50132,7 +50138,26 @@ function shell(){
  const priority=priorityBadge(currentChapter.id,true,currentSubject);
  return `<nav class="lesson-breadcrumb" aria-label="Navigation dans les matières"><label>📚 <span>Parcours</span><select id="lessonSubjectSelect" aria-label="Choisir une matière">${SUBJECT_KEYS.map(k=>`<option value="${k}" ${k===currentSubject?'selected':''}>${escapeHtml(LABELS[k])}</option>`).join('')}</select></label><span class="breadcrumb-separator">›</span><label><span>Chapitre</span><select id="lessonChapterSelect" aria-label="Choisir un chapitre">${chapters.map((c,i)=>`<option value="${escapeHtml(c.id)}" ${c.id===currentChapter.id?'selected':''}>${i+1}. ${escapeHtml(c.title)}</option>`).join('')}</select></label><button type="button" class="btn soft breadcrumb-all" id="allSubjectsBtn">Toutes les matières</button></nav><button class="back" id="backChapters">← Retour aux chapitres</button><header class="lesson-hero"><div class="lesson-hero-top"><span class="lesson-production">PARCOURS D’APPRENTISSAGE · ${escapeHtml(code)}</span><span class="lesson-index">LEÇON ${index} / ${chapters.length}</span></div><h1>${escapeHtml(guide.title)}</h1><h2 class="lesson-subtitle">${escapeHtml(code)} · Leçon ${index} sur ${chapters.length}</h2>${guide.lessonLead?`<p>${escapeHtml(guide.lessonLead)}</p>`:''}<div class="lesson-hero-pills">${tags}${priority}</div></header><div class="actions lesson-tabs"><button class="btn ${mode==='theory'?'primary':'soft'}" id="theoryBtn">📖 Théorie</button><button class="btn ${mode==='exercise'?'primary':'soft'}" id="exerciseBtn">✏️ Exercices</button></div>`;
 }
-function bindNav(){$("#backChapters").onclick=()=>{persistTime();$("#activity").classList.add("hidden");$("#workspace").classList.remove("hidden");switchStudentPage("subjects",false);selectSubject(currentSubject)};$("#theoryBtn").onclick=()=>{mode="theory";showTheory()};$("#exerciseBtn").onclick=()=>{mode="exercise";startQuiz()};$("#lessonSubjectSelect")?.addEventListener("change",e=>{const k=e.target.value;switchStudentPage("subjects",false);selectSubject(k)});$("#lessonChapterSelect")?.addEventListener("change",e=>openChapter(e.target.value));$("#allSubjectsBtn")?.addEventListener("click",()=>{switchStudentPage("subjects");document.getElementById("workspace")?.scrollIntoView({behavior:"smooth",block:"start"})})}
+function returnToSubjectPortal(subject=currentSubject){
+ // Masquer d’abord la vue activité : switchStudentPage protège le retour vers
+ // l’activité lorsque celle-ci est encore visible et peut sinon réactiver
+ // studentPage-activity au lieu du portail des matières.
+ persistTime();
+ const activity=document.getElementById("activity"),workspace=document.getElementById("workspace");
+ activity?.classList.add("hidden");
+ workspace?.classList.remove("hidden");
+ switchStudentPage("subjects",false);
+ selectSubject(subject);
+ window.scrollTo({top:0,behavior:"smooth"});
+}
+function bindNav(){
+ $("#backChapters").onclick=()=>returnToSubjectPortal(currentSubject);
+ $("#theoryBtn").onclick=()=>{mode="theory";showTheory()};
+ $("#exerciseBtn").onclick=()=>{mode="exercise";startQuiz()};
+ $("#lessonSubjectSelect")?.addEventListener("change",e=>returnToSubjectPortal(e.target.value));
+ $("#lessonChapterSelect")?.addEventListener("change",e=>openChapter(e.target.value));
+ $("#allSubjectsBtn")?.addEventListener("click",()=>returnToSubjectPortal(currentSubject));
+}
 
 function chapterPagerHTML(){
  const chapters=DATA[currentSubject].chapters;
@@ -50389,6 +50414,16 @@ function dutchTaskInstruction(q){
  return `<div class="exercise-instruction"><strong>📌 Consigne</strong><p>${escapeHtml(text)}</p></div>`;
 }
 function dutchAudioHTML(q){if(!q.audioText)return '';return `<div class="audio-practice" style="border:1px solid var(--line);border-radius:12px;padding:12px;margin:12px 0;background:var(--green2)"><strong>🎧 Compréhension à l’audition</strong><p>${escapeHtml(q.audioLabel||'Écoute le message en néerlandais.')}</p><button type="button" class="btn soft" data-dutch-audio="${escapeHtml(q.audioText).replace(/&quot;/g,'&amp;')}">🔊 Écouter le message (voix du navigateur)</button> <button type="button" class="btn soft" data-reveal-transcript disabled>Afficher la transcription après 2 écoutes</button><div data-dutch-transcript hidden><strong>Transcription :</strong><p>${escapeHtml(q.audioText)}</p></div><small class="muted">La voix dépend des voix néerlandaises installées sur ton appareil. Si aucune voix n’est disponible, la transcription peut être affichée.</small></div>`;}
+function relatedCourseHeadingText(q){return String(q.courseTopic||q.courseSection||q.competencyName||q.competencyDescription||'').trim();}
+function scrollToRelatedCourseTopic(q){
+ const wanted=relatedCourseHeadingText(q);if(!wanted)return false;
+ const norm=s=>String(s||'').toLocaleLowerCase('fr').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();
+ const tokens=norm(wanted).split(' ').filter(t=>t.length>3),heads=[...document.querySelectorAll('#activity .lesson h2,#activity .lesson h3,#activity .lesson h4,#activity .lesson strong')];
+ let best=null,bestScore=0;
+ for(const el of heads){const label=norm(el.textContent);if(!label)continue;let score=tokens.reduce((n,t)=>n+(label.includes(t)?1:0),0);if(label===norm(wanted))score+=5;if(score>bestScore){best=el;bestScore=score;}}
+ if(best&&bestScore>0){best.scrollIntoView({behavior:'smooth',block:'center'});best.classList.add('course-topic-highlight');setTimeout(()=>best.classList.remove('course-topic-highlight'),2200);return true;}
+ return false;
+}
 function showTheory(){
  const objectives=(currentChapter.skills||"").split(";").map(x=>x.trim()).filter(Boolean);
  const best=(loadProgress().attempts||[]).filter(a=>a.subject===currentSubject&&a.chapter===currentChapter.id).reduce((m,a)=>Math.max(m,a.percent||0),0);
@@ -50422,7 +50457,7 @@ function startQuiz(adaptive=false,resume=false,size=0){
 }
 function questionHintText(q){
  const raw=String(q.hint||'').trim();
- const generic=/^(Repère les indices utiles|Repère les mots importants de la consigne et mobilise|Relis la consigne et repère les indices précis|Repère les informations utiles et appuie-toi|Lis attentivement la consigne et repère les mots utiles)/i.test(raw);
+ const generic=/^(Repère les indices utiles|Repère les mots importants de la consigne et mobilise|Relis la consigne et repère les indices précis|Repère les informations utiles et appuie-toi|Lis attentivement la consigne et repère les mots utiles|Repère les données utiles et applique la méthode du cours|Repère les indices utiles, puis relie-les à la notion scientifique|Relis la consigne et repère les indices précis dans le document|Repère les informations utiles et appuie-toi sur les indices du document)/i.test(raw);
  if(raw&&!generic)return raw;
  const type=q.type||'choice',skill=q.competencyName||currentChapter?.title||'cette notion',sub=currentSubject;
  if(type==='ordering')return 'Lis toutes les étapes avant de choisir. Repère ce qui doit nécessairement se passer en premier, puis ce qui dépend du résultat de l’étape précédente. Vérifie enfin que la dernière étape permet bien de conclure.';
@@ -50439,7 +50474,7 @@ function renderQuestion(){
  const item=quizAdaptive?chooseAdaptiveQuestion():quizQueue[qIndex];if(!item){finishQuiz();return}
  const q=item.question,position=quizAdaptive?quizResponses.length:qIndex,target=quizQueue.length;
  $('#activity').innerHTML=shell()+`<div class="question"><div class="qmeta"><span>Question ${position+1}/${target} · ${q.points} point${q.points>1?'s':''}</span><span>${exerciseTypeLabel(q)}</span></div><div class="question-tags">${questionTaxonomyPills(q,currentChapter,currentSubject)}${calculatorPolicyPill(q)}</div><div class="difficulty">${difficultyLabel(q.difficulty||2)} ${quizAdaptive?' · parcours adaptatif':''}</div><div class="muted" style="font-size:13px;margin:6px 0 10px">Compétence : ${escapeHtml(q.competencyName||currentChapter.competencyName||currentChapter.title)}</div>${currentSubject==='nl'?dutchTaskInstruction(q):''}<div class="qtext">${q.prompt}</div>${frenchListeningHTML(q)}${dutchAudioHTML(q)}${q.visual?`<div class="question-visual">${q.visual}</div>`:''}<details class="hint-box" style="margin:12px 0"><summary style="cursor:pointer;font-weight:700">💡 Besoin d’un indice ?</summary><p>${escapeHtml(questionHintText(q))}</p></details><div class="question-course-link"><button type="button" class="btn soft" id="reviewRelatedLesson">📘 Revoir la notion du cours liée à cet exercice</button><small class="muted">Ta session sera conservée : tu pourras reprendre cet exercice après la révision.</small></div>${questionInputHTML(q,null,false)}<div id="feedback"></div><div class="actions"><button class="btn primary" id="check" ${q.type==='numeric'||q.type==='text'||q.type==='written'||q.type==='table'||q.type==='construction'||q.type==='ordering'||q.type==='matching'?'disabled':''}>Vérifier</button><button class="btn soft hidden" id="next">${position===target-1?'Voir mon bilan':'Question suivante →'}</button></div></div>`;
- bindNav();bindDutchAudio();bindFrenchAudio();$('#reviewRelatedLesson')?.addEventListener('click',()=>{persistQuizDraft();mode='theory';showTheory();window.scrollTo({top:0,behavior:'smooth'})});let answer=null;
+ bindNav();bindDutchAudio();bindFrenchAudio();$('#reviewRelatedLesson')?.addEventListener('click',()=>{persistQuizDraft();mode='theory';showTheory();requestAnimationFrame(()=>{if(!scrollToRelatedCourseTopic(q))window.scrollTo({top:0,behavior:'smooth'});});});let answer=null;
  if(q.type==='construction'){answer=[];const bindPlot=()=>document.querySelectorAll('[data-plot]').forEach(b=>b.onclick=()=>{const [x,y]=b.dataset.plot.split(',').map(Number),i=answer.findIndex(p=>p[0]===x&&p[1]===y);if(i>=0)answer.splice(i,1);else if(answer.length<(q.plot?.count||3))answer.push([x,y]);document.querySelectorAll('[data-plot]').forEach(xb=>{const n=answer.findIndex(p=>p[0]===Number(xb.dataset.plot.split(',')[0])&&p[1]===Number(xb.dataset.plot.split(',')[1]));xb.textContent=n>=0?(q.plot?.labels?.[n]||String.fromCharCode(65+n)):'·';xb.classList.toggle('plot-selected',n>=0)});updatePlotPolyline(q,answer,'.plot-lines');$('#plotProgress').textContent=`Points placés : ${answer.length}/${q.plot?.count||3}`;$('#check').disabled=answer.length!==(q.plot?.count||3);});bindPlot();}
  else if(q.type==='table'){answer=[];document.querySelectorAll('[data-tablecell]').forEach((input,i)=>input.oninput=()=>{answer[i]=input.value.trim();$('#check').disabled=answer.filter(x=>String(x||'').trim()).length!==q.answer.length;});}
  else if(q.type==='ordering'||q.type==='matching'){answer=Array((q.items||[]).length).fill(null);document.querySelectorAll('[data-struct]').forEach((el,i)=>el.onchange=()=>{answer[i]=el.value===''?null:Number(el.value);$('#check').disabled=answer.some(x=>x===null)||new Set(answer).size!==answer.length;});}
@@ -50451,7 +50486,7 @@ function renderQuestion(){
   if(q.type==='written'&&!writtenRubricStage){
    writtenRubricStage=true;if($('#freeAnswer'))$('#freeAnswer').disabled=true;
    const criteria=(q.rubric||[]).map((r,i)=>`<label class="rubric-line"><input type="checkbox" data-rubric="${i}"><span>${escapeHtml(r.criterion)}</span><strong>${r.points} pt${r.points>1?'s':''}</strong></label>`).join('');
-   $('#feedback').innerHTML=`<div class="feedback"><strong>Auto-correction guidée</strong><p>Compare ta réponse au corrigé détaillé. Coche uniquement les critères réellement présents dans ton travail. Tu peux obtenir une partie des points.</p><div class="rubric-list">${criteria}</div><p class="muted">Barème total : ${q.points} points.</p>${['fr','nl'].includes(currentSubject)?'<button type="button" class="btn soft" id="aiWritingReview">✨ Obtenir une correction IA détaillée</button><p class="notice" style="margin-top:10px">Confidentialité : si tu demandes cette correction, la consigne, le barème et le texte seront transmis à Google Gemini via Supabase. Avec l’offre API gratuite, Google peut utiliser ces contenus pour améliorer ses produits et certains échanges peuvent être examinés. N’inclus aucune donnée personnelle (nom, école, adresse, identifiant…). Utilisation facultative, avec accord préalable du parent.</p><div id="aiWritingFeedback" aria-live="polite"></div>':''}</div>`;if($('#aiWritingReview'))$('#aiWritingReview').onclick=()=>requestWritingFeedback({prompt:q.prompt,answer:String(answer||''),rubric:q.rubric||[],points:q.points,chapter:currentChapter.title,language:currentSubject==='nl'?'nl':'fr'});
+   $('#feedback').innerHTML=`<div class="feedback"><strong>Auto-correction guidée</strong><p>Compare ta réponse au corrigé détaillé. Coche uniquement les critères réellement présents dans ton travail. Tu peux obtenir une partie des points.</p><div class="rubric-list">${criteria}</div><p class="muted">Barème total : ${q.points} points.</p><button type="button" class="btn soft" id="aiWritingReview">✨ Analyser ma réponse avec l’IA</button><p class="notice" style="margin-top:10px">Facultatif · Avec l’accord préalable du parent, la consigne, le barème, le corrigé et ta réponse seront transmis à Google Gemini via Supabase. N’indique aucune donnée personnelle (nom, école, adresse, identifiant…). Le retour et le score proposés sont indicatifs et ne remplacent pas le barème ni une correction enseignante.</p><div id="aiWritingFeedback" aria-live="polite"></div></div>`;if($('#aiWritingReview'))$('#aiWritingReview').onclick=()=>requestWritingFeedback({mode:'rubric',prompt:q.prompt,answer:String(answer||''),rubric:q.rubric||[],points:q.points,chapter:currentChapter.title,subject:LABELS[currentSubject]||currentSubject,expectedAnswer:String(q.answer??''),explanation:String(q.explanation||''),language:currentSubject==='nl'?'nl':'fr'});
    $('#check').textContent='Valider mon barème';return;
   }
   let earned=0,ok;
@@ -50478,7 +50513,7 @@ async function explainAiCorrectionError(error){
  }
  return fallback;
 }
-async function requestWritingFeedback(payload){const target=$('#aiWritingFeedback'),button=$('#aiWritingReview');if(!target||!button)return;if(!confirm('Pour obtenir cette correction, la consigne, le barème et le texte saisi seront transmis à Google Gemini via une fonction sécurisée de Supabase. Avec l’offre API gratuite, Google peut utiliser les contenus transmis pour améliorer ses produits et certains échanges peuvent être examinés. N’indique aucun nom, établissement, adresse, identifiant ni autre donnée personnelle ou sensible. Le score reste indicatif. Confirmer la transmission ?'))return;target.innerHTML='<p class="muted">Correction en cours…</p>';button.disabled=true;try{if(!sbClient)throw new Error('Supabase n’est pas configuré.');const {data:{session}}=await sbClient.auth.getSession();if(!session?.access_token)throw new Error('La correction IA nécessite une session parent authentifiée. La grille d’auto-évaluation reste disponible.');const {data,error}=await sbClient.functions.invoke('correct-writing',{body:payload});if(error)throw error;if(!data||!data.feedback)throw new Error('La réponse du service de correction est incomplète.');const f=data.feedback;target.innerHTML=`<div class="feedback" style="margin-top:12px"><strong>Retour pédagogique de l’IA</strong><p><strong>Appréciation générale :</strong> ${escapeHtml(f.overall||'')}</p><p><strong>Points forts :</strong> ${escapeHtml(f.strengths||'')}</p><p><strong>À améliorer :</strong> ${escapeHtml(f.improvements||'')}</p><p><strong>Conseil concret :</strong> ${escapeHtml(f.next_step||'')}</p><p class="muted">Score indicatif proposé : ${Number(f.suggested_score)||0} / ${Number(payload.points)||0}. Ce score ne remplace pas une correction enseignante.</p>${(f.criteria||[]).map(c=>`<p>• <strong>${escapeHtml(c.name||'Critère')} :</strong> ${escapeHtml(c.comment||'')} (${Number(c.suggested_points)||0} pt(s))</p>`).join('')}${(f.corrections||[]).length?`<h4>Corrections ciblées</h4>${f.corrections.map(c=>`<p><strong>« ${escapeHtml(c.excerpt||'')} » → ${escapeHtml(c.suggestion||'')}</strong><br>${escapeHtml(c.explanation||'')}</p>`).join('')}`:''}<p class="muted">Correction automatisée : vérifie les remarques avant de les considérer comme définitives.</p></div>`;}catch(e){target.innerHTML=`<p class="muted">Correction IA indisponible : ${escapeHtml(await explainAiCorrectionError(e))}. Tu peux continuer avec la grille d’auto-évaluation.</p>`;}finally{button.disabled=false;}}
+async function requestWritingFeedback(payload){const target=$('#aiWritingFeedback'),button=$('#aiWritingReview');if(!target||!button)return;const rubricMode=payload.mode==='rubric';if(!confirm('Pour obtenir cette analyse, la consigne, le barème, le corrigé et le texte saisi seront transmis à Google Gemini via une fonction sécurisée de Supabase. Avec l’offre API gratuite, Google peut utiliser les contenus transmis pour améliorer ses produits et certains échanges peuvent être examinés. N’indique aucune donnée personnelle ou sensible. Le retour reste indicatif. Confirmer la transmission ?'))return;target.innerHTML='<p class="muted">Analyse en cours…</p>';button.disabled=true;try{if(!sbClient)throw new Error('Supabase n’est pas configuré.');const {data:{session}}=await sbClient.auth.getSession();if(!session?.access_token)throw new Error('La correction IA nécessite une session parent authentifiée. La grille d’auto-évaluation reste disponible.');const {data,error}=await sbClient.functions.invoke('correct-writing',{body:payload});if(error)throw error;if(!data||!data.feedback)throw new Error('La réponse du service de correction est incomplète.');const f=data.feedback;target.innerHTML=`<div class="feedback" style="margin-top:12px"><strong>${rubricMode?'Analyse IA des critères':'Retour pédagogique de l’IA'}</strong><p><strong>Appréciation générale :</strong> ${escapeHtml(f.overall||'')}</p><p><strong>Points forts :</strong> ${escapeHtml(f.strengths||'')}</p><p><strong>À améliorer :</strong> ${escapeHtml(f.improvements||'')}</p><p><strong>Conseil concret :</strong> ${escapeHtml(f.next_step||'')}</p><p class="muted">Estimation indicative : ${Number(f.suggested_score)||0} / ${Number(payload.points)||0} point(s). Elle ne remplace pas l’auto-correction ni une correction enseignante.</p>${(f.criteria||[]).map(c=>`<div class="rubric-line"><span><strong>${escapeHtml(c.name||'Critère')}</strong><br>${escapeHtml(c.comment||'')}${c.evidence?`<br><small class="muted">Élément repéré : ${escapeHtml(c.evidence)}</small>`:''}</span><strong>${Number(c.suggested_points)||0} pt(s)</strong></div>`).join('')}${(f.corrections||[]).length?`<h4>Corrections ciblées</h4>${f.corrections.map(c=>`<p><strong>« ${escapeHtml(c.excerpt||'')} » → ${escapeHtml(c.suggestion||'')}</strong><br>${escapeHtml(c.explanation||'')}</p>`).join('')}`:''}<p class="muted">Une IA peut se tromper, notamment sur les réponses scientifiques ou les formulations équivalentes. Vérifie toujours les explications.</p></div>`;}catch(e){target.innerHTML=`<p class="muted">Correction IA indisponible : ${escapeHtml(await explainAiCorrectionError(e))}. Tu peux continuer avec la grille d’auto-évaluation.</p>`;}finally{button.disabled=false;}}
 function finishQuiz(){
  const qs=quizQueue.map(x=>x.question),total=qs.reduce((sum,q)=>sum+q.points,0),percent=Math.round(score/total*100),p=loadProgress();
  const correct=quizResponses.filter(x=>x.correct).length;

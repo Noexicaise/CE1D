@@ -4,7 +4,7 @@ const feedbackSchema = {
   type: "OBJECT",
   properties: {
     overall: { type: "STRING" }, strengths: { type: "STRING" }, improvements: { type: "STRING" }, next_step: { type: "STRING" }, suggested_score: { type: "NUMBER" },
-    criteria: { type: "ARRAY", items: { type: "OBJECT", properties: { name: { type: "STRING" }, comment: { type: "STRING" }, suggested_points: { type: "NUMBER" } }, required: ["name", "comment", "suggested_points"] } },
+    criteria: { type: "ARRAY", items: { type: "OBJECT", properties: { name: { type: "STRING" }, comment: { type: "STRING" }, evidence: { type: "STRING" }, suggested_points: { type: "NUMBER" } }, required: ["name", "comment", "suggested_points"] } },
     corrections: { type: "ARRAY", items: { type: "OBJECT", properties: { excerpt: { type: "STRING" }, suggestion: { type: "STRING" }, explanation: { type: "STRING" } }, required: ["excerpt", "suggestion", "explanation"] } },
   }, required: ["overall", "strengths", "improvements", "next_step", "suggested_score", "criteria", "corrections"],
 };
@@ -21,18 +21,23 @@ Deno.serve(async (req) => {
     const supabase = createClient(supabaseUrl, supabaseAnonKey, { global: { headers: { Authorization: `Bearer ${token}` } }, auth: { persistSession: false } });
     const { data: userData, error: userError } = await supabase.auth.getUser(token);
     if (userError || !userData.user) return json({ error: "Session invalide ou expirée." }, 401);
-    const body = await req.json(), prompt = String(body.prompt || "").slice(0, 5000), answer = String(body.answer || "").slice(0, 12000);
+    const body = await req.json(), mode = body.mode === "rubric" ? "rubric" : "writing", prompt = String(body.prompt || "").slice(0, 5000), answer = String(body.answer || "").slice(0, 12000);
     const language = body.language === "nl" ? "nl" : "fr", points = Math.max(1, Math.min(30, Number(body.points) || 10));
     const rubric = Array.isArray(body.rubric) ? body.rubric.slice(0, 12).map((r: any) => ({ criterion: String(r.criterion || "").slice(0, 300), points: Math.max(0, Number(r.points) || 0) })) : [];
-    const chapter = String(body.chapter || "Production écrite").slice(0, 120);
+    const chapter = String(body.chapter || "Production écrite").slice(0, 120), subject = String(body.subject || "").slice(0, 80), expectedAnswer = String(body.expectedAnswer || "").slice(0, 5000), explanation = String(body.explanation || "").slice(0, 5000);
     if (!prompt.trim() || !answer.trim()) return json({ error: "La consigne et le texte sont nécessaires." }, 400);
-    if (answer.length < 20) return json({ error: "Le texte est trop court pour une correction utile." }, 400);
+    if (mode === "writing" && answer.length < 20) return json({ error: "Le texte est trop court pour une correction utile." }, 400);
+    if (mode === "rubric" && answer.length < 3) return json({ error: "La réponse est trop courte pour être analysée." }, 400);
+    if (mode === "rubric" && rubric.length === 0) return json({ error: "Aucun critère de correction n’est disponible pour cet exercice." }, 400);
     const languageInstruction = language === "nl"
       ? "Évalue une production en NÉERLANDAIS au niveau CE1D A2-. Rédige le retour pédagogique en FRANÇAIS, mais conserve les exemples corrigés en néerlandais. Accepte les erreurs élémentaires si le message reste compréhensible. La phrase simple est la référence. N'exige pas un niveau supérieur à A2-."
       : "Évalue une production en FRANÇAIS au niveau CE1D. Rédige le retour pédagogique en français et propose des corrections en français.";
-    const system = `Tu es un correcteur pédagogique prudent pour un élève du premier degré secondaire en Fédération Wallonie-Bruxelles. ${languageInstruction}
+    const system = mode === "rubric"
+      ? `Tu es un assistant pédagogique prudent pour un élève de 12 à 14 ans en Fédération Wallonie-Bruxelles. Rédige le retour en français, sauf les exemples linguistiques en néerlandais si la matière est le néerlandais. Analyse le raisonnement et le contenu par rapport à chaque critère, pas la qualité rédactionnelle sauf si elle est explicitement évaluée. Accepte les formulations équivalentes et les méthodes alternatives valides. N'invente jamais une étape absente. Cite un élément exact de la réponse comme preuve, ou indique qu'aucune preuve n'est présente. Le score est indicatif et ne remplace jamais l'auto-correction ni une correction enseignante. Respecte strictement les maxima par critère et le total.`
+      : `Tu es un correcteur pédagogique prudent pour un élève du premier degré secondaire en Fédération Wallonie-Bruxelles. ${languageInstruction}
 Évalue uniquement le texte fourni par rapport à la consigne et aux critères. Ne fabrique pas d'erreurs. Distingue le respect de la tâche, le contenu, l'organisation et les ressources linguistiques. Un texte court ou imparfait ne doit pas être pénalisé deux fois pour la même erreur. Le score est indicatif, jamais une note officielle. Pour chaque critère, propose des points cohérents avec le barème et n'excède jamais le maximum indiqué. Les corrections doivent citer un court extrait exact et proposer une amélioration adaptée au niveau. Si un critère n'est pas applicable, explique-le et attribue zéro point pour ce critère.`;
-    const user = `Matière / chapitre : ${chapter}\nConsigne : ${prompt}\nBarème : ${JSON.stringify(rubric)}\nMaximum : ${points} points\nTexte de l'élève :\n${answer}\n\nDonne un retour bienveillant, concret et adapté à un élève de 12-14 ans.`;
+    const rubricModeInstruction = mode === "rubric" ? `Tu analyses une réponse courte ou un raisonnement à partir d’une grille d’auto-correction. Ne corriges PAS une production écrite comme une rédaction si ce n’est pas la tâche. Pour CHAQUE critère, indique précisément si la réponse le satisfait totalement, partiellement ou pas du tout, cite un élément observable de la réponse (ou indique qu’aucun élément ne le démontre), explique le jugement en termes accessibles et attribue des points entre 0 et le maximum du critère. Accepte les formulations équivalentes et les raisonnements valides même si les mots diffèrent du corrigé. Ne récompense pas une information absente. Ne donne pas de point sur la seule base d’une supposition. Le total ne peut jamais dépasser le barème. Le corrigé fourni est une référence, mais une réponse alternative scientifiquement ou mathématiquement correcte doit être reconnue. ` : "";
+    const user = `Mode : ${mode}\nMatière : ${subject}\nMatière / chapitre : ${chapter}\nConsigne : ${prompt}\nBarème : ${JSON.stringify(rubric)}\nMaximum : ${points} points\nCorrigé attendu : ${expectedAnswer}\nExplication pédagogique : ${explanation}\nRéponse de l'élève :\n${answer}\n\n${rubricModeInstruction}Donne un retour bienveillant, concret et adapté à un élève de 12-14 ans.`;
     const model = Deno.env.get("GEMINI_MODEL") || "gemini-3.8-flash";
     const response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`, {
       method: "POST", headers: { "x-goog-api-key": apiKey, "Content-Type": "application/json" },

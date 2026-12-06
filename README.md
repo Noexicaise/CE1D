@@ -1,23 +1,40 @@
 # Cap-CE1D 2027
 
-## Version 14.7.0 — Temps actif et navigation pédagogique
+## Version 14.8.1 — Correctif du fil d’Ariane
 
-La V14.7.0 reprend le socle fonctionnel restauré en V14.6.0 et améliore le temps de révision, les indices, les consignes néerlandaises et la navigation pédagogique. Le suivi du temps est désormais limité aux espaces d'apprentissage et aux examens blancs, avec détection de l'inactivité. Un fil d'Ariane permet de changer de matière ou de chapitre sans revenir au portail.
-
-La V14.6.0 avait restauré le chargement et la sauvegarde locale des tentatives, la gestion des profils élèves, l'identité active, le temps de session et les fonctions statistiques, tout en conservant la synchronisation Supabase. Elle avait également corrigé le libellé de la matière Sciences dans les badges élèves.
+La V14.8.1 corrige la navigation depuis une leçon : le changement de matière et le bouton « Toutes les matières » ramènent explicitement au portail des matières. Le retour aux chapitres partage désormais cette logique. Le problème venait de l’ordre des opérations : la protection de navigation réactivait la page activité tant que celle-ci était encore visible. La vue activité est maintenant masquée avant le changement de page.
 
 
-### Nouveautés V14.7.0
+## Version 14.8.0 — Analyse IA et amélioration de l’accompagnement
 
-- Le temps de révision ne comptabilise plus les menus, l'accueil ou les pages de navigation : seuls les espaces « Mes matières » (leçon/exercices) et « Examens blancs » sont éligibles, avec détection d'inactivité et de page masquée.
-- Les anciennes statistiques de temps sont réinitialisées lors de la première ouverture de cette version, car elles mélangeaient temps de travail et navigation et ne peuvent pas être recalculées de façon fiable.
-- Ajout d'un fil d'Ariane dans les leçons et exercices : changement direct de matière ou de chapitre, et retour à toutes les matières.
-- Ajout d'un accès au cours associé depuis chaque exercice ; la session en cours est conservée et peut être reprise après la révision.
-- Remplacement des indices génériques les plus vagues par des aides méthodologiques adaptées au type d'exercice et à la matière.
-- Ajout d'une consigne explicite pour les exercices de néerlandais, selon le chapitre et la compétence travaillée, ainsi que de libellés de réponse néerlandais plus clairs.
-- Audit des six exercices de mise en ordre : les séquences stockées sont cohérentes avec les étapes attendues et l'affichage trie correctement les rangs. Aucun ordre n'a été inversé sans élément permettant de confirmer une erreur.
+La V14.8.0 ajoute une analyse IA facultative aux réponses construites qui disposent déjà d’un barème d’auto-correction, améliore le ciblage des indices et l’accès aux notions du cours, et harmonise les cartes de réussite. La correction IA des productions écrites existante est conservée. Le service `correct-writing` étendu doit être redéployé dans Supabase pour rendre la nouvelle analyse disponible en ligne.
 
-Contrôles : 832 exercices conservés, banque pédagogique JSON valide, syntaxe des trois scripts intégrés vérifiée, versions et archive contrôlées. Les captures 2 et 3 n'étant pas présentes dans les pièces jointes de ce fil (seule la capture de l'écran des examens est disponible), la question exacte signalée pour l'ordre et celle du néerlandais restent à rapprocher des captures originales.
+### Nouveautés V14.8.0
+
+- 153 exercices avec grille d’auto-correction peuvent désormais demander une analyse IA, dans les quatre matières. Le retour détaille les critères, les preuves repérées et une estimation indicative ; l’élève garde la main sur sa grille.
+- L’analyse IA réutilise la fonction Supabase `correct-writing`, avec session parent authentifiée et confirmation explicite avant transmission. Les avertissements de confidentialité sont affichés.
+- Les indices identifiés comme génériques sont remplacés à l’affichage par une aide contextualisée selon le type de question et la matière ; les indices spécifiques existants sont conservés.
+- Depuis un exercice, l’accès au cours tente de rejoindre la section dont le titre correspond à la compétence évaluée et la met en évidence. Si aucun rapprochement n’est trouvé, le cours du chapitre reste ouvert.
+- Les cartes de réussite ont une hauteur et une structure plus régulières, avec adaptation aux textes longs et aux écrans mobiles.
+- Les 832 exercices, les profils et les données de progression sont conservés.
+
+Contrôles : données JSON, syntaxe JavaScript intégrée, cohérence des versions, structure de l’archive et fonction Edge vérifiées statiquement. Le test réel de l’appel Gemini et de la session parent doit être effectué après redéploiement Supabase.
+
+---
+
+## Historique récent
+
+### V14.7.0 — Temps actif, indices et navigation
+
+- Comptabilisation du temps limitée aux espaces d’apprentissage et aux examens blancs, avec détection de l’inactivité et exclusion des onglets masqués.
+- Ajout du fil d’Ariane matière/chapitre et de la sauvegarde de session lors de l’ouverture du cours depuis un exercice.
+- Consignes néerlandaises adaptées et aides méthodologiques contextualisées pour les types de questions.
+- Audit des six exercices de mise en ordre ; aucune inversion certaine identifiée.
+
+### V14.6.0 — Audit fonctionnel et restauration du socle
+
+- Restauration du chargement et de la sauvegarde des tentatives, des profils élèves, de l’identité active, du temps de session et des statistiques.
+- Conservation de la synchronisation Supabase et correction du libellé de la matière Sciences dans les badges.
 
 ## Historique des versions précédentes — V14.5.0 et antérieures
 

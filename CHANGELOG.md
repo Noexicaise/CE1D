@@ -1,5 +1,20 @@
 # CHANGELOG — Cap-CE1D 2027
 
+## V14.8.1 — Correction du fil d’Ariane
+- Corrige le changement de matière depuis le fil d’Ariane : la vue activité est masquée avant de réactiver le portail des matières, évitant la réactivation involontaire de la page activité et l’écran blanc.
+- Corrige le bouton « Toutes les matières » pour revenir explicitement au portail des matières.
+- Le retour aux chapitres utilise désormais le même parcours de navigation sécurisé.
+
+
+## V14.8.0 — Analyse IA des réponses, indices et cartes de réussite
+- Ajout d'une analyse IA facultative aux 153 exercices de production/réponse construite disposant déjà d'une grille d'auto-correction (français, mathématiques, sciences et néerlandais). L'IA examine chaque critère, cite les éléments observés dans la réponse et propose une estimation indicative ; elle ne coche pas la grille à la place de l'élève.
+- Extension du service Supabase `correct-writing` avec un mode d'analyse de barème, sans créer de fonction parallèle. Authentification parent, consentement explicite, avertissement de confidentialité et maintien de l'IA de correction des productions écrites conservés.
+- Amélioration du repérage des indices génériques : les formulations trop générales identifiées dans la banque sont remplacées à l'affichage par des aides adaptées au type de question et à la matière. Les indices éditorialisés et déjà spécifiques restent prioritaires.
+- Amélioration du lien exercice-cours : le retour vers la leçon tente désormais de faire défiler directement vers une section correspondant à la compétence de la question, avec mise en évidence visuelle ; à défaut de correspondance, la leçon du chapitre reste accessible.
+- Harmonisation des cartes « Mes réussites » : hauteur minimale cohérente, grille étirée, contenu flexible, retours à la ligne maîtrisés et adaptation mobile.
+- Banque de 832 exercices conservée ; aucune donnée de progression ni aucun profil n'est réinitialisé.
+- Contrôles statiques effectués ; le déploiement de la fonction Supabase mise à jour reste nécessaire pour activer l'analyse IA sur l'environnement distant.
+
 ## V14.7.0 — Temps actif, indices et navigation
 - Refonte du calcul du temps de révision : seules les pages « Mes matières » (leçon/exercice) et « Examens blancs » sont comptabilisées ; les menus et l'accueil sont exclus.
 - Détection de l'inactivité après 90 secondes sans interaction et exclusion des périodes où l'onglet est masqué.
