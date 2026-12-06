@@ -1,3 +1,11 @@
+# V12.9.0 – Audit de granularité des réussites
+
+- Audit des 35 chapitres et des identifiants de compétence affectés aux questions.
+- Mise en évidence de l’écart entre les résultats détaillés déjà enregistrés par `competencyId` et le calcul des réussites, encore agrégé au niveau du chapitre.
+- Priorité de transformation : mathématiques, où plusieurs compétences distinctes existent déjà au sein d’un même chapitre ; puis français (lecture, écoute, rédaction) et démarche scientifique.
+- Aucun exercice, seuil, badge, résultat, historique ou donnée Supabase modifié.
+- Rapport : `AUDIT_GRANULARITE_REUSSITES_V12.9.0.md`.
+
 # V12.5.0 – Absorption intestinale et circulation sanguine
 
 - Transformation de `corps-q003` : le QCM générique sur le rôle du sang devient une réponse construite sur le trajet des nutriments.
