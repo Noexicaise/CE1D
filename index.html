@@ -630,7 +630,7 @@ main:has(#homeView:not(.hidden)){max-width:1320px}
  </div>
  </div>
 </div>
-</main><footer>Cap CE1D 2027 · Version <strong>14.8.1</strong> · Mise à jour : 06/12/2026<br>Contenus pédagogiques originaux, à compléter et vérifier avec les matières effectivement vues en classe. Connexion parent sécurisée ou accès élève individuel activé par le parent. Progression sauvegardée et synchronisée entre les appareils.</footer><div id="toast" class="toast hidden"></div>
+</main><footer>Cap CE1D 2027 · Version <strong>15.0.0</strong> · Mise à jour : 06/12/2026<br>Contenus pédagogiques originaux, à compléter et vérifier avec les matières effectivement vues en classe. Connexion parent sécurisée ou accès élève individuel activé par le parent. Progression sauvegardée et synchronisée entre les appareils.</footer><div id="toast" class="toast hidden"></div>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="supabase-config.js"></script>
 <script>const DATA={
  "fr": {
@@ -50286,7 +50286,7 @@ function lessonVisualHTML(subject,chapter){
 }
 function lessonGuideHTML(chapter,subject=currentSubject){
  if(!chapter||!chapter.lessonSections)return '';
- const sections=chapter.lessonSections.map((s,i)=>`<section class="lesson-step"><div class="lesson-step-number">${String(i+1).padStart(2,'0')}</div><div><h4>${escapeHtml(s.title)}</h4><div class="taxonomy-row theory-taxonomy">${theoryTaxonomyPills(s,chapter,subject)}</div><div class="lesson-step-body">${s.body}</div></div></section>`).join('');
+ const sections=chapter.lessonSections.map((s,i)=>`<section class="lesson-step" data-lesson-section="${i}"><div class="lesson-step-number">${String(i+1).padStart(2,'0')}</div><div><h4>${escapeHtml(s.title)}</h4><div class="taxonomy-row theory-taxonomy">${theoryTaxonomyPills(s,chapter,subject)}</div><div class="lesson-step-body">${s.body}</div></div></section>`).join('');
  const check=chapter.lessonCheck;
  return `<section class="lesson-deep-dive"><div class="lesson-section-heading"><span>LE COURS EN DÉTAIL</span><h3>On prend le temps de comprendre</h3><p>${escapeHtml(chapter.lessonLead||'')}</p></div>${lessonVisualHTML(subject,chapter)}<div class="lesson-steps">${sections}</div><div class="lesson-example"><div class="lesson-callout-label">EXEMPLE GUIDÉ</div><h4>${escapeHtml(chapter.lessonExampleTitle||'Exemple')}</h4><p>${escapeHtml(chapter.lessonExample||'')}</p></div><div class="lesson-pitfall"><strong>⚠️ Le piège à éviter</strong><p>${escapeHtml(chapter.lessonMistake||'')}</p></div><div class="lesson-method"><strong>🌱 La bonne habitude</strong><p>${escapeHtml(chapter.lessonMethod||'')}</p></div>${check?`<div class="lesson-check" data-lesson-check><div class="lesson-callout-label">PAUSE ACTIVE · 30 SECONDES</div><h4>${escapeHtml(check.question)}</h4><div class="lesson-check-options">${check.choices.map((v,i)=>`<button type="button" class="lesson-check-option" data-lesson-answer="${i}">${String.fromCharCode(65+i)} · ${escapeHtml(v)}</button>`).join('')}</div><p class="lesson-check-feedback" aria-live="polite"></p></div>`:''}</section>`;
 }
@@ -50414,14 +50414,71 @@ function dutchTaskInstruction(q){
  return `<div class="exercise-instruction"><strong>📌 Consigne</strong><p>${escapeHtml(text)}</p></div>`;
 }
 function dutchAudioHTML(q){if(!q.audioText)return '';return `<div class="audio-practice" style="border:1px solid var(--line);border-radius:12px;padding:12px;margin:12px 0;background:var(--green2)"><strong>🎧 Compréhension à l’audition</strong><p>${escapeHtml(q.audioLabel||'Écoute le message en néerlandais.')}</p><button type="button" class="btn soft" data-dutch-audio="${escapeHtml(q.audioText).replace(/&quot;/g,'&amp;')}">🔊 Écouter le message (voix du navigateur)</button> <button type="button" class="btn soft" data-reveal-transcript disabled>Afficher la transcription après 2 écoutes</button><div data-dutch-transcript hidden><strong>Transcription :</strong><p>${escapeHtml(q.audioText)}</p></div><small class="muted">La voix dépend des voix néerlandaises installées sur ton appareil. Si aucune voix n’est disponible, la transcription peut être affichée.</small></div>`;}
-function relatedCourseHeadingText(q){return String(q.courseTopic||q.courseSection||q.competencyName||q.competencyDescription||'').trim();}
+function courseSectionIndexForQuestion(q){
+ const id=String(q.competencyId||q.taxonomy?.competency||'').replace(/-/g,'_');
+ const chapter=currentChapter?.id||'';
+ // Corrections éditoriales vérifiées question par question lorsque la compétence
+ // de banque couvre plusieurs sous-notions ou lorsque le premier mot-clé serait ambigu.
+ const explicitQuestionSections={
+  'fr:grammaire':[0,0,0,0,0,0,0,0,0,6,0,0,1,2,0,6,6,6,2,2,4,3,2],
+  'fr:orthographe':[2,2,1,5,2,2,4,0,2,2,4,1,0,3,4,5,2,4,4,4,3,5,4],
+  'sci:vivant':[0,2,2,4,2,2,2,4,4,4,2,2,4,4,4,5,0,3,4,3,3,4,5,5],
+  'sci:energie':[2,1,7,0,0,2,3,3,7,8,7,2,0,0,8,0,6,6,2,4,7,5,4],
+  'sci:corps':[1,2,1,4,2,2,1,5,4,3,3,1,2,6,4,5,2,4,2,5,2,1,2]
+ };
+ const questionIndex=currentChapter?.questions?.indexOf(q)??-1;
+ const explicit=explicitQuestionSections[`${currentSubject}:${chapter}`];
+ if(explicit&&questionIndex>=0&&Number.isInteger(explicit[questionIndex]))return explicit[questionIndex];
+ const byCompetency={
+  fr_lecture_inferer:1,fr_lecture_justifier:4,fr_lecture_coherence:2,fr_lecture_prelever:0,fr_lecture_documents:3,
+  fr_conj_accords:4,fr_conj_formes:1,fr_conj_temps:5,
+  fr_redaction_cohesion:3,fr_redaction_organiser:1,fr_redaction_reviser:4,fr_redaction_adapter:0,fr_redaction_developper:2,
+  fr_ecoute_global:1,fr_ecoute_prelever:2,fr_ecoute_strategie:0,fr_ecoute_inferer:3,
+  fr_organisation_structurer:0,fr_organisation_liens:2,fr_organisation_cohesion:3,
+  fr_vocabulaire_sens:0,fr_vocabulaire_formation:2,fr_vocabulaire_intention:3,
+  math_nombres_relatifs:2,math_numeration:0,math_divisibilite:4,
+  math_calcul_relatifs:0,math_calcul_operations:3,
+  math_algebre_expressions:0,math_algebre_equations:4,
+  math_geometrie_angles:0,math_geometrie_figures:1,math_geometrie_transformations_reperage:4,
+  math_solides_reconnaissance:0,math_solides_representations:3,math_solides_mesures:4,
+  math_grandeurs_conversions:0,math_grandeurs_proportion:2,
+  math_fractions_comprendre:0,math_fractions_calculer:4,
+  math_stats_lire:0,math_stats_indicateurs:3,math_stats_representer:2,
+  math_prob_hasard:0,math_prob_calculs:2,math_prob_evenement:4,
+  sci_dem_protocole:2,sci_dem_analyse:4,sci_dem_mesure:3,
+  sci_vivant_organismes:0,sci_vivant_ecosystemes:4,sci_vivant_adaptation:3,
+  sci_matiere_etats:1,sci_matiere_melanges:3,sci_matiere_transformations:5,
+  sci_energie_electricite:2,sci_energie_chaleur:7,sci_energie_forces:4,
+  sci_corps_digestif:1,sci_corps_respiration:2,sci_corps_sante:4,
+  nl_present:1,nl_woordenschat:3,nl_zinsbouw:3,nl_lezen:2,nl_schrijven:1,nl_luisteren:3,
+  nl_lezen_docs:3,nl_lezen_vocab:2,nl_schrijven_a2:1,nl_spreken:2,nl_interactie:3
+ };
+ const prompt=String(q.prompt||'').toLocaleLowerCase('fr');
+ const rules={
+  grammaire:[[/nature|classe|nom|adjectif|déterminant|pronom/ ,0],[/groupe|noyau|expansion/ ,1],[/sujet|complément|fonction|attribut|épithète/ ,2],[/proposition|subordonnée|relative|coordonnée/ ,3],[/type|forme|ponctuation|interrogative|négative/ ,4],[/analyse|identifier|phrase/ ,5],[/relative|expansion/ ,6]],
+  orthographe:[[/accord.*nom|féminin|pluriel|déterminant/ ,0],[/accord.*verbe|sujet.*verbe/ ,1],[/homophone|a \/ à|son \/ sont|ces \/ ses|ou \/ où/ ,2],[/participe passé|infinitif|é|er/ ,3],[/accent|ponctuation|lexique/ ,4],[/relire|correction/ ,5]],
+  present:[[/radical|infinitif|terminaison/ ,0],[/présent|conjug|verbe/ ,1],[/question|inversion/ ,2],[/irrégulier|zijn|hebben/ ,3]],
+  woordenschat:[[/article|de |het |genre/ ,0],[/thème|catégorie|vocabulaire/ ,1],[/temps|fréquence|vaak|nooit/ ,2],[/contexte|sens|signifie/ ,3]],
+  zinsbouw:[[/verbe.*deuxième|plaats|inversion/ ,0],[/temps|lieu|début/ ,1],[/niet|geen/ ,2],[/négation|ne.*pas|plaats/ ,3]],
+  lezen:[[/question|wie|waar|wanneer|hoeveel|waarom/ ,1],[/négation|niet|geen|indice/ ,2],[/justifie|preuve|passage/ ,3]],
+  luisteren:[[/première écoute|idée générale|sujet|intention/ ,1],[/détail|heure|date|nombre|lieu/ ,2],[/répondre|reformule/ ,3]],
+  schrijven:[[/consigne|destinataire|situation/ ,0],[/phrase|verbe|ordre/ ,1],[/connecteur|relier/ ,2],[/relire|corriger|nombre de mots/ ,3]],
+  'lezen-a2':[[/document|affiche|horaire|annonce|formulaire/ ,0],[/mot|vocabulaire|expression/ ,2],[/information|date|prix|heure|adresse/ ,3]],
+  'schrijven-a2':[[/consigne|destinataire|message/ ,0],[/plan|organiser|information/ ,1],[/phrase|structure|verbe/ ,2],[/relire|mots|vérifier/ ,3]],
+  spreken:[[/plan|présentation|décrire/ ,0],[/phrase modèle|structure/ ,1],[/développer|expliquer|parce que/ ,2]],
+  interactie:[[/saluer|commencer|bonjour|vraag/ ,0],[/répondre|phrase complète/ ,1],[/question|demander/ ,2],[/répéter|réagir|comprendre/ ,3]],
+  'air-eau-sol':[[/air.*mélange|azote|oxygène|gaz/ ,0],[/état.*eau|glace|vapeur|condensation/ ,1],[/cycle de l’eau|évaporation|précipitation|ruissellement/ ,2],[/sol|perméabilité|humus|roche/ ,3],[/expérience|comparer|protocole/ ,4],[/échange|infiltration|évapotranspiration/ ,5],[/masse|volume|pression de l’air/ ,6]],
+  environnement:[[/relation.*vivant|chaîne alimentaire|prédateur|proie/ ,0],[/biodiversité|milieu|espèce|habitat/ ,1],[/pollution|déforestation|activité humaine|pression humaine/ ,2],[/ressource|préserver|durable|économie/ ,3],[/argument|document|justifier/ ,4],[/équilibre|écosystème/ ,5]],
+  histoire:[[/fossile|trace|empreinte/ ,0],[/comparer|ressemblance|différence/ ,1],[/million d’années|frise|chronologie|époque/ ,2],[/connaissance.*évolue|théorie|découverte/ ,3],[/document historique|source|scientifique/ ,4],[/trace du passé|indice/ ,5]]
+ };
+ const chapterRules=rules[chapter]||[];
+ for(const [rx,index] of chapterRules)if(rx.test(prompt))return index;
+ if(Number.isInteger(byCompetency[id]))return byCompetency[id];
+ return 0;
+}
 function scrollToRelatedCourseTopic(q){
- const wanted=relatedCourseHeadingText(q);if(!wanted)return false;
- const norm=s=>String(s||'').toLocaleLowerCase('fr').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();
- const tokens=norm(wanted).split(' ').filter(t=>t.length>3),heads=[...document.querySelectorAll('#activity .lesson h2,#activity .lesson h3,#activity .lesson h4,#activity .lesson strong')];
- let best=null,bestScore=0;
- for(const el of heads){const label=norm(el.textContent);if(!label)continue;let score=tokens.reduce((n,t)=>n+(label.includes(t)?1:0),0);if(label===norm(wanted))score+=5;if(score>bestScore){best=el;bestScore=score;}}
- if(best&&bestScore>0){best.scrollIntoView({behavior:'smooth',block:'center'});best.classList.add('course-topic-highlight');setTimeout(()=>best.classList.remove('course-topic-highlight'),2200);return true;}
+ const idx=courseSectionIndexForQuestion(q),target=document.querySelector(`#activity [data-lesson-section="${idx}"]`);
+ if(target){target.scrollIntoView({behavior:'smooth',block:'center'});target.classList.add('course-topic-highlight');setTimeout(()=>target.classList.remove('course-topic-highlight'),2400);return true;}
  return false;
 }
 function showTheory(){
@@ -50457,24 +50514,44 @@ function startQuiz(adaptive=false,resume=false,size=0){
 }
 function questionHintText(q){
  const raw=String(q.hint||'').trim();
- const generic=/^(Repère les indices utiles|Repère les mots importants de la consigne et mobilise|Relis la consigne et repère les indices précis|Repère les informations utiles et appuie-toi|Lis attentivement la consigne et repère les mots utiles|Repère les données utiles et applique la méthode du cours|Repère les indices utiles, puis relie-les à la notion scientifique|Relis la consigne et repère les indices précis dans le document|Repère les informations utiles et appuie-toi sur les indices du document)/i.test(raw);
+ const generic=/^(Repère les indices utiles|Repère les mots importants de la consigne et mobilise|Relis la consigne et repère les indices précis|Repère les informations utiles et appuie-toi|Lis attentivement la consigne et repère les mots utiles|Repère les données utiles et applique la méthode du cours|Repère les indices utiles, puis relie-les à la notion scientifique|Relis la consigne et repère les indices précis dans le document|Repère les informations utiles et appuie-toi sur les indices du document|Repère ce que la consigne demande, puis note les données utiles)/i.test(raw);
  if(raw&&!generic)return raw;
- const type=q.type||'choice',skill=q.competencyName||currentChapter?.title||'cette notion',sub=currentSubject;
- if(type==='ordering')return 'Lis toutes les étapes avant de choisir. Repère ce qui doit nécessairement se passer en premier, puis ce qui dépend du résultat de l’étape précédente. Vérifie enfin que la dernière étape permet bien de conclure.';
- if(type==='matching')return 'Traite chaque élément séparément. Repère le mot-clé qui définit la situation, puis élimine les associations qui ne répondent pas exactement à cette situation.';
- if(type==='multi')return 'Évalue chaque affirmation indépendamment : demande-toi si elle est entièrement vraie avec les informations fournies. Une seule partie fausse suffit à écarter une proposition.';
- if(type==='numeric'||type==='table')return sub==='sci'?'Identifie d’abord la grandeur demandée et les données utiles. Repère l’unité, puis vérifie si tu dois comparer, calculer une différence ou effectuer une conversion.':'Repère les données utiles, choisis l’opération ou la règle adaptée, puis vérifie l’unité et l’ordre de grandeur.';
- if(type==='written')return `Construis ta réponse en plusieurs étapes : réponds précisément à la consigne, ajoute les éléments attendus pour « ${skill} », puis relis pour vérifier que chaque partie demandée est présente.`;
- if(sub==='fr')return 'Relis la phrase ou le passage concerné. Souligne les mots qui répondent directement à la question, puis vérifie que ton choix ne va pas au-delà de ce que le document permet d’affirmer.';
- if(sub==='sci')return 'Repère ce qui est observé ou mesuré, puis distingue-le de l’explication. Pour comparer deux situations, identifie ce qui change et ce qui doit rester identique.';
- return `Concentre-toi sur la notion « ${skill} ». Repère dans la consigne le mot qui indique exactement ce qu’on te demande, puis vérifie ta réponse avec la règle ou l’exemple du cours.`;
+ const type=q.type||'choice',sub=currentSubject,chapter=currentChapter?.id||'',prompt=String(q.prompt||'').toLocaleLowerCase('fr');
+ const section=currentChapter?.lessonSections?.[courseSectionIndexForQuestion(q)];
+ const topic=String(q.competencyName||q.taxonomy?.competencyLabel||section?.title||currentChapter?.title||'cette notion').replace(/^\d+[. ·-]*/,'');
+ if(type==='ordering')return 'Lis toutes les étapes. Repère d’abord celle qui ne peut dépendre d’aucune autre, puis cherche les liens de cause à effet ou de succession entre les étapes.';
+ if(type==='matching')return 'Repère le critère qui distingue chaque élément (fonction, définition, unité ou contexte). Fais les associations certaines en premier et vérifie qu’aucun élément n’est utilisé deux fois.';
+ if(type==='multi')return 'Examine chaque proposition séparément. Vérifie tous ses éléments : une proposition qui contient une seule information incorrecte doit être écartée.';
+ if(type==='numeric'||type==='table')return sub==='sci'?'Identifie la grandeur demandée, relève les valeurs avec leurs unités et détermine si la question attend une mesure, une comparaison, une différence ou une conversion.':'Note les données et leurs unités avant de calculer. Choisis la règle adaptée, puis vérifie que le résultat répond bien à la question et garde une unité cohérente.';
+ if(type==='written')return `Organise ta réponse autour de « ${topic} » : formule d’abord l’idée attendue, ajoute les éléments qui la justifient et vérifie que tu réponds à chaque partie de la consigne.`;
+ if(sub==='fr')return /justifi|preuve|indice|document|texte/.test(prompt)?'Repère le passage précis qui permet de répondre. Distingue ce qui est écrit explicitement de ce que tu déduis, puis appuie ton choix sur un indice vérifiable.':'Identifie d’abord ce que la question te demande (sens, rôle, organisation ou intention). Reviens ensuite au mot ou au passage concerné plutôt que de répondre de mémoire.';
+ if(sub==='math')return 'Avant de choisir une opération, identifie la notion mathématique mobilisée et écris les données utiles. Fais un calcul intermédiaire si nécessaire, puis contrôle le résultat par estimation ou par l’opération inverse.';
+ if(sub==='sci')return 'Distingue les observations, les mesures et l’explication. Appuie-toi sur les données du document ou de l’expérience et vérifie que ta conclusion ne va pas plus loin que ce qu’elles démontrent.';
+ if(sub==='nl')return 'Repère les mots qui portent l’information (verbe, négation, nombre, date ou lieu). Relis la phrase entière pour vérifier le sens et l’ordre des mots avant de répondre.';
+ return `Concentre-toi sur « ${topic} ». Repère dans la consigne l’opération attendue, puis vérifie ta réponse à l’aide de la règle correspondante du cours.`;
+}
+function questionHintText2(q){
+ const section=currentChapter?.lessonSections?.[courseSectionIndexForQuestion(q)];
+ const title=String(section?.title||currentChapter?.title||'la notion étudiée').replace(/^\d+[. ·-]*/, '');
+ const type=q.type||'choice';
+ let advice='Reprends la règle de cette partie du cours et applique-la uniquement aux informations présentes dans la question.';
+ if(type==='ordering')advice='Pour chaque étape, demande-toi : « De quoi cette étape a-t-elle besoin pour être possible ? » Une étape ne peut pas précéder ce dont elle dépend.';
+ else if(type==='matching')advice='Compare les mots-clés de chaque définition avec ceux des éléments proposés. Écarte une association dès qu’un critère ne correspond pas.';
+ else if(type==='multi')advice='Transforme chaque proposition en affirmation simple et cherche dans l’énoncé un élément qui la confirme ou la contredit.';
+ else if(type==='numeric'||type==='table')advice='Écris la relation ou l’opération avant de remplacer les lettres par les valeurs. Vérifie ensuite le calcul et l’unité.';
+ else if(type==='written')advice='Vérifie que ta réponse contient une idée précise, une justification liée au document ou au cours et une conclusion qui répond à la consigne.';
+ else if(currentSubject==='nl')advice='Repère d’abord le verbe conjugué et les mots qui l’accompagnent. Vérifie ensuite la négation, les repères temporels et la place des mots.';
+ else if(currentSubject==='sci')advice='Demande-toi quelle donnée permet réellement de soutenir ton explication. Si deux situations sont comparées, repère la variable modifiée et celles qui restent constantes.';
+ else if(currentSubject==='math')advice='Fais un schéma, un tableau ou un calcul intermédiaire si cela aide. Vérifie que tu utilises la bonne propriété et non une formule qui lui ressemble.';
+ else if(currentSubject==='fr')advice='Reformule la question avec tes mots, puis retrouve dans le texte la phrase qui répond. Pour une inférence, associe au moins deux indices sans inventer d’information.';
+ return `Indice 2 · Plus précis : revois « ${title} ». ${advice}`;
 }
 function renderQuestion(){
  if(qIndex>=quizQueue.length){finishQuiz();return}
  const item=quizAdaptive?chooseAdaptiveQuestion():quizQueue[qIndex];if(!item){finishQuiz();return}
  const q=item.question,position=quizAdaptive?quizResponses.length:qIndex,target=quizQueue.length;
- $('#activity').innerHTML=shell()+`<div class="question"><div class="qmeta"><span>Question ${position+1}/${target} · ${q.points} point${q.points>1?'s':''}</span><span>${exerciseTypeLabel(q)}</span></div><div class="question-tags">${questionTaxonomyPills(q,currentChapter,currentSubject)}${calculatorPolicyPill(q)}</div><div class="difficulty">${difficultyLabel(q.difficulty||2)} ${quizAdaptive?' · parcours adaptatif':''}</div><div class="muted" style="font-size:13px;margin:6px 0 10px">Compétence : ${escapeHtml(q.competencyName||currentChapter.competencyName||currentChapter.title)}</div>${currentSubject==='nl'?dutchTaskInstruction(q):''}<div class="qtext">${q.prompt}</div>${frenchListeningHTML(q)}${dutchAudioHTML(q)}${q.visual?`<div class="question-visual">${q.visual}</div>`:''}<details class="hint-box" style="margin:12px 0"><summary style="cursor:pointer;font-weight:700">💡 Besoin d’un indice ?</summary><p>${escapeHtml(questionHintText(q))}</p></details><div class="question-course-link"><button type="button" class="btn soft" id="reviewRelatedLesson">📘 Revoir la notion du cours liée à cet exercice</button><small class="muted">Ta session sera conservée : tu pourras reprendre cet exercice après la révision.</small></div>${questionInputHTML(q,null,false)}<div id="feedback"></div><div class="actions"><button class="btn primary" id="check" ${q.type==='numeric'||q.type==='text'||q.type==='written'||q.type==='table'||q.type==='construction'||q.type==='ordering'||q.type==='matching'?'disabled':''}>Vérifier</button><button class="btn soft hidden" id="next">${position===target-1?'Voir mon bilan':'Question suivante →'}</button></div></div>`;
- bindNav();bindDutchAudio();bindFrenchAudio();$('#reviewRelatedLesson')?.addEventListener('click',()=>{persistQuizDraft();mode='theory';showTheory();requestAnimationFrame(()=>{if(!scrollToRelatedCourseTopic(q))window.scrollTo({top:0,behavior:'smooth'});});});let answer=null;
+ $('#activity').innerHTML=shell()+`<div class="question"><div class="qmeta"><span>Question ${position+1}/${target} · ${q.points} point${q.points>1?'s':''}</span><span>${exerciseTypeLabel(q)}</span></div><div class="question-tags">${questionTaxonomyPills(q,currentChapter,currentSubject)}${calculatorPolicyPill(q)}</div><div class="difficulty">${difficultyLabel(q.difficulty||2)} ${quizAdaptive?' · parcours adaptatif':''}</div><div class="muted" style="font-size:13px;margin:6px 0 10px">Compétence : ${escapeHtml(q.competencyName||currentChapter.competencyName||currentChapter.title)}</div>${currentSubject==='nl'?dutchTaskInstruction(q):''}<div class="qtext">${q.prompt}</div>${frenchListeningHTML(q)}${dutchAudioHTML(q)}${q.visual?`<div class="question-visual">${q.visual}</div>`:''}<details class="hint-box" style="margin:12px 0"><summary style="cursor:pointer;font-weight:700">💡 Indice 1 · Un premier conseil</summary><p>${escapeHtml(questionHintText(q))}</p><button type="button" class="btn soft" id="showSecondHint">Afficher un indice supplémentaire</button><p id="secondHintText" class="muted" hidden>${escapeHtml(questionHintText2(q))}</p></details><div class="question-course-link"><button type="button" class="btn soft" id="reviewRelatedLesson">📘 Revoir la notion du cours liée à cet exercice</button><small class="muted">Ta session sera conservée : tu pourras reprendre cet exercice après la révision.</small></div>${questionInputHTML(q,null,false)}<div id="feedback"></div><div class="actions"><button class="btn primary" id="check" ${q.type==='numeric'||q.type==='text'||q.type==='written'||q.type==='table'||q.type==='construction'||q.type==='ordering'||q.type==='matching'?'disabled':''}>Vérifier</button><button class="btn soft hidden" id="next">${position===target-1?'Voir mon bilan':'Question suivante →'}</button></div></div>`;
+ bindNav();bindDutchAudio();bindFrenchAudio();$('#showSecondHint')?.addEventListener('click',()=>{const el=$('#secondHintText');if(el){el.hidden=false;$('#showSecondHint').disabled=true;$('#showSecondHint').textContent='Indice supplémentaire affiché';}});$('#reviewRelatedLesson')?.addEventListener('click',()=>{persistQuizDraft();mode='theory';showTheory();requestAnimationFrame(()=>{if(!scrollToRelatedCourseTopic(q))window.scrollTo({top:0,behavior:'smooth'});});});let answer=null;
  if(q.type==='construction'){answer=[];const bindPlot=()=>document.querySelectorAll('[data-plot]').forEach(b=>b.onclick=()=>{const [x,y]=b.dataset.plot.split(',').map(Number),i=answer.findIndex(p=>p[0]===x&&p[1]===y);if(i>=0)answer.splice(i,1);else if(answer.length<(q.plot?.count||3))answer.push([x,y]);document.querySelectorAll('[data-plot]').forEach(xb=>{const n=answer.findIndex(p=>p[0]===Number(xb.dataset.plot.split(',')[0])&&p[1]===Number(xb.dataset.plot.split(',')[1]));xb.textContent=n>=0?(q.plot?.labels?.[n]||String.fromCharCode(65+n)):'·';xb.classList.toggle('plot-selected',n>=0)});updatePlotPolyline(q,answer,'.plot-lines');$('#plotProgress').textContent=`Points placés : ${answer.length}/${q.plot?.count||3}`;$('#check').disabled=answer.length!==(q.plot?.count||3);});bindPlot();}
  else if(q.type==='table'){answer=[];document.querySelectorAll('[data-tablecell]').forEach((input,i)=>input.oninput=()=>{answer[i]=input.value.trim();$('#check').disabled=answer.filter(x=>String(x||'').trim()).length!==q.answer.length;});}
  else if(q.type==='ordering'||q.type==='matching'){answer=Array((q.items||[]).length).fill(null);document.querySelectorAll('[data-struct]').forEach((el,i)=>el.onchange=()=>{answer[i]=el.value===''?null:Number(el.value);$('#check').disabled=answer.some(x=>x===null)||new Set(answer).size!==answer.length;});}

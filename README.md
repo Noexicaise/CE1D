@@ -1,4 +1,18 @@
-# Cap-CE1D 2027
+# Cap-CE1D 2027 — V15.0.0
+
+La V15.0.0 affine la remédiation en ajoutant 116 correspondances question → section de cours explicitement vérifiées dans cinq chapitres où une compétence couvrait plusieurs sous-notions. Elle conserve les indices progressifs, l’analyse IA des réponses avec barème, la correction IA des productions écrites, les cartes de réussite harmonisées et le correctif de navigation V14.8.1.
+
+## Nouveautés V15.0.0
+- Cartographie explicite de 116 questions vers leur section précise : grammaire, orthographe, vivant, énergie et corps humain.
+- Les 716 autres questions continuent d’utiliser les règles de compétence et de chapitre déjà présentes en V14.9.0.
+- Aucun énoncé, réponse attendue, barème, profil ou historique de progression n’est modifié.
+- Métadonnées de version alignées : pied de page, VERSION.txt, manifeste et cache du service worker.
+
+## Nouveautés V14.9.0
+- Indices retravaillés par matière, type d’exercice et compétence ; second indice disponible à la demande.
+- Liens exercice-cours reposant sur une cartographie de compétences et des ancres stables de sections.
+- Banque de 832 questions conservée ; aucune réponse ni barème modifié.
+- Métadonnées de version alignées : pied de page, VERSION.txt, manifeste et cache du service worker.
 
 ## Version 14.8.1 — Correctif du fil d’Ariane
 

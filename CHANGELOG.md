@@ -1,4 +1,22 @@
-# CHANGELOG — Cap-CE1D 2027
+# Journal des modifications — Cap-CE1D 2027
+
+## V15.0.0 — Cartographie pédagogique affinée
+- Ajout de 116 correspondances explicites question → section de cours pour les chapitres de grammaire et d’orthographe en français, ainsi que pour le vivant, l’énergie et le corps humain en sciences.
+- Les correspondances sont établies à partir du contenu réel des consignes et des sections disponibles, plutôt que d’une compétence trop large partagée par plusieurs sous-notions.
+- Les règles de cartographie existantes restent actives pour les autres 716 questions ; aucune question, réponse attendue, grille ou barème n’est modifié.
+- Ajout d’un rapport d’audit listant les choix de section et les limites à contrôler en situation.
+- Conservation des indices progressifs, de l’analyse IA des grilles d’auto-correction, de la correction IA des productions écrites, des cartes de réussite et du correctif de navigation V14.8.1.
+
+
+## V14.9.0 — Audit approfondi des indices et cartographie des notions
+
+- Refonte des indices génériques : conseils différenciés par matière, type d’exercice et compétence.
+- Ajout d’un deuxième niveau d’indice progressif, affiché à la demande et conçu pour guider sans donner la réponse.
+- Cartographie des compétences vers les sections précises des leçons ; le bouton de remédiation cible désormais une section stable plutôt qu’un simple rapprochement lexical.
+- Ajout d’ancres de section dans le rendu du cours pour fiabiliser le défilement et la mise en évidence.
+- Conservation de l’analyse IA des grilles d’auto-correction, de la correction IA des écrits et des correctifs de navigation V14.8.1.
+- Aucun changement des réponses attendues, barèmes, profils, tentatives ou réussites.
+
 
 ## V14.8.1 — Correction du fil d’Ariane
 - Corrige le changement de matière depuis le fil d’Ariane : la vue activité est masquée avant de réactiver le portail des matières, évitant la réactivation involontaire de la page activité et l’écran blanc.
