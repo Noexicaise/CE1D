@@ -1,3 +1,5 @@
+> **Document historique :** cette migration Gemini a été remplacée en V15.2.0 par l’intégration OpenAI. Ne pas appliquer ses étapes de configuration ; suivre `SUPABASE_SETUP.md`.
+
 # V10.19.2 — Migration de la correction IA vers Gemini
 
 ## Changements

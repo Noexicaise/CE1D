@@ -1,12 +1,22 @@
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
 const corsHeaders = { "Access-Control-Allow-Origin": Deno.env.get("APP_ORIGIN") || "*", "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type", "Access-Control-Allow-Methods": "POST, OPTIONS" };
-const feedbackSchema = {
-  type: "OBJECT",
+const feedbackJsonSchema = {
+  type: "object",
+  additionalProperties: false,
   properties: {
-    overall: { type: "STRING" }, strengths: { type: "STRING" }, improvements: { type: "STRING" }, next_step: { type: "STRING" }, suggested_score: { type: "NUMBER" },
-    criteria: { type: "ARRAY", items: { type: "OBJECT", properties: { name: { type: "STRING" }, comment: { type: "STRING" }, evidence: { type: "STRING" }, suggested_points: { type: "NUMBER" } }, required: ["name", "comment", "suggested_points"] } },
-    corrections: { type: "ARRAY", items: { type: "OBJECT", properties: { excerpt: { type: "STRING" }, suggestion: { type: "STRING" }, explanation: { type: "STRING" } }, required: ["excerpt", "suggestion", "explanation"] } },
-  }, required: ["overall", "strengths", "improvements", "next_step", "suggested_score", "criteria", "corrections"],
+    overall: { type: "string" },
+    strengths: { type: "string" },
+    improvements: { type: "string" },
+    next_step: { type: "string" },
+    suggested_score: { type: "number" },
+    criteria: { type: "array", items: { type: "object", additionalProperties: false, properties: {
+      name: { type: "string" }, comment: { type: "string" }, evidence: { type: "string" }, suggested_points: { type: "number" }
+    }, required: ["name", "comment", "evidence", "suggested_points"] } },
+    corrections: { type: "array", items: { type: "object", additionalProperties: false, properties: {
+      excerpt: { type: "string" }, suggestion: { type: "string" }, explanation: { type: "string" }
+    }, required: ["excerpt", "suggestion", "explanation"] } },
+  },
+  required: ["overall", "strengths", "improvements", "next_step", "suggested_score", "criteria", "corrections"],
 };
 Deno.serve(async (req) => {
   if (req.method === "OPTIONS") return new Response("ok", { headers: corsHeaders });
@@ -16,8 +26,8 @@ Deno.serve(async (req) => {
     const authHeader = req.headers.get("Authorization") || "";
     const token = authHeader.startsWith("Bearer ") ? authHeader.slice(7) : "";
     if (!token) return json({ error: "Authentification requise." }, 401);
-    const supabaseUrl = Deno.env.get("SUPABASE_URL"), supabaseAnonKey = Deno.env.get("SUPABASE_ANON_KEY"), apiKey = Deno.env.get("GEMINI_API_KEY");
-    if (!supabaseUrl || !supabaseAnonKey || !apiKey) return json({ error: "Configuration serveur incomplète.", details: "Vérifie les secrets Supabase SUPABASE_URL, SUPABASE_ANON_KEY et GEMINI_API_KEY." }, 500);
+    const supabaseUrl = Deno.env.get("SUPABASE_URL"), supabaseAnonKey = Deno.env.get("SUPABASE_ANON_KEY"), apiKey = Deno.env.get("OPENAI_API_KEY");
+    if (!supabaseUrl || !supabaseAnonKey || !apiKey) return json({ error: "Configuration serveur incomplète.", details: "Vérifie les secrets Supabase SUPABASE_URL, SUPABASE_ANON_KEY et OPENAI_API_KEY." }, 500);
     const supabase = createClient(supabaseUrl, supabaseAnonKey, { global: { headers: { Authorization: `Bearer ${token}` } }, auth: { persistSession: false } });
     const { data: userData, error: userError } = await supabase.auth.getUser(token);
     if (userError || !userData.user) return json({ error: "Session invalide ou expirée." }, 401);
@@ -33,36 +43,37 @@ Deno.serve(async (req) => {
       ? "Évalue une production en NÉERLANDAIS au niveau CE1D A2-. Rédige le retour pédagogique en FRANÇAIS, mais conserve les exemples corrigés en néerlandais. Accepte les erreurs élémentaires si le message reste compréhensible. La phrase simple est la référence. N'exige pas un niveau supérieur à A2-."
       : "Évalue une production en FRANÇAIS au niveau CE1D. Rédige le retour pédagogique en français et propose des corrections en français.";
     const system = mode === "rubric"
-      ? `Tu es un assistant pédagogique prudent pour un élève de 12 à 14 ans en Fédération Wallonie-Bruxelles. Rédige le retour en français, sauf les exemples linguistiques en néerlandais si la matière est le néerlandais. Analyse le raisonnement et le contenu par rapport à chaque critère, pas la qualité rédactionnelle sauf si elle est explicitement évaluée. Accepte les formulations équivalentes et les méthodes alternatives valides. N'invente jamais une étape absente. Cite un élément exact de la réponse comme preuve, ou indique qu'aucune preuve n'est présente. Le score est indicatif et ne remplace jamais l'auto-correction ni une correction enseignante. Respecte strictement les maxima par critère et le total.`
+      ? "Tu es un assistant pédagogique prudent pour un élève de 12 à 14 ans en Fédération Wallonie-Bruxelles. Rédige le retour en français, sauf les exemples linguistiques en néerlandais si la matière est le néerlandais. Analyse le raisonnement et le contenu par rapport à chaque critère, pas la qualité rédactionnelle sauf si elle est explicitement évaluée. Accepte les formulations équivalentes et les méthodes alternatives valides. N'invente jamais une étape absente. Cite un élément exact de la réponse comme preuve, ou indique qu'aucune preuve n'est présente. Le score est indicatif et ne remplace jamais l'auto-correction ni une correction enseignante. Respecte strictement les maxima par critère et le total."
       : `Tu es un correcteur pédagogique prudent pour un élève du premier degré secondaire en Fédération Wallonie-Bruxelles. ${languageInstruction}
 Évalue uniquement le texte fourni par rapport à la consigne et aux critères. Ne fabrique pas d'erreurs. Distingue le respect de la tâche, le contenu, l'organisation et les ressources linguistiques. Un texte court ou imparfait ne doit pas être pénalisé deux fois pour la même erreur. Le score est indicatif, jamais une note officielle. Pour chaque critère, propose des points cohérents avec le barème et n'excède jamais le maximum indiqué. Les corrections doivent citer un court extrait exact et proposer une amélioration adaptée au niveau. Si un critère n'est pas applicable, explique-le et attribue zéro point pour ce critère.`;
-    const rubricModeInstruction = mode === "rubric" ? `Tu analyses une réponse courte ou un raisonnement à partir d’une grille d’auto-correction. Ne corriges PAS une production écrite comme une rédaction si ce n’est pas la tâche. Pour CHAQUE critère, indique précisément si la réponse le satisfait totalement, partiellement ou pas du tout, cite un élément observable de la réponse (ou indique qu’aucun élément ne le démontre), explique le jugement en termes accessibles et attribue des points entre 0 et le maximum du critère. Accepte les formulations équivalentes et les raisonnements valides même si les mots diffèrent du corrigé. Ne récompense pas une information absente. Ne donne pas de point sur la seule base d’une supposition. Le total ne peut jamais dépasser le barème. Le corrigé fourni est une référence, mais une réponse alternative scientifiquement ou mathématiquement correcte doit être reconnue. ` : "";
+    const rubricModeInstruction = mode === "rubric" ? "Tu analyses une réponse courte ou un raisonnement à partir d’une grille d’auto-correction. Ne corriges PAS une production écrite comme une rédaction si ce n’est pas la tâche. Pour CHAQUE critère, indique précisément si la réponse le satisfait totalement, partiellement ou pas du tout, cite un élément observable de la réponse (ou indique qu’aucun élément ne le démontre), explique le jugement en termes accessibles et attribue des points entre 0 et le maximum du critère. Accepte les formulations équivalentes et les raisonnements valides même si les mots diffèrent du corrigé. Ne récompense pas une information absente. Ne donne pas de point sur la seule base d’une supposition. Le total ne peut jamais dépasser le barème. Le corrigé fourni est une référence, mais une réponse alternative scientifiquement ou mathématiquement correcte doit être reconnue." : "";
     const user = `Mode : ${mode}\nMatière : ${subject}\nMatière / chapitre : ${chapter}\nConsigne : ${prompt}\nBarème : ${JSON.stringify(rubric)}\nMaximum : ${points} points\nCorrigé attendu : ${expectedAnswer}\nExplication pédagogique : ${explanation}\nRéponse de l'élève :\n${answer}\n\n${rubricModeInstruction}Donne un retour bienveillant, concret et adapté à un élève de 12-14 ans.`;
-    const model = Deno.env.get("GEMINI_MODEL") || "gemini-3.8-flash";
-    const response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`, {
-      method: "POST", headers: { "x-goog-api-key": apiKey, "Content-Type": "application/json" },
+    const model = Deno.env.get("OPENAI_MODEL") || "gpt-4.1-mini";
+    const response = await fetch("https://api.openai.com/v1/responses", {
+      method: "POST", headers: { "Authorization": `Bearer ${apiKey}`, "Content-Type": "application/json" },
       body: JSON.stringify({
-        systemInstruction: { parts: [{ text: system }] },
-        contents: [{ role: "user", parts: [{ text: user }] }],
-        generationConfig: { responseMimeType: "application/json", responseSchema: feedbackSchema, temperature: 0.2, maxOutputTokens: 8192 },
+        model, store: false, temperature: 0.2, max_output_tokens: 4000,
+        input: [ { role: "system", content: [{ type: "input_text", text: system }] }, { role: "user", content: [{ type: "input_text", text: user }] } ],
+        text: { format: { type: "json_schema", name: "student_feedback", strict: true, schema: feedbackJsonSchema } },
       }),
     });
     let result: any;
     try { result = await response.json(); } catch { result = null; }
     if (!response.ok) {
-      const upstreamMessage = String(result?.error?.message || result?.message || "Erreur renvoyée par l’API Gemini.").slice(0, 500);
-      console.error("correct-writing Gemini error", response.status, upstreamMessage);
-      const friendly = response.status === 429 ? "Quota Gemini temporairement atteint." : response.status === 403 || response.status === 401 ? "La clé Gemini est refusée ou n’a pas accès à l’API." : "Gemini a refusé la demande.";
+      const upstreamMessage = String(result?.error?.message || result?.message || "Erreur renvoyée par l’API OpenAI.").slice(0, 500);
+      console.error("correct-writing OpenAI error", response.status, upstreamMessage);
+      const friendly = response.status === 429 ? "Limite d’utilisation OpenAI temporairement atteinte." : response.status === 403 || response.status === 401 ? "La clé OpenAI est refusée ou n’a pas accès à l’API." : "OpenAI a refusé la demande.";
       return json({ error: friendly, details: upstreamMessage, upstream_status: response.status }, 502);
     }
-    const outputText = result?.candidates?.[0]?.content?.parts?.map((part: any) => part.text || "").join("").trim();
+    const outputText = (result?.output || []).flatMap((item: any) => item?.type === "message" ? (item.content || []).filter((part: any) => part.type === "output_text").map((part: any) => part.text || "") : []).join("").trim();
     if (!outputText) {
-      const reason = result?.promptFeedback?.blockReason || result?.candidates?.[0]?.finishReason || "Réponse vide";
-      console.error("correct-writing Gemini empty response", reason);
-      return json({ error: "Gemini n’a pas produit de correction exploitable.", details: String(reason).slice(0, 200) }, 502);
+      const reason = result?.incomplete_details?.reason || result?.status || "Réponse vide";
+      console.error("correct-writing OpenAI empty response", reason);
+      return json({ error: "OpenAI n’a pas produit de correction exploitable.", details: String(reason).slice(0, 200) }, 502);
     }
     const feedback = JSON.parse(outputText);
     feedback.suggested_score = Math.max(0, Math.min(points, Number(feedback.suggested_score) || 0));
+    if (Array.isArray(feedback.criteria)) feedback.criteria = feedback.criteria.map((c: any, i: number) => ({ ...c, suggested_points: Math.max(0, Math.min(rubric[i]?.points ?? points, Number(c.suggested_points) || 0)) }));
     return json({ feedback });
   } catch (error) {
     const message = error instanceof Error ? error.message : "Erreur inconnue";

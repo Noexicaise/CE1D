@@ -127,27 +127,27 @@ Exécuter à nouveau `supabase-v8.1-communication.sql` dans SQL Editor. Cette r�
 Aucune nouvelle migration SQL n’est requise pour V8.2.0. La réinitialisation du PIN réutilise l’Edge Function `student-access` déjà déployée et l’action `set_pin`. Le tableau de bord parent actualise désormais ses données depuis le profil actif lors d’un changement d’enfant. Conserve impérativement ton fichier `supabase-config.js` existant et la fonction Edge `student-access` déjà déployée.
 
 
-## Activation facultative de la correction IA des productions françaises et néerlandaises (V10.19.2)
+## Activation facultative de la correction IA des productions françaises et néerlandaises (V15.2.0)
 
-La correction IA utilise la fonction Edge `correct-writing` et l’API Gemini. Elle est indépendante des tables de progression et ne nécessite **aucune migration SQL**.
+La correction IA utilise la fonction Edge `correct-writing` et l’API OpenAI (Responses API avec sortie structurée JSON). Supabase authentifie la session parent et relaie l’appel côté serveur ; la clé OpenAI ne doit jamais être exposée dans le navigateur. Aucune migration SQL n’est nécessaire.
 
-1. Crée une clé API dans [Google AI Studio](https://aistudio.google.com/apikey). L’abonnement Gemini de l’application et l’API Gemini sont deux services distincts ; utilise le niveau API gratuit disponible et vérifie les quotas dans AI Studio.
-2. Dans Supabase → Edge Function Secrets, ajoute le secret `GEMINI_API_KEY` avec la clé créée. Ne place jamais cette clé dans `supabase-config.js` ni dans le code du navigateur. En CLI :
+1. Crée une clé API depuis la plateforme OpenAI : [API keys](https://platform.openai.com/api-keys). L’accès à l’API est facturé séparément d’un abonnement ChatGPT.
+2. Dans Supabase → Edge Function Secrets, ajoute `OPENAI_API_KEY`. Ne place jamais cette clé dans `supabase-config.js`, dans le HTML ou dans le code du navigateur. En CLI :
 
 ```bash
-supabase secrets set GEMINI_API_KEY="ta-cle-gemini"
+supabase secrets set OPENAI_API_KEY="ta-cle-openai"
 ```
 
-3. Déploie la fonction :
+3. Déploie la fonction Edge mise à jour :
 
 ```bash
 supabase functions deploy correct-writing
 ```
 
-4. Le modèle par défaut est `gemini-3.8-flash`. Pour en choisir un autre compatible avec l’API et ton quota :
+4. Le modèle par défaut est `gpt-4.1-mini`. Tu peux le remplacer par un modèle compatible avec l’API Responses et les Structured Outputs en définissant `OPENAI_MODEL` :
 
 ```bash
-supabase secrets set GEMINI_MODEL="gemini-3.8-flash"
+supabase secrets set OPENAI_MODEL="gpt-4.1-mini"
 ```
 
 5. Facultatif : limite les appels du navigateur à ton domaine en définissant `APP_ORIGIN` avec l’origine exacte de l’application :
@@ -156,13 +156,13 @@ supabase secrets set GEMINI_MODEL="gemini-3.8-flash"
 supabase secrets set APP_ORIGIN="https://ton-domaine.example"
 ```
 
-6. Connecte-toi avec un compte parent dans l’application, puis teste une production fictive en français et une en néerlandais. La fonction vérifie la session Supabase et refuse les appels non authentifiés.
+6. Connecte-toi avec un compte parent dans l’application, puis teste une production fictive en français, une en néerlandais et une réponse avec grille d’auto-correction. La fonction vérifie la session Supabase et refuse les appels non authentifiés.
 
-**Avertissement de confidentialité à lire avant activation :** avec l’offre gratuite de Gemini API, Google indique que les contenus transmis peuvent être utilisés pour améliorer ses produits. Certains échanges peuvent être examinés par des personnes. L’application affiche donc un avertissement et demande une confirmation avant chaque envoi. N’envoyez aucun nom, établissement, adresse, identifiant ou autre donnée personnelle/sensible. Pour des productions réelles d’élèves mineurs, l’utilisation doit être validée par le responsable légal et conforme aux règles de l’établissement. Consulte les [conditions et règles de confidentialité de Gemini API](https://ai.google.dev/gemini-api/terms) ainsi que la [page de tarification et de traitement des données](https://ai.google.dev/gemini-api/docs/pricing).
+**Information de confidentialité :** selon la documentation OpenAI, les données envoyées à l’API ne sont pas utilisées par défaut pour entraîner ou améliorer les modèles. Des journaux de contrôle des abus peuvent néanmoins contenir certains contenus et sont conservés jusqu’à 30 jours dans le cadre standard, sauf exceptions légales ou de sécurité. Ces garanties peuvent dépendre des paramètres et accords du compte API. L’application demande une confirmation avant chaque envoi. N’indique aucun nom, établissement, adresse, identifiant ni autre donnée personnelle ou sensible. Pour des productions réelles d’élèves mineurs, l’utilisation doit être validée par le responsable légal et conforme aux règles de l’établissement. Consulte les [règles de traitement des données de l’API OpenAI](https://developers.openai.com/api/docs/guides/your-data).
 
-Pour le néerlandais, le texte est évalué au niveau A2- et le retour est rédigé en français. Le score proposé est indicatif, peut comporter des erreurs et ne remplace pas l’évaluation humaine. Le niveau gratuit est soumis à des quotas, susceptibles d’évoluer. L’application conserve la grille d’auto-évaluation si l’IA est indisponible.
+Pour le néerlandais, le texte est évalué au niveau A2- et le retour est rédigé en français. Le score proposé est indicatif, peut comporter des erreurs et ne remplace pas l’évaluation humaine. L’application conserve la grille d’auto-évaluation si l’IA est indisponible.
 
-L’ancien secret `OPENAI_API_KEY` n’est plus utilisé par cette version ; tu peux le conserver ou le supprimer séparément après avoir validé le fonctionnement de Gemini. Aucun changement de schéma Supabase, aucune migration SQL et aucune suppression de progression.
+L’ancien secret `GEMINI_API_KEY` n’est plus utilisé par cette version ; après avoir validé le fonctionnement d’OpenAI, tu peux le supprimer des secrets Supabase. Aucun changement de schéma Supabase, aucune migration SQL et aucune suppression de progression.
 
 
 ### Diagnostic des erreurs IA (V10.19.1)
@@ -173,4 +173,4 @@ Après mise à jour de l’application, redéploie la fonction pour activer les 
 supabase functions deploy correct-writing
 ```
 
-En cas d’échec, l’application affichera désormais le message serveur (par exemple secret `GEMINI_API_KEY` manquant, session invalide, quota Gemini atteint ou clé Gemini refusée avec son statut HTTP). Les détails sont également visibles dans les journaux de la fonction Edge. Le texte de l’élève et la clé API ne sont pas écrits dans les journaux.
+En cas d’échec, l’application affichera désormais le message serveur (par exemple secret `OPENAI_API_KEY` manquant, session invalide, limite d’utilisation OpenAI atteinte ou clé OpenAI refusée avec son statut HTTP). Les détails sont également visibles dans les journaux de la fonction Edge. Le texte de l’élève et la clé API ne sont pas écrits dans les journaux.

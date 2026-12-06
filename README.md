@@ -1,6 +1,21 @@
-# Cap-CE1D 2027 — V15.0.0
+# Cap-CE1D 2027 — V15.2.0
 
-La V15.0.0 affine la remédiation en ajoutant 116 correspondances question → section de cours explicitement vérifiées dans cinq chapitres où une compétence couvrait plusieurs sous-notions. Elle conserve les indices progressifs, l’analyse IA des réponses avec barème, la correction IA des productions écrites, les cartes de réussite harmonisées et le correctif de navigation V14.8.1.
+La V15.2.0 migre la correction IA de Gemini vers OpenAI et ajoute une cartographie éditoriale explicite pour quatre chapitres (calcul, fractions, écoute et interaction). Elle poursuit le travail de liens exercice-cours engagé en V15.1.0. Les règles de ciblage par sous-notion sont évaluées avant le repli sur la compétence existante. Elle conserve les 116 correspondances explicites de la V15.0.0, les indices progressifs, l’analyse IA des réponses avec barème, la correction IA des productions écrites, les cartes de réussite harmonisées et le correctif de navigation V14.8.1.
+
+## Nouveautés V15.2.0
+- Migration de la fonction Edge `correct-writing` vers l’API OpenAI Responses avec sortie JSON structurée ; secret `OPENAI_API_KEY`, modèle configurable `OPENAI_MODEL`.
+- Le navigateur n’accède jamais à la clé API ; l’appel reste protégé par une session parent Supabase et une confirmation explicite.
+- Avertissement de confidentialité actualisé : les données API ne sont pas utilisées par défaut pour entraîner les modèles, mais une rétention standard limitée des journaux de contrôle des abus reste possible.
+- Cartographie éditoriale question par question de 106 exercices répartis entre calcul numérique, fractions, compréhension à l’audition et interaction en néerlandais.
+- Les 832 exercices, les réponses, les barèmes et les données de progression sont conservés.
+- Déploiement Supabase requis : `supabase functions deploy correct-writing` après configuration du secret `OPENAI_API_KEY`.
+
+## Nouveautés V15.1.0
+- Affinage du ciblage des sections de cours dans les neuf chapitres de mathématiques et les dix chapitres de néerlandais.
+- Règles de sous-notion reconnues directement : 210/255 questions de mathématiques (82,4 %) et 172/226 questions de néerlandais (76,1 %). Les autres questions utilisent leur correspondance de compétence existante.
+- Contrôle automatisé des 481 cibles mathématiques et néerlandaises : aucune cible ne dépasse le nombre de sections disponibles.
+- Aucun énoncé, corrigé, réponse, barème ou donnée de progression n’est modifié.
+- Métadonnées de version alignées : pied de page, VERSION.txt, manifeste et cache du service worker.
 
 ## Nouveautés V15.0.0
 - Cartographie explicite de 116 questions vers leur section précise : grammaire, orthographe, vivant, énergie et corps humain.
@@ -32,7 +47,7 @@ La V14.8.0 ajoute une analyse IA facultative aux réponses construites qui dispo
 - Les cartes de réussite ont une hauteur et une structure plus régulières, avec adaptation aux textes longs et aux écrans mobiles.
 - Les 832 exercices, les profils et les données de progression sont conservés.
 
-Contrôles : données JSON, syntaxe JavaScript intégrée, cohérence des versions, structure de l’archive et fonction Edge vérifiées statiquement. Le test réel de l’appel Gemini et de la session parent doit être effectué après redéploiement Supabase.
+Contrôles : données JSON, syntaxe JavaScript intégrée, cohérence des versions, structure de l’archive et fonction Edge vérifiées statiquement. Le test réel de l’appel OpenAI et de la session parent doit être effectué après redéploiement Supabase.
 
 ---
 

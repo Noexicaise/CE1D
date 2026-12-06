@@ -1,5 +1,25 @@
 # Journal des modifications — Cap-CE1D 2027
 
+## V15.2.0 — Migration IA vers OpenAI et cartographie éditoriale ciblée
+
+- Migration réelle de la fonction Supabase `correct-writing` de Gemini vers l’API OpenAI Responses ; clé serveur `OPENAI_API_KEY`, modèle configurable `OPENAI_MODEL` (défaut `gpt-4.1-mini`).
+- Sortie JSON structurée avec schéma strict ; contrôles de session parent conservés, clé API maintenue côté serveur, absence de stockage de la réponse côté API (`store: false`).
+- Mise à jour des avertissements de consentement dans l’application : fournisseur OpenAI, rôle de Supabase, absence d’utilisation par défaut pour l’entraînement et information sur la rétention standard possible des journaux de contrôle des abus.
+- Mise à jour du guide Supabase : secret `OPENAI_API_KEY`, déploiement de la fonction Edge et suppression possible de l’ancien secret Gemini après validation.
+- Revue éditoriale question par question et correspondances explicites pour les 24 exercices de calcul numérique, 22 exercices de fractions, 30 exercices d’écoute et 30 exercices d’interaction en néerlandais.
+- Les 832 exercices, les corrigés, les barèmes, les profils et la progression sont conservés ; aucune migration SQL ni réinitialisation de données.
+- Contrôles statiques et tests de cohérence effectués ; le déploiement Supabase et les essais API réels restent à effectuer dans le projet du propriétaire.
+
+
+## V15.1.0 — Affinage de la cartographie mathématiques et néerlandais
+
+- Ajout de règles de ciblage par sous-notion dans les neuf chapitres de mathématiques : numération, calcul, algèbre, géométrie, solides, grandeurs, fractions, statistiques et probabilités.
+- Renforcement du ciblage dans les dix chapitres de néerlandais : conjugaison, vocabulaire, ordre des mots, lecture, écriture, écoute, documents du quotidien, production écrite, expression orale et interaction.
+- Les règles de chapitre sont évaluées avant le repli sur la compétence, afin de choisir une section de cours plus proche de la consigne.
+- Contrôle automatisé : 210/255 questions de mathématiques (82,4 %) et 172/226 questions de néerlandais (76,1 %) sont reconnues directement par les règles de sous-notion ; les autres utilisent leur correspondance de compétence existante.
+- Contrôle de toutes les cibles calculées : aucun index négatif ou supérieur au nombre de sections du cours.
+- Aucun énoncé, réponse, barème, profil ou historique de progression n'est modifié.
+
 ## V15.0.0 — Cartographie pédagogique affinée
 - Ajout de 116 correspondances explicites question → section de cours pour les chapitres de grammaire et d’orthographe en français, ainsi que pour le vivant, l’énergie et le corps humain en sciences.
 - Les correspondances sont établies à partir du contenu réel des consignes et des sections disponibles, plutôt que d’une compétence trop large partagée par plusieurs sous-notions.
