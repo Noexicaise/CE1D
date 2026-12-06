@@ -1,3 +1,155 @@
+# CHANGELOG — Cap-CE1D 2027
+
+## V14.6.0 — Audit fonctionnel et restauration du socle de progression
+- Correction critique : restauration des fonctions de chargement/sauvegarde de progression, profils élèves, identité, temps de session et statistiques qui étaient absentes de V14.5.0.
+- Conservation du moteur de synchronisation Supabase et des parcours d'authentification parent/élève.
+- Correction de l'identifiant de matière utilisé dans le résumé des badges élève : `sci` pour Sciences.
+- Vérification statique des trois scripts JavaScript, des fonctions essentielles et des métadonnées de version.
+- Aucun historique ni aucune donnée Supabase supprimé.
+
+
+## V14.5.0 — Audit transversal des réussites et restauration du moteur
+
+- Audit transversal des quatre matières, des 35 chapitres et des 832 exercices.
+- Détection et correction d'une régression technique dans le script principal héritée de l'archive V14.4.0 : littéral `DATA` non terminé, fragment de fonction orphelin et fonctions/constantes transversales absentes.
+- Restauration des constantes `SUBJECT_KEYS`, `LABELS`, `ICONS` et des fonctions `defaultAchievementCriteria()`, `getAchievementCriteria()` et `renderStudentFeatures()`.
+- Conservation du moteur actuel de suivi par compétence, des critères personnalisables, des validations humaines et des badges V14.2.0.
+- Correction du compteur de l'audit parent : les unités suivies (compétences ou chapitres globaux) sont désormais distinguées du nombre de chapitres désactivés ; le compteur ne pouvait plus devenir négatif.
+- Aucun changement des seuils de réussite (75 % / 85 %), du nombre minimal de tentatives (2 / 3), de la pondération ou de la logique de validation humaine.
+- Aucune suppression de progression ni de données Supabase.
+- Vérification syntaxique des trois scripts JavaScript intégrés, parsing de la banque de données, effectifs et intégrité de l'archive.
+
+# V14.4.0 – Audit des réussites en néerlandais
+
+- Audit des 226 exercices répartis dans les dix chapitres de néerlandais.
+- Activation du suivi par compétence dans `lezen-a2` : compréhension de documents et prélèvement d'informations (15 questions) ; vocabulaire et repères fonctionnels (21 questions).
+- Les neuf autres chapitres restent suivis globalement : effectifs trop réduits, compétences insuffisamment séparables ou évaluation orale nécessitant une validation humaine.
+- Conservation de la validation humaine pour la production écrite et les compétences orales.
+- Identifiants de compétence d'origine conservés dans `competencySourceId` ; anciennes tentatives génériques conservées sans répartition artificielle.
+- Seuils, pondérations, minima de tentatives, badges et données Supabase inchangés.
+- README, pied de page, manifeste, cache du service worker et VERSION.txt mis à jour.
+- Rapport : `AUDIT_GRANULARITE_NEERLANDAIS_V14.4.0.md`.
+
+# V14.2.0 – Harmonisation des badges de maîtrise et régularité
+
+- Les badges « Connaisseur des chapitres » et « Maîtrise confirmée » comptent désormais des chapitres maîtrisés dans toutes les matières ; un chapitre à suivi par compétence compte uniquement si toutes ses compétences sont confirmées.
+- Le badge « Sprint de révision » est remplacé par « Régularité hebdomadaire » : au moins quatre jours actifs dans une même semaine (du lundi au dimanche).
+- Seuils, tentatives, pondération, validations humaines, progression, Supabase et correction IA inchangés.
+- Rapport : `AUDIT_CORRECTIONS_BADGES_V14.2.0.md`.
+
+# V14.1.0 – Audit transversal des réussites des quatre matières
+
+- Audit du moteur de réussites sur 832 exercices et 35 chapitres.
+- Vérification des seuils 75/85 %, des tentatives 2/3 et de la pondération 1-2-3.
+- Audit des 41 badges intégrés : identification d'une sémantique imprécise pour les badges de maîtrise, de limites liées aux petits groupes et d'un badge de volume à revoir.
+- Vérification des validations humaines et de la place formative de la correction IA.
+- Aucune modification fonctionnelle, aucun seuil ou badge modifié, aucune donnée supprimée.
+- Rapport : `AUDIT_TRANSVERSAL_REUSSITES_QUATRE_MATIERES_V14.1.0.md`.
+
+# V14.0.0 – Audit transversal des compétences de français
+
+- Consolidation des huit chapitres français et des 199 exercices.
+- Confirmation de 23 compétences suivies dans six chapitres ; grammaire et orthographe restent suivies globalement.
+- Mise en évidence des limites de mesure de la production écrite (cohésion et révision notamment) et de l'écoute sans audio natif.
+- Clarification du fonctionnement des seuils, des tentatives pondérées et de la validation humaine.
+- Confirmation : la correction IA est formative et son score indicatif n'est pas intégré au moteur des réussites.
+- Aucun changement des exercices, critères, seuils, données ou intégrations.
+- Rapport : `AUDIT_TRANSVERSAL_FRANCAIS_V14.0.0.md`.
+
+# V13.9.0 – Audit de granularité du chapitre orthographe
+
+- Audit des 23 exercices du chapitre français « Orthographe grammaticale, lexicale et ponctuation ».
+- Décision de conserver le suivi global : les 21 exercices regroupables ne couvrent pas suffisamment la ponctuation et la négation, qui ne disposent chacune que d'un exercice.
+- Aucun exercice, identifiant, réponse, barème ou historique de progression modifié.
+- Module de correction IA, Supabase et chapitres déjà consolidés inchangés.
+- Rapport : `AUDIT_GRANULARITE_ORTHOGRAPHE_FRANCAIS_V13.9.0.md`.
+
+# V13.8.0 – Réussites par compétence en conjugaison et accords
+
+- Audit des 23 exercices du chapitre français « Conjugaison, accords et système des temps ».
+- Activation de trois compétences cohérentes (9 / 6 / 8 exercices) : formes verbales, valeurs/chronologie des temps, accords.
+- Conservation de l'ancien identifiant de compétence dans `competencySourceId` ; aucune tentative historique générique n'est réattribuée artificiellement.
+- Aucun changement au module de correction IA, à Supabase ou aux données de progression.
+- Rapport : `AUDIT_GRANULARITE_CONJUGAISON_FRANCAIS_V13.8.0.md`.
+
+# V13.7.0 – Audit de granularité du chapitre grammaire
+
+- Audit des 23 exercices du chapitre français « Grammaire, classes et fonctions » (21 QCM, 1 réponse courte, 1 réponse construite).
+- Décision de conserver le suivi global du chapitre : les sous-domaines fonctions, structure de phrase et ponctuation sont trop peu représentés pour une granularité fiable.
+- Aucun exercice, identifiant, réponse, barème ou historique de progression supprimé ou déplacé.
+- Aucun changement au module de correction IA ni aux chapitres déjà consolidés.
+- Rapport : `AUDIT_GRANULARITE_GRAMMAIRE_FRANCAIS_V13.7.0.md`.
+
+# V13.6.0 – Réussites par compétence en vocabulaire et lexique
+
+- Audit des 15 exercices du chapitre français « Vocabulaire, lexique et intention des textes ».
+- Répartition en trois compétences cohérentes (6 / 4 / 5 exercices) et activation du suivi granulaire.
+- Clarification des frontières avec la lecture, l'organisation des textes et la production écrite.
+- Correction IA existante documentée ; aucun changement apporté à son endpoint, à ses conditions d'accès ou au traitement des données.
+- Tentatives génériques historiques conservées sans réattribution artificielle.
+- Rapport : `AUDIT_GRANULARITE_VOCABULAIRE_FRANCAIS_V13.6.0.md`.
+
+# V13.5.0 – Réussites par compétence en organisation des textes
+
+- Audit des 15 exercices du chapitre français « Organisation et cohérence des textes ».
+- Création de trois compétences cohérentes (5 / 6 / 4 exercices) et activation du suivi granulaire.
+- Conservation des identifiants d'origine et des tentatives historiques.
+- Précision documentaire sur la correction IA des écrits : score indicatif non intégré automatiquement aux tentatives ni aux réussites par compétence.
+- Rapport : `AUDIT_GRANULARITE_ORGANISATION_FRANCAIS_V13.5.0.md`.
+
+# V13.4.0 – Réussites par compétence en production écrite
+
+- Audit des 35 exercices du chapitre de production écrite : 21 QCM et 14 productions avec barème critérié.
+- Regroupement en cinq compétences rédactionnelles cohérentes (4 à 10 exercices par groupe).
+- Activation du suivi des réussites par compétence, sur le même moteur que les autres chapitres déjà concernés.
+- Conservation de la validation adulte obligatoire pour confirmer la réussite en production écrite.
+- Conservation des anciennes tentatives génériques sans réattribution artificielle.
+- Rapport : `AUDIT_GRANULARITE_PRODUCTION_ECRITE_V13.4.0.md`.
+
+# V13.3.0 – Réussites par compétence en compréhension à l’écoute
+
+- Audit des 30 questions du chapitre français « Compréhension à l’écoute ».
+- Répartition en quatre compétences : prélèvement explicite (15), compréhension globale/intention (5), inférence/interprétation (5), stratégies et reformulation (5).
+- Activation du suivi des réussites par compétence pour le chapitre `ecoute`.
+- Limite documentée : les supports sont des scripts à faire lire, sans piste audio native intégrée.
+- Identifiants génériques antérieurs conservés dans `competencySourceId` ; aucune conversion artificielle de l’historique.
+- Aucun progrès, profil ou donnée Supabase supprimé.
+- Rapport : `AUDIT_GRANULARITE_ECOUTE_FRANCAIS_V13.3.0.md`.
+
+# V13.2.0 – Réussites par compétence en compréhension de lecture
+
+- Audit du chapitre français « Comprendre un récit et un dossier documentaire » : 35 questions réparties en 5 compétences.
+- Compétences suivies : informations explicites, inférences, justification par indices, cohérence du récit, analyse croisée de documents.
+- Extension du moteur de réussites granulaires de mathématiques à la compréhension de lecture.
+- Conservation des identifiants génériques d'origine dans `competencySourceId`.
+- Les tentatives anciennes ne sont pas converties artificiellement ; aucun progrès ni profil n'a été supprimé.
+- README enrichi : historique des versions et index des rapports conservés.
+- Rapport : `AUDIT_GRANULARITE_LECTURE_FRANCAIS_V13.2.0.md`.
+
+# V13.1.0 – Consolidation des réussites mathématiques
+
+- Audit de la granularité V13.0.0 : plusieurs compétences étaient trop fragmentées, parfois limitées à une seule question.
+- Regroupement des 255 questions des neuf chapitres en 23 compétences plus cohérentes ; aucune compétence ne repose sur une seule question.
+- Conservation de l'identifiant source dans `competencySourceId` pour permettre la traçabilité des affectations.
+- Maintien du calcul sur les trois dernières tentatives où la compétence est présente, avec pondérations 1, 2, 3 ; examens blancs exclus.
+- Seuils 75 % / 85 %, minima 2 / 3 tentatives et réglages par chapitre conservés.
+- Les résultats V13.0.0 ne sont pas convertis automatiquement vers les nouveaux groupes ; l'historique est conservé.
+- Aucun historique, profil, progrès ou donnée Supabase supprimé.
+- README enrichi avec l'historique des versions et le catalogue des 109 rapports antérieurs.
+- Rapport : `AUDIT_CONSOLIDATION_COMPETENCES_MATHS_V13.1.0.md`.
+
+# V13.0.0 – Réussites par compétence en mathématiques
+
+- Les 255 activités de mathématiques sont désormais affectées à une compétence principale issue de leur taxonomie thématique.
+- Les résultats d’entraînement sont suivis séparément par compétence, sur les trois dernières tentatives où cette compétence a réellement été évaluée.
+- Les pondérations récentes 1, 2 et 3, le seuil 75/85 % et le minimum 2/3 tentatives sont conservés ; les paramètres restent réglables au niveau du chapitre et s’appliquent à ses compétences.
+- Un chapitre de mathématiques n’est confirmé que lorsque toutes ses compétences sont confirmées. Les compétences non suffisamment évaluées restent « À confirmer ».
+- L’audit parental affiche le détail des compétences mathématiques et l’espace élève liste les réussites individuelles.
+- Les autres matières conservent le suivi actuel par chapitre.
+- Les anciennes tentatives qui utilisent les identifiants génériques antérieurs ne sont pas artificiellement converties ; les nouvelles réussites se construisent avec les nouveaux entraînements.
+- Aucun historique ni donnée Supabase n’a été supprimé ou réinitialisé.
+- Rapport : `TRANSFORMATION_REUSSITES_MATHEMATIQUES_V13.0.0.md`.
+
 # V12.9.0 – Audit de granularité des réussites
 
 - Audit des 35 chapitres et des identifiants de compétence affectés aux questions.
