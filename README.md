@@ -1,6 +1,44 @@
-# Cap-CE1D 2027 — V15.2.0
+# Cap-CE1D 2027 — V15.5.0
 
-La V15.2.0 migre la correction IA de Gemini vers OpenAI et ajoute une cartographie éditoriale explicite pour quatre chapitres (calcul, fractions, écoute et interaction). Elle poursuit le travail de liens exercice-cours engagé en V15.1.0. Les règles de ciblage par sous-notion sont évaluées avant le repli sur la compétence existante. Elle conserve les 116 correspondances explicites de la V15.0.0, les indices progressifs, l’analyse IA des réponses avec barème, la correction IA des productions écrites, les cartes de réussite harmonisées et le correctif de navigation V14.8.1.
+La V15.5.0 intègre le premier lot de fiabilisation issu de l’audit externe : brassage des choix QCM sans altérer les indices de correction, correction des deux QCM ambigus, tolérance encadrée aux formulations équivalentes, sauvegarde/reprise des examens, avertissement de sortie, enregistrement du service worker et sécurisation renforcée de la fonction Edge de correction OpenAI.
+
+## Nouveautés V15.5.0
+- Les propositions des QCM sont mélangées à chaque nouvelle session et dans les examens ; les réponses sont enregistrées avec leur index source, de sorte que la correction reste exacte. Les choix constitués de lettres et les options « Elles sont égales » / « Aucune de ces réponses » conservent leur ordre.
+- Correction du QCM « Simplifie 12/18 » : demande explicite d’une fraction irréductible et suppression du distracteur équivalent 6/9.
+- Correction du QCM « 2/3 × 3/5 » : demande explicite du résultat irréductible ; seule la forme 2/5 est désormais attendue.
+- Normalisation textuelle renforcée et tolérance lexicale prudente pour les réponses textuelles explicatives courtes ou les justifications ; les formulations alternatives exactes restent acceptées.
+- Brouillon d’examen sauvegardé localement par profil, avec questions sélectionnées, choix mélangés, réponses, critères cochés, question courante et échéance du chronomètre. Reprise disponible depuis la page Examens ; confirmation avant remplacement et avertissement avant fermeture/actualisation.
+- Enregistrement explicite du service worker sur les origines HTTPS ; cache PWA versionné V15.5.0.
+- `correct-writing` : CORS limité à `APP_ORIGIN`, quota atomique quotidien par compte via PostgreSQL (défaut 10/jour), et critères de correction reliés par identifiants stables.
+- Ajout de `supabase/migrations/20261206_correct_writing_quota.sql` et du script `scripts/quality-check.py`.
+- Aucun effacement de progression, aucune migration de données élèves et aucun changement des 832 questions hors des deux QCM signalés.
+
+## Contrôle qualité avant livraison
+
+Depuis la racine du projet, lancer `python scripts/quality-check.py`. Le script vérifie les volumes par matière, les identifiants, les indices de bonnes réponses, les doublons/options fractionnaires équivalentes, la simulation des positions QCM et la cohérence des versions.
+
+## Configuration Supabase supplémentaire pour V15.5.0
+- Appliquer `supabase/migrations/20261206_correct_writing_quota.sql` dans le SQL Editor Supabase.
+- Configurer les secrets `APP_ORIGIN` (origine HTTPS exacte de l’application, sans slash final), `SUPABASE_SERVICE_ROLE_KEY` (clé serveur uniquement) et facultativement `CORRECT_WRITING_DAILY_LIMIT` (défaut 10, maximum 50).
+- Conserver `OPENAI_API_KEY`, `OPENAI_MODEL=gpt-6-luna` et `OPENAI_REASONING_EFFORT=medium`.
+- Redéployer la fonction : `supabase functions deploy correct-writing`.
+- Ne jamais placer `SUPABASE_SERVICE_ROLE_KEY` dans `supabase-config.js`, `index.html` ou un dépôt public.
+
+## Nouveautés V15.4.0
+- Revue des 202 questions qui utilisaient encore un ciblage générique par compétence en V15.3.0 : 23 cibles affinées et 179 conservées.
+- 23 corrections éditoriales ciblées ; les autres correspondances restent en place lorsqu’elles sont pédagogiquement cohérentes.
+- Ciblage plus précis des temps composés et accords du participe passé, des supports documentaires, de la planification rédactionnelle, de la proportionnalité et de la séparation des mélanges.
+- Aucun changement des énoncés, corrigés, barèmes, profils ou historiques de progression.
+- Rapport : `AUDIT_QUALITATIF_COMPETENCES_V15.4.0.md` (avec deux points de vigilance sur le périmètre du conditionnel et une question du chapitre néerlandais « Schrijven »).
+
+## Nouveautés V15.3.0
+- Audit transversal exécuté sur les 832 exercices et les 35 chapitres : toutes les questions pointent vers une section de cours existante.
+- 66 corrections éditoriales question par question ; aucun exercice ne retombe désormais sur une section générique par défaut.
+- 54 correspondances par compétence affinées, 9 anciens retours par défaut corrigés et 3 règles contextuelles remplacées.
+- Modèle OpenAI par défaut aligné sur `gpt-6-luna`, avec `reasoning.effort` réglable par secret Supabase `OPENAI_REASONING_EFFORT`.
+- Pour GPT-6, suppression du paramètre `temperature` incompatible avec le mode de raisonnement utilisé ; la sortie JSON structurée, la session parent et `store: false` sont conservés.
+- Aucun énoncé, corrigé, réponse attendue, barème, profil ou historique de progression n'est modifié.
+- Rapport : `AUDIT_TRANSVERSAL_CARTOGRAPHIE_V15.3.0.md`.
 
 ## Nouveautés V15.2.0
 - Migration de la fonction Edge `correct-writing` vers l’API OpenAI Responses avec sortie JSON structurée ; secret `OPENAI_API_KEY`, modèle configurable `OPENAI_MODEL`.

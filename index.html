@@ -630,7 +630,7 @@ main:has(#homeView:not(.hidden)){max-width:1320px}
  </div>
  </div>
 </div>
-</main><footer>Cap CE1D 2027 · Version <strong>15.2.0</strong> · Mise à jour : 06/12/2026<br>Contenus pédagogiques originaux, à compléter et vérifier avec les matières effectivement vues en classe. Connexion parent sécurisée ou accès élève individuel activé par le parent. Progression sauvegardée et synchronisée entre les appareils.</footer><div id="toast" class="toast hidden"></div>
+</main><footer>Cap CE1D 2027 · Version <strong>15.5.0</strong> · Mise à jour : 06/12/2026<br>Contenus pédagogiques originaux, à compléter et vérifier avec les matières effectivement vues en classe. Connexion parent sécurisée ou accès élève individuel activé par le parent. Progression sauvegardée et synchronisée entre les appareils.</footer><div id="toast" class="toast hidden"></div>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="supabase-config.js"></script>
 <script>const DATA={
  "fr": {
@@ -24586,15 +24586,15 @@ main:has(#homeView:not(.hidden)){max-width:1320px}
       "competencySourceId": "math_skill_numerateur"
      },
      {
-      "prompt": "Simplifie 12/18.",
+      "prompt": "Simplifie 12/18. Donne une fraction irréductible.",
       "choices": [
        "2/3",
        "3/2",
-       "6/9",
+       "5/9",
        "4/9"
       ],
       "answer": 0,
-      "explanation": "Le PGCD de 12 et 18 est 6. 12/18=2/3.",
+      "explanation": "Le PGCD de 12 et 18 est 6. En divisant le numérateur et le dénominateur par 6, on obtient 2/3, qui est irréductible.",
       "points": 1,
       "difficulty": 2,
       "competencyId": "math_fractions_comprendre",
@@ -24858,15 +24858,15 @@ main:has(#homeView:not(.hidden)){max-width:1320px}
       "competencySourceId": "math_skill_numerateur"
      },
      {
-      "prompt": "Calcule : 2/3 × 3/5.",
+      "prompt": "Calcule : 2/3 × 3/5. Donne le résultat sous forme irréductible.",
       "choices": [
-       "6/15",
+       "3/10",
        "5/6",
        "2/5",
        "6/8"
       ],
-      "answer": 0,
-      "explanation": "On multiplie les numérateurs et les dénominateurs : 6/15, qui se simplifie en 2/5.",
+      "answer": 2,
+      "explanation": "On multiplie les numérateurs et les dénominateurs : 6/15. On simplifie ensuite par 3 pour obtenir la fraction irréductible 2/5.",
       "points": 1,
       "difficulty": 2,
       "competencyId": "math_fractions_comprendre",
@@ -49188,7 +49188,7 @@ main:has(#homeView:not(.hidden)){max-width:1320px}
  }
 };
 const PROGRESS_KEY="cap-ce1d-2027-progress-v1",USAGE_KEY="cap-ce1d-2027-usage-v1";
-const $=s=>document.querySelector(s);let currentSubject=null,currentChapter=null,qIndex=0,selected=null,score=0,mode="theory",startedAt=Date.now(),lastPersist=Date.now(),examMode=false,examSet=[],examAnswers=[],examRubricSelections=[],examEnd=0,examRemainingMs=0,examTicker=null,quizQueue=[],quizResponses=[],quizTargetDifficulty=2,quizAdaptive=false,quizSessionSize=0;
+const $=s=>document.querySelector(s);let currentSubject=null,currentChapter=null,qIndex=0,selected=null,score=0,mode="theory",startedAt=Date.now(),lastPersist=Date.now(),examMode=false,examSet=[],examAnswers=[],examRubricSelections=[],examEnd=0,examRemainingMs=0,examTicker=null,examAtBreak=false,quizQueue=[],quizResponses=[],quizTargetDifficulty=2,quizAdaptive=false,quizSessionSize=0;
 function loadProgress(){try{const p=JSON.parse(localStorage.getItem(PROGRESS_KEY))||{};return {...p,attempts:Array.isArray(p.attempts)?p.attempts:[],chapters:p.chapters&&typeof p.chapters==="object"?p.chapters:{},examHistory:Array.isArray(p.examHistory)?p.examHistory:(Array.isArray(p.exams)?p.exams:[])} }catch(e){return{attempts:[],chapters:{},examHistory:[]}}}
 function saveProgress(p){localStorage.setItem(PROGRESS_KEY,JSON.stringify(p));if(typeof storeActiveProfile==="function")storeActiveProfile();renderStats();renderSubjects();if(typeof renderStudentFeatures==="function")renderStudentFeatures()}
 function loadUsage(){try{let u=JSON.parse(localStorage.getItem(USAGE_KEY))||{};if(Number(u.trackingVersion||0)<2){u={seconds:0,currentSeconds:0,sessions:[],subjectSeconds:{},trackingVersion:2};localStorage.setItem(USAGE_KEY,JSON.stringify(u));}u.seconds=Number(u.seconds)||0;u.currentSeconds=Number(u.currentSeconds)||0;u.sessions=Array.isArray(u.sessions)?u.sessions:[];u.subjectSeconds=u.subjectSeconds&&typeof u.subjectSeconds==="object"?u.subjectSeconds:{};return u}catch(e){return{seconds:0,currentSeconds:0,sessions:[],subjectSeconds:{},trackingVersion:2}}}
@@ -49609,11 +49609,37 @@ function questionIsCorrect(q,value){
  if(q.type==='construction'){if(!Array.isArray(value)||value.length!==(q.answer||[]).length)return false;return value.every((p,i)=>Array.isArray(p)&&p[0]===q.answer[i][0]&&p[1]===q.answer[i][1]);}
  if(q.type==='multi'){const a=Array.isArray(value)?value.slice().sort((x,y)=>x-y):[],b=(q.answer||[]).slice().sort((x,y)=>x-y);return a.length===b.length&&a.every((x,i)=>x===b[i]);}
  if(q.type==='ordering'||q.type==='matching'){if(!Array.isArray(value)||value.length!==(q.answer||[]).length||value.some(x=>x===null||x===undefined||x===''))return false;const a=value.map(Number),b=(q.answer||[]).map(Number);return a.length===b.length&&new Set(a).size===a.length&&a.every((x,i)=>x===b[i]);}
- if(q.type==='text'||q.type==='written'){const norm=x=>String(x??'').trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,'').replace(/,/g,'.').replace(/[×*]/g,'x').replace(/²/g,'2').replace(/³/g,'3').replace(/[.;:]/g,'');return [q.answer,...(q.accepted||[])].some(x=>norm(x)===norm(value));}
+ if(q.type==='text'||q.type==='written'||q.type==='justification'){
+  const norm=x=>String(x??'').trim().toLocaleLowerCase('fr').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[−–]/g,'-').replace(/\s+/g,' ').replace(/,/g,'.').replace(/[×*]/g,'x').replace(/²/g,'2').replace(/³/g,'3').replace(/[.!?;:()«»“”]/g,'').trim();
+  if([q.answer,...(q.accepted||[])].some(x=>norm(x)===norm(value)))return true;
+  const prompt=String(q.prompt||'').replace(/<[^>]*>/g,' ').toLocaleLowerCase('fr');
+  const model=norm(q.answer||'');
+  if((q.type==='text'||q.type==='justification')&&/explique|justifie|pourquoi/.test(prompt)&&model.length>=28){
+   const stop=new Set('alors ainsi avec dans donc elle elles est et être il ils la le les leur leurs mais même ou par parce pas pour que qui se son sont sur un une des du de d au aux ce cette ces on doit peut plus moins'.split(' '));
+   const tokens=x=>norm(x).split(/[^a-z0-9]+/).filter(t=>t.length>2&&!stop.has(t));
+   const expected=[...new Set(tokens(q.answer))],actual=new Set(tokens(value));
+   const neg=x=>/\b(pas|jamais|aucun|aucune|ni|sans)\b/.test(norm(x));
+   if(expected.length>=3&&neg(q.answer)===neg(value)){
+    const coverage=expected.filter(t=>actual.has(t)).length/expected.length;
+    if(coverage>=0.68)return true;
+   }
+  }
+  return false;
+ }
  return value===q.answer;
 }
-function questionAnswerText(q){if(q.type==='construction')return (q.answer||[]).map((p,i)=>String.fromCharCode(65+i)+'('+p[0]+' ; '+p[1]+')').join(' · ');if(q.type==='table')return (q.answer||[]).map((v,i)=>(q.cells||[])[i]+': '+String(v).replace('.',',')).join(' · ');if(q.type==='numeric'||q.type==='text'||q.type==='written')return String(q.answer).replace('.',',');if(q.type==='multi')return (q.answer||[]).map(i=>String.fromCharCode(65+i)+'. '+q.choices[i]).join(' ; ');if(q.type==='ordering')return (q.items||[]).map((item,i)=>({item,rank:(q.answer||[])[i]})).sort((a,b)=>a.rank-b.rank).map(x=>x.item).join(' → ');if(q.type==='matching')return (q.items||[]).map((x,i)=>x+' → '+(q.options||[])[q.answer[i]]).join(' ; ');return (q.choices||[])[q.answer]??String(q.answer??'');}
+function questionAnswerText(q,displayOrder=false){if(q.type==='construction')return (q.answer||[]).map((p,i)=>String.fromCharCode(65+i)+'('+p[0]+' ; '+p[1]+')').join(' · ');if(q.type==='table')return (q.answer||[]).map((v,i)=>(q.cells||[])[i]+': '+String(v).replace('.',',')).join(' · ');if(q.type==='numeric'||q.type==='text'||q.type==='written')return String(q.answer).replace('.',',');if(q.type==='multi')return (q.answer||[]).map(i=>{const displayIndex=displayOrder&&Array.isArray(q._choiceOrder)?q._choiceOrder.indexOf(i):i;return String.fromCharCode(65+(displayIndex>=0?displayIndex:i))+'. '+q.choices[i];}).join(' ; ');if(q.type==='ordering')return (q.items||[]).map((item,i)=>({item,rank:(q.answer||[])[i]})).sort((a,b)=>a.rank-b.rank).map(x=>x.item).join(' → ');if(q.type==='matching')return (q.items||[]).map((x,i)=>x+' → '+(q.options||[])[q.answer[i]]).join(' ; ');return (q.choices||[])[q.answer]??String(q.answer??'');}
 function updatePlotPolyline(q,arr,selector){const p=q.plot||{xmin:0,xmax:8,ymin:0,ymax:8},svg=document.querySelector(selector);if(!svg)return;const pts=arr.map(v=>`${(v[0]-p.xmin)/(p.xmax-p.xmin||1)*1000},${(p.ymax-v[1])/(p.ymax-p.ymin||1)*1000}`);if(p.close&&arr.length>2)pts.push(pts[0]);svg.setAttribute('points',pts.join(' '));}
+function questionChoiceOrder(q){
+ const choices=Array.isArray(q.choices)?q.choices:[];
+ if(!Array.isArray(q._choiceOrder)){
+  const normalized=choices.map(x=>String(x).trim().toLocaleLowerCase('fr'));
+  const letterOnly=normalized.length>=2&&normalized.every(x=>/^[a-d]$/.test(x));
+  const protectedOption=normalized.some(x=>x==='elles sont egales'||x==='elles sont égales'||x==='aucune de ces réponses'||x==='aucune de ces reponses');
+  q._choiceOrder=letterOnly||protectedOption?choices.map((_,i)=>i):shuffled(choices.map((_,i)=>i));
+ }
+ return q._choiceOrder;
+}
 function questionInputHTML(q,value,exam=false){
  if(q.type==='construction'){const p=q.plot||{xmin:0,xmax:8,ymin:0,ymax:8,count:3},vals=Array.isArray(value)?value:[],xs=Array.from({length:p.xmax-p.xmin+1},(_,i)=>p.xmin+i),ys=Array.from({length:p.ymax-p.ymin+1},(_,i)=>p.ymax-i);return `<div class="answer-entry plot-answer"><strong>${q.inputLabel||'Place les points sur le repère'}</strong><div class="plot-progress" id="${exam?'eplotProgress':'plotProgress'}">Points placés : ${vals.length}/${p.count}</div><div class="plot-stage"><svg class="plot-lines" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true"><polyline points="${vals.map(v=>`${(v[0]-p.xmin)/(p.xmax-p.xmin||1)*1000},${(p.ymax-v[1])/(p.ymax-p.ymin||1)*1000}`).join(' ')}${p.close&&vals.length>2?` ${(vals[0][0]-p.xmin)/(p.xmax-p.xmin||1)*1000},${(p.ymax-vals[0][1])/(p.ymax-p.ymin||1)*1000}`:''}" fill="none" stroke="#25805e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="plot-grid" style="--plot-cols:${xs.length}">${ys.map(y=>xs.map(x=>{const n=vals.findIndex(v=>v[0]===x&&v[1]===y);return `<button type="button" class="plot-dot ${n>=0?'plot-selected':''}" data-${exam?'eplot':'plot'}="${x},${y}" title="(${x} ; ${y})">${n>=0?(p.labels?.[n]||String.fromCharCode(65+n)):'·'}</button>`}).join('')).join('')}</div></div><small>Clique sur les intersections. Pour corriger un point, reclique dessus pour le retirer puis replace-le.</small></div>`;}
  if(q.type==='table'){const vals=Array.isArray(value)?value:[];return `<div class="answer-entry table-answer"><strong>${q.inputLabel||'Complète le tableau'}</strong><div class="table-answer-grid">${(q.cells||[]).map((cell,i)=>`<label>${cell}<input type="text" inputmode="decimal" data-${exam?'etable':'tablecell'}="${i}" value="${escapeHtml(String(vals[i]??''))}" placeholder="Ta réponse"></label>`).join('')}</div><small>Complète toutes les cases. Les décimales peuvent être écrites avec une virgule.</small></div>`;}
@@ -49621,8 +49647,8 @@ function questionInputHTML(q,value,exam=false){
  if(q.type==='ordering'||q.type==='matching'){const vals=Array.isArray(value)?value:[],items=q.items||[],opts=q.type==='ordering'?items.map((_,j)=>String(j+1)):(q.options||[]);return `<div class="answer-entry structured-answer"><strong>${q.inputLabel||(q.type==='ordering'?'Remets les éléments dans l’ordre':'Associe chaque élément')}</strong><div class="structured-answer-list">${items.map((item,i)=>`<label>${escapeHtml(item)}<select data-${exam?'estruct':'struct'}="${i}"><option value="">Choisir…</option>${opts.map((op,j)=>`<option value="${j}" ${vals[i]!==null&&vals[i]!==undefined&&vals[i]!==''&&Number(vals[i])===j?'selected':''}>${q.type==='ordering'?'Ordre '+(j+1):escapeHtml(op)}</option>`).join('')}</select></label>`).join('')}</div><small>${q.type==='ordering'?'Choisis le rang de chaque étape.':'Choisis l’élément qui correspond à chaque proposition.'}</small></div>`;}
  if(q.type==='written'){const frenchWriting=q.subject==='fr'||String(q.competencyId||'').startsWith('fr_')||q.chapterId==='redaction',dutch=currentSubject==='nl'||q.subject==='nl',oral=dutch&&['spreken','interactie'].includes(q.chapterId);const label=q.inputLabel||(dutch?(oral?'Prépare ta réponse en néerlandais. Écris quelques phrases, puis entraîne-toi à les dire à voix haute.':'Écris ta réponse en néerlandais.'):'Rédige ta réponse');return `<div class="answer-entry written-answer"><label for="freeAnswer">${escapeHtml(label)}</label><textarea id="freeAnswer" rows="7" placeholder="${dutch?'Schrijf je antwoord hier…':frenchWriting?'Rédige ton texte ici…':'Écris les étapes de ton raisonnement et ta conclusion…'}">${value==null?'':escapeHtml(String(value))}</textarea><small>${dutch?(oral?'Utilise des phrases simples et complètes. Vérifie le verbe, l’ordre des mots et la prononciation en t’entraînant à voix haute.':'Respecte la situation, les informations demandées et le registre. Vérifie les verbes, l’ordre des mots et l’orthographe.'):(frenchWriting?'Organise ton texte en paragraphes. Relis la consigne, les accords, la ponctuation et l’orthographe.':'Présente une étape par ligne. N’oublie pas les unités et la phrase-réponse.')}</small></div>`;}
  if(q.type==='numeric'||q.type==='text')return `<div class="answer-entry"><label for="freeAnswer">${escapeHtml(q.inputLabel||((currentSubject==='nl'||q.subject==='nl')?'Schrijf je antwoord in het Nederlands':'Ta réponse'))}</label><div class="answer-field"><input id="freeAnswer" type="text" inputmode="${q.type==='numeric'?'decimal':'text'}" autocomplete="off" placeholder="${q.type==='numeric'?'Ex. : 12,5':'Écris ta réponse…'}" value="${value==null?'':String(value).replace(/&/g,'&amp;').replace(/"/g,'&quot;')}"/><span>${q.unit||''}</span></div><small>${q.type==='numeric'?'Tu peux utiliser une virgule ou un point pour les décimales.':'Respecte la forme demandée (unité, fraction ou liste).'}</small></div>`;
- if(q.type==='multi'){const selected=Array.isArray(value)?value:[];return `<div class="choices multi-choices">${(q.choices||[]).map((c,i)=>`<button type="button" class="choice ${selected.includes(i)?'selected':''}" data-${exam?'emchoice':'mchoice'}="${i}">${String.fromCharCode(65+i)}. ${c}</button>`).join('')}</div><small class="muted">Plusieurs réponses sont possibles.</small>`;}
- return `<div class="choices">${(q.choices||[]).map((c,i)=>`<button class="choice ${value===i?'selected':''}" data-${exam?'echoice':'choice'}="${i}">${String.fromCharCode(65+i)}. ${c}</button>`).join('')}</div>`;
+ if(q.type==='multi'){const selected=Array.isArray(value)?value:[],order=questionChoiceOrder(q);return `<div class="choices multi-choices">${order.map((originalIndex,displayIndex)=>{const c=q.choices[originalIndex];return `<button type="button" class="choice ${selected.includes(originalIndex)?'selected':''}" data-${exam?'emchoice':'mchoice'}="${originalIndex}">${String.fromCharCode(65+displayIndex)}. ${c}</button>`;}).join('')}</div><small class="muted">Plusieurs réponses sont possibles.</small>`;}
+ const order=questionChoiceOrder(q);return `<div class="choices">${order.map((originalIndex,displayIndex)=>{const c=q.choices[originalIndex];return `<button class="choice ${value===originalIndex?'selected':''}" data-${exam?'echoice':'choice'}="${originalIndex}">${String.fromCharCode(65+displayIndex)}. ${c}</button>`;}).join('')}</div>`;
 }
 function chapterIllustration(subject){
  const drawings={
@@ -49895,12 +49921,24 @@ function renderExamChoices(){
  const cards=SUBJECT_KEYS.filter(k=>k!=="sci").map(k=>k==="math"?`<section class="chapter exam-subject-options"><strong>➗ Évaluation – Mathématiques</strong><small>Choisis une session courte ou un format long de 41 questions</small><div class="actions exam-size-options"><button class="btn soft" data-exam-size="math:8">Express · 8 questions</button><button class="btn soft" data-exam-size="math:12">Standard · 12 questions</button><button class="btn soft" data-exam-size="math:18">Approfondie · 18 questions</button><button class="btn primary" data-exam-size="math:41">Longue · 41 questions · 3 livrets · 200 min</button></div></section>`:k==="fr"?`<section class="chapter exam-subject-options"><strong>📚 Évaluation – Français</strong><small>Entrainement ciblé ou examen blanc complet en deux blocs</small><div class="actions exam-size-options"><button class="btn soft" data-exam-size="fr:15">Entrainement · 15 questions</button><button class="btn soft" data-exam-size="fr:30">Approfondie · 30 questions</button><button class="btn primary" data-exam-size="fr:40">Examen blanc · 40 questions · 2 blocs · 200 min</button></div></section>`:k==="nl"?`<section class="chapter exam-subject-options"><strong>🇳🇱 Évaluation – Néerlandais</strong><small>Entraînement ciblé ou format long de compréhension et d’expression écrite</small><div class="actions exam-size-options"><button class="btn soft" data-exam-size="nl:15">Entraînement · 15 questions · 30 min</button><button class="btn primary" data-exam-size="nl:22">Format long · 22 questions · 2 blocs · 150 min</button></div><p class="muted">Le format long comprend 10 tâches d’audition, 10 de lecture et 2 productions écrites. L’expression orale se travaille séparément et nécessite une appréciation humaine.</p></section>`:`<button class="chapter" data-exam="${k}"><strong>${ICONS[k]} Évaluation – ${LABELS[k]}</strong><small>15 questions · 30 minutes · bilan et corrigé</small></button>`);
  cards.push(`<section class="chapter exam-subject-options"><strong>🔬 Évaluation – Sciences</strong><small>Entraînement ciblé ou examen blanc complet en deux blocs</small><div class="actions exam-size-options"><button class="btn soft" data-exam-size="sci:15">Entraînement · 15 questions · 30 min</button><button class="btn primary" data-exam-size="sci:30">Examen blanc · 30 questions · 2 blocs · 150 min</button></div></section>`);
  cards.push(`<button class="chapter exam-featured" data-full-exam="1"><strong>🎓 Examen blanc complet CE1D</strong><small>48 questions · 4 matières · 100 minutes · bilan par compétence</small><span class="exam-card-cta">Commencer l’examen complet <span aria-hidden="true">→</span></span></button>`);
+ const savedDraft=readExamDraft();
+ if(savedDraft)cards.unshift(`<section class="chapter exam-subject-options"><strong>⏸️ Un examen a été interrompu</strong><small>${escapeHtml(LABELS[savedDraft.subject]||'Examen complet')} · ${savedDraft.answers?.filter(x=>x!==null&&x!==undefined&&x!=='').length||0}/${savedDraft.examSet.length} réponses renseignées · sauvegardé le ${new Date(savedDraft.savedAt).toLocaleString('fr-BE')}</small><div class="actions"><button class="btn primary" id="resumeSavedExam">▶ Reprendre mon examen</button><button class="btn soft" id="discardSavedExam">Supprimer le brouillon</button></div></section>`);
  $("#examChoices").innerHTML=cards.join("");
  document.querySelectorAll("[data-exam]").forEach(b=>b.onclick=()=>startExam(b.dataset.exam));
  document.querySelectorAll("[data-exam-size]").forEach(b=>b.onclick=()=>{const [subject,count]=b.dataset.examSize.split(":");startExam(subject,Number(count));});
  const full=$("#examChoices [data-full-exam]");if(full)full.onclick=startFullExam;
+ $('#resumeSavedExam')?.addEventListener('click',resumeExamDraft);
+ $('#discardSavedExam')?.addEventListener('click',()=>{if(confirm('Supprimer définitivement ce brouillon d’examen ?')){clearExamDraft();renderExamChoices();}});
 }
 function shuffled(items){const a=items.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function examDraftKey(){return 'cap-ce1d-exam-draft:'+String(activeProfileId||'local');}
+function persistExamDraft(){if(!examMode||!examSet.length)return;try{localStorage.setItem(examDraftKey(),JSON.stringify({version:1,subject:currentSubject,chapter:currentChapter,examSet,answers:examAnswers,rubrics:examRubricSelections,index:qIndex,remainingMs:Math.max(0,examEnd-Date.now()),atBreak:examAtBreak,savedAt:new Date().toISOString()}));}catch(e){console.warn('Impossible de sauvegarder le brouillon de l’examen',e);}}
+function readExamDraft(){try{const d=JSON.parse(localStorage.getItem(examDraftKey())||'null');return d&&d.version===1&&Array.isArray(d.examSet)&&d.examSet.length?d:null;}catch(_){return null;}}
+function clearExamDraft(){try{localStorage.removeItem(examDraftKey());}catch(_){}}
+function resumeExamDraft(){const d=readExamDraft();if(!d)return;currentSubject=d.subject;currentChapter=d.chapter;examSet=d.examSet;examAnswers=Array.isArray(d.answers)?d.answers:Array(examSet.length).fill(null);examRubricSelections=Array.isArray(d.rubrics)?d.rubrics:Array.from({length:examSet.length},()=>[]);qIndex=Math.max(0,Math.min(Number(d.index)||0,examSet.length-1));examEnd=Date.now()+Math.max(0,Number(d.remainingMs??(Number(d.end)-Date.now()))||0);examAtBreak=!!d.atBreak;examMode=true;score=0;window.activityReturnPage='exams';$('#workspace').classList.add('hidden');$('#examPanel').classList.add('hidden');$('#activity').classList.remove('hidden');switchStudentPage('activity',false);if(examAtBreak)renderOfficialBreak();else{renderExamQuestion();startExamClock();}}
+window.addEventListener('beforeunload',event=>{if(examMode){persistExamDraft();event.preventDefault();event.returnValue='Un examen est en cours. Les réponses sont sauvegardées, mais quitter la page interrompra le chronomètre.';}});
+['input','change','click'].forEach(type=>document.addEventListener(type,()=>{if(examMode)persistExamDraft();}));
+
 function examQuestionType(q){
  const raw=q.type||q.taxonomy?.exerciseType||"choice";
  // Une justification est une réponse textuelle courte, pas un QCM.
@@ -49990,10 +50028,10 @@ function startExamClock(){
  },1000);
 }
 function renderOfficialBreak(){
- if(examTicker)clearInterval(examTicker);
+ examAtBreak=true;persistExamDraft();if(examTicker)clearInterval(examTicker);
  const isFrench=currentSubject==='fr'&&examSet.length===40,isScience=currentSubject==='sci'&&examSet.length===30,isDutch=currentSubject==='nl'&&examSet.length===22;
  $('#activity').innerHTML=`<div class="question"><div class="section-title"><h2>Pause entre les deux blocs</h2><small>${isFrench?'Fin du bloc 1 · écoute et récit de fiction':isScience?'Fin du bloc 1 · investigation et analyse scientifique':isDutch?'Fin du bloc 1 · compréhension à l’audition et à la lecture':'Fin du livret 2 · Questions 6 à 21'}</small></div><p>Tu viens de terminer le premier bloc de cette partie de l’épreuve.</p><p class="muted">La pause n’est pas comptabilisée dans le temps de passation. ${isFrench?'Le bloc 2 dispose de 100 minutes et porte sur la lecture du dossier informatif et la production écrite.':isScience?'Le bloc 2 dispose de 50 minutes et poursuit l’évaluation des savoirs, savoir-faire et compétences scientifiques.':isDutch?'Le bloc 2 dispose de 50 minutes et porte sur deux productions écrites en néerlandais.':'Le livret 3 dispose de 100 minutes et autorise la calculatrice.'}</p><div class="actions"><button class="btn primary" id="resumeOfficialBlock">${isFrench||isScience||isDutch?'Commencer le bloc 2 →':'Commencer le livret 3 →'}</button></div></div>`;
- $('#resumeOfficialBlock').onclick=()=>{qIndex=(isFrench||isScience||isDutch)?20:21;examEnd=Date.now()+(isScience||isDutch?50:100)*60*1000;renderExamQuestion();startExamClock();};
+ $('#resumeOfficialBlock').onclick=()=>{qIndex=(isFrench||isScience||isDutch)?20:21;examAtBreak=false;examEnd=Date.now()+(isScience||isDutch?50:100)*60*1000;renderExamQuestion();startExamClock();persistExamDraft();};
 }
 function buildLongFrenchExam(excludedIds=[]){
  const choose=(ids,n)=>{const pool=shuffled(DATA.fr.chapters.filter(c=>ids.includes(c.id)).flatMap(c=>(c.questions||[]).map((q,index)=>({...q,type:examQuestionType(q),questionId:examQuestionId(q),chapterId:c.id,chapterName:c.title,subject:'fr',subjectName:LABELS.fr,_sourceIndex:index}))));const recent=new Set(excludedIds);const fresh=pool.filter(q=>!recent.has(q.questionId));return shuffled(fresh.length>=n?fresh:pool).slice(0,n);};
@@ -50002,6 +50040,7 @@ function buildLongFrenchExam(excludedIds=[]){
  return [...block1,...block2];
 }
 function startFullExam(){
+ const previousDraft=readExamDraft();if(previousDraft){if(!confirm('Un brouillon d’examen existe déjà. Le remplacer par un nouvel examen ?'))return;clearExamDraft();}
  currentSubject="mixte";currentChapter={id:"exam-blanc-complet",title:"Examen blanc complet CE1D"};
  examSet=[];
  const recentExamIds=(loadProgress().examQuestionHistory||[]).slice(-2).flat();
@@ -50012,7 +50051,7 @@ function startFullExam(){
  });
  examSet=shuffled(examSet);
  // Les matières et les chapitres sont mélangés ; chaque question reste identifiable dans le bilan.
- examAnswers=Array(examSet.length).fill(null);examRubricSelections=Array.from({length:examSet.length},()=>[]);qIndex=0;score=0;examMode=true;
+ examAnswers=Array(examSet.length).fill(null);examRubricSelections=Array.from({length:examSet.length},()=>[]);qIndex=0;score=0;examMode=true;examAtBreak=false;
  examEnd=Date.now()+100*60*1000;examRemainingMs=0;
  window.activityReturnPage="exams";$("#workspace").classList.add("hidden");$("#examPanel").classList.add("hidden");$("#activity").classList.remove("hidden");switchStudentPage("activity",false);
  renderExamQuestion();startExamClock();
@@ -50048,20 +50087,21 @@ function buildLongDutchExam(excludedIds=[]){
  return [...pick('luisteren',10,1),...pick('lezen-a2',10,1),...pick('schrijven-a2',2,2,q=>q.ce1dLongTask===true)];
 }
 function startExam(subject,targetOverride=null){
+ const previousDraft=readExamDraft();if(previousDraft){if(!confirm('Un brouillon d’examen existe déjà. Le remplacer par un nouvel examen ?'))return;clearExamDraft();}
  currentSubject=subject;currentChapter={id:"evaluation-"+subject,title:"Évaluation – "+LABELS[subject]};
  examSet=[];
  const target=Number(targetOverride)|| (subject==="math"?18:15);
  const recentExamIds=(loadProgress().examQuestionHistory||[]).slice(-2).flat();
  const recentExamHistory=(loadProgress().examQuestionHistory||[]).slice(-2);examSet=(subject==="math"&&target===41)?buildLongMathExam(recentExamIds):(subject==="fr"&&target===40)?buildLongFrenchExam(recentExamIds):(subject==="sci"&&target===30)?buildLongScienceExam(recentExamHistory):(subject==="nl"&&target===22)?buildLongDutchExam(recentExamIds):buildBalancedSubjectExam(subject,target,recentExamIds);
- examAnswers=Array(examSet.length).fill(null);examRubricSelections=Array.from({length:examSet.length},()=>[]);qIndex=0;score=0;examMode=true;examEnd=Date.now()+(subject==="math"?(target===41?15:Math.round(target*2)):subject==="fr"&&target===40?100:subject==="sci"&&target===30?100:subject==="nl"&&target===22?100:30)*60*1000;examRemainingMs=0;
+ examAnswers=Array(examSet.length).fill(null);examRubricSelections=Array.from({length:examSet.length},()=>[]);qIndex=0;score=0;examMode=true;examAtBreak=false;examEnd=Date.now()+(subject==="math"?(target===41?15:Math.round(target*2)):subject==="fr"&&target===40?100:subject==="sci"&&target===30?100:subject==="nl"&&target===22?100:30)*60*1000;examRemainingMs=0;
  window.activityReturnPage="exams";$("#workspace").classList.add("hidden");$("#examPanel").classList.add("hidden");$("#activity").classList.remove("hidden");switchStudentPage("activity",false);renderExamQuestion();startExamClock();
 }
 function renderExamQuestion(){let q=examSet[qIndex],left=Math.max(0,Math.ceil((examEnd-Date.now())/1000)),v=examAnswers[qIndex],longMath=currentSubject==='math'&&examSet.length===41,longFrench=currentSubject==='fr'&&examSet.length===40,longScience=currentSubject==='sci'&&examSet.length===30,longDutch=currentSubject==='nl'&&examSet.length===22,blockInfo=longDutch?(qIndex<20?{title:'Bloc 1 · Compréhension à l’audition et à la lecture',time:'100 minutes',calc:'Messages oraux et documents écrits'}:{title:'Bloc 2 · Expression écrite',time:'50 minutes',calc:'Deux productions écrites en néerlandais'}):longScience?(qIndex<20?{title:'Bloc 1 · Savoirs et investigation',time:'100 minutes',calc:'Analyse de documents, expériences et résultats'}:{title:'Bloc 2 · Compétences scientifiques',time:'50 minutes',calc:'Interprétation, explication et justification'}):longMath?({1:{title:'Livret 1 · Questions 1 à 5',time:'15 min',calc:'Calculatrice interdite'},2:{title:'Livret 2 · Questions 6 à 21',time:'85 min',calc:'Calculatrice autorisée'},3:{title:'Livret 3 · Questions 22 à 41',time:'100 min',calc:'Calculatrice autorisée'}}[q.examBlock]):longFrench?(qIndex<20?{title:'Bloc 1 · Écoute et récit de fiction',time:'100 minutes',calc:'Compréhension orale et lecture du récit'}:{title:'Bloc 2 · Dossier informatif et écriture',time:'100 minutes',calc:'Lecture sélective et production écrite'}):null;$('#activity').innerHTML=`<button class="back" id="quitExam">← Quitter l’examen</button><div class="section-title"><h2>${currentSubject==='mixte'?'Examen blanc complet CE1D':'Évaluation chronométrée'}</h2><small>${currentSubject==='mixte'?'Toutes les matières':LABELS[currentSubject]}</small></div>${(currentSubject==='math'||longFrench||longScience||longDutch)?`<p class="muted exam-guidance">${longDutch?'Néerlandais : 22 questions originales · 10 tâches d’audition, 10 de lecture et 2 productions écrites d’au moins 60 mots · blocs de 100 et 50 minutes. L’épreuve orale se prépare séparément.':longScience?'Sciences : 30 questions originales · deux blocs de 100 et 50 minutes séparés par une pause. Les exercices mélangent connaissances, analyse de documents, démarche scientifique et réponses construites.':longFrench?'Français : 40 questions originales · deux blocs de 100 minutes séparés par une pause. Bloc 1 : écoute et récit de fiction. Bloc 2 : dossier informatif et écriture.':longMath?'Format long : 41 questions · jusqu’à 200 minutes effectives (15 + 85 + 100 min). La pause entre les livrets 2 et 3 est intégrée.':longFrench?'Français : 40 questions · deux blocs de 100 minutes, séparés par une pause. Les questions sont originales et réparties entre écoute, lecture et écriture.':'Session d’entraînement : '+examSet.length+' questions.'} Barème réel de cette sélection : ${examSet.reduce((n,x)=>n+(Number(x.points)||1),0)} points. ${longMath?'Ce total est propre aux exercices sélectionnés et ne correspond pas au barème officiel de 130 points.':longFrench||longScience||longDutch?'Le total est calculé à partir des barèmes des questions sélectionnées.':'La consigne de chaque exercice prévaut pour l’usage de la calculatrice.'}</p>`:''}${blockInfo?`<div class="exam-guidance"><strong>${blockInfo.title}</strong> · ${blockInfo.time}<br>${blockInfo.calc}</div>`:''}<div class="question"><div class="qmeta"><span>Question ${qIndex+1}/${examSet.length}</span><span id="examTimer">Temps restant : ${Math.floor(left/60)}:${String(left%60).padStart(2,'0')}</span></div><div class="question-tags">${questionTaxonomyPills(q,DATA[q.subject||currentSubject]?.chapters.find(c=>c.id===q.chapterId)||currentChapter,q.subject||currentSubject)}${calculatorPolicyPill(q)}</div><div class="muted" style="margin-top:8px">${q.subjectName?`${q.subjectName} · `:''}Thème : ${q.chapterName}</div>${(currentSubject==='nl'||q.subject==='nl')?dutchTaskInstruction(q):''}<div class="qtext">${q.prompt}</div>${frenchListeningHTML(q)}${dutchAudioHTML(q)}${q.visual?`<div class="question-visual">${q.visual}</div>`:''}${questionInputHTML(q,v,true)}${q.type==='written'?`<div class="feedback" style="margin-top:12px"><strong>Auto-évaluation critériée · ${q.points} points</strong><p class="muted">Après avoir rédigé ta réponse, compare-la aux critères du barème et coche uniquement ceux que tu as réellement respectés. Les points partiels seront comptabilisés.</p><div class="rubric-list">${(q.rubric||[]).map((r,i)=>`<label class="rubric-line"><input type="checkbox" data-erubric="${i}" ${examRubricSelections[qIndex]?.includes(i)?'checked':''}><span>${escapeHtml(r.criterion)}</span><strong>${r.points} pt${r.points>1?'s':''}</strong></label>`).join('')}</div></div>`:''}<div class="actions"><button class="btn" id="prevQ" ${qIndex===0||(longMath&&(qIndex===5||qIndex===21))||((longFrench||longScience||longDutch)&&qIndex===20)?'disabled':''}>← Précédente</button><button class="btn primary" id="nextQ">${qIndex===examSet.length-1?'Terminer l’examen':(longMath&&qIndex===20?'Pause avant le livret 3':(longFrench||longScience||longDutch)&&qIndex===19?'Pause entre les blocs':'Suivante →')}</button></div><p class="muted">Les réponses et corrections seront affichées à la fin.</p></div>`;
- $('#quitExam').onclick=()=>{if(confirm('Quitter cet examen ? Les réponses ne seront pas enregistrées.')){clearInterval(examTicker);examMode=false;$('#activity').classList.add('hidden');$('#workspace').classList.remove('hidden');$('#examPanel').classList.remove('hidden');switchStudentPage('exams',false)}};
+ $('#quitExam').onclick=()=>{if(confirm('Quitter cet examen ? Tes réponses seront sauvegardées et tu pourras reprendre plus tard. Le chronomètre sera interrompu pendant ton absence.')){persistExamDraft();clearInterval(examTicker);examMode=false;$('#activity').classList.add('hidden');$('#workspace').classList.remove('hidden');$('#examPanel').classList.remove('hidden');switchStudentPage('exams',false)}};
  bindDutchAudio();bindFrenchAudio();if(q.type==='construction'){examAnswers[qIndex]=Array.isArray(v)?v.slice():[];document.querySelectorAll('[data-eplot]').forEach(b=>b.onclick=()=>{const [x,y]=b.dataset.eplot.split(',').map(Number),arr=examAnswers[qIndex],i=arr.findIndex(p=>p[0]===x&&p[1]===y);if(i>=0)arr.splice(i,1);else if(arr.length<(q.plot?.count||3))arr.push([x,y]);document.querySelectorAll('[data-eplot]').forEach(xb=>{const [xx,yy]=xb.dataset.eplot.split(',').map(Number),n=arr.findIndex(p=>p[0]===xx&&p[1]===yy);xb.textContent=n>=0?(q.plot?.labels?.[n]||String.fromCharCode(65+n)):'·';xb.classList.toggle('plot-selected',n>=0)});updatePlotPolyline(q,arr,'.plot-lines');$('#eplotProgress').textContent=`Points placés : ${arr.length}/${q.plot?.count||3}`;});}else if(q.type==='table'){examAnswers[qIndex]=Array.isArray(v)?v.slice():[];document.querySelectorAll('[data-etable]').forEach((input,i)=>input.oninput=()=>{examAnswers[qIndex][i]=input.value.trim();});}else if(q.type==='ordering'||q.type==='matching'){examAnswers[qIndex]=Array.isArray(v)?v.slice():Array((q.items||[]).length).fill(null);document.querySelectorAll('[data-estruct]').forEach((el,i)=>el.onchange=()=>{examAnswers[qIndex][i]=el.value===''?null:Number(el.value);});}else if(q.type==='numeric'||q.type==='text'||q.type==='written'){const input=$('#freeAnswer');input.oninput=()=>{examAnswers[qIndex]=input.value.trim()||null;};if(q.type==='written')document.querySelectorAll('[data-erubric]').forEach(box=>box.onchange=()=>{const n=Number(box.dataset.erubric),arr=examRubricSelections[qIndex]||[];examRubricSelections[qIndex]=box.checked?[...new Set([...arr,n])]:arr.filter(x=>x!==n);});}else if(q.type==='multi'){document.querySelectorAll('[data-emchoice]').forEach(b=>b.onclick=()=>{const n=Number(b.dataset.emchoice),old=Array.isArray(examAnswers[qIndex])?examAnswers[qIndex]:[];examAnswers[qIndex]=old.includes(n)?old.filter(x=>x!==n):[...old,n];b.classList.toggle('selected',examAnswers[qIndex].includes(n));});}else document.querySelectorAll('[data-echoice]').forEach(b=>b.onclick=()=>{examAnswers[qIndex]=Number(b.dataset.echoice);document.querySelectorAll('[data-echoice]').forEach(x=>x.classList.toggle('selected',Number(x.dataset.echoice)===examAnswers[qIndex]))});
- $('#prevQ').onclick=()=>{if((longMath&&(qIndex===5||qIndex===21))||((longFrench||longScience||longDutch)&&qIndex===20))return;qIndex--;renderExamQuestion()};$('#nextQ').onclick=()=>{if(qIndex===examSet.length-1)finishExam();else if(longMath&&qIndex===4){qIndex=5;examEnd=Date.now()+85*60*1000;renderExamQuestion();startExamClock()}else if((longMath&&qIndex===20)||((longFrench||longScience||longDutch)&&qIndex===19)){renderOfficialBreak()}else{qIndex++;renderExamQuestion()}}}
+ $('#prevQ').onclick=()=>{if((longMath&&(qIndex===5||qIndex===21))||((longFrench||longScience||longDutch)&&qIndex===20))return;qIndex--;renderExamQuestion()};$('#nextQ').onclick=()=>{if(qIndex===examSet.length-1)finishExam();else if(longMath&&qIndex===4){qIndex=5;examEnd=Date.now()+85*60*1000;renderExamQuestion();startExamClock()}else if((longMath&&qIndex===20)||((longFrench||longScience||longDutch)&&qIndex===19)){renderOfficialBreak()}else{qIndex++;renderExamQuestion()}persistExamDraft()};persistExamDraft();}
 function finishExam(){
- if(!examMode)return;examMode=false;if(examTicker)clearInterval(examTicker);
+ if(!examMode)return;examMode=false;clearExamDraft();if(examTicker)clearInterval(examTicker);
  let points=0,total=0,correctCount=0;const earnedByQuestion=[];examSet.forEach((q,i)=>{const max=q.points||1;total+=max;let earned=0;if(q.type==='written'&&(q.rubric||[]).length){(q.rubric||[]).forEach((r,ri)=>{if((examRubricSelections[i]||[]).includes(ri))earned+=Number(r.points)||0;});earned=Math.min(max,earned);}else if(questionIsCorrect(q,examAnswers[i]))earned=max;earnedByQuestion[i]=earned;points+=earned;if(earned>=max)correctCount++;});
  const percent=Math.round(points/total*100),writtenQuestions=examSet.filter(q=>q.type==='written').length,writtenPossible=examSet.reduce((n,q)=>n+(q.type==='written'?(Number(q.points)||1):0),0),writtenEarned=examSet.reduce((n,q,i)=>n+(q.type==='written'?earnedByQuestion[i]:0),0),p=loadProgress();
  const competencyMap={},subjectMap={};
@@ -50081,7 +50121,7 @@ function finishExam(){
  saveProgress(p);
  const subjectHtml=subjects.map(x=>`<div class="skill-row"><span>${escapeHtml(x.name)} <small>(${x.correct}/${x.total})</small></span><strong>${x.percent}%</strong></div>`).join("");
  const competencyHtml=competencies.sort((a,b)=>a.percent-b.percent).map(x=>`<div class="skill-row"><span>${escapeHtml(x.name)}</span><strong>${x.percent}%</strong></div>`).join("");
- const corrections=examSet.map((q,i)=>{const earned=earnedByQuestion[i],max=q.points||1,ok=earned>=max;const rubric=q.type==='written'?`<p><strong>Barème partiel :</strong> ${earned} / ${max} points</p><ul>${(q.rubric||[]).map((r,ri)=>`<li>${(examRubricSelections[i]||[]).includes(ri)?'✓':'○'} ${escapeHtml(r.criterion)} (${r.points} pt${r.points>1?'s':''})</li>`).join('')}</ul><p><strong>Ta réponse :</strong> ${escapeHtml(String(examAnswers[i]||'—'))}</p>${['fr','nl'].includes(q.subject||currentSubject)&&String(examAnswers[i]||'').trim().length>=20?`<button type="button" class="btn soft" data-ai-review="${i}">✨ Demander une correction IA</button><div id="aiExamFeedback${i}"></div>`:''}`:'';return `<div class="feedback ${ok?'good':'bad'}"><strong>Question ${i+1} · ${earned} / ${max} point${max>1?'s':''}</strong><p class="muted">${escapeHtml(q.subjectName||LABELS[currentSubject]||"")} · ${escapeHtml(q.chapterName||"")} · ${escapeHtml(q.type||'choice')}</p><p>${q.prompt}</p>${rubric}<p><strong>Réponse attendue :</strong> ${escapeHtml(questionAnswerText(q))}${q.unit?' '+escapeHtml(q.unit):''}</p><p>${q.explanation||""}</p></div>`;}).join("");
+ const corrections=examSet.map((q,i)=>{const earned=earnedByQuestion[i],max=q.points||1,ok=earned>=max;const rubric=q.type==='written'?`<p><strong>Barème partiel :</strong> ${earned} / ${max} points</p><ul>${(q.rubric||[]).map((r,ri)=>`<li>${(examRubricSelections[i]||[]).includes(ri)?'✓':'○'} ${escapeHtml(r.criterion)} (${r.points} pt${r.points>1?'s':''})</li>`).join('')}</ul><p><strong>Ta réponse :</strong> ${escapeHtml(String(examAnswers[i]||'—'))}</p>${['fr','nl'].includes(q.subject||currentSubject)&&String(examAnswers[i]||'').trim().length>=20?`<button type="button" class="btn soft" data-ai-review="${i}">✨ Demander une correction IA</button><div id="aiExamFeedback${i}"></div>`:''}`:'';return `<div class="feedback ${ok?'good':'bad'}"><strong>Question ${i+1} · ${earned} / ${max} point${max>1?'s':''}</strong><p class="muted">${escapeHtml(q.subjectName||LABELS[currentSubject]||"")} · ${escapeHtml(q.chapterName||"")} · ${escapeHtml(q.type||'choice')}</p><p>${q.prompt}</p>${rubric}<p><strong>Réponse attendue :</strong> ${escapeHtml(questionAnswerText(q,true))}${q.unit?' '+escapeHtml(q.unit):''}</p><p>${q.explanation||""}</p></div>`;}).join("");
  $("#activity").innerHTML=`<button class="back" id="examHome">← Retour aux examens</button><div class="result"><div class="muted">RÉSULTAT · ${escapeHtml(examTitle.toUpperCase())}</div><div class="score">${percent}%</div><h2>${percent>=80?'Très bon travail !':percent>=60?'Des acquis à consolider.':'Continue tes efforts, les corrections vont t’aider.'}</h2><p>${points} / ${total} points · ${correctCount}/${examSet.length} questions au score maximal</p>${writtenQuestions?`<p class="notice">⚠️ Ce résultat est indicatif : il inclut l’auto-évaluation de ${writtenQuestions} production(s) écrite(s), soit ${writtenEarned}/${writtenPossible} points déclarés par l’élève. Ces points ne constituent pas une correction indépendante. Une correction par un adulte ou une correction IA facultative peut compléter ce bilan.</p>`:''}<p class="muted">Résultat enregistré dans ton historique.</p></div><div class="admin-card"><h3>📊 Bilan par matière</h3>${subjectHtml}</div><div class="admin-card"><h3>🎯 Bilan par compétence</h3>${competencyHtml}</div><div class="section-title"><h2>Corrigé détaillé</h2></div>${corrections}<div class="actions"><button class="btn soft" id="examPrint">📄 Imprimer mon bilan</button></div>`;
  document.querySelectorAll('[data-ai-review]').forEach(button=>button.onclick=async()=>{const i=Number(button.dataset.aiReview),q=examSet[i],target=$(`#aiExamFeedback${i}`);if(!confirm('Pour obtenir cette correction, la consigne, le barème et le texte saisi seront transmis à l’API OpenAI via une fonction sécurisée de Supabase. Les données envoyées à l’API ne sont pas utilisées par défaut pour entraîner les modèles ; des journaux de contrôle des abus peuvent toutefois conserver certains contenus pendant une durée limitée (jusqu’à 30 jours dans le cadre standard). N’indique aucun nom, établissement, adresse, identifiant ni autre donnée personnelle ou sensible. Le score reste indicatif. Confirmer la transmission ?'))return;button.disabled=true;target.innerHTML='<p class="muted">Correction en cours…</p>';try{const {data:{session}}=await sbClient.auth.getSession();if(!session?.access_token)throw new Error('Une session parent authentifiée est nécessaire.');const {data,error}=await sbClient.functions.invoke('correct-writing',{body:{prompt:q.prompt,answer:String(examAnswers[i]||''),rubric:q.rubric||[],points:q.points,chapter:q.chapterName||'Production écrite',language:(q.subject||currentSubject)==='nl'?'nl':'fr'}});if(error)throw error;const f=data.feedback;target.innerHTML=`<div class="feedback" style="margin-top:8px"><strong>Retour pédagogique de l’IA</strong><p>${escapeHtml(f.overall||'')}</p><p><strong>Points forts :</strong> ${escapeHtml(f.strengths||'')}</p><p><strong>À améliorer :</strong> ${escapeHtml(f.improvements||'')}</p><p><strong>Conseil :</strong> ${escapeHtml(f.next_step||'')}</p><p class="muted">Score indicatif : ${Number(f.suggested_score)||0}/${q.points} · La correction IA ne remplace pas une correction enseignante.</p>${(f.criteria||[]).map(c=>`<p>• ${escapeHtml(c.name||'Critère')} : ${escapeHtml(c.comment||'')} (${Number(c.suggested_points)||0} pt(s))</p>`).join('')}${(f.corrections||[]).length?`<h4>Corrections ciblées</h4>${f.corrections.map(c=>`<p><strong>« ${escapeHtml(c.excerpt||'')} » → ${escapeHtml(c.suggestion||'')}</strong><br>${escapeHtml(c.explanation||'')}</p>`).join('')}`:''}</div>`;}catch(e){target.innerHTML=`<p class="muted">Correction IA indisponible : ${escapeHtml(await explainAiCorrectionError(e))}</p>`;}finally{button.disabled=false;}});
  $("#examHome").onclick=()=>{$("#activity").classList.add("hidden");$("#examPanel").classList.remove("hidden");$("#workspace").classList.remove("hidden")};
@@ -50417,6 +50457,42 @@ function dutchAudioHTML(q){if(!q.audioText)return '';return `<div class="audio-p
 function courseSectionIndexForQuestion(q){
  const id=String(q.competencyId||q.taxonomy?.competency||'').replace(/-/g,'_');
  const chapter=currentChapter?.id||'';
+ // Corrections éditoriales transversales V15.4.0 : les compétences de banque
+ // peuvent être trop larges pour certaines questions ; ces exceptions ont été
+ // relues à partir de la consigne et des titres/contenus des sections du cours.
+ const editorialOverrides={
+  'fr:vocabulaire':{2:1,4:1,8:1,11:0},
+  'fr:organisation':{9:4,14:1},
+  'fr:ecoute':{30:4},
+  'math:nombres':{2:1,6:1,16:0,22:0},
+  'math:algebre':{14:3},
+  'math:solides':{3:2},
+  'math:proportion':{9:4,20:4,23:4},
+  'math:donnees':{10:1,14:4,17:1,21:1},
+  'sci:demarche':{1:5,2:5,3:1,5:5,6:1,11:5,16:2,17:2,18:0,21:0,22:2},
+  'sci:matiere':{3:0,5:0,12:5,13:3,22:2},
+  'sci:air-eau-sol':{1:0,5:6,9:5},
+  'sci:environnement':{8:0,9:2},
+  'sci:histoire':{3:2,6:2,9:3,12:3},
+  'nl:present':{4:3},
+  'nl:woordenschat':{8:1,10:1},
+  'nl:zinsbouw':{4:0,9:2,10:4,14:0},
+  'nl:lezen':{2:1,8:2,15:0},
+  'nl:lezen-a2':{8:0,13:2,21:3,24:2,31:2,35:1},
+  'nl:schrijven-a2':{12:2,15:2},
+  'nl:spreken':{7:1,8:3,9:1},
+  // Affinage qualitatif V15.4.0 : les compétences générales ne suffisent pas toujours
+  // à identifier la section qui traite précisément la notion de la question.
+  'fr:lecture':{12:3,16:1,28:2},
+  'fr:conjugaison':{4:2,5:2,7:3,11:0,13:3,18:3,22:3},
+  'fr:redaction':{5:3,9:2,24:1,33:1},
+  'fr:organisation':{9:4,14:1,6:1,13:1},
+  'math:proportion':{9:4,20:4,23:4,16:3},
+  'sci:matiere':{3:0,5:0,12:5,13:3,22:2,7:4,11:4,14:4,20:4,21:4,23:4}
+ };
+ const questionIndex=currentChapter?.questions?.indexOf(q)??-1;
+ const editorialTarget=editorialOverrides[`${currentSubject}:${chapter}`]?.[questionIndex+1];
+ if(Number.isInteger(editorialTarget))return editorialTarget;
  // Corrections éditoriales vérifiées question par question lorsque la compétence
  // de banque couvre plusieurs sous-notions ou lorsque le premier mot-clé serait ambigu.
  const explicitQuestionSections={
@@ -50431,7 +50507,6 @@ function courseSectionIndexForQuestion(q){
   'nl:luisteren':[2,2,2,2,3,0,0,2,4,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,2,2,2,2,2],
   'nl:interactie':[1,0,1,1,2,2,1,1,2,1,2,2,2,1,1,1,1,2,1,2,1,2,3,2,4,1,2,3,2,1]
  };
- const questionIndex=currentChapter?.questions?.indexOf(q)??-1;
  const explicit=explicitQuestionSections[`${currentSubject}:${chapter}`];
  if(explicit&&questionIndex>=0&&Number.isInteger(explicit[questionIndex]))return explicit[questionIndex];
  const byCompetency={
@@ -50518,7 +50593,7 @@ function startQuiz(adaptive=false,resume=false,size=0){
   $('#activity').innerHTML=shell()+`<section class="learning-objectives quiz-session-picker"><h3>Choisis ton format d’entraînement</h3><p>Tu peux travailler quelques minutes ou faire tout le chapitre. Les questions sont mélangées à chaque nouvelle session.</p><div class="exam-size-grid">${options.map((n,i)=>`<button class="btn ${i===1?'primary':'soft'}" data-quiz-size="${n}"><strong>${labels[i]}</strong><small>${Math.max(5,Math.round(n*1.35))}–${Math.round(n*1.7)} min environ</small></button>`).join('')}</div>${draftHtml}<p class="muted">Tes réponses et ta progression sont sauvegardées automatiquement après chaque question.</p></section>`;
   bindNav();document.querySelectorAll('[data-quiz-size]').forEach(b=>b.onclick=()=>startQuiz(adaptive,false,Number(b.dataset.quizSize)));$('#resumeQuiz')?.addEventListener('click',()=>startQuiz(false,true));return;
  }
- qIndex=0;score=0;selected=null;quizAdaptive=adaptive;quizResponses=[];quizSessionSize=Math.min(size,currentChapter.questions.length);
+ qIndex=0;score=0;selected=null;quizAdaptive=adaptive;quizResponses=[];quizSessionSize=Math.min(size,currentChapter.questions.length);currentChapter.questions.forEach(q=>{delete q._choiceOrder;});
  const source=shuffled(currentChapter.questions.map((question,index)=>({question,index})));
  const counts={};quizQueue=[];
  while(quizQueue.length<quizSessionSize&&source.length){source.sort((a,b)=>((counts[a.question.type||'choice']||0)-(counts[b.question.type||'choice']||0))+(Math.random()-.5)*.8);const item=source.shift();quizQueue.push(item);const t=item.question.type||'choice';counts[t]=(counts[t]||0)+1;}
@@ -50589,7 +50664,7 @@ function renderQuestion(){
   document.querySelectorAll('[data-choice],[data-mchoice]').forEach((b,i)=>{b.disabled=true;if(q.type==='multi'&&(q.answer||[]).includes(i))b.style.borderColor='#23804d';else if(q.type!=='multi'&&i===q.answer)b.style.borderColor='#23804d';});if($('#freeAnswer'))$('#freeAnswer').disabled=true;document.querySelectorAll('[data-tablecell],[data-plot],[data-rubric]').forEach(x=>x.disabled=true);
   const correction=(q.explanation||'Relis la notion dans le cours et vérifie chaque étape.').replace(/\n/g,'<br>'),method=currentChapter.methodTip||'Relis la consigne et repère les informations utiles avant de répondre.';
   const rubricResult=q.type==='written'?`<p><strong>Points obtenus :</strong> ${earned} / ${q.points}. Les points partiels sont conservés dans ton résultat.</p>`:'';
-  $('#feedback').innerHTML=`<div class="feedback ${ok?'good':'bad'}"><strong>${q.type==='written'?(ok?'Très bon raisonnement !':earned?'Une partie du raisonnement est correcte.':'On reprend ensemble.'):(ok?'Bravo, bonne réponse !':'On reprend ensemble.')}</strong>${rubricResult}<p><strong>Corrigé détaillé :</strong><br>${correction}</p><p><strong>Réponse attendue :</strong> ${escapeHtml(questionAnswerText(q))}${q.unit?' '+escapeHtml(q.unit):''}</p><p><strong>La méthode à retenir :</strong> ${method}</p>${!ok?`<p><strong>Pour progresser :</strong> ${escapeHtml(q.remediation||'Relis le cours, puis réessaie un exercice de cette compétence.')}</p>`:''}</div>`;
+  $('#feedback').innerHTML=`<div class="feedback ${ok?'good':'bad'}"><strong>${q.type==='written'?(ok?'Très bon raisonnement !':earned?'Une partie du raisonnement est correcte.':'On reprend ensemble.'):(ok?'Bravo, bonne réponse !':'On reprend ensemble.')}</strong>${rubricResult}<p><strong>Corrigé détaillé :</strong><br>${correction}</p><p><strong>Réponse attendue :</strong> ${escapeHtml(questionAnswerText(q,true))}${q.unit?' '+escapeHtml(q.unit):''}</p><p><strong>La méthode à retenir :</strong> ${method}</p>${!ok?`<p><strong>Pour progresser :</strong> ${escapeHtml(q.remediation||'Relis le cours, puis réessaie un exercice de cette compétence.')}</p>`:''}</div>`;
   $('#check').classList.add('hidden');$('#next').classList.remove('hidden');if(quizAdaptive)quizTargetDifficulty=Math.max(1,Math.min(3,quizTargetDifficulty+(ok?1:-1)));persistQuizDraft();
  };
  $('#next').onclick=()=>{qIndex++;selected=null;if(qIndex>=quizQueue.length){finishQuiz();return;}persistQuizDraft();renderQuestion()};
@@ -51416,6 +51491,9 @@ document.getElementById("homeBtn")?.addEventListener("click",()=>switchStudentPa
 document.getElementById("examBtn")?.addEventListener("click",()=>switchStudentPage("exams"));
 document.getElementById("parentBtn")?.addEventListener("click",openParentGate);
 switchStudentPage("home",false);
+if('serviceWorker' in navigator && location.protocol==='https:'){
+ navigator.serviceWorker.register('./service-worker.js',{scope:'./'}).then(reg=>{console.info('Cap CE1D : service worker enregistré',reg.scope);}).catch(err=>console.warn('Service worker indisponible',err));
+}
 
 </script>
 

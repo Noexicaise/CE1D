@@ -1,5 +1,39 @@
 # Journal des modifications — Cap-CE1D 2027
 
+## V15.5.0 — Fiabilisation des QCM, examens et correction IA
+
+- Mélange des propositions QCM à l’affichage en conservant les indices sources pour la correction ; exceptions explicites pour les options composées de lettres et les propositions « Elles sont égales » / « Aucune de ces réponses ».
+- Correction des deux QCM ambigus sur la simplification de 12/18 et le produit 2/3 × 3/5, avec consigne de donner le résultat irréductible.
+- Normalisation des réponses textuelles renforcée et tolérance lexicale prudente pour les explications longues, en complément des réponses alternatives déjà déclarées.
+- Sauvegarde locale de l’examen en cours par profil, restauration de l’épreuve, des réponses et des critères d’auto-évaluation ; avertissement avant de quitter la page et confirmation avant d’écraser un brouillon.
+- Enregistrement du service worker sur HTTPS et versionnement du cache PWA.
+- Renforcement de `correct-writing` : CORS strict via `APP_ORIGIN`, quota journalier atomique par utilisateur, identifiants stables des critères dans les sorties structurées.
+- Ajout de la migration SQL de quota et du script automatisé de contrôle qualité pré-livraison.
+- Aucun reset de progression ni changement des données de profil ; banque maintenue à 832 exercices.
+
+## V15.4.0 — Affinage qualitatif des correspondances par compétence
+
+- Revue qualitative des 202 questions qui utilisaient encore une correspondance générique par compétence dans la V15.3.0 ; 23 cibles ont été affinées et 179 conservées.
+- Ajout de 23 exceptions éditoriales ciblées dans la compréhension de lecture, la conjugaison, la rédaction, l’organisation des textes, la proportionnalité et la matière.
+- Corrections notables : accords du participe passé vers la section dédiée, passé composé vers les temps composés, séparation des mélanges vers les techniques de séparation, et questions documentaires vers les sections consacrées aux supports.
+- Les correspondances restantes par compétence sont conservées lorsqu’elles correspondent bien à la notion évaluée ; elles ne sont pas transformées artificiellement en règles individuelles.
+- Aucun énoncé, choix de réponse, corrigé, réponse attendue, barème, identifiant, profil, donnée Supabase ou donnée de progression n’est modifié.
+- README, pied de page, VERSION.txt, manifeste et cache du service worker alignés sur 15.4.0.
+- Rapport : `AUDIT_QUALITATIF_COMPETENCES_V15.4.0.md`.
+
+
+## V15.3.0 — Audit transversal des liens de remédiation et alignement GPT-6 Luna
+
+- Audit exécuté sur les 832 exercices des 35 chapitres : chaque question obtient une cible de section valide ; aucun index hors limites et aucun repli générique vers la première section ne subsistent.
+- Ajout de 66 corrections éditoriales question par question : 54 correspondances par compétence affinées, 9 anciens retours par défaut corrigés et 3 règles contextuelles remplacées.
+- Conservation des 222 correspondances explicites et des règles contextuelles existantes, sauf les exceptions documentées.
+- Modèle OpenAI par défaut de `correct-writing` aligné sur `gpt-6-luna`, avec surcharge possible par `OPENAI_MODEL`.
+- Ajout du réglage facultatif `OPENAI_REASONING_EFFORT` (défaut `medium`). Pour GPT-6, la requête Responses utilise `reasoning.effort` et n'envoie pas `temperature` ; les autres modèles configurés conservent le réglage historique.
+- Aucune consigne, réponse attendue, correction, grille, barème, identifiant, donnée Supabase ou donnée de progression n'est modifié.
+- Contrôles statiques des correspondances, des index et des métadonnées de version. Déploiement Supabase et test navigateur réel encore requis.
+- Rapport : `AUDIT_TRANSVERSAL_CARTOGRAPHIE_V15.3.0.md`.
+
+
 ## V15.2.0 — Migration IA vers OpenAI et cartographie éditoriale ciblée
 
 - Migration réelle de la fonction Supabase `correct-writing` de Gemini vers l’API OpenAI Responses ; clé serveur `OPENAI_API_KEY`, modèle configurable `OPENAI_MODEL` (défaut `gpt-4.1-mini`).

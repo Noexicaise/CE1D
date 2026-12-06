@@ -1,6 +1,28 @@
-# Configuration Supabase — Cap CE1D 2027 (V7.3.0)
+# Configuration Supabase — Cap CE1D 2027 (V15.3.0)
 
-La V7.3.0 conserve l'architecture Supabase de la V6.4.4. Elle modifie l'organisation pédagogique dans l'application, mais pas le schéma de base de données ni la fonction Edge d'accès élève.
+La configuration Supabase actuelle est décrite dans la section V15.3.0 ci-dessous. Les notes historiques de migration des versions précédentes sont conservées dans ce document.
+
+## Configuration actuelle — V15.3.0 (OpenAI)
+
+La fonction Edge `correct-writing` utilise l'API OpenAI Responses. Le modèle par défaut est `gpt-6-luna`, conformément au modèle retenu pour ce projet. Les secrets Supabase facultatifs/nécessaires sont :
+
+- `OPENAI_API_KEY` : clé API obligatoire, conservée côté serveur.
+- `OPENAI_MODEL` : facultatif ; modèle à utiliser. Par défaut : `gpt-6-luna`.
+- `OPENAI_REASONING_EFFORT` : facultatif ; `low`, `medium`, `high`, `xhigh`, `max` ou `none`. Par défaut : `medium`.
+
+Dans le Dashboard Supabase, ouvrir **Project Settings → Edge Functions → Secrets** et configurer ces valeurs. Ne jamais placer la clé OpenAI dans `index.html`, `supabase-config.js` ou un autre fichier public.
+
+Après modification du code Edge, redéployer la fonction :
+
+```bash
+supabase functions deploy correct-writing
+```
+
+La fonction conserve la validation de la session parent, la sortie structurée `json_schema` et `store: false`. Pour GPT-6, le code utilise `reasoning.effort` et n'envoie pas `temperature`. Pour un autre modèle configuré, le réglage de température historique est conservé.
+
+La V15.3.0 ne nécessite aucune migration SQL ni réinitialisation des données de progression. Le secret `GEMINI_API_KEY` de l'ancienne intégration peut être supprimé si la migration OpenAI a été testée et validée.
+
+---
 
 ## 1. Inscription parentale sans confirmation par e-mail
 
@@ -127,7 +149,7 @@ Exécuter à nouveau `supabase-v8.1-communication.sql` dans SQL Editor. Cette r�
 Aucune nouvelle migration SQL n’est requise pour V8.2.0. La réinitialisation du PIN réutilise l’Edge Function `student-access` déjà déployée et l’action `set_pin`. Le tableau de bord parent actualise désormais ses données depuis le profil actif lors d’un changement d’enfant. Conserve impérativement ton fichier `supabase-config.js` existant et la fonction Edge `student-access` déjà déployée.
 
 
-## Activation facultative de la correction IA des productions françaises et néerlandaises (V15.2.0)
+## Activation facultative de la correction IA des productions françaises et néerlandaises (V15.3.0)
 
 La correction IA utilise la fonction Edge `correct-writing` et l’API OpenAI (Responses API avec sortie structurée JSON). Supabase authentifie la session parent et relaie l’appel côté serveur ; la clé OpenAI ne doit jamais être exposée dans le navigateur. Aucune migration SQL n’est nécessaire.
 
@@ -144,19 +166,25 @@ supabase secrets set OPENAI_API_KEY="ta-cle-openai"
 supabase functions deploy correct-writing
 ```
 
-4. Le modèle par défaut est `gpt-4.1-mini`. Tu peux le remplacer par un modèle compatible avec l’API Responses et les Structured Outputs en définissant `OPENAI_MODEL` :
+4. Le modèle par défaut est `gpt-6-luna`, le modèle retenu pour le projet. Tu peux le remplacer par un autre modèle compatible avec l’API Responses et les Structured Outputs en définissant `OPENAI_MODEL` :
 
 ```bash
-supabase secrets set OPENAI_MODEL="gpt-4.1-mini"
+supabase secrets set OPENAI_MODEL="gpt-6-luna"
 ```
 
-5. Facultatif : limite les appels du navigateur à ton domaine en définissant `APP_ORIGIN` avec l’origine exacte de l’application :
+5. Facultatif : définis le niveau de raisonnement GPT-6 (`low`, `medium`, `high`, `xhigh`, `max` ou `none`). Le défaut est `medium` :
+
+```bash
+supabase secrets set OPENAI_REASONING_EFFORT="medium"
+```
+
+6. Facultatif : limite les appels du navigateur à ton domaine en définissant `APP_ORIGIN` avec l’origine exacte de l’application :
 
 ```bash
 supabase secrets set APP_ORIGIN="https://ton-domaine.example"
 ```
 
-6. Connecte-toi avec un compte parent dans l’application, puis teste une production fictive en français, une en néerlandais et une réponse avec grille d’auto-correction. La fonction vérifie la session Supabase et refuse les appels non authentifiés.
+7. Connecte-toi avec un compte parent dans l’application, puis teste une production fictive en français, une en néerlandais et une réponse avec grille d’auto-correction. Pour GPT-6, la requête utilise `reasoning.effort` et n'envoie pas le paramètre `temperature`. Pour les autres modèles configurés, le réglage de température historique reste utilisé. La fonction vérifie la session Supabase et refuse les appels non authentifiés.
 
 **Information de confidentialité :** selon la documentation OpenAI, les données envoyées à l’API ne sont pas utilisées par défaut pour entraîner ou améliorer les modèles. Des journaux de contrôle des abus peuvent néanmoins contenir certains contenus et sont conservés jusqu’à 30 jours dans le cadre standard, sauf exceptions légales ou de sécurité. Ces garanties peuvent dépendre des paramètres et accords du compte API. L’application demande une confirmation avant chaque envoi. N’indique aucun nom, établissement, adresse, identifiant ni autre donnée personnelle ou sensible. Pour des productions réelles d’élèves mineurs, l’utilisation doit être validée par le responsable légal et conforme aux règles de l’établissement. Consulte les [règles de traitement des données de l’API OpenAI](https://developers.openai.com/api/docs/guides/your-data).
 
@@ -174,3 +202,24 @@ supabase functions deploy correct-writing
 ```
 
 En cas d’échec, l’application affichera désormais le message serveur (par exemple secret `OPENAI_API_KEY` manquant, session invalide, limite d’utilisation OpenAI atteinte ou clé OpenAI refusée avec son statut HTTP). Les détails sont également visibles dans les journaux de la fonction Edge. Le texte de l’élève et la clé API ne sont pas écrits dans les journaux.
+
+
+## V15.5.0 — Sécurisation de `correct-writing`
+
+La fonction Edge nécessite désormais les secrets suivants :
+
+- `OPENAI_API_KEY` : clé API OpenAI côté serveur.
+- `OPENAI_MODEL` : `gpt-6-luna` par défaut.
+- `OPENAI_REASONING_EFFORT` : `medium` par défaut.
+- `APP_ORIGIN` : origine HTTPS exacte de l’application (ex. `https://cap-ce1d.example.be`), sans slash final. Les requêtes provenant d’une autre origine sont refusées.
+- `SUPABASE_SERVICE_ROLE_KEY` : clé service role utilisée exclusivement par la fonction Edge pour incrémenter le quota. Ne jamais l’exposer dans le navigateur.
+- `CORRECT_WRITING_DAILY_LIMIT` : quota quotidien par utilisateur, facultatif, défaut 10 et maximum 50.
+
+Avant le redéploiement, exécuter le SQL de `supabase/migrations/20261206_correct_writing_quota.sql` dans le SQL Editor Supabase, puis définir les secrets et redéployer :
+
+```bash
+supabase secrets set APP_ORIGIN=https://votre-domaine-exact.be SUPABASE_SERVICE_ROLE_KEY=votre-cle-service-role CORRECT_WRITING_DAILY_LIMIT=10
+supabase functions deploy correct-writing
+```
+
+Le quota est atomique et calculé par compte utilisateur et jour UTC. En cas d’indisponibilité du contrôle du quota, la fonction échoue de manière fermée (HTTP 503) et ne transmet pas le texte à OpenAI.
