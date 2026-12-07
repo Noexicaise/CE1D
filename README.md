@@ -1,3 +1,18 @@
+## Version 16.29.0 — Théorie et confort d'étude
+
+- Audit transversal de la théorie des 35 chapitres : `AUDIT_THEORIE_TRANSVERSAL_V16.29.0.md`.
+- Badges harmonisés, thème clair/sombre/auto, export pédagogique chapitre/matière/tout avec mise en page A4 et corrigés.
+- Les exports sont imprimés via le navigateur ; choisir « Enregistrer au format PDF » dans la destination d'impression.
+- Limites de validation : pas de test E2E ni de validation enseignante.
+
+## Version 16.28.0 — Cohérence des réussites et recommandations
+
+- Correction du moteur de recommandations : les compétences déjà maîtrisées sont exclues par défaut des chapitres proposés comme prochaines révisions.
+- Les chapitres non commencés sont proposés avant les chapitres faibles déjà travaillés ; les résultats les plus fragiles sont ensuite prioritaires.
+- Si toutes les compétences suivies sont confirmées, l'entraînement adaptatif affiche un message d'entretien des acquis au lieu de relancer une compétence maîtrisée.
+- Les badges de motivation restent distincts des validations pédagogiques.
+- Rapport : `AUDIT_COHERENCE_REUSSITES_RECOMMANDATIONS_V16.28.0.md` ; script : `scripts/audit-coherence-reussites-v16.28.0.js`.
+
 ## Version 16.27.0 — Simulation des profils élèves
 
 - Simulation de sept cas fictifs pour vérifier les conditions de maîtrise des compétences.

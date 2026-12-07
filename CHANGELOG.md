@@ -1,3 +1,19 @@
+## 16.29.0 — 2026-12-07
+
+- Audit transversal de la théorie des 35 chapitres : relecture ciblée du français (grammaire/conjugaison), des sciences, des mathématiques et du néerlandais ; limites et points de validation consignés dans `AUDIT_THEORIE_TRANSVERSAL_V16.29.0.md`.
+- Cartes de badges uniformisées : hauteurs et icônes harmonisées, textes mieux contenus, adaptation mobile.
+- Ajout des thèmes clair, sombre et automatique, avec mémorisation locale du choix et suivi de la préférence système en mode automatique.
+- Ajout d'un export guidé des supports : chapitre, matière ou ensemble des matières ; couverture, sommaire, cours, méthodes, schémas, exercices et corrigés ; impression A4 / enregistrement PDF via le navigateur.
+- Les exports de chapitre et de matière déjà disponibles sont conservés. Aucun changement de progression, profils, seuils, scoring, API OpenAI ou Supabase/RLS.
+- Tests : 5 blocs JavaScript syntaxiquement valides ; DATA JSON analysable ; métadonnées de version synchronisées ; ZIP contrôlé. Pas de test E2E, impression réelle ni validation enseignante.
+
+## 16.28.0 — 2026-12-07
+
+- Exclusion des compétences maîtrisées des recommandations de révision par défaut.
+- Priorité aux chapitres non commencés, puis aux résultats les plus fragiles.
+- Message explicite lorsque toutes les compétences suivies sont confirmées ; aucun repli vers une compétence maîtrisée.
+- Audit ciblé : 7 contrôles statiques réussis. Rapport et script reproductible ajoutés.
+
 ## 16.27.0 — 2026-12-07
 
 - Simulation de sept profils/cas élèves fictifs sur les règles de maîtrise des compétences.
