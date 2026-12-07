@@ -1,3 +1,10 @@
+## Version 16.30.0 — Corrections de présentation et d’export
+
+- Étapes de cours : suppression du numéro dans le titre lorsque le numéro vert le précède déjà.
+- Néerlandais : conjugaison des verbes `zijn`, `hebben` et `gaan` présentée en tableau.
+- Espace parent : correction du document d’impression des bilans PDF et distinction correcte entre bilan global et bilan hebdomadaire.
+- Mise en page : nettoyage des feuilles de style des documents imprimés et prévention des débordements de liens sur petits écrans.
+
 ## Version 16.29.0 — Théorie et confort d'étude
 
 - Audit transversal de la théorie des 35 chapitres : `AUDIT_THEORIE_TRANSVERSAL_V16.29.0.md`.

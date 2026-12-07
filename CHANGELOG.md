@@ -1,3 +1,12 @@
+## 16.30.0 — 2026-12-08
+
+- Suppression de la numérotation redondante dans les titres des étapes de leçon : le numéro vert reste le repère visuel unique.
+- Présentation des verbes néerlandais irréguliers `zijn`, `hebben` et `gaan` dans un tableau de conjugaison (ik, jij, hij/zij, wij), avec rappel de l’inversion dans les questions.
+- Réparation de l’export PDF de l’espace parent : reconstruction du document imprimable avec feuille de style autonome, format A4 et déclenchement fiable de l’impression après chargement.
+- Clarification du bilan hebdomadaire : chapitres travaillés sur la période, temps par matière indiqué comme non ventilé plutôt que de présenter un cumul global comme hebdomadaire.
+- Nettoyage des styles injectés par erreur dans les documents d’impression et ajout de règles de retour à la ligne pour les liens/ressources afin d’éviter les chevauchements.
+- Aucun changement des profils, des progressions, des barèmes, des seuils ou de Supabase/RLS.
+
 ## 16.29.0 — 2026-12-07
 
 - Audit transversal de la théorie des 35 chapitres : relecture ciblée du français (grammaire/conjugaison), des sciences, des mathématiques et du néerlandais ; limites et points de validation consignés dans `AUDIT_THEORIE_TRANSVERSAL_V16.29.0.md`.
