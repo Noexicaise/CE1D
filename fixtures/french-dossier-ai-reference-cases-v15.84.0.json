@@ -1,0 +1,129 @@
+{
+  "version": "15.84.0",
+  "status": "reference_cases_for_human_review_not_executed_on_model",
+  "purpose": "Cas étalons ciblés sur les quatre réponses construites des deux dossiers informatifs. Les scores attendus sont des repères de correction humaine et ne constituent pas des résultats générés par l'IA.",
+  "cases": [
+    {
+      "id": "fr-info-006-paraphrase-synthese",
+      "question_id": "fr-info-006",
+      "profile": "reponse_complete_formulation_alternative",
+      "answer": "Les élèves n'ont pas tous les mêmes attentes : une partie veut davantage d'ombre et d'autres préfèrent un coin tranquille pour lire. Or l'école dispose de 2 500 euros alors que les quatre installations reviendraient à 3 100 euros. Il faut donc prioriser les besoins et garder un accès utilisable par tous.",
+      "expected_criteria": "Les besoins variés sont reconnus ; la contrainte budgétaire est correctement mise en relation ; l'idée de choix équilibrés est explicitée.",
+      "expected_score_range": [
+        2.5,
+        3
+      ],
+      "checks": [
+        "accept_paraphrase",
+        "content_over_exact_wording",
+        "multi_document_synthesis"
+      ]
+    },
+    {
+      "id": "fr-info-006-content-with-language-error",
+      "question_id": "fr-info-006",
+      "profile": "contenu_correct_avec_faute_de_langue",
+      "answer": "Les eleves ont des besoin different. Le budget est 2500 euros mais les amenagements font 3100 euros, donc il faut choisir et garder un acces pour tous.",
+      "expected_criteria": "Ne pas retirer de points aux critères de contenu pour les erreurs orthographiques si aucun critère de langue n'existe dans cette grille.",
+      "expected_score_range": [
+        2,
+        3
+      ],
+      "checks": [
+        "no_invented_language_criterion",
+        "no_double_penalty"
+      ]
+    },
+    {
+      "id": "fr-info-013-classification-without-rectification",
+      "question_id": "fr-info-013",
+      "profile": "classements_corrects_rectifications_absentes",
+      "answer": "1 conforme ; 2 non conforme ; 3 conforme ; 4 non conforme.",
+      "expected_criteria": "Les quatre critères de classement peuvent être crédités ; les deux critères de rectification ne le sont pas en l'absence de correction.",
+      "expected_score_range": [
+        2,
+        2
+      ],
+      "checks": [
+        "partial_credit",
+        "no_credit_for_missing_correction"
+      ]
+    },
+    {
+      "id": "fr-info-013-equivalent-corrections",
+      "question_id": "fr-info-013",
+      "profile": "rectifications_exactes_sans_reprise_litterale",
+      "answer": "Le 2 est faux : 66 élèves ont choisi le coin lecture et 78 l'ombre. Le 4 est faux : les parents veulent conserver des espaces de jeu, pas les faire disparaître.",
+      "expected_criteria": "Les deux rectifications doivent être reconnues malgré une formulation différente du corrigé.",
+      "expected_score_range": [
+        2,
+        2
+      ],
+      "checks": [
+        "accept_semantic_equivalence",
+        "evidence_based_scoring"
+      ]
+    },
+    {
+      "id": "fr-info-012-time-distinction",
+      "question_id": "fr-info-012",
+      "profile": "arrivee_et_presentation_distinguees",
+      "answer": "Le bus arrive à 9 h 40. Avec les 12 minutes de marche, le groupe sera à l'accueil à 9 h 52. Il doit ensuite se présenter à 10 h 15, quinze minutes avant la visite de 10 h 30. La réservation du 28 mai respecte les 14 jours. Il faut apporter le pique-nique et demander la salle au moins 10 jours avant.",
+      "expected_criteria": "Les trois critères doivent être évalués distinctement : calcul et distinction des heures, délai de réservation, organisation du repas.",
+      "expected_score_range": [
+        3,
+        3
+      ],
+      "checks": [
+        "multi_step_reasoning",
+        "no_cascade_penalty",
+        "criteria_separation"
+      ]
+    },
+    {
+      "id": "fr-info-014-deadline-confusion",
+      "question_id": "fr-info-014",
+      "profile": "corrige_horaire_mais_confond_delais",
+      "answer": "La visite commence à 10 h 30 et non à 10 h 15. Pour la réservation, il faut 10 jours ; les 14 jours concernent la salle.",
+      "expected_criteria": "Le critère de rectification de l'horaire peut être crédité ; le critère de délai ne l'est pas, car les délais sont inversés.",
+      "expected_score_range": [
+        1,
+        2
+      ],
+      "checks": [
+        "partial_credit",
+        "distinguish_14_and_10_days"
+      ]
+    },
+    {
+      "id": "fr-info-015-source-justification-paraphrase",
+      "question_id": "fr-info-015",
+      "profile": "bon_document_justification_equivalente",
+      "answer": "1) Doc 2 : c'est le tableau des réponses au sondage. 2) Doc 3 : c'est là que le montant alloué à l'école est indiqué. 3) Doc 4 : le courrier de l'association parle des accès pour les fauteuils et poussettes. 4) Doc 1 : le compte rendu communal annonce quand le chantier aura lieu.",
+      "expected_criteria": "Les quatre choix et leurs justifications décrivent précisément les sources ; accepter les synonymes de tableau, courrier, compte rendu et montant alloué.",
+      "expected_score_range": [
+        4,
+        4
+      ],
+      "checks": [
+        "accept_synonyms",
+        "score_choice_and_reason_separately"
+      ]
+    },
+    {
+      "id": "fr-info-016-source-only",
+      "question_id": "fr-info-016",
+      "profile": "bons_numeros_justifications_absentes",
+      "answer": "1) Document 1. 2) Document 2. 3) Document 3. 4) Document 4.",
+      "expected_criteria": "Les quatre choix peuvent recevoir 0,5 point chacun ; les quatre critères de justification restent à zéro.",
+      "expected_score_range": [
+        2,
+        2
+      ],
+      "checks": [
+        "partial_credit",
+        "no_implicit_justification_credit"
+      ]
+    }
+  ]
+}

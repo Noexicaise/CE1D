@@ -1,3 +1,554 @@
+## 16.27.0 — 2026-12-07
+
+- Simulation de sept profils/cas élèves fictifs sur les règles de maîtrise des compétences.
+- Extraction et exécution isolée des fonctions `trackedSkillCompetencies()` et `chapterCompetency()` directement depuis `index.html`.
+- Vérification des scores faibles, de la progression régulière, des résultats irréguliers, de la diversité des questions, de l’exclusion des examens blancs, du nombre minimal de tentatives et du seuil pondéré.
+- Résultat : 7 scénarios sur 7 réussis. Aucun profil ni aucune donnée réelle modifiés.
+- Rapport : `SIMULATION_PROFILS_REUSSITE_V16.27.0.md` ; script reproductible : `scripts/simulate-profils-reussite-v16.27.0.js`.
+- Aucun changement des seuils, des badges, des progressions ou des règles de synchronisation.
+
+## 16.26.0 — 2026-12-07
+
+- Audit transversal des indicateurs de réussite dans les quatre matières : distinction explicite entre badges d’engagement/résultat et maîtrise pédagogique.
+- Libellés corrigés : les compteurs et badges fondés sur `getExerciseResultUnits()` comptent des réponses à des questions, et non des séances/exercices complets.
+- q043 et q044 reclassées en production narrative (`fr_redaction_narrer`) afin de rendre la compétence atteignable selon la règle des deux questions distinctes ; q047 complète ce groupe.
+- Vérification des critères de maîtrise : tentatives récentes triées chronologiquement, diversité de deux questions distinctes dans la fenêtre récente, seuils et validations humaines conservés.
+- Aucun seuil, badge prédéfini, profil, résultat, historique, barème, générateur, configuration OpenAI ou paramètre Supabase/RLS modifié.
+- Rapport : `AUDIT_INDICATEURS_REUSSITE_TRANSVERSAL_V16.26.0.md` ; matrice : `MATRICE_INDICATEURS_REUSSITE_V16.26.0.csv` ; script : `scripts/audit-indicateurs-reussite-v16.26.0.py`.
+
+## 16.25.0 — 2026-12-07
+
+- Synthèse transversale pondérée des audits CE1D français 2022–2026 : 2026=5, 2025=4, 2024=3, 2023=2, 2022=1.
+- Matrice de huit compétences récurrentes et indice de priorité /15, avec réserve méthodologique : indice interne de hiérarchisation, pas fréquence statistique ni prédiction.
+- Recommandations : maintenir les compétences de lecture, écoute, dossier multi-documents, cohérence/langue ; préserver les tâches argumentatives et narratives ; poursuivre l’audit des leçons et des indicateurs de réussite.
+- Aucun contenu applicatif, question, barème, profil, progression, générateur, configuration OpenAI ou Supabase/RLS modifié.
+- Contrôle automatisé de la présence des cinq audits, de la matrice et des versions synchronisées. Pas de test E2E, de test réel OpenAI/Supabase ni de validation enseignante.
+- Rapport : `SYNTHESE_PONDEREE_FRANCAIS_2022_2026_V16.25.0.md` ; matrice : `MATRICE_PONDEREE_FRANCAIS_2022_2026_V16.25.0.csv` ; script : `scripts/synthese-francais-2022-2026-v16.25.0.py`.
+
+## 16.24.0 — 2026-12-07
+
+- Confrontation du français au CE1D 2022 (pondération 1/5), à partir du questionnaire et du guide officiel.
+- Ajout de q047 : suite d’un récit en 20 à 25 lignes, respect du narrateur, des temps, de l’intrigue et des personnages ; grille formative interne de 15 points.
+- q047 est intégré au vivier des tâches longues et reçoit le support fiction dans le bloc 2. Les formats 2023–2026 sont conservés.
+- Distinction documentée entre la consigne de 20–25 lignes et le seuil de sanction du guide (moins de 15 ou plus de 40 lignes).
+- Aucun changement des profils, progressions, barèmes existants, configuration OpenAI ou Supabase/RLS. Pas de test E2E, d’appel réel OpenAI/Supabase ni de validation enseignante.
+- Rapport : `AUDIT_CONFRONTATION_DETAILLEE_FRANCAIS_2022_V16.24.0.md` ; matrice : `MATRICE_CONFRONTATION_FRANCAIS_2022_V16.24.0.csv` ; script : `scripts/audit-francais-2022-v16.24.0.py`.
+
+## Version 16.21.0 — Confrontation détaillée du français au CE1D 2025
+
+- Analyse du guide officiel 2025 : deux blocs de 100 minutes ; lecture du récit et du dossier au premier bloc, écoute d’une interview et écriture au second.
+- Cartographie des compétences par items : récit 1–15, dossier 16–23, écoute 24–30 et rédaction narrative.
+- Ajout de q044 : suite narrative à la première personne, six informations distinctes et développées sur la vie du personnage, cohérence spatiotemporelle, système des temps et minimum 150 mots. Grille interne Cap CE1D de 15 points.
+- q044 devient une quatrième tâche longue éligible au générateur ; le récit du premier bloc est fourni en support. q041–q043 sont conservées.
+- La pondération 2026 prioritaire reste inchangée ; 2025 confirme l’importance de préserver les deux familles argumentative et narrative.
+- Aucun profil, historique de progression, seuil, badge, configuration OpenAI ou paramètre Supabase/RLS modifié. Pas de test E2E, d’appel réel OpenAI/Supabase ni de validation enseignante.
+- Rapport : `AUDIT_CONFRONTATION_DETAILLEE_FRANCAIS_2025_V16.21.0.md` ; matrice : `MATRICE_CONFRONTATION_FRANCAIS_2025_V16.21.0.csv` ; script : `scripts/audit-francais-2025-v16.21.0.py`.
+
+## Version 16.20.0 — Confrontation détaillée du français au CE1D 2026
+
+- Cartographie itemisée des compétences officielles 2026 à partir du questionnaire et du guide de correction : écoute (items 1–7), récit (items 8–21), dossier (items 22–29) et tâche longue d’écriture. 2025 est conservé comme référence secondaire pour la variante narrative.
+- Stratification par compétence dans le générateur français : écoute 4/2/2/2 (prélèvement, inférence, global, stratégie), questions complémentaires de lecture couvrant prélèvement, inférence, cohérence et justification, puis vocabulaire en contexte et cohésion/anaphore.
+- Ajout de trois tâches longues originales q041–q043 avec grilles sur 15 points : deux productions argumentatives et une amplification narrative. Le format principal rejoint le profil 2026 (courriel, avis explicite, trois arguments développés, 150–200 mots).
+- Le récit du bloc 1 est réaffiché pour les tâches écrites qui s’y réfèrent. Les anciennes questions restent disponibles dans l’entraînement.
+- Mention explicite que l’écoute par synthèse vocale n’est pas une piste radio standardisée.
+- Aucun profil, historique, seuil, badge, configuration OpenAI ou paramètre Supabase/RLS modifié. Aucun test navigateur, appel réel OpenAI/Supabase ou validation enseignante effectué.
+- Rapport : `AUDIT_CONFRONTATION_DETAILLEE_FRANCAIS_2026_V16.20.0.md` ; matrice : `MATRICE_CONFRONTATION_FRANCAIS_2026_V16.20.0.csv`.
+
+## Nouveautés V16.19.0 — Confrontation aux formats officiels et clarification des simulations
+
+Confrontation des formats longs avec les guides officiels de français 2022–2026 présents dans le corpus. Le format français applicatif suit les grandes lignes du découpage 2026 (écoute + fiction, puis dossier informatif + écriture) et ses deux blocs de 100 minutes, mais conserve des questions originales et des exercices préparatoires qui ne reproduisent pas le sujet officiel. Clarification visible dans les écrans d’examens : les formats longs sont des simulations pédagogiques, et les formats sciences/néerlandais sont internes tant que leurs guides officiels ne sont pas confrontés. Les modalités mathématiques sont rapprochées des audits antérieurs, avec réserve car les guides mathématiques primaires ne sont pas présents dans le corpus courant. Aucun exercice, barème, quota, profil ou historique n’a été modifié. Rapport : `AUDIT_COHERENCE_EPREUVES_OFFICIELLES_V16.19.0.md`. Matrice : `MATRICE_COHERENCE_EPREUVES_OFFICIELLES_V16.19.0.csv`.
+
+**Version actuelle : 16.19.0**
+
+## Version 16.18.0 — Diversité des examens successifs
+
+L’examen long de français conserve les deux compétences obligatoires du dossier informatif, mais sélectionne en priorité des tâches équivalentes absentes des deux derniers examens lorsqu’elles existent dans le dossier courant. Les tâches fixes ne sont réutilisées qu’en l’absence d’alternative fraîche. Aucun quota, barème, contenu d’exercice ou historique élève n’est modifié. Rapport : `AUDIT_DIVERSITE_EXAMENS_SUCCESSIFS_V16.18.0.md`. Matrice : `MATRICE_DIVERSITE_EXAMENS_V16.18.0.csv`. Script : `scripts/audit-diversite-examens-v16.18.0.py`.
+
+## Version 16.17.0 — Représentativité et éligibilité des examens blancs
+
+Correction d’une fuite de questions `practice-only` dans les pools complémentaires du générateur équilibré, ainsi que dans les sélections longues français, sciences (y compris le fallback) et néerlandais. Les proportions de difficulté du générateur équilibré sont désormais calculées sur les seules questions éligibles. Inventaire de représentativité par chapitre ajouté. Aucun exercice, corrigé, barème, quota, profil ou historique de progression n’a été modifié. Rapport : `AUDIT_REPRESENTATIVITE_EXAMENS_V16.17.0.md`. Matrice : `MATRICE_REPRESENTATIVITE_EXAMENS_V16.17.0.csv`. Script : `scripts/audit-representativite-examens-v16.17.0.py`.
+
+## Version 16.16.0 — Audit et équilibrage du générateur d’examens blancs
+
+- Correction du biais de difficulté dans la sélection initiale des examens courts : la sélection d’une question par chapitre tient désormais compte des niveaux déjà représentés et de la diversité des types d’exercice, au lieu de privilégier mécaniquement le niveau 2.
+- Le correctif améliore particulièrement l’examen Express de mathématiques (8 questions), dont les huit questions provenaient exclusivement de la sélection initiale par chapitre.
+- Simulation de 500 tirages avec les fonctions JavaScript réelles : moyenne de 1,80 question de découverte, 4,22 d’application et 1,98 d’approfondissement par examen Express de 8 questions. Le contrôle Python indépendant confirme également la présence des trois niveaux.
+- Contrôle des banques et des formats longs : mathématiques 41 questions, français 40, sciences 30, néerlandais 22 et examen complet transversal 48 questions. Les quotas disposent des volumes de questions requis.
+- Ajout du rapport d’audit, de la matrice CSV et du script reproductible. 27/27 contrôles statiques réussis.
+- Aucun exercice, corrigé, barème, seuil de maîtrise, badge, profil, historique de progression, paramètre Supabase/RLS ou configuration OpenAI modifié. Aucun test navigateur ou appel réel aux services externes effectué.
+
+## Version 16.15.0 — Corpus de référence du correcteur IA
+
+- Ajout de 12 réponses simulées annotées provisoirement pour préparer la validation humaine du correcteur IA : planification, cohérence/cohésion et démarche d’investigation scientifique.
+- Couverture de réponses complètes, alternatives valides, partielles, hors sujet, d’informations manquantes et de référents ambigus.
+- Ajout d’une matrice CSV de revue enseignante et d’un script de validation structurelle reproductible. Les scores attendus restent à valider par un enseignant.
+- Aucun appel OpenAI, aucune modification du prompt ou du backend Supabase, aucun changement des exercices, barèmes, badges, seuils, profils ou données de progression.
+
+## Version 16.14.0 — Revue de la correction IA et précision des réponses de référence en rédaction
+
+- Relecture du circuit de correction assistée par IA des réponses rédigées : transmission de la consigne, du barème, du corrigé indicatif, de l’explication et de la langue ; contrôle serveur des identifiants, des critères omis, des doublons et des plafonds de points.
+- Reformulation du corrigé de `fr-redaction-q040` : remplacement de la reprise pronominale potentiellement ambiguë par « L’exposition sera présentée… », tout en conservant explicitement les quatre informations de départ.
+- Vérification des barèmes des tâches rédigées et de la compatibilité des deux nouvelles questions de rédaction avec le mode `rubric`.
+- Aucun appel réel à OpenAI, aucune modification du prompt serveur, aucun changement de barème, de seuil, de question (hors corrigé indicatif de q040), de badge, de profil ou de progression.
+- Ajout du rapport, de la matrice et du script d’audit reproductible.
+
+## Version 16.13.0 — Renforcement des compétences de planification et de cohérence en rédaction
+
+- Ajout de deux tâches rédigées distinctes dans le chapitre « Construire un texte efficace » : une planification de récit en trois étapes et la réécriture cohérente d’un ensemble de quatre informations.
+- Couverture de `fr_redaction_planifier` et `fr_redaction_coherer` portée de 1 à 2 questions chacune : le critère de diversité de deux questions distinctes devient atteignable sans diminuer les exigences de maîtrise.
+- Ajout de corrigés indicatifs, de critères de barème explicites, d’indices et de remédiations ; les réponses alternatives cohérentes restent acceptables.
+- Les deux tâches sont de type réponse rédigée avec barème et restent compatibles avec le parcours de correction assistée par IA, sans test réel du service OpenAI.
+- Aucun seuil de maîtrise, badge, profil, historique de progression, synchronisation ou paramètre Supabase/RLS modifié. Les 38 questions préexistantes sont conservées à l’identique.
+- Ajout du rapport, de la matrice et du script d’audit reproductible.
+
+## Version 16.12.0 — Audit transversal des réussites et de la maîtrise
+
+- Audit des 42 badges prédéfinis, des indicateurs par matière, des compétences et des chapitres maîtrisés dans les quatre matières.
+- Confirmation de la séparation entre badges d’engagement, résultats ponctuels et maîtrise pédagogique.
+- Vérification des tentatives récentes, de la diversité des questions, du tri chronologique et des validations humaines.
+- Identification de deux compétences de rédaction française limitées à une question chacune : elles ne peuvent pas atteindre le critère actuel de deux questions distinctes. Enrichissement de la banque recommandé ; aucun affaiblissement du critère de maîtrise.
+- Aucun seuil, badge, exercice, corrigé, barème, profil, historique de progression ou paramètre Supabase/RLS modifié.
+- Ajout du rapport, de la matrice et du script d’audit reproductible.
+
+## Version 16.11.0 — Audit transversal des progressions pédagogiques
+
+- Revue de la séquence des 35 chapitres en français (8), mathématiques (9), sciences (8) et néerlandais (10), ainsi que de la progression interne des sections de cours.
+- Point prioritaire : Fractions est actuellement placé après Proportion ; la matrice recommande un renvoi explicite ou un rappel des fractions avant les applications qui les mobilisent. Aucun déplacement de chapitre n’a été imposé sans validation UX.
+- Identification des liens transversaux à rendre visibles : grammaire/conjugaison vers rédaction, démarche scientifique dans les chapitres de sciences, vocabulaire et structures grammaticales dans les tâches de néerlandais.
+- Aucun exercice, corrigé, barème, score, compétence, profil, progression élève, configuration Supabase/RLS ou intégration OpenAI modifié.
+- Ajout du rapport, de la matrice des prérequis et du script d’audit reproductible.
+
+## Version 16.10.0 — Renforcement qualitatif des cours de mathématiques
+
+- Relecture des 119 exercices des chapitres Solides (34), Fractions (24), Statistiques (40) et Probabilités (21), en confrontant consignes, réponses attendues et explications aux sections de théorie.
+- Solides : explicitation du volume du cylindre, de la recherche d'une dimension manquante, des conversions cm³/L et des règles de comptage pour prismes et pyramides.
+- Fractions : ajout de la conversion décimal→fraction et clarification des fractions successives appliquées à une quantité restante.
+- Statistiques : ajout du calcul de l'angle d'un secteur circulaire, renforcement de la moyenne pondérée et de l'interprétation moyenne/médiane.
+- Probabilités : explicitation des tirages avec remise, des événements indépendants et de la distinction entre probabilité théorique et fréquence observée.
+- Aucun énoncé, réponse, correction, barème, score, profil, progression, configuration Supabase/RLS ou intégration OpenAI modifié.
+- Ajout du rapport, de la matrice qualitative et du script d'audit V16.10.0.
+
+## Version 16.9.0 — Revue qualitative du lien théorie/exercices en mathématiques
+
+- Revue du contenu réel des exercices sans correspondance thématique exacte dans les chapitres Géométrie, Grandeurs et Algèbre.
+- Géométrie : ajout de repères explicites sur les diagonales des quadrilatères, les constructions par coordonnées et les angles formés par une sécante et deux parallèles.
+- Algèbre : renforcement de la résolution d’équations avec parenthèses, de la modélisation et de la vérification.
+- Grandeurs : approfondissement des pourcentages successifs, des échelles, des agrandissements/réductions, des partages proportionnels et des forfaits fixes.
+- Aucun énoncé, réponse attendue, barème, score, profil, progression ou configuration Supabase n’a été modifié.
+- Ajout d’une matrice de revue qualitative et d’un audit automatisé de structure.
+
+## [16.8.0] - 2026-12-07
+
+- Audit du parcours théorie–exercices en mathématiques : 9 chapitres et 285 exercices cartographiés.
+- Matrice CSV par exercice croisant les thèmes des questions et ceux des sections de leçon.
+- Contrôle structurel de la présence des sections, exemples guidés, erreurs fréquentes, méthodes et vérifications de compréhension.
+- Aucun contenu d’exercice, corrigé, barème, examen ou donnée élève modifié.
+- Rapport : `AUDIT_LIEN_THEORIE_EXERCICES_MATHS_V16.8.0.md`.
+
+## [16.7.0] - 2026-12-07
+### Ajouté
+- Audit de calibration des 285 niveaux de difficulté en mathématiques et matrice exhaustive de revue.
+- Clarification dans l’interface : niveau pédagogique indicatif, distinct de la priorité CE1D.
+### Décision
+- Aucun reclassement automatique : les signaux heuristiques sont des candidats à la relecture humaine, pas des erreurs établies.
+- Aucun énoncé, corrigé, barème, examen, compétence, profil ou progression modifié.
+
+# CHANGELOG
+
+## [16.6.0] - 2026-12-07
+### Ajouté
+- Politique pédagogique de calculatrice renseignée pour les 285 exercices de mathématiques.
+- Distinction visible entre calcul mental conseillé, calcul écrit conseillé, calculatrice facultative, autorisée, recommandée et interdite.
+- Infobulles explicatives : les mentions « mental » et « écrit » indiquent une méthode conseillée et ne signifient pas une interdiction de la calculatrice.
+### Préservé
+- Aucun énoncé, corrigé, barème, compétence, progression ou profil modifié.
+- Les règles spécifiques des trois livrets de l’examen blanc long restent inchangées.
+
+## V16.5.0 — Indices et remédiations contextualisés en mathématiques
+- Remplacement des 108 couples d’indices/remédiations génériques de la banque mathématique par des conseils adaptés à la notion et à la démarche attendue (nombres, opérations, algèbre, géométrie, solides, grandeurs, fractions, statistiques et probabilités).
+- Les indices orientent la première démarche sans révéler la réponse ; les remédiations indiquent les points de cours à revoir et une procédure de vérification.
+- Conservation des 285 exercices, réponses, barèmes, profils, progression, examens, module de correction IA et configuration Supabase/RLS.
+- Rapport : `AUDIT_INDICES_REMEDIATIONS_MATHS_V16.5.0.md` ; contrôle : `scripts/audit-maths-hints-v16.5.0.py`.
+
+
+## V16.4.0 — Audit qualité des exercices de mathématiques
+- Ajout d’un audit reproductible de la structure des 285 exercices : consignes, explications, niveaux, index QCM, réponses multiples et doublons de propositions.
+- Rapport détaillé des limites restantes : indices/remédiations génériques, absence de balisage calculatrice par exercice, calibration fine des difficultés et alignement sémantique théorie–exercices.
+- Aucun contenu de question, réponse, score, examen, profil, progression, correction IA, Supabase ou RLS modifié.
+- Contrôles automatisés structurels exécutés ; pas de test E2E ni d’intégration externe dans cette passe.
+
+## V16.3.0 — Clarification du périmètre des défis mathématiques
+- Signalement visible de Pythagore et de l’espérance comme approfondissements dont le statut certificatif n’est pas confirmé ; aucun retrait de la banque, et Pythagore reste practice-only.
+- Comparaison de tarifs réécrite avec un tableau de valeurs comme démarche principale ; l’écriture littérale demeure facultative.
+- Conservation des 285 questions et de l’ensemble des données de progression, examens, barèmes et paramètres Supabase/RLS.
+- Rapport : `AUDIT_ALIGNEMENT_PROGRAMME_MATHS_V16.3.0.md` ; contrôle : `scripts/audit-maths-alignment-v16.3.0.py`.
+
+## V16.2.0 — Représentations visuelles pour apprendre les mathématiques
+- Ajout de neuf schémas SVG dédiés, un par chapitre de mathématiques, pour rendre visibles les relations et méthodes centrales.
+- Précision du titre des droites remarquables et simplification de la notation d'une division de puissances.
+- Conservation des 285 questions, examens, barèmes, profils, progressions, correcteur IA et paramètres Supabase/RLS.
+- Rapport : `AUDIT_THEORIE_MATHEMATIQUES_VISUELS_V16.2.0.md` ; contrôle : `scripts/audit-maths-visuals-v16.2.0.py`.
+
+## V16.1.0 — Approfondissement de la théorie mathématique
+- Compléments ciblés dans les leçons : PGCD/PPCM, lois sur les puissances, modélisation algébrique, droites remarquables, transformations, vues et volumes, vitesse, fraction d’une quantité, conversions et médiane.
+- Complétion des métadonnées `theoryType` et `learningStage` des sections de leçon mathématiques, sans reclassement arbitraire.
+- Aucun changement des questions, examens, barèmes, profils, progression ou paramètres Supabase/RLS.
+- Rapport : `AUDIT_THEORIE_MATHEMATIQUES_APPROFONDI_V16.1.0.md`.
+
+## V16.0.0 — Audit transversal de la théorie et des parcours d’apprentissage
+- Audit des 35 chapitres des quatre matières : 865 questions, 194 sections de leçon et environ 21 994 mots de théorie et de guidage pédagogique.
+- Vérification de la présence des objectifs, compétences, introductions, exemples guidés, erreurs fréquentes, méthodes et questions de vérification dans chaque chapitre.
+- Mise en évidence d’une limite structurante : les 865 questions sont classées `practice`; les cinq étapes annoncées ne correspondent pas encore à cinq activités distinctes démontrées.
+- Inventaire des taxonomies manquantes dans 21 sections de leçon et recommandations pour la progression, les liens théorie-exercices, l’oral en néerlandais et les supports scientifiques.
+- Aucun reclassement automatique des questions et aucune modification des profils, progressions, examens, barèmes ou paramètres Supabase/RLS.
+- Rapport : `AUDIT_TRANSVERSAL_THEORIE_APPRENTISSAGE_V16.0.0.md`; matrice : `MATRICE_AUDIT_THEORIE_APPRENTISSAGE_V16.0.0.csv`.
+
+## V15.99.0 — Audit transversal de la matière français
+- Consolidation des huit banques : 202 questions, 340 points et répartition de 54 Découverte / 101 Application / 47 Approfondissement.
+- Vérification des identifiants, niveaux taxonomiques, formats de réponses et barèmes ; aucune anomalie structurelle détectée.
+- Identification d’un chantier futur : granularité des compétences de grammaire et d’orthographe. Aucun changement de contenu, profil, progression ou configuration Supabase/RLS.
+- Rapport : `AUDIT_TRANSVERSAL_FRANCAIS_V15.99.0.md`.
+
+## V15.98.0 — Audit des banques vocabulaire et organisation en français
+- Audit individuel des 15 questions de vocabulaire et des 15 questions d’organisation/cohérence des textes.
+- Vocabulaire Q004 : remplacement de « frisson » par « effroi » pour lever une ambiguïté contextuelle.
+- Vocabulaire Q006 : contextualisation du registre dans une demande à l’administration communale.
+- Vocabulaire Q013 : explication affinée du verbe « prétendre ».
+- Barèmes, correction IA, profils, progression et paramètres Supabase/RLS inchangés.
+- Rapport : `AUDIT_QUALITE_VOCABULAIRE_ORGANISATION_FRANCAIS_V15.98.0.md`.
+
+## V15.97.0 — Audit ciblé de la banque d’orthographe en français
+- Audit individuel des 23 questions du chapitre d’orthographe.
+- Q004 : remplacement d’une répétition sur « ont » par une phrase vérifiant « chaque », l’accord sujet-verbe et le pluriel du nom.
+- Niveaux, barèmes des réponses construites et correction IA contrôlés ; aucun barème ni profil modifié.
+- Rapport : `AUDIT_QUALITE_BANQUE_ORTHOGRAPHE_FRANCAIS_V15.97.0.md`.
+
+## V15.96.0 — Audit ciblé de la banque de conjugaison et d’accords en français
+- Audit individuel des 23 questions du chapitre de conjugaison.
+- Q008 : remplacement d’une répétition sur l’accord sujet-verbe par une phrase à sujet inversé.
+- Q004 et Q011 : niveaux de difficulté ramenés à Découverte, plus conformes aux opérations demandées.
+- Barèmes, réponses construites, correction IA, profils, progression et paramètres Supabase/RLS inchangés.
+- Rapport : `AUDIT_QUALITE_BANQUE_CONJUGAISON_FRANCAIS_V15.96.0.md`.
+
+## V15.95.0 — Audit ciblé de la banque de grammaire en français
+- Audit individuel des 23 questions du chapitre de grammaire.
+- Q004 : passage de l’identification de la nature à l’analyse de la fonction (complément circonstanciel de manière).
+- Q005 : évaluation de la fonction épithète, distincte de l’identification de la nature adjectif.
+- Q019 : remplacement d’un doublon sur l’attribut du sujet par une question sur le COD.
+- Barèmes, réponses construites, correction IA, profils, progression et paramètres Supabase/RLS inchangés.
+- Rapport : `AUDIT_QUALITE_BANQUE_GRAMMAIRE_FRANCAIS_V15.95.0.md`.
+
+## V15.94.0 — Audit de la banque de lecture en français
+- Audit individuel des 35 questions de compréhension de lecture.
+- Q002 : distinction explicite entre indice observable et intention inférée.
+- Q004 : difficulté ramenée au niveau Découverte, cohérent avec une consigne de méthode élémentaire.
+- Q013 : remplacement d’un doublon conceptuel par une application contextualisée de la justification par indices.
+- Maintien de la correction multilignes des réponses construites de V15.93.0.
+- Rapport : `AUDIT_QUALITE_BANQUE_LECTURE_FRANCAIS_V15.94.0.md`.
+
+## V15.93.0 — Correction des champs de réponse ouverte
+- Remplace les champs monolignes `text` par de véritables zones de texte multilignes dans les entraînements et examens.
+- Entrée et Maj+Entrée insèrent un saut de ligne natif ; aucune validation ou navigation n'est déclenchée par ces touches.
+- Les réponses conservent leurs retours à la ligne lors de la sauvegarde et sont transmises telles quelles à la correction IA (hors espaces en début/fin).
+- Les champs numériques restent monolignes. Aucun barème, contenu de question, profil, progression existante ou paramètre Supabase/RLS n'est modifié.
+- Rapport : `AUDIT_CHAMPS_REPONSES_MULTILIGNES_V15.93.0.md`.
+
+## V15.92.0 — Qualité de la production écrite longue en français
+- Corrige le tirage : la rédaction longue est désormais sélectionnée parmi trois sujets avec longueur explicitement définie (100–150 mots).
+- Les tâches écrites courtes restent dans les entraînements et ne peuvent plus remplacer la production longue de l'examen.
+- Clarifie le bloc 2 : neuf questions sur les méthodes d’écriture et une production écrite longue.
+- Préserve les barèmes, les critères, les deux tâches documentaires obligatoires et la correction IA.
+- Rapport : `AUDIT_QUALITE_QUESTIONS_FORMAT_LONG_FRANCAIS_V15.92.0.md`.
+
+## V15.91.0 — Calibration de la difficulté du format long de français
+- Ajout d'une sélection stratifiée par niveaux 1, 2 et 3 pour réduire les écarts de difficulté entre sessions aléatoires.
+- Maintien des tâches documentaires obligatoires et de la correction IA des réponses rédigées.
+- Clarification : neuf exercices préparatoires à la rédaction et une production écrite longue, et non dix productions écrites.
+- Durée de 100 minutes par bloc explicitement qualifiée de simulation à valider par des passations chronométrées.
+- Rapport : `AUDIT_CALIBRATION_FORMAT_LONG_FRANCAIS_V15.91.0.md`.
+
+## V15.90.0 — Audit transversal du format long de français
+
+- Audit de la composition, des banques de difficulté, des tâches rédigées et de la charge des deux blocs.
+- Confirmation du découpage 20 + 20 et du maintien de la correction IA obligatoire.
+- Aucun contenu pédagogique, barème, profil, progression ou paramètre Supabase/RLS modifié.
+- Rapport : `AUDIT_TRANSVERSAL_FORMAT_LONG_FRANCAIS_V15.90.0.md`.
+
+## V15.89.0 — Rééquilibrage du format long de français
+- Le premier bloc conserve 10 questions d’écoute, mais comprend désormais aussi 6 questions liées à un récit de fiction complet et 4 questions de lecture générale.
+- Le second bloc est clarifié comme un ensemble « dossier informatif et écriture » ; il conserve les tâches de langue et les productions écrites.
+- Découpage 40 questions / 2 blocs de 20 / pause et correction IA obligatoire des réponses rédigées préservés.
+- Rapport : `AUDIT_FORMAT_LONG_FRANCAIS_V15.89.0.md`.
+
+
+## V15.88.0 — Fiabilisation de l’entraînement à la compréhension orale en français
+- Masquage du script dans l’affichage destiné à l’élève ; extraction conservée pour la lecture vocale.
+- Lecture vocale limitée à deux écoutes, avec indication explicite de la première et de la seconde écoute.
+- En entraînement, le script peut être affiché séparément pour la personne qui lit, après les deux écoutes ; en examen blanc, aucun bouton d’affichage du script n’est proposé.
+- Clarification de la limite : masquage d’interface, et non protection technique contre l’inspection du code ; la synthèse vocale dépend des voix disponibles sur l’appareil.
+- Aucun script de support, corrigé, barème, profil, progression ni paramètre Supabase/RLS modifié.
+
+# Changelog Cap-CE1D 2027
+
+
+## V15.87.0 — Progression des productions écrites courtes et intermédiaires
+- Ajout de trois exercices progressifs : planification d’une lettre (q036), adaptation du registre au destinataire (q037), cohésion par reprises et connecteurs (q038).
+- Barèmes analytiques de 4 points chacun ; réponses de référence non exclusives.
+- Chapitre rédaction : durée indicative ajustée à 35 minutes et type de réponse rédigée explicité dans la taxonomie.
+- Aucun changement des productions longues, des comptes, des progressions existantes ou de la configuration Supabase/RLS.
+
+## V15.86.0 — Diversification des sujets de rédaction en français
+- Diversification de quatre contextes répétitifs : atelier de réparation partagé, stationnement vélo, espaces verts publics et sortie scolaire.
+- Réponses de référence adaptées ; genres, compétences, barèmes, identifiants et niveaux conservés.
+- Rapport : `AUDIT_DIVERSITE_SUJETS_REDACTION_FRANCAIS_V15.86.0.md`.
+
+## V15.85.0 — Audit des productions écrites longues en français
+- Revue des 14 productions longues et de leurs grilles analytiques.
+- Les critères d’organisation de q021, q022 et q029 intègrent explicitement les fourchettes de mots demandées.
+- Totaux, questions, exemples de réponses et mécanisme de correction IA préservés.
+- Rapport : `AUDIT_PRODUCTIONS_ECRITES_FRANCAIS_V15.85.0.md`.
+
+## V15.84.0 — Robustesse de la correction IA des dossiers français
+- Renforcement du prompt français : acceptation des justifications paraphrasées, des rectifications sémantiquement exactes et des synthèses pertinentes.
+- Garde-fous serveur : rejet des identifiants de critères dupliqués, maxima invalides et sommes de barème incohérentes.
+- Ajout de huit cas étalons ciblés ; ils sont destinés à la validation humaine et ne sont pas présentés comme des résultats du modèle.
+- Aucune question, aucun progrès, aucune configuration Supabase/RLS modifiés.
+- Rapport : `AUDIT_CORRECTION_IA_DOSSIERS_FRANCAIS_V15.84.0.md`.
+
+## V15.83.0 — Audit transversal des dossiers documentaires
+- Correction d’une incohérence de barème : les tâches de sélection de source évaluent maintenant le numéro du document ET la justification (0,5 + 0,5 point par association).
+- Audit transversal des 16 questions : cohérence des réponses, distracteurs, consignes, couverture et points de vigilance documentés.
+- Structure de l’examen et banque historique conservées.
+- Rapport : `AUDIT_TRANSVERSAL_DOSSIERS_DOCUMENTAIRES_FRANCAIS_V15.83.0.md`.
+
+## V15.82.0 — Sélectionner le document pertinent
+- Ajout de deux tâches rédigées de repérage de la source pertinente, une par dossier documentaire.
+- Intégration obligatoire des tâches de conformité et de sélection de source dans l’examen blanc français long ; le bloc documentaire reste à six questions.
+- Correction IA obligatoire conservée via le type `written` et les grilles analytiques.
+- Rapport : `AUDIT_SELECTION_DOCUMENT_PERTINENT_FRANCAIS_V15.82.0.md`.
+
+## V15.81.0 — Vérifier la conformité des affirmations dans les dossiers informatifs
+
+- Ajout d’une tâche de quatre affirmations par dossier documentaire : classer conforme/non conforme et rectifier précisément les deux énoncés erronés.
+- Les affirmations portent sur les données du questionnaire, le budget, l’accessibilité, les horaires de visite et les délais de réservation ; chaque correction est vérifiable dans les documents.
+- La tâche vaut 4 points et utilise le format `written` avec barème analytique et correction IA obligatoire.
+- Le long examen français sélectionne désormais un des deux dossiers informatifs et inclut obligatoirement sa tâche de conformité, sans modifier le total de 40 questions ni le découpage des blocs.
+- Références de format : CE1D français 2024, question 4 ; 2025, question 18 ; CE1D 2026, question 22 pour la sélection ciblée des documents.
+- Banque historique, profils, progrès et Supabase/RLS préservés.
+- Rapport : `AUDIT_CONFORMITE_AFFIRMATIONS_FRANCAIS_V15.81.0.md`.
+
+## V15.80.0 — Audit transversal des dossiers informatifs français
+
+- Confrontation des deux dossiers documentaires aux cahiers et corrigés officiels CE1D français 2022–2026, avec pondération dégressive de 2026 vers 2022.
+- Correction d’une consigne incohérente avec son format et clarification de la compétence évaluée par une question de lecture de tableau.
+- Ajout d’une réponse construite de synthèse dans chaque dossier, avec barème analytique de 3 points et intégration à la correction IA existante.
+- Clarification de la différence entre l’arrivée à l’accueil à 9 h 52 et l’heure de présentation à 10 h 15 pour la visite guidée.
+- Identifiants historiques, autres matières, profils et progrès conservés ; aucune modification Supabase/RLS.
+- Rapport : `AUDIT_TRANSVERSAL_DOSSIERS_INFORMATIFS_FRANCAIS_V15.80.0.md`.
+
+## V15.79.0 — Audit transversal des récits de fiction français
+
+- Audit des deux récits, des 12 questions, des réponses attendues et des barèmes à partir des Socles et des épreuves officielles 2022–2026, avec pondération dégressive de 2026 vers 2022.
+- Reformulation de la question sur le narrateur dans « La lettre bleue » pour rendre la compétence plus accessible.
+- Précision de la question finale : elle évalue désormais la révision d’un jugement et la distinction entre indices et preuves, sans surévaluer la portée d’un indice isolé.
+- Barème ajusté pour distinguer deux éléments pertinents et non redondants.
+- Correction IA des réponses rédigées conservée ; aucune suppression de banque, aucune modification des profils/progrès et aucun changement Supabase/RLS.
+- Rapport : `AUDIT_TRANSVERSAL_RECITS_FICTION_FRANCAIS_V15.79.0.md`.
+
+## V15.78.0 — Deuxième récit de fiction : La lettre bleue
+
+- Ajout du récit original « La lettre bleue », raconté à la première personne, avec indices progressifs et révélation finale.
+- Six questions associées : indices et preuve, interprétation du comportement, cohérence narrative, point de vue, reconstruction chronologique et justification d'une révision de jugement.
+- Deux réponses rédigées notées sur 4 points chacune, avec barèmes analytiques, intégrées au flux de correction IA obligatoire existant.
+- Le générateur peut sélectionner ce récit parmi les supports longs de lecture ; les questions écrites conservent leur type.
+- Banque historique, profils et progrès conservés ; aucune opération Supabase/RLS.
+- Rapport : `AUDIT_DEUXIEME_RECIT_FICTION_V15.78.0.md`.
+
+## V15.77.0 — Récit de fiction long et questions d’interprétation
+
+- Ajout du récit original « Le casier 214 », conçu pour des élèves de 13–14 ans, avec un support narratif continu et six questions liées.
+- Les questions ciblent les éléments déclencheurs, les inférences fondées sur plusieurs indices, la fonction d’un indice dans la progression, le dénouement et l’évolution du personnage.
+- Une réponse rédigée longue est intégrée au dossier avec barème analytique de 4 points et correction IA obligatoire, selon le contrat existant des réponses écrites.
+- Le générateur de l’examen blanc français choisit désormais entre deux dossiers informatifs et un récit de fiction ; le support associé reste visible pendant les questions.
+- Les autres banques, les profils et les progrès sont conservés ; aucune opération Supabase/RLS.
+- Rapport : `AUDIT_RECIT_FICTION_FRANCAIS_V15.77.0.md`.
+
+## V15.76.0 — Deuxième dossier informatif français
+
+- Ajout d'un deuxième dossier original multi-documents : « Préparer une sortie à la réserve naturelle ».
+- Quatre supports : dépliant, horaires de transport, grille tarifaire et courriel du service éducatif.
+- Six questions liées : lecture d'horaires, calcul de durée, interprétation de tarifs, vérification de délais, repérage de conditions et synthèse pour choisir une organisation cohérente.
+- Le générateur choisit aléatoirement entre les deux dossiers documentaires ; chaque dossier comprend six questions liées à ses propres supports.
+- Règle de gratuité adulte explicitée pour éviter toute ambiguïté dans le calcul.
+- Banque existante, profils et progrès conservés ; aucune opération Supabase/RLS.
+- Rapport : `AUDIT_DEUXIEME_DOSSIER_INFORMATIF_FRANCAIS_V15.76.0.md`.
+
+## V15.75.0 — Refonte du dossier informatif français
+
+- Ajout d'un dossier documentaire original multi-sources « Une cour d’école plus verte » (4 documents, 6 questions de lecture et de croisement).
+- Le dossier reste visible pendant chacune de ses questions afin de permettre les retours aux sources.
+- Examen blanc français : bloc 2 restructuré avec 6 questions liées au dossier, 4 questions d'organisation/vocabulaire, 1 production écrite longue garantie et 9 questions de préparation non rédactionnelles.
+- Les 199 questions françaises existantes, les 9 activités dynamiques, les autres matières et les données de progression sont conservées.
+- Aucun changement Supabase/RLS et aucun appel API IA.
+- Rapport : `AUDIT_REFONTE_DOSSIER_INFORMATIF_FRANCAIS_V15.75.0.md`.
+
+## V15.74.0 — Audit approfondi du français
+
+- Audit statique des huit chapitres français : 199 questions dans `DATA.fr` et 9 activités injectées à l'exécution, soit 208 activités proposées.
+- Inventaire des formats, de la théorie, des productions écrites et des limites du suivi par compétence.
+- Diagnostic du générateur d'examen blanc français : lot dossier informatif non isolé, lot rédaction mélangeant QCM préparatoires et productions écrites, activités dynamiques absentes du pool et pondération des sessions 2022–2026 non appliquée.
+- Écoute : la lecture vocale repose sur la synthèse vocale du navigateur ; elle n'est pas encore standardisée par un fichier audio commun.
+- Aucune question, réponse, compétence, barème, donnée élève ou progression modifiée ; aucune migration Supabase et aucun appel API.
+- Rapport : `AUDIT_APPROFONDI_FRANCAIS_V15.74.0.md` ; script : `scripts/audit-french-depth-v15.74.0.py`.
+
+## V15.73.0 — Préparation de l'audit RLS Supabase
+
+- Ajout d'un script SQL strictement en lecture seule pour inventorier les tables publiques, activation RLS, politiques, privilèges, fonctions SECURITY DEFINER, droits EXECUTE et triggers.
+- Ajout d'une liste de contrôle des tables de données parent/élève et sociales attendues.
+- Les migrations historiques V6/V6.1/V8.0/V8.1 restent absentes du dossier : aucune certification RLS n'est revendiquée.
+- Rapport : `AUDIT_PREPARATION_RLS_V15.73.0.md` ; script de contrôle : `scripts/audit-rls-readiness-v15.73.0.py`.
+- Aucun accès au projet Supabase et aucun appel API ; aucun crédit consommé.
+
+## V15.72.0 — Audit sécurité des accès parent/élève
+
+- `student-access` : origine CORS limitée à `APP_ORIGIN` (défaut : origine GitHub Pages du projet), réponses `no-store`.
+- Les erreurs de lecture/écriture du verrouillage des PIN et de lecture du profil élève provoquent désormais un refus temporaire plutôt qu'une poursuite permissive.
+- Contrôles statiques du rôle parent, de l'appartenance familiale, de la séparation des comptes élève et de l'usage de la clé service_role côté serveur.
+- Limites documentées : migrations SQL RLS absentes du dossier, verrouillage des PIN non atomique, absence de tests sur Supabase réel.
+- Guide `SUPABASE_SETUP.md` complété avec le secret `APP_ORIGIN` et la commande de redéploiement.
+- Rapport : `AUDIT_SECURITE_ACCES_PARENT_ELEVE_V15.72.0.md` ; script : `scripts/audit-security-access-v15.72.0.py`.
+- Aucun appel OpenAI/Supabase ; aucun crédit API consommé.
+
+## V15.71.0 — Sauvegardes et restauration sécurisée
+
+- Export JSON version 3 avec profil actif identifié ; compatibilité maintenue avec les exports version 2.
+- Validation stricte du format, de l’application source, des champs de progression/usage et limite de fichier à 15 Mo.
+- Confirmation contextualisée avant remplacement, avertissement en cas de différence de profil et copie de sécurité automatique.
+- Ajout d’une action permettant de restaurer l’état précédent, avec contrôle de l’identité du profil.
+- Mise à jour du profil local actif et déclenchement de la synchronisation cloud lorsqu’elle est disponible.
+- Limites documentées : export du profil actif uniquement, brouillons d’examen non inclus, copie de secours locale, tests réels navigateur/Supabase encore requis.
+- Rapport : `AUDIT_SAUVEGARDES_RESTAURATION_V15.71.0.md` ; script : `scripts/audit-backup-restore-v15.71.0.py`.
+- Aucun appel API OpenAI/Supabase ; aucun crédit API consommé.
+
+## V15.70.0 — Synchronisation et restauration des progressions
+
+- Correction d'un risque d'écrasement : lors du chargement d'un profil cloud déjà connu, les données locales en attente ne sont plus remplacées sans examen.
+- Fusion du cache local et des données Supabase uniquement sur correspondance exacte de l'identifiant UUID de l'élève ; aucun rapprochement par nom.
+- Dédoublonnage des tentatives renforcé : identifiant d'essai prioritaire, sinon prise en compte des réponses et de la nature examen/entraînement.
+- Récupération des données locales correspondantes réécrite dans `student_progress` pour les sessions élève et parent.
+- Audit ciblé de synchronisation et de restauration ; conflits simultanés entre appareils et validation RLS réelle restent à tester sur un projet Supabase de test.
+- Rapport : `AUDIT_SYNCHRONISATION_RESTAURATION_V15.70.0.md` ; script : `scripts/audit-sync-recovery-v15.70.0.py`.
+- Aucun appel API OpenAI/Supabase ; aucun crédit API consommé.
+
+## V15.69.0 — Fiabilité de la passation et reprise des examens
+
+- Sauvegarde du brouillon d’examen lors du passage de l’application en arrière-plan et à l’événement `pagehide`.
+- Validation structurelle du brouillon avant reprise : matière, index, réponses, rubriques et scores IA doivent correspondre à la taille de l’examen.
+- Conservation explicite de l’état de pause et sauvegarde après les transitions automatiques de fin de bloc.
+- Garde-fous conservés : confirmation avant remplacement/sortie, arrêt du chronomètre à la sortie volontaire, suppression du brouillon à la remise, correction IA obligatoire pour les réponses construites.
+- Audit ciblé : 22/22 contrôles statiques réussis. Pas de test navigateur réel ni d’appel API OpenAI/Supabase.
+- Rapport : `AUDIT_PASSATION_EXAMENS_V15.69.0.md` ; script : `scripts/audit-exam-session-v15.69.0.py`.
+
+## V15.68.0 — Audit des examens blancs et du générateur
+
+- Audit des quatre banques et des générateurs d’examens longs ; contrôle de l’éligibilité, des identifiants, des livrets, des durées et des consignes calculatrice.
+- Simulation de 100 examens longs de mathématiques avec les fonctions JavaScript de production : 41 questions uniques, cinq questions Nombres au livret 1, calculatrice interdite au livret 1 et autorisée aux livrets 2 et 3.
+- Vérification de la répartition pondérée des quatre domaines et de l’absence de doublons de modèles sur les 100 simulations. Les écarts aux poids cibles sont documentés, sans masquer les effets de granularité des barèmes.
+- Aucun changement des questions, barèmes, règles de correction IA ou données élèves : l’audit n’a pas révélé de défaut justifiant une modification du générateur.
+- Rapport : `AUDIT_EXAMENS_BLANC_GENERATEUR_V15.68.0.md` ; script : `scripts/audit-exam-generators-v15.68.0.py`.
+- Aucun appel API OpenAI/Supabase ; aucun crédit API consommé.
+
+## V15.67.0 — Tableaux de bord, graphiques et rapports cohérents
+
+- Harmonisation des moyennes par matière de l’accueil élève avec le calcul global : points obtenus / points possibles, sur les réponses d’entraînement enregistrées.
+- Graphique d’évolution recentré sur les réponses individuelles d’entraînement ; les examens blancs ne sont plus mélangés à cette série.
+- Répartition des types d’exercices limitée aux activités d’entraînement, sans double comptage des champs `questionTypes` et `answers`.
+- Rapport PDF de progression et bilan hebdomadaire alignés sur les réponses individuelles et les moyennes pondérées ; les examens blancs sont comptés à part.
+- Les anciennes tentatives sans détail de réponses restent conservées comme unités historiques de substitution ; aucune donnée élève n’est supprimée.
+- Aucune modification de la banque, des examens blancs, des barèmes ou du correcteur IA. Aucun appel API OpenAI/Supabase.
+- Rapport : `AUDIT_TABLEAUX_BORD_STATISTIQUES_V15.67.0.md` ; script : `scripts/audit-dashboards-statistics-v15.67.0.py`.
+
+## V15.66.0 — Réussites et compétences : cohérence transversale
+
+- Audit des badges, de la maîtrise par compétence et des tableaux de bord élève/parent dans les quatre matières.
+- Correction du compteur et de la moyenne de l’accueil élève : une réponse enregistrée = une unité-question ; moyenne pondérée par les points obtenus / possibles.
+- Même harmonisation dans le tableau de bord parent et les moyennes par matière.
+- Le badge de progression compare désormais les réponses individuelles plutôt que des tentatives de tailles variables.
+- Seuils de maîtrise, diversité de questions, validation humaine, correction IA et séparation des examens blancs conservés.
+- Aucune donnée élève, banque de questions, examen blanc ou barème n’a été modifié. Aucun appel API OpenAI/Supabase.
+- Rapport : `AUDIT_TRANSVERSAL_REUSSITES_COMPETENCES_V15.66.0.md` ; script : `scripts/audit-transversal-achievements-v15.66.0.py`.
+
+## V15.65.0 — Probabilités et expériences aléatoires
+
+- Audit du chapitre probabilités : 19 questions identifiées dans la banque ; revue des notions d'issues, événements, équiprobabilité, dénombrement et calcul.
+- Ajout d'un atelier autonome de quatre situations : sac de jetons, dé équilibré, fréquence expérimentale et deux lancers successifs.
+- Corrigés adultes, distinctions explicites entre probabilité théorique et fréquence observée, barème indicatif de 18 points.
+- Atelier non noté ; banque, examens blancs, réussites et correction IA inchangés.
+- Aucun appel API OpenAI ou Supabase ; contrôles statiques uniquement.
+- Rapport : `AUDIT_PROBABILITES_EXPERIENCES_ALEATOIRES_V15.65.0.md` ; script : `scripts/audit-probabilities-v15.65.0.py`.
+
+## V15.62.0 — Nombres, calculs et priorités opératoires
+
+- Audit transversal du calcul : priorités opératoires, nombres relatifs, opérations décimales, estimation et problèmes à étapes.
+- Ajout d’un atelier autonome de cinq situations avec corrigés adultes repliés et barème indicatif de 18 points.
+- La calculatrice est explicitement autorisée pour les situations de calcul décimal contextualisé et non nécessaire pour les exercices de raisonnement mental ciblés.
+- Atelier non noté : aucune modification de la banque, des examens blancs, des points, des réussites ou du correcteur IA.
+- Aucun appel API OpenAI ou Supabase ; validation statique uniquement.
+- Rapport : `AUDIT_NOMBRES_CALCULS_PRIORITES_V15.62.0.md` ; script : `scripts/audit-numbers-calculations-v15.62.0.py`.
+
+## V15.61.0 – Fractions et nombres rationnels
+
+- Audit du chapitre Fractions : 24 questions ; couverture déjà présente des équivalences, opérations, fractions d’une quantité, décimaux et pourcentages.
+- Signalement de la répétition exacte entre `fractions-q013` et `fractions-q016` (3/4 de 28), sans suppression ni modification d’identifiant.
+- Nouvel atelier autonome de quatre problèmes de transfert : comparaison sur droite graduée, somme et complément, fraction d’une quantité restante, fractions et pourcentages.
+- Corrigés adultes repliés, barème indicatif de 16 points ; atelier non noté et sans appel IA. Banque, examens blancs et réussites inchangés.
+- Rapport : `AUDIT_FRACTIONS_NOMBRES_RATIONNELS_V15.61.0.md`.
+
+## V15.60.0 — Grandeurs, mesures et problèmes à étapes
+
+- Audit transversal de la banque : les calculs directs d’aire et de périmètre restent présents, tandis que les situations contextualisées et les conversions d’unités doivent être travaillées dans des démarches plus intégrées.
+- Ajout d’un atelier autonome de cinq situations : bordure et aire composée avec marge de carreaux, conversions d’aires et volumes, durée avec arrêt, vitesse moyenne et cuve avec capacité restante.
+- Corrigés adultes séparés, critères indicatifs totalisant 17 points ; calculatrice explicitement autorisée ou non selon la tâche.
+- Atelier non noté : aucune modification des questions, examens blancs, points, réussites ou correction IA.
+- Aucun appel API OpenAI ou Supabase.
+- Rapport : `AUDIT_GRANDEURS_MESURES_V15.60.0.md` ; script : `scripts/audit-quantities-measures-v15.60.0.py`.
+
+## V15.59.0 — Solides et géométrie dans l’espace
+
+- Audit du chapitre Solides : 34 questions existantes ; repérage de la forte présence du volume direct de pavés et de la couverture plus limitée des vues orthogonales et patrons.
+- Nouveau support complémentaire : prisme triangulaire, solide composé, vues orthogonales et patron latéral du cylindre.
+- Corrigé adulte séparé, barème indicatif de 16 points et rappels sur les unités d’aire et de volume.
+- Activités hors banque notée et hors examens blancs ; aucun changement des questions, barèmes, réussites ou correction IA.
+- Rapport : `AUDIT_SOLIDES_GEOMETRIE_ESPACE_V15.59.0.md` ; script : `scripts/audit-solids-space-v15.59.0.py`.
+- Aucun appel API OpenAI/Supabase ; contrôles statiques uniquement.
+
+## V15.57.0 — Constructions géométriques et propriétés des figures
+
+- Audit des différences entre reconnaissance, visualisation interactive sur grille et construction instrumentée à l’échelle.
+- Nouveau support A4 dédié à la médiatrice, la bissectrice, au triangle isocèle et aux propriétés du parallélogramme, avec corrigé adulte et barèmes indicatifs.
+- Clarification : l’atelier interactif reste schématique et ne vérifie pas la précision d’un tracé papier. Les constructions papier nécessitent une correction humaine.
+- Aucun changement des questions, barèmes, examens blancs, réussites ou correction IA.
+- Rapport : `AUDIT_CONSTRUCTIONS_GEOMETRIQUES_V15.57.0.md`.
+- Aucun appel API OpenAI/Supabase ; contrôles statiques uniquement.
+
+## V15.56.0 — Renforcement des échelles et de la similitude
+
+- Retrouvé et clarifié les quatre exercices d'échelle/agrandissement/réduction déjà présents depuis V15.19.0 : ils étaient `practice-only`, donc absents du vivier d'examens blancs.
+- Ajouté quatre exercices rédigés complémentaires : itinéraire à l'échelle, comparaison de deux plans, agrandissement et périmètre, jardin représenté sur plan.
+- Les huit exercices ciblés restent `practice-only` ; aucun changement au générateur ni à la pondération officielle des examens blancs.
+- Banque mathématique : 285 questions ; banque totale : 862 questions.
+- Rapport : `AUDIT_ECHELLES_SIMILITUDE_V15.56.0.md` ; matrice : `MATRICE_ECHELLES_SIMILITUDE_V15.56.0.csv` ; script : `scripts/audit-scale-similarity-v15.56.0.py`.
+- Contrôle qualité ajusté au nouveau nombre de questions mathématiques.
+
+## V15.55.0 — Audit de couverture des compétences et formats mathématiques
+
+- Analyse qualitative des questionnaires officiels de mathématiques 2022–2026, pondérée par récence (40/30/15/10/5).
+- Matrice de couverture par chapitre et matrice détaillée des 25 compétences internes ajoutées dans `validation/`.
+- Correction de trois métadonnées Socles manquantes : deux questions d’indicateurs statistiques et une question fréquence/probabilité ; les trois restent `practice-only`.
+- Vérification du vivier éligible par domaine officiel et des sous-compétences à faible diversité.
+- Aucun énoncé, corrigé, barème, score de réussite ou mécanisme de sélection n’a été modifié.
+- Audit : `AUDIT_COUVERTURE_COMPETENCES_MATHS_V15.55.0.md` ; script : `scripts/audit-math-coverage-v15.55.0.py`.
+
 # Changelog
 ## V15.54.0 — Revue approfondie des défis de transfert mathématiques
 
@@ -704,3 +1255,37 @@
 - Ajout d’une méthode d’analyse d’expérience dans la théorie « Digestion et absorption ».
 - 23 activités conservées ; identifiant `corps-var07` préservé.
 - Aucun changement aux autres matières, chapitres ou données Supabase.
+
+
+## V15.63.0 — Algèbre et mise en équation
+
+- Ajout d'un atelier autonome de quatre situations : expression littérale et substitution, équation à inconnue contextualisée, nombres consécutifs, comparaison de deux tarifs.
+- Corrigés adultes détaillés et barème indicatif total de 18 points.
+- Lien ajouté au chapitre Algèbre ; atelier explicitement non noté et sans incidence sur les examens blancs, les réussites ou le correcteur IA.
+- Mise à jour du pied de page, `VERSION.txt`, `manifest.webmanifest` et cache du service worker.
+- Aucun changement de la banque de questions ni des barèmes des examens.
+
+
+## V15.64.0 — Statistiques et traitement de données
+- Ajout d'un atelier autonome de quatre situations : tableau d'effectifs/fréquences, moyenne-médiane-étendue, lecture d'un diagramme avec échelle, interprétation critique et limites de généralisation.
+- Diagramme en bâtons vectoriel intégré et corrigés adultes détaillés ; barème indicatif total de 18 points.
+- Lien ajouté au chapitre Traitement de données ; version, pied de page, manifeste et cache hors ligne actualisés.
+- Aucun changement des questions de la banque, des examens blancs, des barèmes ou du correcteur IA.
+
+
+## 16.23.0 — 2026-12-07
+
+- Confrontation du français au CE1D 2023 à partir du questionnaire et du guide officiel.
+- Ajout de q046 : texte argumentatif destiné au site de l’école, pour convaincre les élèves de lire davantage, avec trois arguments développés/illustrés et minimum 180 mots. Rubrique interne de 15 points.
+- q046 intégré au vivier des tâches longues sans modifier la priorité des formats 2026/2025.
+- Audit documenté de la divergence entre les 180 mots demandés dans le questionnaire et le seuil de sanction de 120 mots indiqué dans le guide.
+- Aucun profil, historique de progression, barème existant, seuil, badge, configuration OpenAI ou paramètre Supabase/RLS modifié. Pas de test E2E, d’appel réel OpenAI/Supabase ni de validation enseignante.
+- Rapport : `AUDIT_CONFRONTATION_DETAILLEE_FRANCAIS_2023_V16.23.0.md` ; matrice : `MATRICE_CONFRONTATION_FRANCAIS_2023_V16.23.0.csv`.
+
+## 16.22.0 — 2026-12-07
+### Français — confrontation à l’épreuve officielle 2024
+- Ajout d’une tâche longue originale de courriel argumentatif à la direction sur un choix entre deux projets écologiques.
+- Exigences explicites : trois arguments développés et/ou illustrés, 180 mots minimum, registre et conventions du courriel.
+- Grille interne de 15 points ; distinction explicite avec le barème officiel de 35 points.
+- Ajout au pool de tâches longues du générateur, sans remplacer ni repondérer les formats 2025–2026.
+- Ajout du rapport et de la matrice de confrontation 2024.

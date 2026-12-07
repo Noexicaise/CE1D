@@ -1,0 +1,6 @@
+﻿Type historique;Format;Traitement;Limite
+Ancien;tableau plat d’identifiants;Attribution par matière via les banques et dossiers français;Identifiants inconnus non classables
+Nouveau examen mono-matière;objet avec subject + idsBySubject;Consultation par matière;Conserve les deux sessions récentes pertinentes
+Nouvel examen mixte;objet avec idsBySubject;Chaque matière récupère uniquement ses questions;Une session mixte compte comme une session pour chaque matière représentée
+Examen sciences long;tableaux de deux sessions sciences;Réutilisation prioritaire des questions plus anciennes;Fallback inchangé si vivier insuffisant
+Autres formats longs;identifiants des deux sessions de la matière;Évite les répétitions inter-sessions de même matière;Réutilisation possible si vivier insuffisant

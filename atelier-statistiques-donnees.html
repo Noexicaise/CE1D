@@ -1,0 +1,42 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Atelier – Statistiques et traitement de données</title><style>
+:root{font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:#202b3c;background:#f4f6fa}body{max-width:920px;margin:auto;padding:24px;line-height:1.55}header,.task,.key{background:white;border:1px solid #dce3ed;border-radius:14px;padding:20px;margin:16px 0}h1,h2{line-height:1.2}h1{font-size:1.8rem}.tag{color:#315e9e;font-weight:700}.task h2{margin-top:0}.work{height:80px;border-bottom:1px dashed #9aa8bb;margin:12px 0}.key{background:#f9fbff}.key summary{cursor:pointer;font-weight:700}.points{font-size:.9rem;color:#59677a}table{border-collapse:collapse;width:100%;margin:12px 0}td,th{border:1px solid #cbd5e1;padding:8px;text-align:center}footer{color:#59677a;font-size:.85rem;margin:28px 0}
+</style></head><body>
+<header><p class="tag">CAP-CE1D 2027 · ENTRAÎNEMENT COMPLÉMENTAIRE</p><h1>Statistiques et traitement de données</h1>
+<p>Lis les données avant de calculer. Identifie les effectifs, les fréquences, les indicateurs et ce qu'ils permettent réellement de conclure.</p>
+<p><strong>Calculatrice :</strong> autorisée pour les calculs de moyenne et de fréquence ; elle ne remplace pas l'explication ni la lecture correcte des données.</p>
+<p><strong>Barème indicatif :</strong> 18 points. Atelier non noté, sans incidence sur les réussites et les examens blancs.</p></header>
+
+<section class="task"><p class="tag">1 · Lire un tableau — 4 points</p><h2>Comment les élèves viennent-ils à l'école ?</h2>
+<table><tr><th>Transport</th><th>Marche</th><th>Vélo</th><th>Bus</th><th>Voiture</th></tr><tr><th>Effectif</th><td>8</td><td>12</td><td>15</td><td>5</td></tr></table>
+<ol><li>Calcule l'effectif total.</li><li>Quelle est la fréquence des élèves qui viennent à vélo ? Donne-la en fraction puis en pourcentage.</li><li>Combien d'élèves ne viennent ni à pied ni à vélo ?</li><li>Peut-on affirmer que la majorité vient en bus ? Justifie avec un calcul.</li></ol><div class="work"></div>
+<details class="key"><summary>Corrigé adulte et critères</summary>
+<p>Effectif total : 8 + 12 + 15 + 5 = <strong>40</strong>.</p><p>Vélo : 12/40 = 3/10 = <strong>30 %</strong>.</p><p>Ni marche ni vélo : 15 + 5 = <strong>20 élèves</strong>.</p><p>Bus : 15/40 = 37,5 %, inférieur à 50 %. Ce n'est pas la majorité.</p>
+<p class="points">Barème : total 1 pt ; fréquence 1 pt ; effectif 1 pt ; conclusion justifiée 1 pt.</p></details></section>
+
+<section class="task"><p class="tag">2 · Moyenne, médiane et étendue — 5 points</p><h2>Les temps d'un parcours</h2>
+<p>Sept élèves réalisent un parcours en : 12 min ; 15 min ; 11 min ; 18 min ; 15 min ; 14 min ; 20 min.</p>
+<ol><li>Range les temps dans l'ordre croissant.</li><li>Calcule la moyenne.</li><li>Détermine la médiane et l'étendue.</li><li>Explique ce que la médiane indique ici.</li></ol><div class="work"></div>
+<details class="key"><summary>Corrigé adulte et critères</summary>
+<p>Ordre croissant : 11 ; 12 ; 14 ; 15 ; 15 ; 18 ; 20.</p><p>Somme = 105 ; moyenne = 105 ÷ 7 = <strong>15 min</strong>.</p><p>Médiane = valeur centrale, la 4e : <strong>15 min</strong>. Étendue = 20 − 11 = <strong>9 min</strong>.</p><p>La moitié des temps est inférieure ou égale à 15 min et l'autre moitié supérieure ou égale à 15 min.</p>
+<p class="points">Barème : classement 1 pt ; moyenne 1 pt ; médiane 1 pt ; étendue 1 pt ; interprétation 1 pt.</p></details></section>
+
+<section class="task"><p class="tag">3 · Lire un graphique avec son échelle — 4 points</p><h2>Livres empruntés</h2>
+<p>Un diagramme en bâtons indique les emprunts suivants : lundi 10 livres, mardi 15, mercredi 5, jeudi 20.</p>
+<svg viewBox="0 0 560 270" role="img" aria-label="Diagramme en bâtons des livres empruntés" style="width:100%;max-width:560px;height:auto;background:#fff">
+<line x1="58" y1="220" x2="530" y2="220" stroke="#334155" stroke-width="2"/><line x1="58" y1="25" x2="58" y2="220" stroke="#334155" stroke-width="2"/>
+{''.join(f'<line x1="58" y1="{220-v*8}" x2="530" y2="{220-v*8}" stroke="#cbd5e1"/><text x="48" y="{224-v*8}" text-anchor="end" font-size="12" fill="#334155">{v}</text>' for v in range(0,26,5))}
+{''.join(f'<rect x="{95+i*105}" y="{220-v*8}" width="48" height="{v*8}" fill="#6b8fc5"/><text x="{119+i*105}" y="242" text-anchor="middle" font-size="13" fill="#334155">{day}</text>' for i,(day,v) in enumerate([("Lun",10),("Mar",15),("Mer",5),("Jeu",20)]))}
+<text x="290" y="265" text-anchor="middle" font-size="12" fill="#334155">Jour</text><text x="15" y="18" font-size="12" fill="#334155">Livres</text></svg>
+<ol><li>Quel jour le plus grand nombre de livres a-t-il été emprunté ?</li><li>Combien de livres ont été empruntés au total ?</li><li>Calcule la moyenne quotidienne.</li><li>Pourquoi faut-il lire les graduations de l'axe vertical avant de lire les hauteurs des bâtons ?</li></ol><div class="work"></div>
+<details class="key"><summary>Corrigé adulte et critères</summary>
+<p>Maximum le jeudi : 20 livres. Total : 10 + 15 + 5 + 20 = <strong>50 livres</strong>. Moyenne : 50 ÷ 4 = <strong>12,5 livres par jour</strong>.</p><p>L'échelle donne la correspondance entre hauteur et nombre de livres ; sans elle, la hauteur visuelle ne donne pas une valeur exacte.</p>
+<p class="points">Barème : jour 1 pt ; total 1 pt ; moyenne 1 pt ; rôle de l'échelle 1 pt.</p></details></section>
+
+<section class="task"><p class="tag">4 · Interpréter avec prudence — 5 points</p><h2>Une enquête sur les déplacements</h2>
+<p>Dans une école, 60 élèves répondent à une enquête. 24 déclarent venir à vélo, 18 en bus, 12 à pied et 6 en voiture.</p>
+<ol><li>Calcule le pourcentage d'élèves venant à vélo.</li><li>Quel angle faudrait-il pour représenter la catégorie vélo dans un diagramme circulaire ?</li><li>Un élève affirme : « La plupart des élèves viennent à vélo ». Cette conclusion est-elle correcte ?</li><li>Peut-on conclure que les mêmes proportions s'appliquent à toutes les écoles de Belgique ? Explique.</li></ol><div class="work"></div>
+<details class="key"><summary>Corrigé adulte et critères</summary>
+<p>Vélo : 24/60 = 0,4 = <strong>40 %</strong>.</p><p>Angle : 40 % de 360° = 0,4 × 360 = <strong>144°</strong>.</p><p>Non, 24 élèves sur 60 représentent 40 %, donc moins de la moitié.</p><p>Non : l'enquête porte uniquement sur 60 élèves de cette école. Sans échantillon représentatif plus large, on ne peut pas généraliser à toutes les écoles.</p>
+<p class="points">Barème : pourcentage 1 pt ; angle 1 pt ; réfutation 1 pt ; limite de généralisation 2 pts.</p></details></section>
+
+<footer>Cap-CE1D 2027 · Atelier complémentaire · V15.64.0 · Corrigés destinés à l'adulte accompagnant.</footer></body></html>

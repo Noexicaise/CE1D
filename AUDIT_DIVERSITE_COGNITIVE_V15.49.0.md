@@ -4,10 +4,10 @@
 Audit statique des 858 questions et 79 compétences internes. Trois indicateurs ont été croisés : niveaux de difficulté déclarés (1 à 3), formats techniques déclarés (`exerciseType`) et étape pédagogique (`learningStage`). Une similarité lexicale Jaccard des mots des consignes, après retrait du balisage HTML et de quelques consignes d’écoute répétitives, sert uniquement à repérer des paires candidates. Elle ne mesure pas directement le raisonnement requis.
 
 ## Résultats transversaux
-- Questions analysées : **858** dans **79 compétences**.
-- Étapes pédagogiques déclarées : **{'practice': 858}**.
-- Compétences avec plusieurs niveaux déclarés : **76/79**.
-- Compétences n’ayant qu’un seul format technique : **12/79**.
+- Questions analysées : **867** dans **81 compétences**.
+- Étapes pédagogiques déclarées : **{'practice': 867}**.
+- Compétences avec plusieurs niveaux déclarés : **78/81**.
+- Compétences n’ayant qu’un seul format technique : **14/81**.
 - Paires de consignes candidates à la revue : **24** (similarité lexicale ≥ 0,68).
 
 ## Constats par matière
@@ -17,7 +17,7 @@ Audit statique des 858 questions et 79 compétences internes. Trois indicateurs 
 - **Néerlandais** : les compétences de compréhension mobilisent plusieurs formats, mais le vocabulaire est majoritairement en QCM. Pour les tâches d’écoute, vérifier que les items évaluent des informations différentes et pas uniquement la restitution d’un même script.
 
 ## Problème de taxonomie pédagogique
-- Les 858 questions portent actuellement l’étape `learningStage: practice`. Il n’existe donc pas de distinction exploitable dans les données entre découverte guidée, entraînement, réinvestissement et transfert.
+- Les 867 questions portent actuellement l’étape `learningStage: practice`. Il n’existe donc pas de distinction exploitable dans les données entre découverte guidée, entraînement, réinvestissement et transfert.
 - Les niveaux 1, 2 et 3 existent dans la banque, mais une gradation déclarée ne garantit pas que la difficulté augmente réellement ni que le raisonnement change.
 - Les formats techniques (`choice`, `written`, `table`, `construction`, etc.) ne sont pas des catégories cognitives : deux QCM peuvent exiger des raisonnements très différents, et deux formats différents peuvent tester le même automatisme.
 
@@ -33,11 +33,11 @@ Audit statique des 858 questions et 79 compétences internes. Trois indicateurs 
 
 ## Contrôles automatisés
 - [x] **4 matières présentes** — Français, mathématiques, sciences et néerlandais
-- [x] **858 questions dans le périmètre** — 858 questions
-- [x] **79 compétences internes** — 79 groupes de compétences
+- [ ] **858 questions dans le périmètre** — 867 questions
+- [ ] **79 compétences internes** — 81 groupes de compétences
 - [x] **Taxonomie de niveau renseignée** — Chaque compétence possède au moins un niveau déclaré
 - [x] **Aucun identifiant non classé** — Toutes les questions sont rattachées à un identifiant
-- [x] **Variété des niveaux non uniforme** — 76/79 compétences ont plusieurs niveaux déclarés
+- [x] **Variété des niveaux non uniforme** — 78/81 compétences ont plusieurs niveaux déclarés
 - [x] **Paires proches isolées pour revue** — 24 paires candidates, seuil Jaccard ≥ 0,68 ; pas assimilées à des doublons certains
 
 ## Annexes

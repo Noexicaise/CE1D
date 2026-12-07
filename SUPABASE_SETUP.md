@@ -221,3 +221,15 @@ Les limites d’utilisation et la facturation sont désormais celles du compte O
 ## V15.11.0 — Générateur d’examen blanc de mathématiques
 
 Cette version modifie uniquement la sélection et la présentation des questions de l’examen blanc long de mathématiques dans l’application. Aucun changement de schéma Supabase ni redéploiement de fonction Edge n’est requis pour cette évolution. Les changements IA de la V15.10.0 restent ceux à déployer séparément si cela n’a pas encore été fait.
+
+## V15.72.0 — Origine autorisée de l'accès élève
+
+La fonction `student-access` limite désormais les requêtes navigateur à l'origine de l'application. Définis explicitement le secret Supabase :
+
+```bash
+supabase secrets set APP_ORIGIN="https://noexicaise.github.io"
+supabase functions deploy student-access --no-verify-jwt
+```
+
+Indique uniquement l'origine (schéma + hôte), sans `/CE1D/` ni barre oblique finale. La valeur par défaut du code correspond à l'origine GitHub Pages documentée. Le contrôle CORS n'est pas un substitut à l'authentification ou aux politiques RLS.
+

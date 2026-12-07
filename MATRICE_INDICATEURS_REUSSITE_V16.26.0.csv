@@ -1,0 +1,84 @@
+﻿matiere,chapitre,competence_id,competence,questions_distinctes,minimum_requis,statut
+Français,lecture,fr_lecture_inferer,Inférer et interpréter les informations implicites,10,2,Couverture disponible
+Français,lecture,fr_lecture_justifier,Justifier une interprétation à partir d’indices,4,2,Couverture disponible
+Français,lecture,fr_lecture_coherence,Comprendre la cohérence et l’organisation du récit,9,2,Couverture disponible
+Français,lecture,fr_lecture_prelever,Prélever et organiser les informations explicites,6,2,Couverture disponible
+Français,lecture,fr_lecture_documents,Analyser et croiser des documents,6,2,Couverture disponible
+Français,grammaire,fr_grammaire,Grammaire et syntaxe,23,2,Couverture disponible
+Français,conjugaison,fr_conj_accords,Appliquer les accords dans le groupe nominal et avec le verbe,8,2,Couverture disponible
+Français,conjugaison,fr_conj_formes,Conjuguer les verbes et construire les formes verbales,9,2,Couverture disponible
+Français,conjugaison,fr_conj_temps,Comprendre les valeurs des temps et organiser la chronologie,6,2,Couverture disponible
+Français,orthographe,fr_orthographe,Orthographe et lexique,23,2,Couverture disponible
+Français,redaction,fr_redaction_cohesion,Assurer la cohésion par les connecteurs et les reprises,6,2,Couverture disponible
+Français,redaction,fr_redaction_organiser,Planifier et organiser la progression du texte,10,2,Couverture disponible
+Français,redaction,fr_redaction_reviser,"Relire, corriger et améliorer un texte",4,2,Couverture disponible
+Français,redaction,fr_redaction_adapter,"Adapter son texte à l’intention, au destinataire et au genre",7,2,Couverture disponible
+Français,redaction,fr_redaction_developper,Développer et organiser les idées dans une production écrite,11,2,Couverture disponible
+Français,redaction,fr_redaction_planifier,Planifier et organiser un texte,2,2,Fragile (2 questions)
+Français,redaction,fr_redaction_coherer,Assurer la cohérence et la cohésion du texte,2,2,Fragile (2 questions)
+Français,redaction,fr_redaction_narrer,Produire une suite narrative cohérente,3,2,Couverture disponible
+Français,redaction,fr_redaction_argumenter,Défendre une thèse par une argumentation structurée,2,2,Fragile (2 questions)
+Français,ecoute,fr_ecoute_global,"Comprendre le sujet, l’intention et le point de vue",5,2,Couverture disponible
+Français,ecoute,fr_ecoute_prelever,Prélever et organiser les informations explicites,15,2,Couverture disponible
+Français,ecoute,fr_ecoute_strategie,Organiser l’écoute et reformuler les informations,5,2,Couverture disponible
+Français,ecoute,fr_ecoute_inferer,Inférer et interpréter un message oral,5,2,Couverture disponible
+Français,organisation,fr_organisation_structurer,Identifier la structure et le genre du texte,5,2,Couverture disponible
+Français,organisation,fr_organisation_liens,Comprendre les relations logiques et temporelles,6,2,Couverture disponible
+Français,organisation,fr_organisation_cohesion,Assurer la cohésion et la progression du texte,4,2,Couverture disponible
+Français,vocabulaire,fr_vocabulaire_sens,Comprendre le sens et les nuances des mots en contexte,6,2,Couverture disponible
+Français,vocabulaire,fr_vocabulaire_formation,Comprendre la formation des mots et utiliser les outils lexicaux,4,2,Couverture disponible
+Français,vocabulaire,fr_vocabulaire_intention,"Analyser la valeur des mots, le registre et l’intention de l’auteur",5,2,Couverture disponible
+Mathématiques,nombres,math_nombres_relatifs,Nombres négatifs et relatifs,9,2,Couverture disponible
+Mathématiques,nombres,math_numeration,Numération et propriétés des nombres,10,2,Couverture disponible
+Mathématiques,nombres,math_divisibilite,"Multiples, diviseurs et divisibilité",5,2,Couverture disponible
+Mathématiques,calcul,math_calcul_relatifs,Calculs avec les nombres relatifs,10,2,Couverture disponible
+Mathématiques,calcul,math_calcul_operations,Opérations et priorités opératoires,15,2,Couverture disponible
+Mathématiques,algebre,math_algebre_expressions,Analyser une erreur de signe dans un développement,22,2,Couverture disponible
+Mathématiques,algebre,math_algebre_equations,Traduire un énoncé en équation et résoudre,6,2,Couverture disponible
+Mathématiques,geometrie,math_geometrie_angles,Utiliser les propriétés des angles et des droites parallèles,27,2,Couverture disponible
+Mathématiques,geometrie,math_geometrie_figures,Propriétés des figures géométriques,15,2,Couverture disponible
+Mathématiques,geometrie,math_geometrie_transformations_reperage,"Transformations, symétries et repérage",9,2,Couverture disponible
+Mathématiques,solides,math_solides_reconnaissance,Reconnaître et décrire les solides,21,2,Couverture disponible
+Mathématiques,solides,math_solides_representations,"Vues, patrons et représentations",8,2,Couverture disponible
+Mathématiques,solides,math_solides_mesures,Volumes et conversions,5,2,Couverture disponible
+Mathématiques,proportion,math_grandeurs_conversions,Grandeurs et conversions,14,2,Couverture disponible
+Mathématiques,proportion,math_grandeurs_proportion,Distinguer une situation proportionnelle d’une situation non proportionnelle,16,2,Couverture disponible
+Mathématiques,proportion,math_grandeurs_echelles,Représenter une figure à l’échelle et vérifier le rapport des périmètres,5,2,Couverture disponible
+Mathématiques,proportion,math_grandeurs_agrandissements,Comprendre les effets d’un agrandissement sur les longueurs et les périmètres,3,2,Couverture disponible
+Mathématiques,fractions,math_fractions_comprendre,"Relier fractions, nombres décimaux et pourcentages",20,2,Couverture disponible
+Mathématiques,fractions,math_fractions_calculer,Calculer une fraction d’une quantité,4,2,Couverture disponible
+Mathématiques,donnees,math_stats_lire,Interpréter et justifier une conclusion à partir de données,24,2,Couverture disponible
+Mathématiques,donnees,math_stats_indicateurs,Calculer et interpréter des indicateurs statistiques,10,2,Couverture disponible
+Mathématiques,donnees,math_stats_representer,Lire et interpréter des graphiques,6,2,Couverture disponible
+Mathématiques,probabilites,math_prob_hasard,Interpréter une expérience aléatoire et une fréquence observée,11,2,Couverture disponible
+Mathématiques,probabilites,math_prob_calculs,Dénombrer les issues et calculer des probabilités,6,2,Couverture disponible
+Mathématiques,probabilites,math_prob_evenement,Événement contraire,4,2,Couverture disponible
+Sciences,demarche,sci_dem_protocole,Concevoir une investigation et un protocole,9,2,Couverture disponible
+Sciences,demarche,sci_dem_analyse,Analyser les résultats et conclure,6,2,Couverture disponible
+Sciences,demarche,sci_dem_mesure,Mesurer et représenter des résultats,8,2,Couverture disponible
+Sciences,vivant,sci_vivant_organismes,Décrire les êtres vivants et leurs fonctions,9,2,Couverture disponible
+Sciences,vivant,sci_vivant_ecosystemes,Expliquer les relations dans les écosystèmes,9,2,Couverture disponible
+Sciences,vivant,sci_vivant_adaptation,"Étudier la reproduction, la classification et l’adaptation",6,2,Couverture disponible
+Sciences,matiere,sci_matiere_etats,Décrire les états et les changements d’état,8,2,Couverture disponible
+Sciences,matiere,sci_matiere_melanges,Caractériser et séparer les mélanges,11,2,Couverture disponible
+Sciences,matiere,sci_matiere_transformations,Identifier les transformations et les propriétés des matériaux,4,2,Couverture disponible
+Sciences,energie,sci_energie_electricite,Comprendre l’électricité et les formes d’énergie,14,2,Couverture disponible
+Sciences,energie,sci_energie_chaleur,Expliquer les transferts thermiques et l’isolation,4,2,Couverture disponible
+Sciences,energie,sci_energie_forces,"Étudier les forces, le mouvement et la pression",5,2,Couverture disponible
+Sciences,corps,sci_corps_digestif,"Expliquer la digestion, l’absorption et la nutrition",8,2,Couverture disponible
+Sciences,corps,sci_corps_respiration,Expliquer la respiration et la circulation sanguine,8,2,Couverture disponible
+Sciences,corps,sci_corps_sante,Relier les systèmes du corps et les comportements de santé,7,2,Couverture disponible
+Sciences,air-eau-sol,sci_air-eau-sol,"Air, eau et sol",12,2,Couverture disponible
+Sciences,environnement,sci_environnement,Environnement et durabilité,12,2,Couverture disponible
+Sciences,histoire,sci_histoire,Histoire de la vie et des sciences,12,2,Couverture disponible
+Néerlandais,present,nl_present,Verbes au présent,15,2,Couverture disponible
+Néerlandais,woordenschat,nl_woordenschat,Vocabulaire,15,2,Couverture disponible
+Néerlandais,zinsbouw,nl_zinsbouw,Construction de phrase,15,2,Couverture disponible
+Néerlandais,lezen,nl_lezen,Compréhension écrite,15,2,Couverture disponible
+Néerlandais,schrijven,nl_schrijven,Expression écrite,15,2,Couverture disponible
+Néerlandais,luisteren,nl_luisteren,Compréhension à l’audition,30,2,Couverture disponible
+Néerlandais,lezen-a2,nl_lezen_docs,Comprendre des documents et prélever les informations,15,2,Couverture disponible
+Néerlandais,lezen-a2,nl_lezen_vocab,Comprendre le vocabulaire et les repères fonctionnels,21,2,Couverture disponible
+Néerlandais,schrijven-a2,nl_schrijven-a2,schrijven-a2,30,2,Couverture disponible
+Néerlandais,spreken,nl_spreken,Expression orale sans interaction,25,2,Couverture disponible
+Néerlandais,interactie,nl_interactie,Expression orale en interaction,30,2,Couverture disponible

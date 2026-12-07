@@ -46,13 +46,20 @@ Deno.serve(async (req) => {
     const rubric = Array.isArray(body.rubric) ? body.rubric.slice(0, 12).map((r: any, i: number) => {
       const criterion = String(r.criterion || "").slice(0, 300);
       const slug = criterion.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 60);
-      return { criterion_id: String(r.criterion_id || r.criterionId || r.id || `criterion-${i + 1}-${slug}`).slice(0, 120), criterion, points: Math.max(0, Number(r.points) || 0) };
+      return { criterion_id: String(r.criterion_id || r.criterionId || r.id || `criterion-${i + 1}-${slug}`).slice(0, 120), criterion, points: Number(r.points) };
     }) : [];
     const chapter = String(body.chapter || "Production écrite").slice(0, 120), subject = String(body.subject || "").slice(0, 80), expectedAnswer = String(body.expectedAnswer || "").slice(0, 5000), explanation = String(body.explanation || "").slice(0, 5000);
     if (!prompt.trim() || !answer.trim()) return json({ error: "La consigne et le texte sont nécessaires." }, 400);
     if (mode === "writing" && answer.length < 20) return json({ error: "Le texte est trop court pour une correction utile." }, 400);
     if (mode === "rubric" && answer.length < 3) return json({ error: "La réponse est trop courte pour être analysée." }, 400);
     if (mode === "rubric" && rubric.length === 0) return json({ error: "Aucun critère de correction n’est disponible pour cet exercice." }, 400);
+    if (mode === "rubric") {
+      const criterionIds = rubric.map((r: any) => r.criterion_id);
+      if (new Set(criterionIds).size !== criterionIds.length) return json({ error: "La grille contient des identifiants de critères dupliqués." }, 400);
+      if (rubric.some((r: any) => !Number.isFinite(r.points) || r.points < 0)) return json({ error: "La grille contient un maximum de points invalide." }, 400);
+      const rubricTotal = rubric.reduce((sum: number, r: any) => sum + r.points, 0);
+      if (Math.abs(rubricTotal - points) > 0.001) return json({ error: "Le total des critères ne correspond pas au maximum de la question." }, 400);
+    }
     // Aucun quota applicatif : les appels sont contrôlés par les limites et la facturation du compte OpenAI.
     const languageInstruction = language === "nl"
       ? "Évalue une production en NÉERLANDAIS au niveau CE1D A2-. Rédige le retour pédagogique en FRANÇAIS, mais conserve les exemples corrigés en néerlandais. Accepte les erreurs élémentaires si le message reste compréhensible. La phrase simple est la référence. N'exige pas un niveau supérieur à A2-."
@@ -65,7 +72,10 @@ Deno.serve(async (req) => {
 - Accepte les formulations, exemples et interprétations différents du corrigé dès lors qu'ils répondent à la consigne et sont soutenus par les informations disponibles. Le corrigé est indicatif, pas une formulation obligatoire.
 - Une longueur demandée dans la consigne ne constitue pas, à elle seule, un critère de notation. N'attribue ni bonus ni pénalité pour le nombre de mots si le barème ne contient pas de critère explicite sur ce point.
 - Pour chaque critère, évalue uniquement les éléments qui lui correspondent. Une faiblesse générale ne doit pas être répercutée automatiquement dans plusieurs critères.
-- Si un critère est formulé de manière globale (par exemple « langue correcte »), reste proportionné : ne transforme pas cette formulation en une liste de pénalités cumulatives non annoncées.`
+- Si un critère est formulé de manière globale (par exemple « langue correcte »), reste proportionné : ne transforme pas cette formulation en une liste de pénalités cumulatives non annoncées.
+- Pour une tâche de sélection de document, distingue le choix de la source et sa justification selon les critères du barème. Une justification est correcte si elle décrit fidèlement le type d'information réellement contenu dans le document ; n'exige pas une reprise mot à mot du corrigé.
+- Pour une tâche de conformité, vérifie séparément le classement de chaque affirmation et la précision de sa rectification. Une rectification qui rétablit le fait exact avec une formulation équivalente doit être acceptée ; une simple négation sans information corrective ne suffit pas lorsque le critère demande une rectification précise.
+- Pour une synthèse documentaire, accepte une mise en relation pertinente des faits même si l'élève ne cite pas les numéros de documents, sauf si la consigne ou un critère exige explicitement ces références.`
       : "";
     const system = mode === "rubric"
       ? `Tu es un assistant pédagogique prudent pour un élève de 12 à 14 ans en Fédération Wallonie-Bruxelles. ${languageInstruction}

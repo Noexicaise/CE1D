@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Atelier – Algèbre et mise en équation</title>
+<style>
+:root{font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:#202b3c;background:#f4f6fa}
+body{max-width:920px;margin:auto;padding:24px;line-height:1.55}
+header,.task,.key{background:white;border:1px solid #dce3ed;border-radius:14px;padding:20px;margin:16px 0}
+h1,h2{line-height:1.2}h1{font-size:1.8rem}.tag{color:#315e9e;font-weight:700}
+.task h2{margin-top:0}.work{height:78px;border-bottom:1px dashed #9aa8bb;margin:12px 0}
+.key{background:#f9fbff}.key summary{cursor:pointer;font-weight:700}
+.points{font-size:.9rem;color:#59677a}.formula{font-family:Georgia,serif;background:#eef3fa;padding:10px;border-radius:8px}
+footer{color:#59677a;font-size:.85rem;margin:28px 0}
+</style></head><body>
+<header><p class="tag">CAP-CE1D 2027 · ENTRAÎNEMENT COMPLÉMENTAIRE</p>
+<h1>Algèbre et mise en équation</h1>
+<p>Quatre situations pour apprendre à choisir une inconnue, traduire un énoncé, résoudre une équation et vérifier que la réponse a du sens. Écris les étapes : une réponse numérique seule ne montre pas le raisonnement.</p>
+<p><strong>Calculatrice :</strong> non nécessaire. Elle peut servir à vérifier les opérations, mais ne remplace ni la mise en équation ni la vérification.</p>
+<p><strong>Barème indicatif :</strong> 18 points. Atelier d’entraînement non noté, sans incidence sur les réussites, les points de l’élève ou les examens blancs.</p></header>
+
+<section class="task"><p class="tag">1 · Traduire un énoncé — 4 points</p><h2>Un abonnement à la piscine</h2>
+<p>Une piscine demande une carte annuelle de 18 € puis 5 € par entrée.</p>
+<ol><li>On note <em>n</em> le nombre d’entrées. Écris une expression donnant le prix total <em>P</em>.</li>
+<li>Calcule le prix pour 7 entrées.</li><li>Explique ce que représentent le nombre 18 et le coefficient 5 dans ton expression.</li></ol>
+<div class="work"></div>
+<details class="key"><summary>Corrigé adulte et critères</summary>
+<p><strong>1.</strong> P = 18 + 5n. La partie fixe est 18 € et chaque entrée ajoute 5 €.</p>
+<p><strong>2.</strong> P = 18 + 5 × 7 = 18 + 35 = <strong>53 €</strong>.</p>
+<p><strong>3.</strong> 18 représente la carte annuelle, 5 le prix d'une entrée.</p>
+<p class="points">Barème : expression correcte 2 pts ; substitution et calcul 1 pt ; interprétation des deux termes 1 pt.</p></details></section>
+
+<section class="task"><p class="tag">2 · Résoudre une équation — 5 points</p><h2>Des places pour un spectacle</h2>
+<p>Un groupe achète 14 places. Une place adulte coûte 9 € et une place jeune coûte 6 €. Le groupe paie 102 €.</p>
+<ol><li>Choisis une inconnue et précise ce qu'elle représente.</li><li>Écris une équation correspondant à la situation.</li><li>Résous l'équation et donne le nombre de places adultes et jeunes.</li><li>Vérifie les deux informations de l'énoncé.</li></ol>
+<div class="work"></div>
+<details class="key"><summary>Corrigé adulte et critères</summary>
+<p>Soit <em>x</em> le nombre de places adultes. Le nombre de places jeunes est donc 14 − x.</p>
+<p class="formula">9x + 6(14 − x) = 102</p>
+<p>9x + 84 − 6x = 102 ; 3x = 18 ; <strong>x = 6</strong>. Il y a donc 14 − 6 = <strong>8 places jeunes</strong>.</p>
+<p>Vérification : 6 + 8 = 14 et 6 × 9 + 8 × 6 = 54 + 48 = 102 €.</p>
+<p class="points">Barème : inconnue et interprétation 1 pt ; équation 1 pt ; transformations 1 pt ; solution contextualisée 1 pt ; double vérification 1 pt.</p></details></section>
+
+<section class="task"><p class="tag">3 · Modéliser une relation — 4 points</p><h2>Deux nombres consécutifs</h2>
+<p>La somme de deux entiers consécutifs vaut 57.</p>
+<ol><li>Note <em>x</em> le plus petit des deux nombres. Écris le nombre suivant en fonction de <em>x</em>.</li><li>Construis puis résous une équation.</li><li>Donne les deux nombres et vérifie leur somme.</li></ol>
+<div class="work"></div>
+<details class="key"><summary>Corrigé adulte et critères</summary>
+<p>Le nombre suivant est x + 1. L'équation est x + (x + 1) = 57.</p>
+<p>2x + 1 = 57 ; 2x = 56 ; <strong>x = 28</strong>. Les deux nombres sont <strong>28 et 29</strong>.</p>
+<p>Vérification : 28 + 29 = 57. Ils sont bien consécutifs.</p>
+<p class="points">Barème : expression du suivant 1 pt ; équation 1 pt ; résolution 1 pt ; réponse et vérification 1 pt.</p></details></section>
+
+<section class="task"><p class="tag">4 · Interpréter et contrôler — 5 points</p><h2>Une formule de location</h2>
+<p>Deux loueurs proposent des tarifs pour une journée :</p>
+<ul><li>Loueur A : 12 € de frais fixes, puis 4 € par heure.</li><li>Loueur B : 6 € de frais fixes, puis 5 € par heure.</li></ul>
+<ol><li>Écris les expressions A(h) et B(h), où <em>h</em> est le nombre d'heures.</li><li>Pour combien d'heures les deux tarifs sont-ils égaux ? Résous l'équation.</li><li>Calcule les deux prix pour 8 heures et indique le tarif le moins cher.</li><li>Explique pourquoi l'égalité des deux expressions est utile pour comparer les offres.</li></ol>
+<div class="work"></div>
+<details class="key"><summary>Corrigé adulte et critères</summary>
+<p>A(h) = 12 + 4h et B(h) = 6 + 5h.</p>
+<p>Égalité : 12 + 4h = 6 + 5h, donc 6 = h. Les tarifs sont égaux pour <strong>6 heures</strong> (36 €).</p>
+<p>Pour 8 heures : A(8) = 12 + 32 = <strong>44 €</strong> ; B(8) = 6 + 40 = <strong>46 €</strong>. Le loueur A est moins cher de 2 €.</p>
+<p>L'équation repère le seuil de durée où les deux prix coïncident ; au-delà, il faut comparer les expressions ou les prix calculés.</p>
+<p class="points">Barème : deux expressions 1 pt ; équation 1 pt ; résolution et interprétation 1 pt ; calculs pour 8 h 1 pt ; conclusion argumentée 1 pt.</p></details></section>
+
+<footer>Cap-CE1D 2027 · Atelier complémentaire · V15.63.0 · Corrigés destinés à l'adulte accompagnant.</footer>
+</body></html>

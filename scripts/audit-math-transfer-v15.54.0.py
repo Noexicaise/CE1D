@@ -25,7 +25,7 @@ check('Données : moyenne 55 et médiane 48', sum([42,48,48,82])/4==55 and sorte
 check('Probabilités : gain moyen 2 points et valeur 1 €', (4/10*2+3/10*4+3/10*0)==2 and 2*.5==1)
 check('Interface affiche la consigne calculatrice par défi', 'Calculatrice :</strong> ${escapeHtml(a.calculatorNote' in s)
 check('Défis hors notation', 'Cette correction sert à t’auto-vérifier. Elle ne constitue pas une note' in s and 'addPoints' not in s[s.index('function mathTransferPanelHTML'):s.index('function bindMathLearningRoute')])
-check('Version footer et manifeste cohérents', 'Version <strong>15.54.0</strong>' in s and '"version": "15.54.0"' in (ROOT/'manifest.webmanifest').read_text())
+check('Version footer et manifeste cohérents', 'Version <strong>15.58.0</strong>' in s and '"version": "15.58.0"' in (ROOT/'manifest.webmanifest').read_text())
 for label,ok in checks: print(('PASS' if ok else 'FAIL')+' — '+label)
 print(f'BILAN : {sum(ok for _,ok in checks)}/{len(checks)} contrôles réussis')
 sys.exit(0 if all(ok for _,ok in checks) else 1)

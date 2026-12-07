@@ -1,0 +1,35 @@
+﻿question_id,chapitre,qualification,notion_verifiee,decision_ou_action
+geometrie-q031,Géométrie,Couvert mais précision nécessaire,Diagonales d’un parallélogramme et caractérisation du losange,Ajout de la section 8 : propriétés des diagonales.
+geometrie-q033,Géométrie,Couvert mais précision nécessaire,Propriétés du losange et distinction avec le rectangle,Ajout de la section 8.
+geometrie-q034,Géométrie,Couvert mais précision nécessaire,Parallélogramme à diagonales égales : rectangle,Ajout de la section 8.
+geometrie-q036,Géométrie,Couvert mais précision nécessaire,Carré = rectangle et losange,Ajout de la section 8 et rappel des conditions.
+geometrie-q038,Géométrie,Couvert mais méthode à expliciter,Construction d’un rectangle dans un repère,Ajout de la section 9 : coordonnées et construction.
+geometrie-q039,Géométrie,Couvert mais précision nécessaire,Diagonales d’un parallélogramme,Ajout de la section 8.
+math-geometrie-multi-001,Géométrie,Couvert dans une autre matière,Aire d’un rectangle et décomposition d’une bordure intérieure,La méthode relève aussi de Grandeurs ; lien transversal à garder sans dupliquer la leçon.
+math-geo-construct-001,Géométrie,Couvert mais méthode à expliciter,Repérage et construction de quadrilatères,Ajout de la section 9.
+math-geo-construct-002,Géométrie,Couvert mais méthode à expliciter,Symétrie axiale et coordonnées,Ajout de la section 9.
+math-geo-construct-003,Géométrie,Enrichissement / vigilance,Triangle en coordonnées et distance 3-4-5,La correction mobilise une reconnaissance pythagoricienne ; garder l’extension clairement identifiée et vérifier son statut CE1D avant de la rendre exigible.
+math-geometrie-justif-001,Géométrie,Couvert mais précision nécessaire,Contre-exemple rectangle non carré,Ajout de la section 8 et rappel des propriétés distinctives.
+math-geometrie-paralleles-001,Géométrie,Lacune de théorie confirmée,Angles alternes-internes et angles supplémentaires,Ajout de la section 10 avec méthode de justification.
+proportion-q022,Grandeurs,Correspondance thématique déjà couverte,Tableau de proportionnalité,La théorie couvre la méthode ; alias taxonomique/nommage à harmoniser lors de la prochaine normalisation.
+math-proportion-multi-001,Grandeurs,Lacune de théorie confirmée,Partage proportionnel,Ajout de la section 10.
+math-grandeurs-justif-001,Grandeurs,Couvert mais précision nécessaire,Pourcentages successifs appliqués à des bases différentes,Ajout de la section 7.
+math-grandeurs-offres-001,Grandeurs,Couvert mais méthode à expliciter,Comparaison d’offres et réductions successives,Ajout de la section 7.
+math-echelle-carte-001,Grandeurs,Théorie trop concise,Échelle carte vers distance réelle,Ajout de la section 8 avec conversions.
+math-echelle-distance-002,Grandeurs,Théorie trop concise,Distance réelle vers mesure sur plan,Ajout de la section 8.
+math-agrandissement-aire-001,Grandeurs,Lacune de théorie confirmée,Effet du rapport sur les aires,Ajout de la section 9 : facteur au carré.
+math-reduction-perimetre-aire-001,Grandeurs,Lacune de théorie confirmée,Effet d’une réduction sur périmètre et aire,Ajout de la section 9.
+math-proportion-recette-001,Grandeurs,Couvert mais exemple à expliciter,Proportionnalité directe dans une recette,Ajout de la section 10.
+math-proportion-taxi-001,Grandeurs,Lacune de théorie confirmée,Non-proportionnalité avec forfait fixe,Ajout de la section 10.
+math-echelle-itineraire-003,Grandeurs,Théorie trop concise,Addition de tronçons puis conversion par échelle,Ajout de la section 8.
+math-echelle-comparer-plans-004,Grandeurs,Lacune de théorie confirmée,Détermination d’une échelle par comparaison,Ajout de la section 8.
+math-agrandissement-perimetre-002,Grandeurs,Couvert mais précision nécessaire,Périmètre multiplié par le rapport linéaire,Ajout de la section 9.
+math-reduction-echelle-plan-002,Grandeurs,Couvert mais précision nécessaire,Échelle et rapport des périmètres,Ajout de la section 8.
+algebre-q015,Algèbre,Couvert mais taxonomie incomplète,Résolution d’équations du premier degré,Rattachement explicite de la section 5 aux thèmes équations.
+algebre-q019,Algèbre,Couvert mais taxonomie incomplète,Résolution d’équations,Rattachement explicite de la section 5.
+algebre-q021-v2,Algèbre,Couvert mais méthode à expliciter,Modélisation par équation,Rattachement de la section 6 et ajout d’une démarche complète en section 8.
+algebre-q022,Algèbre,Couvert mais méthode à expliciter,Traduction d’un énoncé géométrique en équation,Rattachement de la section 6 et ajout d’une démarche complète en section 8.
+math-algebre-multi-001,Algèbre,Couvert mais lien à expliciter,Expression littérale et équation,Ajout de thèmes de liaison à la section 5.
+math-algebre-parentheses-001,Algèbre,Lacune de théorie confirmée,Équation avec parenthèses,Ajout de la section 7.
+math-algebre-erreur-signe-001,Algèbre,Couvert mais précision nécessaire,Signe moins et distributivité,Ajout de la section 7 avec piège de signe.
+math-algebre-modelisation-001,Algèbre,Couvert mais méthode à expliciter,"Modélisation, résolution et vérification",Ajout de la section 8.

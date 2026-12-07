@@ -1,0 +1,9 @@
+﻿ID;Famille;Niveau;Éligibilité examen;Focalisation
+math-echelle-carte-001;Échelle numérique;Application;practice-only;Distance carte → réel
+math-echelle-distance-002;Échelle numérique;Approfondissement;practice-only;Distance réelle → plan
+math-echelle-itineraire-003;Échelle numérique;Application;practice-only;Addition de tronçons puis conversion
+math-echelle-comparer-plans-004;Échelle numérique;Approfondissement;practice-only;Retrouver une échelle inconnue
+math-reduction-echelle-plan-002;Échelle et périmètre;Approfondissement;practice-only;Plan à l'échelle et contrôle du périmètre
+math-agrandissement-aire-001;Agrandissement et aire;Approfondissement;practice-only;Effet du rapport sur l'aire
+math-agrandissement-perimetre-002;Agrandissement et périmètre;Application;practice-only;Effet du rapport sur le périmètre
+math-reduction-perimetre-aire-001;Réduction, périmètre et aire;Approfondissement;practice-only;Effet du rapport sur périmètre et aire

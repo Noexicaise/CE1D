@@ -1,0 +1,36 @@
+﻿matiere;chapitre;titre;questions;sections_theorie;mots_theorie_et_guidage;taxonomies_section_manquantes;objectifs;competences;introduction;exemple_guide;erreur_frequente;methode;verification;duree
+Français;lecture;Comprendre un récit et un dossier documentaire;35;5;637;0;True;True;True;True;True;True;True;True
+Français;grammaire;Grammaire, classes et fonctions;23;7;1031;1;True;True;True;True;True;True;True;True
+Français;conjugaison;Conjugaison, accords et système des temps;23;7;978;1;True;True;True;True;True;True;True;True
+Français;orthographe;Orthographe grammaticale, lexicale et ponctuation;23;6;763;0;True;True;True;True;True;True;True;True
+Français;redaction;Produire un texte : raconter, informer et argumenter;38;5;636;0;True;True;True;True;True;True;True;True
+Français;ecoute;Compréhension à l’écoute;30;5;510;0;True;True;True;True;True;True;True;True
+Français;organisation;Organisation et cohérence des textes;15;5;549;0;True;True;True;True;True;True;True;True
+Français;vocabulaire;Vocabulaire, lexique et intention des textes;15;5;561;0;True;True;True;True;True;True;True;True
+Mathématiques;nombres;Nombres, numération et divisibilité;24;5;673;0;True;True;True;True;True;True;True;True
+Mathématiques;calcul;Calcul numérique et priorités opératoires;25;5;592;0;True;True;True;True;True;True;True;True
+Mathématiques;algebre;Calcul littéral et équations;28;5;583;0;True;True;True;True;True;True;True;True
+Mathématiques;geometrie;Géométrie plane et transformations;51;5;648;0;True;True;True;True;True;True;True;True
+Mathématiques;solides;Solides, vues, patrons et volumes;34;5;823;0;True;True;True;True;True;True;True;True
+Mathématiques;proportion;Grandeurs, mesures et proportionnalité;38;5;635;0;True;True;True;True;True;True;True;True
+Mathématiques;fractions;Fractions et nombres rationnels;24;6;546;0;True;True;True;True;True;True;True;True
+Mathématiques;donnees;Statistiques et traitement de données;40;5;720;0;True;True;True;True;True;True;True;True
+Mathématiques;probabilites;Probabilités et expériences aléatoires;21;5;569;0;True;True;True;True;True;True;True;True
+Sciences;demarche;La démarche scientifique;23;6;500;1;True;True;True;True;True;True;True;True
+Sciences;vivant;Le vivant et les besoins des êtres vivants;24;6;605;1;True;True;True;True;True;True;True;True
+Sciences;matiere;Matière, mélanges et transformations;23;6;1412;1;True;True;True;True;True;True;True;True
+Sciences;energie;Énergie, chaleur et électricité;23;9;1489;0;True;True;True;True;True;True;True;True
+Sciences;corps;Corps humain et santé;23;7;1027;2;True;True;True;True;True;True;True;True
+Sciences;air-eau-sol;L’air, l’eau et le sol;12;7;741;2;True;True;True;True;True;True;True;True
+Sciences;environnement;Les êtres humains et l’environnement;12;6;825;1;True;True;True;True;True;True;True;True
+Sciences;histoire;Histoire de la vie et des sciences;12;6;589;1;True;True;True;True;True;True;True;True
+Néerlandais;present;Werkwoorden in de tegenwoordige tijd;15;5;503;1;True;True;True;True;True;True;True;True
+Néerlandais;woordenschat;Woordenschat – dagelijks leven;15;5;475;1;True;True;True;True;True;True;True;True
+Néerlandais;zinsbouw;Zinsbouw en ontkenning;15;5;509;1;True;True;True;True;True;True;True;True
+Néerlandais;lezen;Tekstbegrip – comprendre un texte;15;5;456;1;True;True;True;True;True;True;True;True
+Néerlandais;schrijven;Schrijven – phrases et documents simples;15;5;454;1;True;True;True;True;True;True;True;True
+Néerlandais;luisteren;Luisteren – comprendre un message oral;30;5;406;1;True;True;True;True;True;True;True;True
+Néerlandais;lezen-a2;Lezen – textes et documents du quotidien;36;5;409;1;True;True;True;True;True;True;True;True
+Néerlandais;schrijven-a2;Schrijven – messages et textes courts;30;5;421;1;True;True;True;True;True;True;True;True
+Néerlandais;spreken;Spreken – présenter et décrire;25;5;442;1;True;True;True;True;True;True;True;True
+Néerlandais;interactie;Interactie – dialoguer et réagir;30;5;460;1;True;True;True;True;True;True;True;True

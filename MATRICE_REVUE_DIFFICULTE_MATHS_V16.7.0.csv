@@ -1,0 +1,286 @@
+﻿chapitre,chapter_id,question_id,niveau,niveau_taxonomie,type,points,longueur_consigne,signaux_revue,consigne
+"Nombres, numération et divisibilité",nombres,nombres-q001,1,1,choice,1,31,,Quel est le plus grand nombre ?
+"Nombres, numération et divisibilité",nombres,nombres-q002,1,1,choice,1,21,,"Complète : 4,08 … 4,8"
+"Nombres, numération et divisibilité",nombres,nombres-q003,2,2,choice,1,43,,"Quel est l’encadrement à l’unité de −2,35 ?"
+"Nombres, numération et divisibilité",nombres,nombres-q004,1,1,choice,1,36,,Quel est l’ordre croissant correct ?
+"Nombres, numération et divisibilité",nombres,nombres-q005,2,2,choice,1,25,,"Encadre 7,263 au dixième."
+"Nombres, numération et divisibilité",nombres,nombres-q006,1,1,choice,1,33,,Quelle affirmation est correcte ?
+"Nombres, numération et divisibilité",nombres,nombres-q007,1,1,choice,1,39,,Quel nombre est compris entre −1 et 0 ?
+"Nombres, numération et divisibilité",nombres,nombres-q008,2,2,choice,1,45,,"Encadre −5,76 entre deux entiers consécutifs."
+"Nombres, numération et divisibilité",nombres,nombres-q009,1,1,choice,1,35,,"Quelle écriture est égale à 3,050 ?"
+"Nombres, numération et divisibilité",nombres,nombres-q010,2,2,choice,1,47,,"Quel est le chiffre des centièmes dans 18,374 ?"
+"Nombres, numération et divisibilité",nombres,nombres-q011,2,2,choice,1,47,,"Parmi ces nombres, lequel est divisible par 3 ?"
+"Nombres, numération et divisibilité",nombres,nombres-q012,3,3,choice,1,67,niveau3_qcm_concis,Quel est le plus petit multiple strictement positif de 8 et de 12 ?
+"Nombres, numération et divisibilité",nombres,nombres-q013,2,2,numeric,2,49,,Écris le nombre entier qui suit immédiatement −8.
+"Nombres, numération et divisibilité",nombres,nombres-q014,2,2,multi,2,77,,Quels nombres sont divisibles par 3 ? Sélectionne toutes les bonnes réponses.
+"Nombres, numération et divisibilité",nombres,nombres-q015,2,2,text,2,66,,"Écris tous les diviseurs positifs de 12, séparés par des virgules."
+"Nombres, numération et divisibilité",nombres,nombres-q016,2,2,numeric,1,83,,"Une randonnée mesure 18,75 km. Après 6,8 km parcourus, quelle distance reste-t-il ?"
+"Nombres, numération et divisibilité",nombres,nombres-q017,2,2,text,1,109,,"Range ces nombres dans l'ordre croissant : −2,4 ; 0,7 ; −2,04 ; 0. Écris-les séparés par des points-virgules."
+"Nombres, numération et divisibilité",nombres,nombres-q018,1,1,choice,1,129,,Un nombre entier est divisible par 3 si la somme de ses chiffres est divisible par 3. Lequel de ces nombres est divisible par 3 ?
+"Nombres, numération et divisibilité",nombres,nombres-q019,2,2,text,2,57,,Écris 84 sous la forme d’un produit de facteurs premiers.
+"Nombres, numération et divisibilité",nombres,nombres-q021,1,1,numeric,1,153,,Un nombre est divisible par 3 si la somme de ses chiffres est divisible par 3. Le nombre 4 572 est-il divisible par 3 ? Réponds 1 pour oui et 0 pour non.
+"Nombres, numération et divisibilité",nombres,nombres-q021-v2,3,3,written,3,334,,"Une association prépare des sachets identiques. Elle dispose de 84 crayons et de 126 gommes. Elle veut utiliser tout le matériel, sans reste, en réalisant le plus grand nombre possible de sachets identiques. Combien de sachets peut-elle préparer ? Combien de crayons et de gommes y aura-t-il dans chaque sachet ? Explique ta démarche."
+"Nombres, numération et divisibilité",nombres,nombres-q022,3,3,written,3,239,,"Un club achète 8 ballons à 17,50 € chacun et 12 chasubles à 6,25 € chacune. Il reçoit une réduction de 15 € sur le total. Le club dispose d’un budget de 220 €. Calcule le montant payé et indique si le budget est respecté. Écris les étapes."
+"Nombres, numération et divisibilité",nombres,math-nombres-multi-001,2,2,written,5,234,,Une association commande 18 boîtes contenant chacune 24 crayons. Elle souhaite ensuite répartir tous les crayons équitablement entre 9 classes. Combien de crayons chaque classe recevra-t-elle ? Présente les étapes de ton raisonnement.
+"Nombres, numération et divisibilité",nombres,math-nombres-justif-001,3,3,written,2,195,,"Un élève affirme : « Tout multiple de 6 est aussi un multiple de 3. » Explique pourquoi cette affirmation est vraie en utilisant la définition d’un multiple, puis donne un exemple qui l’illustre."
+Calcul numérique et priorités opératoires,calcul,calcul-q001,1,1,choice,1,18,,Calcule : −7 + 12.
+Calcul numérique et priorités opératoires,calcul,calcul-q002,1,1,choice,1,17,,Calcule : −6 − 9.
+Calcul numérique et priorités opératoires,calcul,calcul-q003,1,1,choice,1,22,,Calcule : (−4) × (−7).
+Calcul numérique et priorités opératoires,calcul,calcul-q004,1,1,choice,1,20,,Calcule : 48 ÷ (−6).
+Calcul numérique et priorités opératoires,calcul,calcul-q005,2,2,choice,1,20,,Calcule : 3 + 4 × 5.
+Calcul numérique et priorités opératoires,calcul,calcul-q006,1,1,choice,1,22,,Calcule : (3 + 4) × 5.
+Calcul numérique et priorités opératoires,calcul,calcul-q007,2,2,choice,1,27,,Calcule : 18 − 2 × (3 + 4).
+Calcul numérique et priorités opératoires,calcul,calcul-q008,1,1,choice,1,20,,"Calcule : 2,4 × 0,5."
+Calcul numérique et priorités opératoires,calcul,calcul-q009,2,2,choice,1,20,,"Calcule : 7,2 ÷ 0,3."
+Calcul numérique et priorités opératoires,calcul,calcul-q010,2,2,choice,1,18,,Calcule : 2³ × 2².
+Calcul numérique et priorités opératoires,calcul,calcul-q011,2,2,choice,1,21,,Calcule : 5² − 3 × 4.
+Calcul numérique et priorités opératoires,calcul,calcul-q012,2,2,choice,1,58,,"Quelle estimation est la plus pertinente pour 19,8 × 4,9 ?"
+Calcul numérique et priorités opératoires,calcul,calcul-q013,2,2,numeric,2,48,,Calcule en respectant les priorités : 6 + 4 × 3.
+Calcul numérique et priorités opératoires,calcul,calcul-q014,2,2,multi,2,126,,Dans quelles expressions la multiplication doit-elle être effectuée avant l’addition ? Sélectionne les expressions concernées.
+Calcul numérique et priorités opératoires,calcul,calcul-q015,2,2,text,1,41,,Calcule : −7 + 12 − 9. Écris le résultat.
+Calcul numérique et priorités opératoires,calcul,calcul-q016,2,2,numeric,2,63,,Calcule en respectant les priorités : 18 − 3 × (4 + 2) + 8 ÷ 2.
+Calcul numérique et priorités opératoires,calcul,calcul-q017,2,2,numeric,2,117,,Une association achète 8 lots de 12 cahiers et reçoit encore 15 cahiers. Combien de cahiers possède-t-elle au total ?
+Calcul numérique et priorités opératoires,calcul,calcul-q018,1,1,choice,1,65,,Quel calcul correspond à « soustraire 5 au produit de 7 par 4 » ?
+Calcul numérique et priorités opératoires,calcul,calcul-q019,2,2,table,2,82,,Complète les étapes du calcul 5 + 3 × (8 − 2). Respecte les priorités opératoires.
+Calcul numérique et priorités opératoires,calcul,calcul-q020,2,2,numeric,2,55,,Calcule en respectant les priorités : 18 − 3 × (4 + 2).
+Calcul numérique et priorités opératoires,calcul,calcul-q022,3,3,justification,2,122,,Un élève affirme que 24 ÷ 6 × 2 = 2 car il a effectué la multiplication avant la division. Explique brièvement son erreur.
+Calcul numérique et priorités opératoires,calcul,calcul-q022-v2,3,3,written,3,301,,"Pour une sortie, 3 cars transportent chacun 48 élèves. À la dernière minute, 17 élèves annulent. Les élèves présents sont répartis équitablement entre 5 groupes. Combien d’élèves peut-on placer dans chaque groupe et combien d’élèves restent-ils ? Écris les calculs dans l’ordre et vérifie le résultat."
+Calcul numérique et priorités opératoires,calcul,calcul-q023,3,3,written,3,206,,"Une randonnée comporte trois étapes de 7,8 km, 12,45 km et 9,6 km. Le groupe a déjà parcouru 18,7 km. Quelle distance lui reste-t-il à parcourir ? Donne le calcul et explique comment tu vérifies la réponse."
+Calcul numérique et priorités opératoires,calcul,math-calcul-multi-001,3,3,written,6,293,,"Pour une sortie, 4 cars transportent chacun 52 élèves. Chaque élève paie 7 € et l’école reçoit une aide de 180 €. Le coût total de la sortie est de 1 420 €. Calcule la somme qui reste après le paiement du coût total avec les participations des élèves et l’aide. Écris les calculs dans l’ordre."
+Calcul numérique et priorités opératoires,calcul,math-nombres-livret1-steps-001,2,2,written,2,96,,Calcule sans calculatrice : 48 ÷ 6 + 3 × 5. Écris les étapes de ton calcul et donne le résultat.
+Calcul littéral et équations,algebre,algebre-q001,1,1,choice,1,47,,"Si A=3x+5, quelle est la valeur de A pour x=2 ?"
+Calcul littéral et équations,algebre,algebre-q002,1,1,choice,1,17,,Réduis : 4x + 3x.
+Calcul littéral et équations,algebre,algebre-q003,2,2,choice,1,25,,Réduis : 5a − 2 + 3a + 7.
+Calcul littéral et équations,algebre,algebre-q004,1,1,choice,1,19,,Développe : 3(x+4).
+Calcul littéral et équations,algebre,algebre-q005,2,2,choice,1,21,,Développe : −2(3x−5).
+Calcul littéral et équations,algebre,algebre-q006,2,2,choice,1,18,,Factorise : 6x+18.
+Calcul littéral et équations,algebre,algebre-q007,1,1,choice,1,16,,Résous : x+7=19.
+Calcul littéral et équations,algebre,algebre-q008,1,1,choice,1,15,,Résous : 3x=21.
+Calcul littéral et équations,algebre,algebre-q009,2,2,choice,1,17,,Résous : 5x−4=16.
+Calcul littéral et équations,algebre,algebre-q010,2,2,choice,1,19,,Résous : 3x+2=x+10.
+Calcul littéral et équations,algebre,algebre-q011,2,2,choice,1,93,,"Quelle expression traduit « prendre le double d’un nombre, puis diminuer le résultat de 5 » ?"
+Calcul littéral et équations,algebre,algebre-q012,3,3,choice,1,89,niveau3_qcm_concis,Un rectangle a une largeur x et une longueur x+3. Quelle expression donne son périmètre ?
+Calcul littéral et équations,algebre,algebre-q013,2,2,numeric,2,60,,Résous l’équation : 3x + 5 = 20. Quelle est la valeur de x ?
+Calcul littéral et équations,algebre,algebre-q014,2,2,multi,2,90,,Quelles expressions sont équivalentes à 3(x + 2) ? Sélectionne toutes les bonnes réponses.
+Calcul littéral et équations,algebre,algebre-q015,1,1,text,1,37,,Résous 5x = 35. Donne la valeur de x.
+Calcul littéral et équations,algebre,algebre-q016,2,2,numeric,2,52,,Résous l'équation 5x − 7 = 28. Donne la valeur de x.
+Calcul littéral et équations,algebre,algebre-q017,2,2,numeric,2,34,,"Pour x = −2, calcule 3x² − 4x + 1."
+Calcul littéral et équations,algebre,algebre-q018,3,3,text,1,80,,Explique pourquoi on effectue la même opération aux deux membres d'une équation.
+Calcul littéral et équations,algebre,algebre-q019,2,2,numeric,2,60,,Résous l’équation : 4x − 7 = 17. Quelle est la valeur de x ?
+Calcul littéral et équations,algebre,algebre-q021,2,2,text,2,120,,Un taxi demande 4 € de prise en charge puis 2 € par kilomètre. Écris une expression donnant le prix P pour x kilomètres.
+Calcul littéral et équations,algebre,algebre-q021-v2,3,3,text,3,206,,"Un cinéma vend des places adultes à 9 € et des places jeunes à 6 €. Un groupe achète 14 places et paie 102 €. Combien de places de chaque catégorie a-t-il achetées ? Pose une équation, résous-la et vérifie."
+Calcul littéral et équations,algebre,algebre-q022,3,3,written,3,161,,Un rectangle a une longueur qui mesure 5 cm de plus que sa largeur. Son périmètre est de 34 cm. Détermine ses dimensions. Montre comment tu construis l’équation.
+Calcul littéral et équations,algebre,math-algebre-multi-001,3,3,written,6,287,,Un club propose une inscription composée d’une cotisation fixe de 12 € et de 4 € par séance. 1) Écris une expression qui donne le prix total pour x séances. 2) Calcule le prix pour 7 séances. 3) Léa a payé 40 €. Combien de séances a-t-elle suivies ? Montre comment tu trouves la réponse.
+Calcul littéral et équations,algebre,algebre-q024,2,2,choice,2,32,,Développe et réduis : (6a − b)².
+Calcul littéral et équations,algebre,algebre-q025,2,2,choice,2,51,,Effectue le produit remarquable : (9 + 4x)(9 − 4x).
+Calcul littéral et équations,algebre,math-algebre-parentheses-001,2,2,written,4,120,,"Résous l’équation 3(x + 4) = 30. Développe si tu le souhaites, puis vérifie la valeur trouvée dans l’équation de départ."
+Calcul littéral et équations,algebre,math-algebre-erreur-signe-001,2,2,written,3,121,,"Un élève développe l’expression −2(3x − 5) et écrit : −6x − 10. Explique son erreur, puis donne le développement correct."
+Calcul littéral et équations,algebre,math-algebre-modelisation-001,3,3,written,5,214,,"Un nombre est augmenté de 7, puis le résultat est multiplié par 3. On obtient 42.\n1) Choisis une lettre pour représenter le nombre. 2) Écris l’équation correspondant à l’énoncé. 3) Résous-la et vérifie ta réponse."
+Géométrie plane et transformations,geometrie,geometrie-q001,1,1,choice,1,45,,Deux angles complémentaires ont une somme de…
+Géométrie plane et transformations,geometrie,geometrie-q002,1,1,choice,1,45,,Deux angles supplémentaires ont une somme de…
+Géométrie plane et transformations,geometrie,geometrie-q003,2,2,choice,1,71,,"Dans un triangle, deux angles mesurent 45° et 65°. Le troisième mesure…"
+Géométrie plane et transformations,geometrie,geometrie-q004,1,1,choice,1,50,,Un triangle ayant deux côtés de même longueur est…
+Géométrie plane et transformations,geometrie,geometrie-q005,1,1,choice,1,48,,"Dans un parallélogramme, les côtés opposés sont…"
+Géométrie plane et transformations,geometrie,geometrie-q006,2,2,choice,1,60,,Quelle propriété caractérise les diagonales d’un rectangle ?
+Géométrie plane et transformations,geometrie,geometrie-q007,1,1,choice,1,21,,Un angle de 128° est…
+Géométrie plane et transformations,geometrie,geometrie-q008,1,1,choice,1,54,,"Le rayon d’un cercle mesure 4,5 cm. Son diamètre vaut…"
+Géométrie plane et transformations,geometrie,geometrie-q009,2,2,choice,1,41,,La médiatrice d’un segment est la droite…
+Géométrie plane et transformations,geometrie,geometrie-q010,1,1,choice,1,40,,La bissectrice d’un angle le partage en…
+Géométrie plane et transformations,geometrie,geometrie-q011,2,2,choice,1,29,,Une symétrie axiale conserve…
+Géométrie plane et transformations,geometrie,geometrie-q012,3,3,choice,1,72,niveau3_qcm_concis,"Pour construire un triangle de côtés 4 cm, 5 cm et 10 cm, que conclure ?"
+Géométrie plane et transformations,geometrie,geometrie-q013,2,2,numeric,2,82,,Un triangle a deux angles de 50° et 60°. Quelle est la mesure du troisième angle ?
+Géométrie plane et transformations,geometrie,geometrie-q014,2,2,multi,3,99,,Quelles propriétés sont toujours vraies pour un rectangle ? Sélectionne toutes les bonnes réponses.
+Géométrie plane et transformations,geometrie,geometrie-q015,2,2,text,1,98,,Un triangle a deux angles de 35° et 65°. Quelle est la mesure de son troisième angle ? (en degrés)
+Géométrie plane et transformations,geometrie,geometrie-q016,2,2,table,2,143,,"Dans le repère ci-dessous, le point A a pour coordonnées (4 ; 3). Complète les coordonnées de son symétrique par rapport à l’axe des abscisses."
+Géométrie plane et transformations,geometrie,geometrie-q017,2,2,table,2,96,,Un triangle isocèle a un angle au sommet de 40°. Complète les mesures des deux angles à la base.
+Géométrie plane et transformations,geometrie,geometrie-q018,1,1,choice,1,116,,"Sur un repère gradué de 1 en 1, place les sommets A(2 ; 1), B(7 ; 1) et C(2 ; 5). Quel est le type du triangle ABC ?"
+Géométrie plane et transformations,geometrie,geometrie-q019,2,2,numeric,1,78,,"Dans un triangle, deux angles mesurent 48° et 67°. Calcule le troisième angle."
+Géométrie plane et transformations,geometrie,geometrie-q020,3,3,text,1,124,,"Pour construire la médiatrice d'un segment [AB] au compas, quelle propriété permet de tracer les deux arcs qui se croisent ?"
+Géométrie plane et transformations,geometrie,geometrie-q021,2,2,construction,2,147,,"Construis le triangle ABC en plaçant successivement A(2 ; 2), B(7 ; 2) et C(2 ; 6) sur le repère. Clique sur les trois points dans l'ordre demandé."
+Géométrie plane et transformations,geometrie,geometrie-q022,3,3,construction,1,125,,Le point A a pour coordonnées (3 ; 2). Place son image A' par la symétrie orthogonale d'axe horizontal (l'axe des abscisses).
+Géométrie plane et transformations,geometrie,geometrie-q023,2,2,construction,2,149,,"Construis le parallélogramme ABCD en plaçant ses sommets dans l'ordre : A(1 ; 2), B(5 ; 2), C(7 ; 5), D(3 ; 5). Les côtés se relient automatiquement."
+Géométrie plane et transformations,geometrie,geometrie-q024,3,3,construction,2,103,,"Construis le losange ABCD en plaçant ses sommets dans l'ordre : A(4 ; 1), B(7 ; 4), C(4 ; 7), D(1 ; 4)."
+Géométrie plane et transformations,geometrie,geometrie-q025,2,2,text,2,133,,"Dans un triangle ABC, la droite issue de A coupe [BC] en son milieu M et est perpendiculaire à [BC]. Comment s'appelle cette droite ?"
+Géométrie plane et transformations,geometrie,geometrie-q026,2,2,text,2,147,,"Dans un triangle, une droite passe par un sommet et partage l'angle de ce sommet en deux angles de même amplitude. Comment s'appelle cette droite ?"
+Géométrie plane et transformations,geometrie,geometrie-q027,2,2,text,2,108,,Un triangle a deux angles de 35° et 65°. Détermine le troisième angle et justifie par la propriété utilisée.
+Géométrie plane et transformations,geometrie,geometrie-q028,3,3,text,2,112,,Un quadrilatère a ses diagonales qui se coupent en leur milieu. Quelle conclusion peut-on tirer avec certitude ?
+Géométrie plane et transformations,geometrie,geometrie-q029,2,2,numeric,1,140,,"Dans un repère, A(−2 ; 3) et son symétrique A′ par rapport à l’axe des ordonnées ont pour coordonnées (… ; …). Quelle est l’abscisse de A′ ?"
+Géométrie plane et transformations,geometrie,geometrie-q031,3,3,justification,2,132,,On sait qu’un quadrilatère est un parallélogramme. Quelle propriété de ses diagonales permet de conclure qu’il s’agit d’un losange ?
+Géométrie plane et transformations,geometrie,geometrie-q031-v2,2,2,numeric,2,125,,"Dans un triangle isocèle ABC, AB = AC. L’angle au sommet A mesure 38°. Calcule la mesure de chacun des deux angles à la base."
+Géométrie plane et transformations,geometrie,geometrie-q032,2,2,numeric,2,85,,"Un quadrilatère possède trois angles de 90°, 90° et 115°. Calcule le quatrième angle."
+Géométrie plane et transformations,geometrie,geometrie-q033,3,3,multi,3,102,,Quelles affirmations sont toujours vraies pour un losange ? Sélectionne toutes les réponses correctes.
+Géométrie plane et transformations,geometrie,geometrie-q034,3,3,text,2,166,,Un quadrilatère est un parallélogramme dont les diagonales sont de même longueur. Quelle nature particulière peut-on conclure ? Donne le nom et la propriété utilisée.
+Géométrie plane et transformations,geometrie,geometrie-q035,2,2,choice,1,108,,"On veut construire un triangle dont les côtés mesurent 3 cm, 4 cm et 8 cm. Quelle affirmation est correcte ?"
+Géométrie plane et transformations,geometrie,geometrie-q036,3,3,text,3,143,,Explique pourquoi un carré est à la fois un rectangle et un losange. Ta réponse doit citer une propriété des côtés et une propriété des angles.
+Géométrie plane et transformations,geometrie,geometrie-q037,3,3,construction,3,148,,"Construis un triangle isocèle ABC en plaçant A(1 ; 1), B(7 ; 1) et C(4 ; 5) dans cet ordre. Vérifie que le sommet C est au-dessus du milieu de [AB]."
+Géométrie plane et transformations,geometrie,geometrie-q038,2,2,construction,4,132,,"Construis le rectangle ABCD de dimensions 6 unités sur 3 unités en plaçant A(1 ; 1), B(7 ; 1), C(7 ; 4) et D(1 ; 4), dans cet ordre."
+Géométrie plane et transformations,geometrie,geometrie-q039,2,2,choice,1,110,,"Dans un parallélogramme ABCD, les diagonales [AC] et [BD] se coupent en O. Quelle égalité est toujours vraie ?"
+Géométrie plane et transformations,geometrie,geometrie-q040,3,3,numeric,2,116,,Un triangle rectangle possède des côtés de l’angle droit de 6 cm et 8 cm. Quelle est la longueur de son hypoténuse ?
+Géométrie plane et transformations,geometrie,geometrie-q041,3,3,written,3,154,,"Dans un triangle ABC, l’angle A mesure 48° et l’angle B mesure 67°. Calcule l’angle C. Puis explique pourquoi le triangle ne peut pas être rectangle en C."
+Géométrie plane et transformations,geometrie,geometrie-q042,3,3,written,3,143,,Un parallélogramme ABCD a un angle A de 112°. Calcule les trois autres angles et justifie chaque résultat par une propriété du parallélogramme.
+Géométrie plane et transformations,geometrie,math-geometrie-multi-001,3,3,written,5,275,,"Un terrain rectangulaire mesure 18 m de long et 12 m de large. On aménage à l’intérieur une allée de 1 m de large tout autour du terrain, le long des quatre côtés. Calcule l’aire de la surface centrale qui reste pour le jeu. Explique pourquoi tu modifies les deux dimensions."
+Géométrie plane et transformations,geometrie,math-geo-construct-001,2,2,construction,3,145,,"Place successivement les quatre sommets du rectangle ABCD : A(1 ; 1), B(6 ; 1), C(6 ; 4) et D(1 ; 4). Clique sur les points dans l’ordre indiqué."
+Géométrie plane et transformations,geometrie,math-geo-construct-002,3,3,construction,3,159,,"Place les points A(2 ; 2), B(5 ; 2) et C(2 ; 5), puis place le symétrique de chacun par rapport à l’axe des ordonnées. Clique dans l’ordre A, B, C, A′, B′, C′."
+Géométrie plane et transformations,geometrie,math-geo-construct-003,2,2,construction,3,115,,"Construis le triangle DEF en plaçant D(1 ; 1), E(7 ; 1) et F(4 ; 5). Les points doivent être placés dans cet ordre."
+Géométrie plane et transformations,geometrie,math-geometrie-justif-001,3,3,written,2,221,,"Lina affirme : « Si un quadrilatère possède quatre angles droits, alors c’est forcément un carré. » Es-tu d’accord ? Explique ta réponse en t’appuyant sur les propriétés des côtés et donne un contre-exemple si nécessaire."
+Géométrie plane et transformations,geometrie,math-geometrie-paralleles-001,3,3,written,5,340,,"Deux droites parallèles d et e sont coupées par une sécante t qui descend de gauche à droite. À l’intersection de t avec d, l’angle situé sous d et à droite de t mesure 68°. 1) Détermine l’angle situé au-dessus de e et à gauche de t. 2) Détermine l’angle adjacent situé au-dessus de e et à droite de t. 3) Explique les propriétés utilisées."
+Géométrie plane et transformations,geometrie,geometrie-transform-translation-001,2,2,table,2,102,,On translate le point A(−1 ; 4) selon le vecteur (3 ; −2). Complète les coordonnées du point image A′.
+Géométrie plane et transformations,geometrie,geometrie-transform-rotation-001,3,3,table,2,158,,"On effectue une rotation de 90° dans le sens antihoraire, de centre O(0 ; 0). Le point A a pour coordonnées (2 ; 1). Complète les coordonnées de son image A′."
+Géométrie plane et transformations,geometrie,geometrie-transform-isometries-001,2,2,choice,1,104,,Une figure subit une translation ou une rotation. Quelles propriétés sont conservées dans les deux cas ?
+"Solides, vues, patrons et volumes",solides,solides-q001,1,1,choice,1,34,,Combien de faces possède un cube ?
+"Solides, vues, patrons et volumes",solides,solides-q002,1,1,choice,1,42,,Un pavé droit possède combien de sommets ?
+"Solides, vues, patrons et volumes",solides,solides-q003,1,1,choice,1,55,,Quel solide possède deux bases circulaires parallèles ?
+"Solides, vues, patrons et volumes",solides,solides-q004,1,1,choice,1,35,,Le patron d’un cube est composé de…
+"Solides, vues, patrons et volumes",solides,solides-q005,2,2,choice,1,64,,"Le volume d’un pavé droit de dimensions 4 cm, 3 cm et 5 cm vaut…"
+"Solides, vues, patrons et volumes",solides,solides-q006,2,2,choice,1,39,,Le volume d’un prisme droit est égal à…
+"Solides, vues, patrons et volumes",solides,solides-q007,1,1,choice,1,44,,Un cube a une arête de 3 cm. Son volume est…
+"Solides, vues, patrons et volumes",solides,solides-q008,2,2,choice,1,70,,Un cylindre a un rayon de 2 cm et une hauteur de 5 cm. Son volume est…
+"Solides, vues, patrons et volumes",solides,solides-q009,2,2,choice,1,73,,"Si on double la hauteur d’un cylindre sans changer son rayon, son volume…"
+"Solides, vues, patrons et volumes",solides,solides-q010,1,1,choice,1,38,,Quelle unité convient pour un volume ?
+"Solides, vues, patrons et volumes",solides,solides-q011,2,2,choice,1,55,,Une boîte mesure 20 cm × 10 cm × 5 cm. Son volume vaut…
+"Solides, vues, patrons et volumes",solides,solides-q012,2,2,choice,1,42,,Une vue de face représente principalement…
+"Solides, vues, patrons et volumes",solides,solides-q013,2,2,numeric,2,85,,"Un pavé droit mesure 4 cm de long, 3 cm de large et 2 cm de haut. Calcule son volume."
+"Solides, vues, patrons et volumes",solides,solides-q014,2,2,multi,3,80,,Quelles affirmations décrivent un cube ? Sélectionne toutes les bonnes réponses.
+"Solides, vues, patrons et volumes",solides,solides-q015,2,2,text,1,101,,"Un pavé droit mesure 5 cm de longueur, 3 cm de largeur et 2 cm de hauteur. Calcule son volume en cm³."
+"Solides, vues, patrons et volumes",solides,solides-q016,2,2,numeric,2,96,,"Un pavé droit mesure 8 cm de longueur, 3 cm de largeur et 4 cm de hauteur. Quel est son volume ?"
+"Solides, vues, patrons et volumes",solides,solides-q017,2,2,numeric,1,133,,"Un cube possède 6 faces. Si une face porte 2 points et que les faces opposées totalisent 7, combien de points porte la face opposée ?"
+"Solides, vues, patrons et volumes",solides,solides-q018,2,2,numeric,1,82,,Complète : un prisme droit à base triangulaire possède combien de faces au total ?
+"Solides, vues, patrons et volumes",solides,solides-q019,3,3,text,2,132,,"Un cylindre a un rayon de 3 cm et une hauteur de 5 cm. Écris son volume exact en fonction de π, puis sa valeur approchée au dixième."
+"Solides, vues, patrons et volumes",solides,solides-q020,2,2,text,2,108,,"Si on double la hauteur d'un cylindre sans modifier son rayon, que devient son volume ? Explique brièvement."
+"Solides, vues, patrons et volumes",solides,solides-q021,2,2,numeric,2,101,,"Un pavé droit mesure 5 cm de longueur, 3 cm de largeur et 4 cm de hauteur. Calcule son volume en cm³."
+"Solides, vues, patrons et volumes",solides,solides-q023,2,2,text,2,144,,Un patron de cube est composé de six carrés. Pourquoi ne peut-on pas placer les six carrés n’importe comment et obtenir nécessairement un cube ?
+"Solides, vues, patrons et volumes",solides,solides-q024,2,2,choice,2,89,,"Une pyramide possède une base carrée. Combien a-t-elle de faces, d’arêtes et de sommets ?"
+"Solides, vues, patrons et volumes",solides,solides-q025,2,2,numeric,2,81,,Un prisme droit a une base triangulaire. Combien possède-t-il d’arêtes au total ?
+"Solides, vues, patrons et volumes",solides,solides-q026,2,2,choice,2,91,,Observe le pavé droit. Quelle est la forme et la dimension de sa vue de face (face avant) ?
+"Solides, vues, patrons et volumes",solides,solides-q027,3,3,choice,3,53,niveau3_qcm_concis,Quel dessin représente un patron possible d’un cube ?
+"Solides, vues, patrons et volumes",solides,solides-q028,2,2,text,2,105,,"Explique pourquoi une vue de dessus d’un pavé droit ne permet pas, à elle seule, de connaître sa hauteur."
+"Solides, vues, patrons et volumes",solides,solides-q029,3,3,written,3,217,,Un aquarium en forme de pavé droit a une base rectangulaire de 60 cm sur 30 cm. Il contient 45 L d’eau. Quelle est la hauteur de l’eau ? Présente les conversions et les calculs qui permettent de trouver cette hauteur.
+"Solides, vues, patrons et volumes",solides,solides-q030,1,1,numeric,1,29,,"Convertis 2,35 dm³ en litres."
+"Solides, vues, patrons et volumes",solides,solides-q031,2,2,choice,2,120,,Le patron latéral d’un cylindre est un rectangle. Quelle dimension de ce rectangle correspond à la hauteur du cylindre ?
+"Solides, vues, patrons et volumes",solides,solides-q032,2,2,choice,2,83,,"En perspective cavalière, parmi les affirmations suivantes, laquelle est correcte ?"
+"Solides, vues, patrons et volumes",solides,solides-q033,3,3,text,2,132,,Un pavé droit mesure 5 cm × 4 cm × 3 cm. Un élève affirme que sa vue de dessus est un rectangle de 5 cm × 3 cm. Explique son erreur.
+"Solides, vues, patrons et volumes",solides,solides-q033-v2,3,3,written,3,198,,"Un aquarium a la forme d’un pavé droit de 80 cm de long, 35 cm de large et 40 cm de haut. On le remplit jusqu’à 30 cm. Calcule le volume d’eau en cm³ puis en litres. Rappelle la conversion utilisée."
+"Solides, vues, patrons et volumes",solides,math-solides-multi-001,3,3,written,5,217,,"Un aquarium a la forme d’un pavé droit. Il mesure 80 cm de long, 35 cm de large et 40 cm de haut. On le remplit jusqu’à 5 cm du bord. Calcule le volume d’eau en cm³, puis exprime ce volume en litres. (1 L = 1 000 cm³)"
+"Grandeurs, mesures et proportionnalité",proportion,proportion-q001,1,1,choice,1,31,,"Convertis 3,5 m en centimètres."
+"Grandeurs, mesures et proportionnalité",proportion,proportion-q002,1,1,choice,1,28,,"Convertis 2,4 kg en grammes."
+"Grandeurs, mesures et proportionnalité",proportion,proportion-q003,1,1,choice,1,49,,Un rectangle mesure 8 cm sur 5 cm. Son aire vaut…
+"Grandeurs, mesures et proportionnalité",proportion,proportion-q004,1,1,choice,1,42,,Le périmètre d’un carré de côté 6 cm vaut…
+"Grandeurs, mesures et proportionnalité",proportion,proportion-q005,2,2,choice,1,63,,Une carte à l’échelle 1:50 000. 2 cm sur la carte représentent…
+"Grandeurs, mesures et proportionnalité",proportion,proportion-q006,2,2,choice,1,73,,4 cahiers coûtent 10 €. Combien coûtent 6 cahiers au même prix unitaire ?
+"Grandeurs, mesures et proportionnalité",proportion,proportion-q007,1,1,choice,1,75,,"Dans un tableau de proportionnalité, on passe de 3 à 12 en multipliant par…"
+"Grandeurs, mesures et proportionnalité",proportion,proportion-q008,2,2,choice,1,91,,Un article de 80 € bénéficie d’une réduction de 25 %. Quel est le montant de la réduction ?
+"Grandeurs, mesures et proportionnalité",proportion,proportion-q009,2,2,choice,1,50,,"Après une hausse de 10 %, un prix de 50 € devient…"
+"Grandeurs, mesures et proportionnalité",proportion,proportion-q010,2,2,choice,1,71,,Une voiture parcourt 150 km en 2 h à vitesse constante. Sa vitesse est…
+"Grandeurs, mesures et proportionnalité",proportion,proportion-q011,1,1,choice,1,37,,Une durée de 2 h 35 min correspond à…
+"Grandeurs, mesures et proportionnalité",proportion,proportion-q012,1,1,choice,1,47,,"Un réservoir contient 1,5 L. Cela correspond à…"
+"Grandeurs, mesures et proportionnalité",proportion,proportion-q013,2,2,numeric,2,73,,4 cahiers coûtent 6 €. Combien coûtent 10 cahiers au même prix unitaire ?
+"Grandeurs, mesures et proportionnalité",proportion,proportion-q014,2,2,multi,2,82,,Quelles situations sont proportionnelles ? Sélectionne toutes les bonnes réponses.
+"Grandeurs, mesures et proportionnalité",proportion,proportion-q015,2,2,text,1,108,,Une recette pour 4 personnes nécessite 300 g de farine. Quelle masse faut-il pour 6 personnes ? (en grammes)
+"Grandeurs, mesures et proportionnalité",proportion,proportion-q016,2,2,table,3,110,,Un jus se prépare avec 3 doses de concentré pour 5 doses d’eau. Complète le tableau pour 6 doses de concentré.
+"Grandeurs, mesures et proportionnalité",proportion,proportion-q017,2,2,table,2,81,,Un article coûte 80 €. Il bénéficie d’une réduction de 15 %. Complète les étapes.
+"Grandeurs, mesures et proportionnalité",proportion,proportion-q018,2,2,numeric,2,103,,Un robinet remplit 18 litres en 3 minutes à débit constant. Combien de litres fournit-il en 8 minutes ?
+"Grandeurs, mesures et proportionnalité",proportion,proportion-q019,2,2,numeric,2,97,,Complète le tableau de proportionnalité : 4 kg de pommes coûtent 10 €. Quel est le prix de 7 kg ?
+"Grandeurs, mesures et proportionnalité",proportion,proportion-q020,2,2,numeric,1,84,,Un article coûte 80 €. Son prix augmente de 15 %. De combien d'euros augmente-t-il ?
+"Grandeurs, mesures et proportionnalité",proportion,proportion-q021,2,2,table,2,120,,"Le prix de 2,5 kg de poires est de 6 €. Complète le tableau de proportionnalité pour trouver le prix de 1 kg et de 4 kg."
+"Grandeurs, mesures et proportionnalité",proportion,proportion-q022,2,2,table,3,109,,"Un cycliste parcourt 12 km en 30 minutes à vitesse constante. Complète le tableau pour 60, 90 et 120 minutes."
+"Grandeurs, mesures et proportionnalité",proportion,proportion-q024,2,2,numeric,2,76,,Un article coûte 80 €. Son prix augmente de 15 %. Quel est le nouveau prix ?
+"Grandeurs, mesures et proportionnalité",proportion,proportion-q024-v2,3,3,written,3,166,,"Une recette pour 4 personnes nécessite 300 g de farine, 2 œufs et 50 g de sucre. Calcule les quantités nécessaires pour 10 personnes. Explique le coefficient utilisé."
+"Grandeurs, mesures et proportionnalité",proportion,proportion-q025,3,3,written,3,175,,"Un article coûte 80 €. Son prix augmente de 12 %, puis le magasin applique une réduction de 12 % sur le nouveau prix. Le prix final est-il revenu à 80 € ? Calcule et justifie."
+"Grandeurs, mesures et proportionnalité",proportion,math-proportion-multi-001,3,3,written,5,275,,"Pour préparer une boisson, on mélange 3 volumes de sirop pour 8 volumes d’eau. On veut préparer 2,2 L de boisson en conservant ce dosage. Calcule le volume de sirop et le volume d’eau nécessaires. Présente une méthode qui permet de vérifier que le mélange respecte le dosage."
+"Grandeurs, mesures et proportionnalité",proportion,math-grandeurs-justif-001,3,3,written,2,203,,"Un article coûte 100 €. Son prix augmente de 20 %, puis le nouveau prix diminue de 20 %. Un élève affirme que le prix revient à 100 €. Explique pourquoi il a raison ou tort en détaillant les deux étapes."
+"Grandeurs, mesures et proportionnalité",proportion,math-grandeurs-offres-001,3,3,written,5,378,,"Un casque coûte 300 €. Deux magasins proposent des promotions différentes. • Offre A : une réduction de 20 % sur le prix initial. • Offre B : une réduction immédiate de 50 €, puis une réduction supplémentaire de 10 % sur le prix déjà réduit. Calcule le prix final dans chaque magasin. Quelle offre est la plus avantageuse ? Justifie ton choix en présentant les étapes de calcul."
+"Grandeurs, mesures et proportionnalité",proportion,math-echelle-carte-001,2,2,written,3,163,,"Sur une carte à l’échelle 1:25 000, la distance entre deux villages mesure 4,8 cm. Calcule la distance réelle en mètres puis en kilomètres. Présente la conversion."
+"Grandeurs, mesures et proportionnalité",proportion,math-echelle-distance-002,3,3,written,3,168,,"Sur un plan à l’échelle 1:50 000, deux points sont distants de 3,75 km dans la réalité. Quelle distance faut-il mesurer sur le plan, en centimètres ? Montre les étapes."
+"Grandeurs, mesures et proportionnalité",proportion,math-agrandissement-aire-001,3,3,written,4,215,,"Un rectangle mesure 4 cm sur 6 cm. On réalise un agrandissement de rapport 1,5. Détermine les nouvelles dimensions, puis l’aire du rectangle agrandi. Explique pourquoi l’aire n’est pas simplement multipliée par 1,5."
+"Grandeurs, mesures et proportionnalité",proportion,math-reduction-perimetre-aire-001,3,3,written,5,247,,"Une affiche rectangulaire mesure 30 cm sur 20 cm. Elle est réduite avec un rapport de 0,4. Calcule les dimensions de la nouvelle affiche, son périmètre et son aire. Compare le rapport des périmètres et celui des aires avec le rapport de réduction."
+"Grandeurs, mesures et proportionnalité",proportion,math-proportion-recette-001,2,2,written,3,219,,"Pour préparer 6 portions d’une recette, il faut 450 g de riz. La quantité de riz est proportionnelle au nombre de portions.\nQuelle masse de riz faut-il pour 10 portions ? Explique le coefficient ou la méthode utilisée."
+"Grandeurs, mesures et proportionnalité",proportion,math-proportion-taxi-001,3,3,written,4,229,,Un taxi facture un forfait fixe de 4 € auquel s’ajoutent 2 € par kilomètre parcouru.\nCalcule le prix d’une course de 3 km et celui d’une course de 6 km. Le prix est-il proportionnel à la distance parcourue ? Justifie ta réponse.
+"Grandeurs, mesures et proportionnalité",proportion,math-echelle-itineraire-003,2,2,written,4,229,,"Sur une carte à l’échelle 1:20 000, un itinéraire est composé de deux tronçons : le premier mesure 3,2 cm et le second 2,5 cm. Calcule la longueur totale réelle en mètres, puis en kilomètres. Montre comment tu utilises l’échelle."
+"Grandeurs, mesures et proportionnalité",proportion,math-echelle-comparer-plans-004,3,3,written,4,206,,"Un même trajet mesure 2,4 cm sur un plan A à l’échelle 1:25 000. Sur un plan B, il mesure 1,5 cm. Les deux plans sont-ils à la même échelle ? Sinon, détermine l’échelle du plan B. Présente ton raisonnement."
+"Grandeurs, mesures et proportionnalité",proportion,math-agrandissement-perimetre-002,2,2,written,4,221,,"Un cadre rectangulaire mesure 3,5 cm de largeur et 5 cm de longueur sur un dessin. On réalise un agrandissement de rapport 2. Calcule les nouvelles dimensions et le nouveau périmètre. Explique comment le périmètre évolue."
+"Grandeurs, mesures et proportionnalité",proportion,math-reduction-echelle-plan-002,3,3,written,5,255,,"Un jardin rectangulaire mesure 18 m sur 12 m. On veut le représenter sur un plan à l’échelle 1:300. Calcule les dimensions du jardin sur le plan en centimètres, puis vérifie que le périmètre du dessin est réduit dans le même rapport que le périmètre réel."
+Fractions et nombres rationnels,fractions,fractions-q001,1,1,choice,1,38,,Quelle fraction représente la moitié ?
+Fractions et nombres rationnels,fractions,fractions-q002,1,1,choice,1,39,,Quelle fraction est équivalente à 3/4 ?
+Fractions et nombres rationnels,fractions,fractions-q003,2,2,choice,1,49,,Simplifie 12/18. Donne une fraction irréductible.
+Fractions et nombres rationnels,fractions,fractions-q004,2,2,choice,1,29,,Laquelle est la plus grande ?
+Fractions et nombres rationnels,fractions,fractions-q005,1,1,choice,1,20,,Calcule : 1/4 + 2/4.
+Fractions et nombres rationnels,fractions,fractions-q006,2,2,choice,1,20,,Calcule : 3/4 − 1/2.
+Fractions et nombres rationnels,fractions,fractions-q007,2,2,choice,1,63,,Calcule : 2/3 × 3/5. Donne le résultat sous forme irréductible.
+Fractions et nombres rationnels,fractions,fractions-q008,3,3,choice,1,20,niveau3_qcm_concis,Calcule : 1/2 ÷ 3/4.
+Fractions et nombres rationnels,fractions,fractions-q009,2,2,choice,1,21,,Les 3/5 de 40 valent…
+Fractions et nombres rationnels,fractions,fractions-q010,2,2,choice,1,58,,Les 2/3 d’une somme sont dépensés. Quelle fraction reste ?
+Fractions et nombres rationnels,fractions,fractions-q011,1,1,choice,1,43,,Quelle écriture décimale correspond à 3/4 ?
+Fractions et nombres rationnels,fractions,fractions-q012,2,2,choice,1,76,,"Dans une classe, 2/5 des 30 élèves sont inscrits au club. Combien d’élèves ?"
+Fractions et nombres rationnels,fractions,fractions-q013,2,2,numeric,2,31,,Calcule les trois quarts de 28.
+Fractions et nombres rationnels,fractions,fractions-q014,2,2,multi,3,83,,Quelles fractions sont équivalentes à 3/4 ? Sélectionne toutes les bonnes réponses.
+Fractions et nombres rationnels,fractions,fractions-q015,2,2,text,1,48,,"Écris sous forme de fraction irréductible : 0,6."
+Fractions et nombres rationnels,fractions,fractions-q016,2,2,numeric,2,18,,Calcule 3/4 de 28.
+Fractions et nombres rationnels,fractions,fractions-q017,2,2,table,1,53,,Complète les équivalences : 2/3 = ?/12 et 5/8 = ?/40.
+Fractions et nombres rationnels,fractions,fractions-q018,2,2,text,1,56,,Pourquoi 2/5 et 4/10 représentent-ils la même quantité ?
+Fractions et nombres rationnels,fractions,fractions-q019,2,2,text,2,91,,Calcule : 3/4 + 1/8. Donne le résultat sous forme de fraction irréductible en écrivant a/b.
+Fractions et nombres rationnels,fractions,fractions-q021,3,3,justification,2,75,,Explique pourquoi 2/3 est plus grand que 3/5 sans utiliser de calculatrice.
+Fractions et nombres rationnels,fractions,fractions-q021-v2,3,3,text,3,195,,"Pour une randonnée, Léa parcourt 2/5 du trajet le matin et 1/4 l’après-midi. Quelle fraction du trajet a-t-elle parcourue ? Quelle fraction lui reste-t-il ? Détaille la mise au même dénominateur."
+Fractions et nombres rationnels,fractions,math-fractions-multi-001,3,3,written,5,252,,"Une bouteille contient 1,5 L de jus. Le matin, on boit les 2/5 de la bouteille. L’après-midi, on boit ensuite 1/3 de la quantité qui restait. Quelle quantité de jus reste-t-il à la fin de la journée ? Donne le résultat en litres et détaille les étapes."
+Fractions et nombres rationnels,fractions,math-fractions-participants-001,2,2,written,4,188,,Une activité rassemble 240 participants. Les 3/8 participent à l’atelier de robotique.\nCombien de participants rejoignent cet atelier ? Combien n’y participent pas ? Présente tes calculs.
+Fractions et nombres rationnels,fractions,math-fractions-pourcentage-001,3,3,written,4,203,,"Lors d’un sondage auprès de 160 élèves, les 3/8 déclarent préférer le vélo pour venir à l’école.\nExprime la fraction 3/8 sous forme décimale et en pourcentage, puis calcule le nombre d’élèves concernés."
+Statistiques et traitement de données,donnees,donnees-q001,1,1,choice,1,36,,"Dans une enquête, la population est…"
+Statistiques et traitement de données,donnees,donnees-q002,2,2,choice,1,71,,"Dans une classe de 25 élèves, 10 choisissent le vélo. La fréquence est…"
+Statistiques et traitement de données,donnees,donnees-q003,1,1,choice,1,33,,L’effectif total d’une série est…
+Statistiques et traitement de données,donnees,donnees-q004,1,1,choice,1,46,,"Les notes sont 8, 10, 10, 12, 15. Le mode est…"
+Statistiques et traitement de données,donnees,donnees-q005,1,1,choice,1,34,,"Calcule la moyenne de 8, 10 et 12."
+Statistiques et traitement de données,donnees,donnees-q006,2,2,choice,1,54,,La moyenne de 4 notes est 12. La somme des notes vaut…
+Statistiques et traitement de données,donnees,donnees-q007,1,1,choice,1,84,,Quelle représentation convient pour comparer les effectifs de plusieurs catégories ?
+Statistiques et traitement de données,donnees,donnees-q008,2,2,choice,1,60,,"Dans un diagramme circulaire, 25 % correspond à un angle de…"
+Statistiques et traitement de données,donnees,donnees-q009,1,1,choice,1,59,,Une série a pour minimum 4 et maximum 17. Son étendue vaut…
+Statistiques et traitement de données,donnees,donnees-q010,1,1,choice,1,86,,"Dans une enquête, 18 élèves sur 30 préfèrent le bus. Combien n’ont pas choisi le bus ?"
+Statistiques et traitement de données,donnees,donnees-q011,2,2,choice,1,88,,Une catégorie représente 45 % des réponses. Peut-on dire qu’elle constitue la majorité ?
+Statistiques et traitement de données,donnees,donnees-q012,3,3,choice,1,97,niveau3_qcm_concis,La moyenne de 5 valeurs est 14. On ajoute une sixième valeur égale à 20. La nouvelle moyenne est…
+Statistiques et traitement de données,donnees,donnees-q013,2,2,numeric,2,59,,"Voici cinq notes : 8, 10, 12, 14 et 16. Calcule la moyenne."
+Statistiques et traitement de données,donnees,donnees-q014,2,2,multi,3,109,,"Voici les valeurs : 4, 6, 6, 7, 9. Quelles affirmations sont vraies ? Sélectionne toutes les bonnes réponses."
+Statistiques et traitement de données,donnees,donnees-q015,2,2,text,1,104,,"Dans une classe de 25 élèves, 10 viennent à vélo. Quel est le pourcentage d’élèves qui viennent à vélo ?"
+Statistiques et traitement de données,donnees,donnees-q016,2,2,table,2,86,,Le diagramme montre le nombre de livres lus par trois élèves en une semaine. Complète.
+Statistiques et traitement de données,donnees,donnees-q017,2,2,table,2,74,,"Dans une classe de 24 élèves, 9 viennent à vélo. Complète les indicateurs."
+Statistiques et traitement de données,donnees,donnees-q018,2,2,numeric,1,136,,"Une classe compte 24 élèves. Le diagramme indique 9 élèves qui viennent à vélo, 6 à pied et les autres en bus. Combien viennent en bus ?"
+Statistiques et traitement de données,donnees,donnees-q019,2,2,numeric,1,55,,"Les notes sont 8, 12, 14, 14 et 17. Calcule la moyenne."
+Statistiques et traitement de données,donnees,donnees-q020,1,1,text,1,52,,"Dans une série statistique, que représente le mode ?"
+Statistiques et traitement de données,donnees,donnees-q021,1,1,numeric,2,143,,"Dans une enquête menée auprès de 40 élèves, 10 choisissent le vélo, 18 le bus et les autres la marche. Combien d'élèves choisissent la marche ?"
+Statistiques et traitement de données,donnees,donnees-q022,2,2,numeric,2,118,,"Dans une classe de 25 élèves, 15 déclarent lire chaque jour. Quelle est la fréquence de cette réponse en pourcentage ?"
+Statistiques et traitement de données,donnees,donnees-q023,2,2,table,3,169,,"Une enquête demande le moyen de transport utilisé par 20 élèves. Les effectifs sont : bus 8, vélo 5, marche 7. Complète les fréquences en pourcentage dans le même ordre."
+Statistiques et traitement de données,donnees,donnees-q025,2,2,numeric,2,58,,"Voici les notes : 8, 10, 12, 14 et 16. Calcule la moyenne."
+Statistiques et traitement de données,donnees,donnees-q025-v2,2,2,numeric,2,92,,Observe le diagramme. Combien d'élèves utilisent un moyen de transport autre que la marche ?
+Statistiques et traitement de données,donnees,donnees-q027,2,2,justification,2,127,,"À partir du diagramme, quelle conclusion peut-on tirer sur le moyen de transport le plus utilisé ? Justifie avec les effectifs."
+Statistiques et traitement de données,donnees,donnees-q029,2,2,numeric,2,103,,"Sur le diagramme des livres empruntés, combien de livres ont été empruntés au total du lundi au jeudi ?"
+Statistiques et traitement de données,donnees,donnees-q031,2,2,numeric,2,104,,Le diagramme montre les emprunts du lundi au jeudi. Quelle est la moyenne de livres empruntés par jour ?
+Statistiques et traitement de données,donnees,donnees-q033,3,3,construction,4,171,,"Construis le graphique en ligne correspondant au tableau : temps (heures) 1, 2, 3, 4 ; distance (km) 2, 4, 6, 8. Place les quatre points (temps ; distance) dans le repère."
+Statistiques et traitement de données,donnees,donnees-q035,3,3,table,3,132,,"Un diagramme circulaire représente 40 élèves. 25 % choisissent le bus, 35 % le vélo et les autres la marche. Complète les effectifs."
+Statistiques et traitement de données,donnees,donnees-q037,2,2,justification,2,202,,"Dans une série de valeurs, l'étendue est égale à la différence entre la plus grande et la plus petite valeur. Pour les données 7, 9, 12, 12, 15, explique comment calculer l'étendue et donne le résultat."
+Statistiques et traitement de données,donnees,donnees-q039,1,1,choice,1,98,,Un diagramme en bâtons représente des effectifs. Que doit représenter la hauteur de chaque bâton ?
+Statistiques et traitement de données,donnees,donnees-q033-v2,3,3,written,3,137,,Voici les notes obtenues par 8 élèves : 8 ; 10 ; 12 ; 12 ; 14 ; 15 ; 15 ; 18. Calcule la moyenne et l’étendue. Explique les deux calculs.
+Statistiques et traitement de données,donnees,math-donnees-multi-001,3,3,written,6,347,,"Un club relève le nombre de livres lus par 20 élèves pendant un mois : 0 livre pour 2 élèves, 1 livre pour 5 élèves, 2 livres pour 8 élèves et 3 livres pour 5 élèves. 1) Calcule le nombre total de livres lus. 2) Calcule le nombre moyen de livres lus par élève. 3) Détermine le pourcentage d’élèves ayant lu au moins 2 livres. Explique tes calculs."
+Statistiques et traitement de données,donnees,math-stats-table-001,3,3,table,3,280,,"Un relevé indique le nombre de trajets à vélo effectués par 20 élèves durant une semaine : 0 trajet : 3 élèves ; 1 trajet : 5 élèves ; 2 trajets : 8 élèves ; 3 trajets : 4 élèves. Complète le tableau en donnant l’effectif total, le nombre total de trajets et la moyenne par élève."
+Statistiques et traitement de données,donnees,math-stats-table-002,2,2,table,3,241,,"Un sondage demande à 40 élèves leur moyen de transport principal. 14 viennent à pied, 10 à vélo, 12 en bus et les autres en voiture. Complète : effectif « voiture », pourcentage des élèves venant à vélo, pourcentage des élèves venant en bus."
+Statistiques et traitement de données,donnees,math-stats-table-003,2,2,table,4,171,,"Voici les températures relevées à midi pendant cinq jours : 18 °C, 20 °C, 17 °C, 21 °C et 19 °C. Complète : température minimale, température maximale, étendue et moyenne."
+Statistiques et traitement de données,donnees,math-donnees-justif-001,3,3,written,2,233,,"Dans une classe, 12 élèves choisissent leur moyen de transport : 7 viennent en bus et 5 à vélo. Un élève affirme : « La majorité vient à vélo. » Explique pourquoi cette affirmation est correcte ou incorrecte en utilisant les données."
+Statistiques et traitement de données,donnees,math-stats-mediane-001,2,2,written,3,226,,Voici les temps (en minutes) réalisés par 7 élèves lors d’une course : 12 ; 9 ; 15 ; 11 ; 10 ; 14 ; 13. Détermine la médiane. Montre d’abord les valeurs dans l’ordre croissant et explique comment tu repères la valeur centrale.
+Statistiques et traitement de données,donnees,math-stats-mediane-pair-001,3,3,written,4,197,,On relève le nombre de livres lus par 6 élèves pendant un mois : 2 ; 5 ; 3 ; 8 ; 4 ; 14. Calcule la médiane et la moyenne. Explique pourquoi ces deux indicateurs ne donnent pas la même information.
+Probabilités et expériences aléatoires,probabilites,probabilites-q001,1,1,choice,1,49,,Une expérience aléatoire est une expérience dont…
+Probabilités et expériences aléatoires,probabilites,probabilites-q002,1,1,choice,1,66,,On lance un dé équilibré à six faces. Combien d’issues possibles ?
+Probabilités et expériences aléatoires,probabilites,probabilites-q003,1,1,choice,1,46,,La probabilité d’un événement impossible vaut…
+Probabilités et expériences aléatoires,probabilites,probabilites-q004,1,1,choice,1,43,,La probabilité d’un événement certain vaut…
+Probabilités et expériences aléatoires,probabilites,probabilites-q005,1,1,choice,1,51,,On lance un dé équilibré. Probabilité d’obtenir 6 ?
+Probabilités et expériences aléatoires,probabilites,probabilites-q006,1,1,choice,1,81,,"Dans un sac, il y a 3 boules rouges et 2 bleues. Probabilité de tirer une bleue ?"
+Probabilités et expériences aléatoires,probabilites,probabilites-q007,2,2,choice,1,94,,"Une urne contient 4 boules vertes, 3 jaunes et 1 rouge. Probabilité de ne pas tirer la rouge ?"
+Probabilités et expériences aléatoires,probabilites,probabilites-q008,1,1,choice,1,59,,On lance une pièce équilibrée. Probabilité d’obtenir pile ?
+Probabilités et expériences aléatoires,probabilites,probabilites-q009,2,2,choice,1,68,,On lance un dé. Quelle est la probabilité d’obtenir un nombre pair ?
+Probabilités et expériences aléatoires,probabilites,probabilites-q010,1,1,choice,1,84,,"Une roue comporte 8 secteurs égaux, dont 3 rouges. Probabilité de tomber sur rouge ?"
+Probabilités et expériences aléatoires,probabilites,probabilites-q011,2,2,choice,1,65,,"Dans un jeu, la probabilité de gagner est 0,2. Cela correspond à…"
+Probabilités et expériences aléatoires,probabilites,probabilites-q012,2,2,choice,1,112,,On tire une carte au hasard parmi 10 cartes numérotées de 1 à 10. Probabilité de tirer un nombre supérieur à 8 ?
+Probabilités et expériences aléatoires,probabilites,probabilites-q013,2,2,numeric,2,138,,Un sac contient 3 boules rouges et 2 boules bleues. Quelle est la probabilité de tirer une boule rouge ? Donne le résultat en pourcentage.
+Probabilités et expériences aléatoires,probabilites,probabilites-q014,2,2,multi,2,83,,On lance un dé équilibré à six faces. Quels événements ont une probabilité de 1/2 ?
+Probabilités et expériences aléatoires,probabilites,probabilites-q015,2,2,text,1,135,,Un sac contient 4 billes rouges et 6 billes bleues. Quelle est la probabilité de tirer une bille rouge ? Donne une fraction simplifiée.
+Probabilités et expériences aléatoires,probabilites,probabilites-q016,2,2,numeric,1,107,,"Un sac contient 3 boules rouges, 2 bleues et 5 vertes. Quelle est la probabilité de tirer une boule bleue ?"
+Probabilités et expériences aléatoires,probabilites,probabilites-q017,2,2,numeric,1,119,,"Une roue comporte 8 secteurs de même taille, dont 3 sont jaunes. Quelle est la probabilité de ne pas obtenir le jaune ?"
+Probabilités et expériences aléatoires,probabilites,probabilites-q018,1,1,choice,1,42,,Une expérience est dite aléatoire lorsque…
+Probabilités et expériences aléatoires,probabilites,probabilites-q019,2,2,numeric,2,165,,"Dans un sac, il y a 3 boules rouges, 2 bleues et 5 vertes. On tire une boule au hasard. Quelle est la probabilité de tirer une boule bleue ? Donne un nombre décimal."
+Probabilités et expériences aléatoires,probabilites,math-probabilites-multi-001,3,3,written,5,361,,"Une boîte contient 5 jetons rouges, 3 bleus et 2 verts. On tire un jeton au hasard, on note sa couleur, puis on le remet dans la boîte avant un deuxième tirage. 1) Quelle est la probabilité de tirer un jeton bleu au premier tirage ? 2) Quelle est la probabilité de tirer deux fois un jeton bleu ? 3) Explique pourquoi le fait de remettre le jeton est important."
+Probabilités et expériences aléatoires,probabilites,math-probabilites-frequence-001,3,3,written,3,270,,"Une pièce équilibrée est lancée 20 fois. On obtient 14 fois pile. Un élève affirme : « La probabilité d’obtenir pile est donc de 14/20, soit 70 %. » Explique ce qui est correct et ce qui est incorrect dans son raisonnement. Donne la probabilité théorique d’obtenir pile."

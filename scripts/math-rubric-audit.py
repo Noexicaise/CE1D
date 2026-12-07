@@ -25,8 +25,8 @@ for chapter in bank["math"].get("chapters",[]):
     for q in chapter.get("questions",[]):
         if q.get("rubric"): qs[q.get("taxonomy",{}).get("id")]=q
 checks=[
-("44 questions à réponse construite",len(qs)==44),
-("156 critères",sum(len(q["rubric"]) for q in qs.values())==156),
+("48 questions à réponse construite",len(qs)==48),
+("173 critères",sum(len(q["rubric"]) for q in qs.values())==173),
 ("tous les totaux de barème conformes",all(sum(r.get("points",0) for r in q["rubric"])==q.get("points") for q in qs.values())),
 ("rapport sirop/eau contrôlé", "rapport sirop/eau est bien 3/8" in qs["math-proportion-multi-001"]["rubric"][-1]["criterion"]),
 ("somme totale 2,2 L contrôlée", "totalisent 2,2 L" in qs["math-proportion-multi-001"]["rubric"][-1]["criterion"]),

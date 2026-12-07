@@ -1,0 +1,11 @@
+﻿périmètre;année/version;bloc 1;bloc 2 / livret(s) suivant(s);durée;provenance;interprétation
+français;2022;écoute+récit;écriture+dossier;2×100 min;guide consulté;"repère historique; poids le plus faible"
+français;2023;récit+dossier;écoute+écriture;2×100 min;guide consulté;ordre différent de 2022
+français;2024;dossier+écriture;écoute+récit;2×100 min;guide consulté;"ordre différent; tâche écrite au bloc 1"
+français;2025;récit+dossier;écoute+écriture;2×100 min;guide consulté;structure proche de 2023
+français;2026;écoute+récit;dossier+écriture;2×100 min;guide consulté;référence prioritaire pour 2027
+français application;V16.18;écoute+récit+lecture générale;dossier+langue+préparation écriture+production longue;2×100 min;code applicatif inspecté;simulation inspirée, non reproduction officielle
+mathématiques application;V16.18;livret 1: 5 questions, sans calculatrice;"livret 2: 16; livret 3: 20, calculatrice autorisée";15+85+100 min;code applicatif inspecté;"structure cohérente avec les audits antérieurs; sources officielles math absentes du corpus courant"
+mathématiques;2022–2026;"2 blocs en 2022–2023; 3 livrets en 2024–2026";modalités décrites dans audit antérieur;2×100 ou 15+85+100 min;rapport antérieur uniquement;à revalider avec guides primaires
+sciences application;V16.18;20 questions, 100 min;10 questions, 50 min;100+50 min;code applicatif inspecté;"format interne; aucun guide officiel sciences consulté"
+néerlandais application;V16.18;10 audition + 10 lecture, 100 min;2 productions écrites, 50 min;100+50 min;code applicatif inspecté;"format interne; aucun guide officiel néerlandais consulté"

@@ -1,0 +1,20 @@
+question_id,competency_id,points,rubric_points,rubric_criteria,answer_reference_present,review_status
+fr-redaction-q021,fr_redaction_developper,13,13,7,true,barème présent
+fr-redaction-q022,fr_redaction_organiser,13,13,7,true,barème présent
+fr-redaction-q024,fr_redaction_adapter,7,7,4,true,barème présent
+fr-redaction-q025,fr_redaction_developper,8,8,5,true,barème présent
+fr-redaction-q026,fr_redaction_organiser,9,9,5,true,barème présent
+fr-redaction-q027,fr_redaction_adapter,9,9,5,true,barème présent
+fr-redaction-q028,fr_redaction_developper,8,8,5,true,barème présent
+fr-redaction-q029,fr_redaction_organiser,10,10,6,true,barème présent
+fr-redaction-q030,fr_redaction_developper,9,9,5,true,barème présent
+fr-redaction-q031,fr_redaction_developper,7,7,4,true,barème présent
+fr-redaction-q032,fr_redaction_developper,9,9,5,true,barème présent
+fr-redaction-q033,fr_redaction_adapter,8,8,5,true,barème présent
+fr-redaction-q034,fr_redaction_reviser,4,4,4,true,barème présent
+fr-redaction-q035,fr_redaction_developper,4,4,4,true,barème présent
+fr-redaction-q036,fr_redaction_planifier,4,4,4,true,barème présent
+fr-redaction-q037,fr_redaction_adapter,4,4,4,true,barème présent
+fr-redaction-q038,fr_redaction_coherer,4,4,4,true,barème présent
+fr-redaction-q039,fr_redaction_planifier,4,4,4,true,barème présent
+fr-redaction-q040,fr_redaction_coherer,4,4,4,true,barème présent

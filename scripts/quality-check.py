@@ -32,7 +32,7 @@ def frac(value):
 
 def main():
     data = extract_data(HTML)
-    expected = {'fr':199, 'math':281, 'sci':152, 'nl':226}
+    expected = {'fr':199, 'math':285, 'sci':152, 'nl':226}
     errors=[]; warnings=[]; counts={}; all_ids=[]; prompts=[]; mcq=[]
     for subject, expected_count in expected.items():
         chapters=data.get(subject,{}).get('chapters',[])

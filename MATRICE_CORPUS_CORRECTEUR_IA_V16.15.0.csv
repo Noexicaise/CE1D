@@ -1,0 +1,13 @@
+﻿case_id;question_id;competency;profile;expected_score;criteria_points;teacher_validation;notes
+FR-PLAN-01;fr-redaction-q039;fr_redaction_planifier;réponse complète de référence;4;1,1,1,1;À valider;
+FR-PLAN-02;fr-redaction-q039;fr_redaction_planifier;formulation alternative valide;4;1,1,1,1;À valider;
+FR-PLAN-03;fr-redaction-q039;fr_redaction_planifier;réponse partielle;2;1,1,0,0;À valider;
+FR-PLAN-04;fr-redaction-q039;fr_redaction_planifier;ordre narratif incohérent;0;0,0,0,0;À valider;
+FR-PLAN-05;fr-redaction-q039;fr_redaction_planifier;hors sujet;0;0,0,0,0;À valider;
+FR-COH-01;fr-redaction-q040;fr_redaction_coherer;réponse complète de référence;4;1,1,1,1;À valider;
+FR-COH-02;fr-redaction-q040;fr_redaction_coherer;formulation alternative valide;4;1,1,1,1;À valider;
+FR-COH-03;fr-redaction-q040;fr_redaction_coherer;information manquante;2;0,1,0,1;À valider;
+FR-COH-04;fr-redaction-q040;fr_redaction_coherer;référent ambigu;2;1,0,1,0;À valider;
+FR-COH-05;fr-redaction-q040;fr_redaction_coherer;hors sujet;0;0,0,0,0;À valider;
+SCI-INV-01;demarche-var02;sci_dem_protocole;analyse complète de référence;8;1,1,1,1,1,1,1,1;À valider;
+SCI-INV-02;demarche-var02;sci_dem_protocole;protocole incomplet;3;0,1,1,0,0,0,1,0;À valider;

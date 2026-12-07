@@ -5,10 +5,10 @@ L’épreuve externe CE1D porte sur quatre disciplines et vise la maîtrise des 
 
 ## Inventaire de la banque
 - **Français** : 199 questions.
-- **Mathématiques** : 281 questions.
+- **Mathématiques** : 285 questions.
 - **Sciences** : 152 questions.
 - **Néerlandais** : 226 questions.
-- **Total** : 858 questions, 35 chapitres.
+- **Total** : 862 questions, 35 chapitres.
 
 ## Constat sur la granularité
 - Aucun groupe de compétence ne contient une seule question dans la banque de chaque matière.
@@ -34,9 +34,9 @@ Avant cette version, la moyenne de maîtrise portait sur les trois tentatives le
 - [x] **fr: competency IDs** — 25 identifiants, 0 singleton(s)
 - [x] **fr: question identifiers** — 199 identifiants présents, 0 doublon(s), 0 manquant(s)
 - [x] **fr: exact prompt duplicates** — 0 répétition(s) exactes du prompt dans une même compétence
-- [x] **math: questions/chapter inventory** — 281 questions dans 9 chapitres
+- [x] **math: questions/chapter inventory** — 285 questions dans 9 chapitres
 - [x] **math: competency IDs** — 25 identifiants, 0 singleton(s)
-- [x] **math: question identifiers** — 281 identifiants présents, 0 doublon(s), 0 manquant(s)
+- [x] **math: question identifiers** — 285 identifiants présents, 0 doublon(s), 0 manquant(s)
 - [x] **math: exact prompt duplicates** — 0 répétition(s) exactes du prompt dans une même compétence
 - [x] **sci: questions/chapter inventory** — 152 questions dans 8 chapitres
 - [x] **sci: competency IDs** — 18 identifiants, 0 singleton(s)
@@ -46,7 +46,7 @@ Avant cette version, la moyenne de maîtrise portait sur les trois tentatives le
 - [x] **nl: competency IDs** — 11 identifiants, 0 singleton(s)
 - [x] **nl: question identifiers** — 226 identifiants présents, 0 doublon(s), 0 manquant(s)
 - [x] **nl: exact prompt duplicates** — 0 répétition(s) exactes du prompt dans une même compétence
-- [x] **Global: question IDs unique** — 858 IDs, 0 doublon(s)
+- [x] **Global: question IDs unique** — 862 IDs, 0 doublon(s)
 - [x] **Mastery diversity window** — La diversité est calculée sur les mêmes trois tentatives récentes que la moyenne
 - [x] **Mastery recent average** — Moyenne pondérée temporellement sur les trois tentatives récentes
 - [x] **Mastery minimums** — Au moins 2/3 tentatives et 2 questions distinctes dans la fenêtre récente

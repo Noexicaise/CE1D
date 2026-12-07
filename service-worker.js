@@ -1,5 +1,5 @@
-const CACHE = "cap-ce1d-2027-v15-54-0";
-const FILES = ["./", "./index.html", "./manifest.webmanifest", "./supabase-config.js", "./maya-avatar.jpg", "./atelier-constructions-mesures.html"];
+const CACHE = "cap-ce1d-2027-v16-27-0";
+const FILES = ["./", "./index.html", "./manifest.webmanifest", "./supabase-config.js", "./maya-avatar.jpg", "./atelier-constructions-mesures.html", "./atelier-constructions-geometrie.html", "./atelier-raisonnement-geometrie.html", "./atelier-solides-espace.html", "./atelier-fractions-nombres-rationnels.html", "./atelier-nombres-calculs.html", "./atelier-algebre-mise-en-equation.html", "./atelier-statistiques-donnees.html", "./atelier-grandeurs-mesures.html", "./atelier-probabilites.html"];
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES)));
   self.skipWaiting();

@@ -1,0 +1,36 @@
+﻿matiere;chapitre;id_chapitre;questions;competences_suivies;competences_avec_moins_de_2_questions;detail_competences_limitees;validation_humaine_requise
+Français;Comprendre un récit et un dossier documentaire;lecture;35;5;0;—;False
+Français;Grammaire, classes et fonctions;grammaire;23;1;0;—;False
+Français;Conjugaison, accords et système des temps;conjugaison;23;3;0;—;False
+Français;Orthographe grammaticale, lexicale et ponctuation;orthographe;23;1;0;—;False
+Français;Produire un texte : raconter, informer et argumenter;redaction;40;7;0;—;True
+Français;Compréhension à l’écoute;ecoute;30;4;0;—;False
+Français;Organisation et cohérence des textes;organisation;15;3;0;—;False
+Français;Vocabulaire, lexique et intention des textes;vocabulaire;15;3;0;—;False
+Mathématiques;Nombres, numération et divisibilité;nombres;24;3;0;—;False
+Mathématiques;Calcul numérique et priorités opératoires;calcul;25;2;0;—;False
+Mathématiques;Calcul littéral et équations;algebre;28;2;0;—;False
+Mathématiques;Géométrie plane et transformations;geometrie;51;3;0;—;False
+Mathématiques;Solides, vues, patrons et volumes;solides;34;3;0;—;False
+Mathématiques;Grandeurs, mesures et proportionnalité;proportion;38;4;0;—;False
+Mathématiques;Fractions et nombres rationnels;fractions;24;2;0;—;False
+Mathématiques;Statistiques et traitement de données;donnees;40;3;0;—;False
+Mathématiques;Probabilités et expériences aléatoires;probabilites;21;3;0;—;False
+Sciences;La démarche scientifique;demarche;23;3;0;—;False
+Sciences;Le vivant et les besoins des êtres vivants;vivant;24;3;0;—;False
+Sciences;Matière, mélanges et transformations;matiere;23;3;0;—;False
+Sciences;Énergie, chaleur et électricité;energie;23;3;0;—;False
+Sciences;Corps humain et santé;corps;23;3;0;—;False
+Sciences;L’air, l’eau et le sol;air-eau-sol;12;1;0;—;False
+Sciences;Les êtres humains et l’environnement;environnement;12;1;0;—;False
+Sciences;Histoire de la vie et des sciences;histoire;12;1;0;—;False
+Néerlandais;Werkwoorden in de tegenwoordige tijd;present;15;1;0;—;False
+Néerlandais;Woordenschat – dagelijks leven;woordenschat;15;1;0;—;False
+Néerlandais;Zinsbouw en ontkenning;zinsbouw;15;1;0;—;False
+Néerlandais;Tekstbegrip – comprendre un texte;lezen;15;1;0;—;False
+Néerlandais;Schrijven – phrases et documents simples;schrijven;15;1;0;—;False
+Néerlandais;Luisteren – comprendre un message oral;luisteren;30;1;0;—;False
+Néerlandais;Lezen – textes et documents du quotidien;lezen-a2;36;2;0;—;False
+Néerlandais;Schrijven – messages et textes courts;schrijven-a2;30;1;0;—;True
+Néerlandais;Spreken – présenter et décrire;spreken;25;1;0;—;True
+Néerlandais;Interactie – dialoguer et réagir;interactie;30;1;0;—;True

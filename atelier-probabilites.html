@@ -1,0 +1,38 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Atelier – Probabilités et expériences aléatoires</title><style>
+:root{font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:#202b3c;background:#f4f6fa}body{max-width:920px;margin:auto;padding:24px;line-height:1.55}header,.task,.key{background:white;border:1px solid #dce3ed;border-radius:14px;padding:20px;margin:16px 0}h1,h2{line-height:1.2}h1{font-size:1.8rem}.tag{color:#315e9e;font-weight:700}.task h2{margin-top:0}.work{height:82px;border-bottom:1px dashed #9aa8bb;margin:12px 0}.key{background:#f9fbff}.key summary{cursor:pointer;font-weight:700}.points{font-size:.9rem;color:#59677a}.tree{display:flex;flex-wrap:wrap;gap:12px;margin:14px 0}.tree span{border:1px solid #b9c8dc;border-radius:9px;padding:9px 13px;background:#f8fbff}footer{color:#59677a;font-size:.85rem;margin:28px 0}
+</style></head><body>
+<header><p class="tag">CAP-CE1D 2027 · ENTRAÎNEMENT COMPLÉMENTAIRE</p><h1>Probabilités et expériences aléatoires</h1>
+<p>Décris les issues possibles, identifie les événements et distingue une probabilité théorique d'une fréquence observée. Justifie toujours le dénominateur choisi.</p>
+<p><strong>Calculatrice :</strong> facultative pour les fractions simples ; autorisée pour convertir une fréquence en pourcentage. Elle ne remplace pas l'explication.</p>
+<p><strong>Barème indicatif :</strong> 18 points. Atelier non noté, sans incidence sur les réussites et les examens blancs.</p></header>
+
+<section class="task"><p class="tag">1 · Issues et événement contraire — 4 points</p><h2>Un sac de jetons</h2>
+<p>Un sac opaque contient 8 jetons de même forme et de même taille : 4 rouges, 3 bleus et 1 vert. On tire un seul jeton au hasard.</p>
+<ol><li>Combien y a-t-il d'issues élémentaires si l'on distingue chaque jeton ?</li><li>Quelle est la probabilité de tirer un jeton rouge ? Donne une fraction simplifiée.</li><li>Quelle est la probabilité de ne pas tirer un jeton bleu ?</li><li>« Tirer un jeton jaune » est-il un événement possible, impossible ou certain ?</li></ol><div class="work"></div>
+<details class="key"><summary>Corrigé adulte et critères</summary>
+<p>Il y a <strong>8 jetons</strong>, donc 8 issues élémentaires équiprobables. P(rouge) = 4/8 = <strong>1/2</strong>. Ne pas tirer bleu correspond aux 4 rouges et au vert : 5/8. Tirer jaune est <strong>impossible</strong>, car aucun jeton jaune n'est présent.</p>
+<p class="points">Barème : dénombrement 1 pt ; probabilité rouge 1 pt ; événement contraire 1 pt ; qualification impossible 1 pt.</p></details></section>
+
+<section class="task"><p class="tag">2 · Dé équilibré et équiprobabilité — 4 points</p><h2>Un lancer de dé</h2>
+<p>On lance un dé équilibré à six faces numérotées de 1 à 6. Chaque face a la même probabilité d'apparaître.</p>
+<ol><li>Écris l'ensemble des issues possibles.</li><li>Calcule la probabilité d'obtenir un nombre pair.</li><li>Calcule la probabilité d'obtenir un nombre strictement supérieur à 4.</li><li>Un joueur affirme : « Obtenir 6 est plus probable qu'obtenir 2 parce que 6 est plus grand ». Explique son erreur.</li></ol><div class="work"></div>
+<details class="key"><summary>Corrigé adulte et critères</summary>
+<p>Issues : {1, 2, 3, 4, 5, 6}. Nombres pairs : {2, 4, 6}, donc 3/6 = <strong>1/2</strong>. Nombres strictement supérieurs à 4 : {5, 6}, donc <strong>2/6 = 1/3</strong>. Le dé est annoncé équilibré : chaque face a la même chance, quelle que soit sa valeur numérique. P(6) = P(2) = 1/6.</p>
+<p class="points">Barème : univers 1 pt ; nombre pair 1 pt ; supérieur à 4 1 pt ; justification de l'équiprobabilité 1 pt.</p></details></section>
+
+<section class="task"><p class="tag">3 · Fréquence observée et probabilité théorique — 5 points</p><h2>Une pièce lancée 40 fois</h2>
+<p>Une pièce est supposée équilibrée. Lors d'une expérience de 40 lancers, on observe 18 fois « pile » et 22 fois « face ».</p>
+<ol><li>Quelle est la probabilité théorique d'obtenir pile à un lancer ?</li><li>Calcule la fréquence observée de pile sous forme de fraction puis de pourcentage.</li><li>La fréquence observée est-elle égale à la probabilité théorique ?</li><li>Peut-on conclure que la pièce est truquée parce que pile n'est apparu que 18 fois ? Explique.</li><li>Que peut-on généralement attendre si l'on répète l'expérience un très grand nombre de fois ?</li></ol><div class="work"></div>
+<details class="key"><summary>Corrigé adulte et critères</summary>
+<p>Pour une pièce équilibrée, P(pile) = <strong>1/2 = 50 %</strong>. Fréquence observée : 18/40 = 9/20 = <strong>45 %</strong>. Elle n'est donc pas exactement égale à la probabilité théorique dans cette série. Cela ne prouve pas que la pièce est truquée : une fluctuation est normale sur un nombre limité d'essais. Quand le nombre de lancers augmente, la fréquence observée a tendance à se rapprocher de la probabilité théorique, sans être nécessairement exactement égale à chaque expérience.</p>
+<p class="points">Barème : probabilité théorique 1 pt ; fréquence et pourcentage 1 pt ; comparaison 1 pt ; prudence de conclusion 1 pt ; interprétation d'un grand nombre d'essais 1 pt.</p></details></section>
+
+<section class="task"><p class="tag">4 · Dénombrer deux expériences successives — 5 points</p><h2>Lancer deux pièces</h2>
+<p>On lance deux pièces équilibrées, l'une après l'autre. On note P pour « pile » et F pour « face ». Les quatre couples possibles sont :</p>
+<div class="tree" aria-label="Quatre issues possibles"><span>(P ; P)</span><span>(P ; F)</span><span>(F ; P)</span><span>(F ; F)</span></div>
+<ol><li>Pourquoi distingue-t-on (P ; F) et (F ; P) ?</li><li>Combien d'issues élémentaires équiprobables y a-t-il ?</li><li>Quelle est la probabilité d'obtenir exactement une fois pile ?</li><li>Quelle est la probabilité d'obtenir deux fois la même face ?</li><li>Un élève affirme que « pile puis face » et « exactement une fois pile » désignent le même événement. Explique la différence.</li></ol><div class="work"></div>
+<details class="key"><summary>Corrigé adulte et critères</summary>
+<p>L'ordre compte : (P ; F) signifie pile au premier lancer puis face au second, tandis que (F ; P) décrit l'ordre inverse. Il y a <strong>4 issues équiprobables</strong>. Exactement une fois pile correspond à (P ; F) et (F ; P), soit 2/4 = <strong>1/2</strong>. Deux fois la même face correspond à (P ; P) ou (F ; F), soit également <strong>2/4 = 1/2</strong>. « Pile puis face » est une seule issue (P ; F), de probabilité 1/4 ; « exactement une fois pile » regroupe deux issues, de probabilité 1/2.</p>
+<p class="points">Barème : rôle de l'ordre 1 pt ; dénombrement 1 pt ; exactement une fois pile 1 pt ; deux faces identiques 1 pt ; distinction des événements 1 pt.</p></details></section>
+
+<footer>Cap-CE1D 2027 · Atelier complémentaire · V15.65.0 · Corrigés destinés à l'adulte accompagnant.</footer></body></html>

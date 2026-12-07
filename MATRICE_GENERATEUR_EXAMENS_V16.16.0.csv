@@ -1,0 +1,9 @@
+﻿Matière;Format;Volume annoncé;Couverture / règles observées;Disponibilité contrôlée;Résultat
+Mathématiques;Express;8;"8 chapitres distincts maximum ; sélection initiale équilibrée par difficulté et type";245 questions éligibles dans la banque;Corrigé en V16.16.0
+Mathématiques;Standard;12;Couverture des 9 chapitres puis sélection pondérée par types et difficultés;245 questions éligibles;Contrôle statique + simulation
+Mathématiques;Approfondie;18;Couverture des 9 chapitres puis sélection pondérée;245 questions éligibles;Contrôle statique + simulation
+Mathématiques;Long;41;"3 livrets ; 5 questions Nombres sans calculatrice ; profils de tâches/domaines pondérés";"245 questions éligibles ; profils cohérents";Contrôle structurel
+Français;Long;40;"20 questions bloc 1 ; 20 bloc 2 ; audition, fiction, dossier, écriture";"Banques de chapitres suffisantes ; tâches longues ciblées présentes";Contrôle structurel
+Sciences;Long;30;"20 + 10 ; quotas fixes sur 7 chapitres";Capacité suffisante dans chaque chapitre sollicité;Contrôle structurel
+Néerlandais;Long;22;10 audition + 10 lecture + 2 productions longues;6 productions longues disponibles;Contrôle structurel
+Toutes;Complet mixte;48;18 maths + 10 français + 10 sciences + 10 néerlandais;Banques suffisantes au regard des volumes;Contrôle statique

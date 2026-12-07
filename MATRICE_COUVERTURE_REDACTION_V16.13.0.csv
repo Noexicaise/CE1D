@@ -1,0 +1,5 @@
+﻿competence_id;competence;question_id;type;niveau;points;objet;preuve_attendue;etat
+fr_redaction_planifier;Planifier et organiser un texte;fr-redaction-q036;written;2;4;Planifier une lettre à la commune;Introduction, développement, conclusion distincts;Conservée
+fr_redaction_planifier;Planifier et organiser un texte;fr-redaction-q039;written;2;4;Planifier un récit en trois étapes;Situation, déclencheur, suite logique;Ajoutée V16.13.0
+fr_redaction_coherer;Assurer la cohérence et la cohésion du texte;fr-redaction-q038;written;2;4;Relier trois phrases sur une collecte;Informations conservées, reprise, connecteur;Conservée
+fr_redaction_coherer;Assurer la cohérence et la cohésion du texte;fr-redaction-q040;written;3;4;Réécrire quatre informations sur une exposition;Fidélité, reprises claires, lien logique, fluidité;Ajoutée V16.13.0

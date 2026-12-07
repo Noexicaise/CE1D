@@ -1,0 +1,128 @@
+{
+  "version": "16.15.0",
+  "purpose": "Cas de référence proposés pour préparer la validation pédagogique du correcteur IA des productions écrites.",
+  "status": "non_validated_by_teacher",
+  "scoring_note": "Les scores et annotations sont des hypothèses de référence destinées à la revue humaine. Ils ne constituent pas des notes produites par OpenAI ni une vérité pédagogique certifiée.",
+  "cases": [
+    {
+      "case_id": "FR-PLAN-01",
+      "question_id": "fr-redaction-q039",
+      "competency": "fr_redaction_planifier",
+      "profile": "réponse complète de référence",
+      "student_response": "1. Situation : Lina visite une ancienne gare avec sa classe. 2. Déclencheur : sous un banc, elle trouve une enveloppe portant son prénom. 3. Suite : elle l'ouvre et découvre une adresse qui la conduit au bureau du chef de gare.",
+      "expected_criteria": [1, 1, 1, 1],
+      "expected_score": 4,
+      "rationale": "Les trois étapes sont distinctes, précises et causalement liées."
+    },
+    {
+      "case_id": "FR-PLAN-02",
+      "question_id": "fr-redaction-q039",
+      "competency": "fr_redaction_planifier",
+      "profile": "formulation alternative valide",
+      "student_response": "Au départ, Sami attend son bus sous l'abri. Soudain, il remarque un sac oublié qui émet un bip. Il appelle le conducteur et cherche avec lui à retrouver son propriétaire.",
+      "expected_criteria": [1, 1, 1, 1],
+      "expected_score": 4,
+      "rationale": "Le plan est formulé en phrases plutôt qu'en liste, mais les trois fonctions narratives sont présentes."
+    },
+    {
+      "case_id": "FR-PLAN-03",
+      "question_id": "fr-redaction-q039",
+      "competency": "fr_redaction_planifier",
+      "profile": "réponse partielle",
+      "student_response": "Lina visite une gare. Elle trouve une enveloppe. Elle rentre chez elle.",
+      "expected_criteria": [1, 1, 0, 0],
+      "expected_score": 2,
+      "rationale": "Le personnage/cadre et l'événement sont identifiables, mais la suite ne découle pas de l'indice et les idées restent peu développées."
+    },
+    {
+      "case_id": "FR-PLAN-04",
+      "question_id": "fr-redaction-q039",
+      "competency": "fr_redaction_planifier",
+      "profile": "ordre narratif incohérent",
+      "student_response": "1. Elle découvre une boîte. 2. Lina se promène dans la gare. 3. Avant de partir, elle revient chez elle.",
+      "expected_criteria": [0, 0, 0, 0],
+      "expected_score": 0,
+      "rationale": "La réponse ne distingue pas correctement situation initiale et déclencheur et ne propose pas de suite liée. Score à discuter en validation enseignante."
+    },
+    {
+      "case_id": "FR-PLAN-05",
+      "question_id": "fr-redaction-q039",
+      "competency": "fr_redaction_planifier",
+      "profile": "hors sujet",
+      "student_response": "Pour réussir un contrôle, il faut étudier chaque jour, dormir suffisamment et préparer son matériel.",
+      "expected_criteria": [0, 0, 0, 0],
+      "expected_score": 0,
+      "rationale": "La réponse ne prépare pas le récit demandé."
+    },
+    {
+      "case_id": "FR-COH-01",
+      "question_id": "fr-redaction-q040",
+      "competency": "fr_redaction_coherer",
+      "profile": "réponse complète de référence",
+      "student_response": "Une classe prépare une exposition avec des photos anciennes qui retracent l'histoire du quartier. Les élèves présenteront cette exposition aux familles vendredi.",
+      "expected_criteria": [1, 1, 1, 1],
+      "expected_score": 4,
+      "rationale": "Les quatre informations sont conservées ; les reprises sont claires et le lien entre photos et exposition est explicite."
+    },
+    {
+      "case_id": "FR-COH-02",
+      "question_id": "fr-redaction-q040",
+      "competency": "fr_redaction_coherer",
+      "profile": "formulation alternative valide",
+      "student_response": "Vendredi, les familles découvriront l'exposition préparée par une classe. Les élèves ont sélectionné d'anciennes photographies, témoins de l'histoire du quartier.",
+      "expected_criteria": [1, 1, 1, 1],
+      "expected_score": 4,
+      "rationale": "La chronologie de présentation est reformulée, mais toutes les informations et le rapport explicatif sont conservés."
+    },
+    {
+      "case_id": "FR-COH-03",
+      "question_id": "fr-redaction-q040",
+      "competency": "fr_redaction_coherer",
+      "profile": "information manquante",
+      "student_response": "Une classe prépare une exposition avec des photos anciennes. Les élèves la présenteront vendredi.",
+      "expected_criteria": [0, 1, 0, 1],
+      "expected_score": 2,
+      "rationale": "La répétition est réduite et le paragraphe est construit, mais l'histoire du quartier et les familles comme destinataires ont disparu."
+    },
+    {
+      "case_id": "FR-COH-04",
+      "question_id": "fr-redaction-q040",
+      "competency": "fr_redaction_coherer",
+      "profile": "référent ambigu",
+      "student_response": "Une classe prépare une exposition. Elle choisit des photos anciennes. Elles racontent l'histoire du quartier et elle la présentera vendredi.",
+      "expected_criteria": [1, 0, 1, 0],
+      "expected_score": 2,
+      "rationale": "Les informations principales sont présentes, mais plusieurs pronoms rendent les référents ambigus."
+    },
+    {
+      "case_id": "FR-COH-05",
+      "question_id": "fr-redaction-q040",
+      "competency": "fr_redaction_coherer",
+      "profile": "hors sujet",
+      "student_response": "Les expositions sont intéressantes. J'aime visiter les musées avec mes amis pendant les vacances.",
+      "expected_criteria": [0, 0, 0, 0],
+      "expected_score": 0,
+      "rationale": "La réponse ne réécrit pas les informations de la consigne."
+    },
+    {
+      "case_id": "SCI-INV-01",
+      "question_id": "demarche-var02",
+      "competency": "sci_dem_protocole",
+      "profile": "analyse complète de référence",
+      "student_response": "Question : le sel réduit-il le temps de fonte d'un glaçon ? Hypothèse : avec du sel, le glaçon fondra plus vite. Variable : présence de sel. Je garde identiques la masse des glaçons, les récipients et la température. Je compare un glaçon sans sel (témoin) à un glaçon avec une quantité définie de sel, mesure le temps jusqu'à la fonte complète et répète les essais. Les moyennes sont 41 min sans sel et 28 min avec sel : les résultats soutiennent l'hypothèse dans ces conditions, sans prouver qu'elle vaut dans toutes les situations.",
+      "expected_criteria": [1, 1, 1, 1, 1, 1, 1, 1],
+      "expected_score": 8,
+      "rationale": "Les six étapes sont synthétisées et les résultats sont correctement interprétés avec une limite de généralisation."
+    },
+    {
+      "case_id": "SCI-INV-02",
+      "question_id": "demarche-var02",
+      "competency": "sci_dem_protocole",
+      "profile": "protocole incomplet",
+      "student_response": "Le sel fait fondre la glace plus vite. Il faut mettre du sel sur un glaçon et attendre. Les résultats montrent 28 minutes avec sel et 41 minutes sans sel, donc le sel gagne.",
+      "expected_criteria": [0, 1, 1, 0, 0, 0, 1, 0],
+      "expected_score": 3,
+      "rationale": "L'hypothèse et la variable sont identifiables et la comparaison des résultats est correcte, mais question précise, contrôles, témoin/protocole, répétitions et prudence manquent."
+    }
+  ]
+}

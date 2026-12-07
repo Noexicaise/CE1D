@@ -1,0 +1,6 @@
+﻿Circuit;Format;Historique consulté;Règle de fraîcheur;Limite / exception
+Générateur équilibré;Examens courts / complet;2 derniers examens;Exclusion si vivier suffisant;Recours possible si vivier frais insuffisant
+Mathématiques;Examen long 41 questions;2 derniers examens;Exclusion si 41 questions fraîches disponibles;Question ancre du livret 1 peut se répéter
+Français;Examen long 40 questions;2 derniers examens;Sélection fraîche prioritaire, y compris deux compétences documentaires;Ancre réutilisée si aucune variante fraîche dans le dossier
+Sciences;Examen long 30 questions;2 derniers examens;Avant-dernier réutilisé avant dernier en fallback;Répétition possible si vivier limité
+Néerlandais;Examen long 22 questions;2 derniers examens;Sélection fraîche par bloc;Vivier complet en fallback

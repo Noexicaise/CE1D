@@ -1,5 +1,5 @@
 ﻿code_matiere;matiere;competency_id;similarite_jaccard;question_1;question_2;prompt_1_normalise;prompt_2_normalise
-fr;Français;fr_conj_accords;1.0;conjugaison-q003;conjugaison-q008;quelle phrase est correctement accordee ?;choisis la phrase correctement accordee.
+fr;Français;fr_orthographe;1.0;orthographe-q004;fr-orthographe-q016;quelle phrase est correctement orthographiee ?;quelle phrase est correctement orthographiee ?
 fr;Français;fr_ecoute_prelever;0.8;fr-ecoute-q003;fr-ecoute-q016-3;la personne qui lit peut ouvrir le script ci-dessous. quelle activite est accessible sans inscription ?;la personne qui lit peut ouvrir le script ci-dessous. quelle activite necessite une inscription ?
 fr;Français;fr_ecoute_prelever;0.778;fr-ecoute-q016-1;fr-ecoute-q016-2;la personne qui lit peut ouvrir le script ci-dessous. quel est le sujet de l’exposition ?;la personne qui lit peut ouvrir le script ci-dessous. ou se deroule l’exposition ?
 math;Mathématiques;math_calcul_operations;1.0;calcul-q013;calcul-q020;calcule en respectant les priorites : 6 + 4 × 3.;calcule en respectant les priorites : 18 − 3 × (4 + 2).

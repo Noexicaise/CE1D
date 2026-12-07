@@ -1,19 +1,21 @@
 ﻿code_matiere;matiere;competency_id;questions;niveaux_et_repartition;nombre_niveaux;formats_et_repartition;nombre_formats;etapes_apprentissage;signaux
 fr;Français;fr_lecture_inferer;10;"1:4; 2:3; 3:3";3;choice:10;1;practice:10;un seul format déclaré | practice uniquement
-fr;Français;fr_lecture_justifier;4;"2:2; 3:2";2;"choice:3; written:1";2;practice:4;practice uniquement
+fr;Français;fr_lecture_justifier;4;"1:1; 2:2; 3:1";3;"choice:3; written:1";2;practice:4;practice uniquement
 fr;Français;fr_lecture_coherence;9;2:9;1;"choice:8; text:1";2;practice:9;un seul niveau déclaré | practice uniquement
 fr;Français;fr_lecture_prelever;6;"1:4; 2:1; 3:1";3;choice:6;1;practice:6;un seul format déclaré | practice uniquement
 fr;Français;fr_lecture_documents;6;"2:2; 3:4";2;choice:6;1;practice:6;un seul format déclaré | practice uniquement
-fr;Français;fr_grammaire;23;"1:8; 2:11; 3:4";3;"choice:21; text:1; written:1";3;practice:23;practice uniquement
-fr;Français;fr_conj_accords;8;"1:2; 2:4; 3:2";3;"choice:7; written:1";2;practice:8;practice uniquement | 1 paire(s) lexicalement proche(s)
-fr;Français;fr_conj_formes;9;"1:5; 2:4";2;"choice:8; text:1";2;practice:9;practice uniquement
-fr;Français;fr_conj_temps;6;"2:4; 3:2";2;choice:6;1;practice:6;un seul format déclaré | practice uniquement
-fr;Français;fr_orthographe;23;"1:8; 2:10; 3:5";3;"choice:21; text:1; written:1";3;practice:23;practice uniquement
+fr;Français;fr_grammaire;23;"1:7; 2:14; 3:2";3;"choice:21; text:1; written:1";3;practice:23;practice uniquement
+fr;Français;fr_conj_accords;8;"1:1; 2:5; 3:2";3;"choice:7; written:1";2;practice:8;practice uniquement
+fr;Français;fr_conj_formes;9;"1:6; 2:3";2;"choice:8; text:1";2;practice:9;practice uniquement
+fr;Français;fr_conj_temps;6;"1:1; 2:4; 3:1";3;choice:6;1;practice:6;un seul format déclaré | practice uniquement
+fr;Français;fr_orthographe;23;"1:8; 2:11; 3:4";3;"choice:21; text:1; written:1";3;practice:23;practice uniquement | 1 paire(s) lexicalement proche(s)
 fr;Français;fr_redaction_cohesion;6;"1:2; 2:4";2;choice:6;1;practice:6;un seul format déclaré | practice uniquement
 fr;Français;fr_redaction_organiser;10;"1:2; 2:4; 3:4";3;"choice:7; written:3";2;practice:10;practice uniquement
 fr;Français;fr_redaction_reviser;4;"2:2; 3:2";2;"choice:3; written:1";2;practice:4;practice uniquement
-fr;Français;fr_redaction_adapter;6;"1:2; 2:1; 3:3";3;"choice:3; written:3";2;practice:6;practice uniquement
+fr;Français;fr_redaction_adapter;7;"1:2; 2:2; 3:3";3;"choice:3; written:4";2;practice:7;practice uniquement
 fr;Français;fr_redaction_developper;9;"1:1; 2:1; 3:7";3;"choice:2; written:7";2;practice:9;practice uniquement
+fr;Français;fr_redaction_planifier;2;2:2;1;written:2;1;practice:2;échantillon très faible | un seul niveau déclaré | un seul format déclaré | practice uniquement
+fr;Français;fr_redaction_coherer;2;"2:1; 3:1";2;written:2;1;practice:2;échantillon très faible | un seul format déclaré | practice uniquement
 fr;Français;fr_ecoute_global;5;"1:1; 2:2; 3:2";3;choice:5;1;practice:5;un seul format déclaré | practice uniquement
 fr;Français;fr_ecoute_prelever;15;"1:2; 2:12; 3:1";3;choice:15;1;practice:15;un seul format déclaré | practice uniquement | 2 paire(s) lexicalement proche(s)
 fr;Français;fr_ecoute_strategie;5;"1:2; 2:1; 3:2";3;"choice:2; text:1; written:2";3;practice:5;practice uniquement
@@ -39,8 +41,8 @@ math;Mathématiques;math_solides_representations;8;"1:1; 2:5; 3:2";3;"choice:5; 
 math;Mathématiques;math_solides_mesures;5;"1:1; 2:1; 3:3";3;"numeric:2; written:3";2;practice:5;practice uniquement | 1 paire(s) lexicalement proche(s)
 math;Mathématiques;math_grandeurs_conversions;14;"1:6; 2:8";2;"choice:10; numeric:3; table:1";3;practice:14;practice uniquement
 math;Mathématiques;math_grandeurs_proportion;16;"1:1; 2:9; 3:6";3;"choice:2; multi:1; numeric:2; table:3; text:1; written:7";6;practice:16;practice uniquement | 1 paire(s) lexicalement proche(s)
-math;Mathématiques;math_grandeurs_echelles;2;"2:1; 3:1";2;written:2;1;practice:2;échantillon très faible | un seul format déclaré | practice uniquement
-math;Mathématiques;math_grandeurs_agrandissements;2;3:2;1;written:2;1;practice:2;échantillon très faible | un seul niveau déclaré | un seul format déclaré | practice uniquement
+math;Mathématiques;math_grandeurs_echelles;5;"2:2; 3:3";2;written:5;1;practice:5;un seul format déclaré | practice uniquement
+math;Mathématiques;math_grandeurs_agrandissements;3;"2:1; 3:2";2;written:3;1;practice:3;un seul format déclaré | practice uniquement
 math;Mathématiques;math_fractions_comprendre;20;"1:4; 2:13; 3:3";3;"choice:12; justification:1; multi:1; numeric:2; table:1; text:2; written:1";7;practice:20;practice uniquement
 math;Mathématiques;math_fractions_calculer;4;"2:2; 3:2";2;"text:2; written:2";2;practice:4;practice uniquement
 math;Mathématiques;math_stats_lire;24;"1:8; 2:12; 3:4";3;"choice:9; multi:1; numeric:4; table:6; text:2; written:2";6;practice:24;practice uniquement
