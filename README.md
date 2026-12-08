@@ -1,3 +1,12 @@
+## Version 16.54.0 — Numérotation des leçons et collection de 50 réussites
+
+- Les titres des étapes de cours ne répètent plus leur numéro : le numéro vert de la carte est désormais le seul repère numéroté. Le retrait du préfixe accepte les séparateurs « · », « . », « ) » et « - » et ignore les espaces initiaux.
+- Correction du motif de suppression du préfixe numérique, qui ne reconnaissait pas correctement les espaces et la ponctuation médiane.
+- Collection de badges de motivation portée de 41 à 50, avec neuf objectifs complémentaires : deux paliers de questions traitées, quatre maîtrises par matière (5 chapitres confirmés) et trois paliers d’examens blancs.
+- Les quatre nouveaux badges de maîtrise par matière s’appuient exclusivement sur `chapterCompetency()` et les critères de réussite déjà configurés dans l’espace parent. Ils ne constituent pas une certification officielle.
+- Les badges restent distincts des réussites pédagogiques confirmées. Aucun historique, profil, score ou progression n’a été modifié.
+- Contrôles effectués : présence de 249 sections de leçon, suppression du préfixe numéroté à l’affichage, 50 définitions de badges intégrées, syntaxe JavaScript, synchronisation des versions et intégrité ZIP. Les parcours réels élève/parent restent à revalider dans le navigateur après déploiement.
+
 ## Version 16.53.0 — Audit des réponses alternatives et crédits partiels en sciences
 
 La V16.53.0 poursuit la consolidation pédagogique à partir de la V16.52.0 fonctionnelle. Elle précise la répartition des crédits partiels sur des critères de sciences qui réunissaient plusieurs éléments observables, sans augmenter les maxima des questions. Le critère de 2 points `environnement-var12` est ventilé en quatre critères de 0,5 point. La question courte de pression est désormais corrigée numériquement avec tolérance ; « liquéfaction » est accepté comme formulation équivalente à « condensation » dans le contexte vapeur → liquide.

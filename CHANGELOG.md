@@ -1,3 +1,13 @@
+## Version 16.54.0 — Numérotation des leçons et 50 réussites (8 décembre 2026)
+
+- Correction de l’affichage des titres des étapes de leçon : suppression du numéro initial dans le titre, en conservant le numéro vert de la carte comme repère unique.
+- Le retrait du numéro accepte les formats `8 · Titre`, `8. Titre`, `8) Titre` et `8 - Titre`.
+- Correction du motif de reconnaissance des espaces et séparateurs ; les titres sans préfixe numérique restent inchangés.
+- Collection de badges de motivation portée de 41 à 50.
+- Ajout de deux paliers de questions traitées (400 et 500), de quatre badges de maîtrise par matière (5 chapitres confirmés en français, mathématiques, sciences ou néerlandais) et de trois paliers d’examens blancs (3, 5 et 10).
+- Les réussites par matière reposent sur le mécanisme de maîtrise existant ; aucun seuil pédagogique n’est contourné.
+- Aucun changement aux profils, historiques, données Supabase, banques de questions ou règles existantes de réussite.
+
 ## Version 16.53.0 — Audit des réponses alternatives et crédits partiels en sciences (8 décembre 2026)
 
 - Relecture ciblée des 55 réponses construites et 14 réponses courtes de sciences.
