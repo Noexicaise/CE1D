@@ -1,3 +1,12 @@
+## Version 16.51.1 — Correctif de l’initialisation de l’accès et des vues (8 décembre 2026)
+
+- Correction de l’initialisation JavaScript : les boutons `adaptiveBtn` et `theoryPdfBtn` sont désormais associés uniquement lorsqu’ils existent dans la vue courante. Leur absence ne bloque plus l’exécution du reste du script.
+- Sécurisation du déplacement de la carte de connexion élève vers l’écran d’accueil : vérification des éléments et retrait explicite de l’état masqué.
+- Protection équivalente de l’association du bouton des examens blancs.
+- Objectif : rétablir l’affichage et l’initialisation de la connexion élève, et permettre aux gestionnaires parent suivants de s’enregistrer.
+- Aucun profil, score, progression, contenu pédagogique, barème, paramètre Supabase/RLS ou donnée locale n’a été modifié. Aucune migration ni réinitialisation n’est nécessaire.
+- Limite de validation : contrôle statique du correctif et de la cohérence des fichiers ; pas de connexion Supabase réelle ni de test OpenAI en direct.
+
 ## Version 16.51.0 — Contrôle des barèmes et garde-fou de correction IA (8 décembre 2026)
 
 - Audit transversal des grilles de réponses construites dans les quatre matières : 207 grilles contrôlées, sans écart entre la somme des critères et le total annoncé ; les 55 questions rédigées de sciences possèdent toutes une grille.

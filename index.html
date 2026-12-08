@@ -1174,7 +1174,7 @@ function printTheory(subject,chapters){
 
 </head><body><section class="cover"><div class="cover-mark">🌱</div><p class="cover-kicker">CAP CE1D · SESSION 2027</p><h1>Carnet de révision</h1><p class="cover-subtitle">${escapeHtml(title)}</p><div class="cover-rule"></div><p>Le cours · Les méthodes · Les exemples · Les exercices · Les corrigés</p><p class="cover-date">Édité le ${new Date().toLocaleDateString("fr-BE")}</p></section><section class="contents"><h1>Ton parcours de révision</h1><p>Ce carnet rassemble les notions sélectionnées pour travailler progressivement et vérifier tes acquis.</p><ol>${list.map(c=>`<li>${escapeHtml(c.title)}</li>`).join("")}</ol><p class="contents-tip">Conseil : commence par relire le cours, essaie les exercices sans regarder les réponses, puis utilise le corrigé pour comprendre tes erreurs.</p></section>${body}<script>window.onload=()=>window.print()<\/script>
 
-<footer>Cap-CE1D 2027 · Version 16.51.0</footer>
+<footer>Cap-CE1D 2027 · Version 16.51.1</footer>
 </body></html>`);
  w.document.close();
 }
@@ -2596,9 +2596,13 @@ $("#restorePreviousBtn")?.addEventListener("click",()=>{
  }catch(err){alert("Restauration de la copie de sécurité impossible : "+err.message);}
 });
 refreshRestoreSnapshotButton();
-renderExamChoices();document.getElementById("authCards").append(document.getElementById("studentLoginCard"));document.getElementById("examBtn").onclick=()=>{$("#examPanel").scrollIntoView({behavior:"smooth"})};
-$("#adaptiveBtn").onclick=startAdaptive;
-$("#theoryPdfBtn").onclick=()=>printTheory(null);
+renderExamChoices();const authCards=document.getElementById("authCards"),studentLoginCard=document.getElementById("studentLoginCard");
+if(authCards&&studentLoginCard){authCards.append(studentLoginCard);studentLoginCard.classList.remove("hidden");}
+const examBtn=$("#examBtn");if(examBtn)examBtn.onclick=()=>$("#examPanel")?.scrollIntoView({behavior:"smooth"});
+// Ces deux commandes ne sont présentes que dans certaines vues/versions du tableau de bord.
+// Leur absence ne doit jamais interrompre l'initialisation de l'authentification.
+const adaptiveBtn=$("#adaptiveBtn");if(adaptiveBtn)adaptiveBtn.onclick=startAdaptive;
+const theoryPdfBtn=$("#theoryPdfBtn");if(theoryPdfBtn)theoryPdfBtn.onclick=()=>printTheory(null);
 $("#addStudentBtn").onclick=async()=>{const name=$("#newStudentName").value;let avatar=null;const file=$("#newStudentPhoto")?.files?.[0],enableLogin=$("#newStudentLoginEnabled")?.checked;try{if(file)avatar=await compressAvatar(file);const created=await addStudentProfile(name,avatar);if(created&&enableLogin)await configureStudentLogin(created.id);if(created){$("#newStudentName").value="";if($("#newStudentPhoto"))$("#newStudentPhoto").value="";if($("#newStudentLoginEnabled"))$("#newStudentLoginEnabled").checked=false;}}catch(e){toast("Photo impossible à utiliser : "+e.message)}};
 $("#renameStudentBtn").onclick=renameActiveStudent;
 $("#parentReportBtn").onclick=()=>printReport(false);
@@ -3341,5 +3345,5 @@ if('serviceWorker' in navigator && location.protocol==='https:'){
 })();
 </script>
 
-<footer>Cap-CE1D 2027 · Version 16.51.0</footer>
+<footer>Cap-CE1D 2027 · Version 16.51.1</footer>
 </body></html>

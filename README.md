@@ -1,3 +1,7 @@
+## Version 16.51.1 — Correctif de connexion et d’initialisation
+
+Les associations des boutons optionnels `adaptiveBtn` et `theoryPdfBtn` sont maintenant protégées contre l’absence de ces éléments dans le DOM, afin qu’une vue incomplète ne stoppe pas l’initialisation générale. Le déplacement de la carte de connexion élève vers l’écran d’accueil est également vérifié et son état masqué est retiré explicitement. Aucun changement de données, de progression ou de configuration Supabase/RLS ; aucune migration requise. Validation statique uniquement, sans test de connexion Supabase/OpenAI en direct.
+
 ## Version 16.51.0 — Barèmes et correction IA
 
 Audit de 207 grilles de réponses construites sur les quatre matières : aucune incohérence de total, et toutes les questions `written` disposent d’une grille. Un garde-fou client bloque désormais l’envoi à la correction IA si la grille est absente, incomplète ou si la somme de ses critères ne correspond pas au barème. Le code serveur Supabase n’est pas inclus et n’a pas été testé en direct. Détails : `AUDIT_BAREMES_REPONSES_CONSTRUITES_V16.51.0.md` et `MATRICE_BAREMES_REPONSES_CONSTRUITES_V16.51.0.csv`.
