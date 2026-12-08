@@ -1,3 +1,26 @@
+## Version 16.56.0 — Fiabilisation des réussites, du temps et des recommandations (8 décembre 2026)
+
+- Corrigé le double comptage du temps : les compteurs cumulés et affichés utilisent désormais `usage.seconds` seul, car `currentSeconds` est déjà inclus dans ce cumul.
+- Unifié les dates d'activité utilisées par les badges : tentatives, sessions de travail fermées et session active.
+- Rétabli l'attribution des réponses historiques aux compétences via `questionIndex` et les métadonnées de la question, lorsque `competencyId` manque dans l'ancien enregistrement.
+- Rendu explicite le choix entre suivi par compétence et suivi global ; le fallback de compétence est désormais propre à chaque matière.
+- Corrigé le nombre de tentatives de chapitre affiché dans le tableau parent.
+- Ajouté la priorité CE1D comme critère de départage des recommandations adaptatives à fragilité comparable. Les compétences maîtrisées restent exclues.
+- Corrigé la description du badge « Solide comme un roc » pour correspondre au seuil effectif de 8 réponses sur 10.
+- Clarifié l'historique parent en distinguant entraînements et examens blancs.
+- Complété la collection à exactement 50 badges prédéfinis avec le badge « Curiosité » (5 chapitres différents).
+- Synchronisation du pied de page du rapport imprimable en V16.56.0, distinct de l'unique pied de page de l'application.
+- Aucun changement de schéma Supabase ni remise à zéro des données.
+
+## Version 16.55.0 — Audit transversal et correction du pied de page (8 décembre 2026)
+
+- Suppression du deuxième pied de page parasite V16.51.0 placé après le script principal ; conservation d'un seul pied de page dans l'application.
+- Correction de la temporalité des réussites : « La régularité paie » recherche désormais une journée historique de cinq questions ou plus ; « Objectif hebdo » est explicitement un défi renouvelé sur la semaine en cours. Le badge des cinq heures utilise le compteur cumulatif plutôt que les seules sessions récentes.
+- Ajout de quatre questions de sciences pour les groupes de compétence qui ne comportaient qu'une seule question distincte et ne pouvaient donc jamais satisfaire la règle de diversité : `sci_dem_variables`, `sci_vivant_classification`, `sci_energie_lumiere` et `sci_energie_son`.
+- Ajout de réponses attendues, explications, indices et remédiations ; barèmes analytiques pour les réponses construites.
+- Maintien des règles de maîtrise existantes et de la collection de 50 badges.
+- Aucun changement aux profils, progressions enregistrées, schéma Supabase, politiques RLS ou paramètres d'authentification.
+
 ## Version 16.54.0 — Numérotation des leçons et 50 réussites (8 décembre 2026)
 
 - Correction de l’affichage des titres des étapes de leçon : suppression du numéro initial dans le titre, en conservant le numéro vert de la carte comme repère unique.

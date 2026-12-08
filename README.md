@@ -1,3 +1,29 @@
+## Version 16.56.0 — Fiabilisation des réussites, du temps et des recommandations
+
+- Correction du double comptage du temps de révision : `usage.seconds` est le cumul global et inclut déjà `currentSeconds`, qui n'est que le sous-compteur de la session en cours. Les totaux élève, parent et le badge des cinq heures utilisent maintenant uniquement `usage.seconds`.
+- Harmonisation des journées et semaines d'activité : les badges de régularité prennent en compte les dates des tentatives, les sessions de travail enregistrées et la session en cours lorsqu'un temps actif est présent.
+- Correction du rattachement des anciennes réponses aux compétences : lorsqu'un enregistrement antérieur ne stocke pas `competencyId` dans chaque réponse, la compétence est reconstruite à partir de la question source et de son index. Les identifiants de question sont également reconstruits pour préserver le contrôle de diversité.
+- Détection explicite du suivi par compétence : les chapitres sans métadonnées de compétence utilisent le suivi global ; les identifiants de repli sont propres à chaque matière.
+- Le nombre de tentatives affiché au niveau du chapitre correspond désormais au nombre réel de tentatives d'entraînement du chapitre, et non au maximum d'une seule compétence.
+- Les recommandations adaptatives favorisent les chapitres de priorité CE1D supérieure lorsque le niveau de fragilité et le nombre de tentatives sont comparables. Les compétences maîtrisées restent exclues.
+- Le libellé du badge « Solide comme un roc » reflète précisément son critère : au moins 70 % à 8 des 10 dernières réponses.
+- L'historique parent distingue explicitement les entraînements des examens blancs.
+- La collection comporte désormais exactement 50 badges prédéfinis : un badge « Curiosité » complète la progression vers le badge des 10 chapitres.
+- Le pied de page du rapport imprimable est également synchronisé en V16.56.0 ; il reste distinct de l'unique pied de page de l'application.
+- Aucun profil, score, historique, banque de questions ou réglage Supabase n'a été supprimé ou réinitialisé.
+
+Contrôles : syntaxe des trois blocs JavaScript, cohérence des 50 badges prédéfinis, présence des quatre banques, contrôle des compétences renseignées, structure du pied de page, synchronisation des versions et intégrité ZIP. Les tests de profils réels, synchronisation multi-appareils et parcours navigateur restent à effectuer après déploiement.
+
+## Version 16.55.0 — Audit transversal, correction du pied de page et couverture des compétences
+
+- Suppression du fragment de pied de page parasite V16.51.0 qui apparaissait après le script principal : un seul pied de page principal reste dans l'application.
+- Le badge « La régularité paie » reconnaît désormais toute journée historique de cinq questions ; « Objectif hebdo » est clairement un défi renouvelé chaque semaine. Le badge des cinq heures s'appuie sur le compteur cumulatif de temps.
+- Ajout de quatre questions originales de sciences pour rendre atteignables quatre compétences qui ne disposaient que d'une seule question distincte : relation entre variables, classification multicritère du vivant, distinction source lumineuse/corps éclairé, propagation du son.
+- Les règles de maîtrise ne sont pas assouplies : seuil configuré, tentatives minimales, diversité de deux questions distinctes et validation humaine éventuelle restent applicables.
+- Collection maintenue à 50 badges prédéfinis, sans doublons de titres.
+- Banque totale : 904 questions (Français 211, Mathématiques 285, Sciences 182, Néerlandais 226).
+- Contrôles statiques : trois blocs JavaScript, données JSON, identifiants de questions, couverture des groupes de compétences, unicité du pied de page principal et intégrité ZIP. Les tests navigateur, Supabase et OpenAI en direct restent à réaliser.
+
 ## Version 16.54.0 — Numérotation des leçons et collection de 50 réussites
 
 - Les titres des étapes de cours ne répètent plus leur numéro : le numéro vert de la carte est désormais le seul repère numéroté. Le retrait du préfixe accepte les séparateurs « · », « . », « ) » et « - » et ignore les espaces initiaux.
