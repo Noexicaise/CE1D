@@ -1,3 +1,121 @@
+## Version 16.51.0 — Barèmes et correction IA
+
+Audit de 207 grilles de réponses construites sur les quatre matières : aucune incohérence de total, et toutes les questions `written` disposent d’une grille. Un garde-fou client bloque désormais l’envoi à la correction IA si la grille est absente, incomplète ou si la somme de ses critères ne correspond pas au barème. Le code serveur Supabase n’est pas inclus et n’a pas été testé en direct. Détails : `AUDIT_BAREMES_REPONSES_CONSTRUITES_V16.51.0.md` et `MATRICE_BAREMES_REPONSES_CONSTRUITES_V16.51.0.csv`.
+
+## Version 16.50.0 — Harmonisation des leçons de sciences
+
+24 leçons fondatrices des huit chapitres de sciences sont enrichies d’exemples guidés contextualisés. Les sections harmonisées portent désormais les métadonnées pédagogiques `explanation` et `understand`. Aucun exercice ni barème n’a été modifié. Voir `AUDIT_HARMONISATION_LECONS_SCIENCES_V16.50.0.md`.
+
+## Version 16.49.0 — Audit final transversal des sciences (8 décembre 2026)
+
+Audit des huit chapitres et des 178 questions : cohérence théorie-pratique, progressivité, variété des formats, difficultés et traçabilité. La banque est structurellement consolidée, mais la conformité exhaustive n’est pas déclarée ; les priorités restantes concernent l’harmonisation des leçons, la relecture des rubriques de réponses construites et l’équilibre de certains sous-domaines. Rapport : `AUDIT_FINAL_SCIENCES_V16.49.0.md`. Matrice : `MATRICE_AUDIT_FINAL_SCIENCES_V16.49.0.csv`. Aucun contenu évalué, score, progression, profil ou paramètre Supabase/RLS n’a été modifié.
+
+## Version 16.48.0 — Complément C14 : choisir un graphique adapté (8 décembre 2026)
+
+Une activité d’association demande maintenant de choisir entre un graphique évolutif et un graphique répartitif selon le message à communiquer. Elle complète la construction graphique interactive déjà présente. Les compétences C12 et C13 restent inchangées. Voir `AUDIT_C12_C14_COMPLEMENT_V16.48.0.md`.
+
+## Version 16.47.0 — Histoire de la vie et des sciences : cohérence éditoriale (8 décembre 2026)
+
+La numérotation des six leçons complémentaires du chapitre Histoire de la vie et des sciences est corrigée : elles portent désormais les numéros 10 à 15, à la suite des neuf leçons précédentes. Une vérification ciblée confirme une activité de réinvestissement pour chacun des six thèmes cités dans la rubrique 6 des Socles. Les documents officiels CE1D Sciences 2024 (question 11, expérience historique de Spallanzani sur la digestion) et 2026 (question 4, récupération de l’eau de rosée) ont été contrôlés pour éviter toute surinterprétation de leur portée. Aucun item, barème ou score n’a été modifié. Détails : `AUDIT_HISTOIRE_VIE_SCIENCES_V16.47.0.md`.
+
+## Version 16.46.0 — Reproduction humaine : conformité et questions de réinvestissement (8 décembre 2026)
+
+La vérification du référentiel Socles et des épreuves officielles 2022–2026 confirme le maintien de la leçon sur la reproduction humaine, dans le périmètre « sans anatomie exhaustive ». Trois questions originales ciblent les cellules reproductrices, leurs organes producteurs et la distinction entre fécondation in vitro et transfert embryonnaire. Rapport : `AUDIT_REPRODUCTION_HUMAINE_V16.46.0.md`. Matrice : `MATRICE_177_QUESTIONS_SCIENCES_V16.46.0.csv`. Le total du chapitre Corps humain passe de 23 à 26 questions et le total sciences de 174 à 177. Aucun profil, score antérieur, paramètre Supabase/RLS ou déploiement n’a été modifié.
+
+## Version 16.45.0 — Relecture manuelle de la traçabilité des leçons (8 décembre 2026)
+
+La relecture des 15 leçons signalées par l'analyse lexicale montre que la majorité sont déjà réinvesties dans des questions ou des missions. La matrice V16.45.0 précise les preuves de réinvestissement et les décisions pédagogiques. Un seul point reste à vérifier au regard du référentiel certificatif : la leçon sur la reproduction humaine. Aucun exercice n'a été ajouté artificiellement.
+
+## Version 16.44.0 — Espèces introduites et invasives (8 décembre 2026)
+
+Le chapitre « Le vivant » comporte une leçon dédiée aux espèces introduites et invasives : distinction entre introduction et invasion, propagation, compétition pour les ressources et effets possibles sur les espèces locales. Un schéma aide à organiser le raisonnement. La question `vivant-q015` a été alignée sur cette leçon, avec une explication, un indice et une remédiation plus précis. La leçon insiste sur le fait qu’une espèce non indigène n’est pas automatiquement invasive.
+
+
+## V16.43.0 – Audit traçabilité des sciences
+
+- Ajout de la matrice détaillée des 174 questions : compétence déclarée, difficulté, type, points, leçon candidate, correction, critères d’évaluation et remédiation.
+- Ajout du rapport d’audit des liens question-leçon et des associations faibles à vérifier.
+- Audit de traçabilité uniquement : aucun changement de questions, de scoring, de progression, de profils ou de configuration Supabase/RLS.
+- Validation technique limitée aux données JSON, métadonnées et intégrité de l’archive ; pas de test navigateur/mobile, de test IA en direct ni de validation enseignante.
+
+# Cap-CE1D 2027
+
+## V16.42.0 — Consolidation C12 à C14 (8 décembre 2026)
+
+- C12 : nouvelle leçon de classification multi-critères et activité d’association à deux niveaux de critères.
+- C13 : nouvelle leçon sur les relations entre variables, la proportionnalité directe et les limites d’une interprétation causale ; activité rédigée avec barème sur 4 points.
+- C14 : nouvelle leçon sur le choix du graphique répartitif ou évolutif et activité interactive de construction de cinq points.
+- Les contenus ont été confrontés au texte des Socles d’Éveil scientifique (C12-C14) et aux questionnaires sciences officiels 2022-2026.
+- Les exercices ajoutés sont originaux ; les épreuves officielles servent de repères de compétences et de format.
+- Aucun profil, score antérieur, paramètre Supabase/RLS ou déploiement n’a été modifié.
+- Contrôles : JSON parsé, identifiants uniques, archive ZIP testée. Les tests navigateur, mobile réel, IA et Supabase en direct ne sont pas inclus.
+
+
+## Version 16.41.0 — Consolidation de la démarche scientifique
+Le chapitre « Démarche scientifique » comprend désormais neuf leçons et 26 activités. Trois leçons et trois activités écrites ont été ajoutées pour renforcer la formulation d’une question scientifique, la distinction entre fait/hypothèse/prédiction/jugement et la communication fiable des mesures. Les contenus sont confrontés aux Socles et aux questionnaires officiels 2022–2026. Voir `AUDIT_DEMARCHE_SCIENTIFIQUE_V16.41.0.md` et `MATRICE_DEMARCHE_SCIENTIFIQUE_V16.41.0.csv`.
+
+
+## Version 16.40.0 — Audit et consolidation du domaine Énergie
+
+Le chapitre Énergie comprend désormais des leçons plus explicites sur la lumière, le son, les isolants thermiques et les effets des forces. Quatre questions de pratique ont été ajoutées et reliées aux notions enseignées. Le cours distingue les attendus certificatifs des contenus complémentaires ou exclus par les Socles. Les épreuves officielles de sciences 2022–2026 ont été relues pour situer les contextes d’évaluation sans transformer chaque contexte en savoir à mémoriser.
+
+
+## Version 16.39.0 — Histoire de la vie et des sciences
+
+Consolidation pédagogique des six thèmes explicitement listés dans les Socles : formation de l’Univers, apparition de la vie, évolution et extinction des espèces, place de l’être humain dans l’évolution, caractère évolutif des théories scientifiques, conséquences des recherches et applications technologiques. Ajout de six leçons structurées et de six questions de transfert corrigées avec rubriques de 4 points. Les contextes du CE1D 2024 (Spallanzani) et 2026 (récupération d’eau dans l’air) sont signalés comme ancrages d’épreuve, sans prétendre reproduire les questions officielles.
+
+Rapport : `AUDIT_HISTOIRE_VIE_SCIENCES_V16.39.0.md`.
+
+# Cap-CE1D 2027
+
+## Version 16.38.0 — Audit transversal du référentiel de sciences
+Audit du référentiel Socles Éveil-Initiation scientifique C1-C17 et des six domaines. La matrice C1-C17 et le rapport transversal signalent les couvertures solides, les points à vérifier et les lacunes possibles, notamment dans le chapitre histoire de la vie et des sciences. Voir `AUDIT_TRANSVERSAL_SOCLES_SCIENCES_V16.38.0.md` et `MATRICE_SOCLES_C1_C17_AUDIT_V16.38.0.csv`.
+
+**Cette version est une passe d'audit, pas une certification de conformité exhaustive.** Aucun contenu de cours, question, progression, profil ou paramètre Supabase/RLS n'a été modifié.
+
+# Cap-CE1D 2027
+
+## Version 16.37.0 — Questions sur les nouvelles leçons de sciences
+Ajout de six questions écrites de transfert, trois en environnement et trois en histoire des sciences. Chaque nouvelle leçon de V16.36.0 dispose maintenant d'une question ciblée avec corrigé expliqué et barème analytique. Voir `AUDIT_QUESTIONS_NOUVELLES_LECONS_SCIENCES_V16.37.0.md` et `MATRICE_QUESTIONS_NOUVELLES_LECONS_SCIENCES_V16.37.0.csv`.
+
+**Limites de validation :** contrôle de structure et d'identifiants ; pas de test E2E navigateur/mobile ni de validation enseignante ou de test live IA/Supabase. Aucun changement de progression ou de configuration Supabase/RLS.
+
+# Cap-CE1D 2027
+
+## Version 16.36.0 — Consolidation environnement et histoire des sciences
+Confrontation ciblée au référentiel Socles Éveil-Sciences et aux CE1D Sciences 2022–2026. Six leçons renforcées : restauration des milieux, effets en chaîne, décomposeurs et sols, empreintes/fossiles, justification par preuves et chronologies. Voir `AUDIT_SCIENCES_ENVIRONNEMENT_HISTOIRE_V16.36.0.md` et `MATRICE_CE1D_ENVIRONNEMENT_HISTOIRE_V16.36.0.csv`.
+
+**Limites de validation :** confrontation ciblée, pas encore exhaustive question par question ; pas de validation enseignante ni de test E2E navigateur/mobile. Aucun changement de progression ou de configuration Supabase/RLS.
+
+# Cap-CE1D 2027
+
+## Version 16.35.0 — Consolidation du vivant et du corps humain
+Confrontation au référentiel Socles Éveil-Sciences et aux CE1D Sciences 2022–2026. Six leçons renforcées : chaîne alimentaire à six maillons et niveaux trophiques, reproduction sexuée, stimuli, digestion/absorption, reproduction humaine et coopération des appareils. Consulter `AUDIT_SCIENCES_VIVANT_CORPS_V16.35.0.md` et `MATRICE_CE1D_VIVANT_CORPS_V16.35.0.csv`.
+
+**Limites de validation :** pas de validation enseignante ni de test E2E navigateur/mobile. Aucun changement de progression ou de configuration Supabase/RLS.
+
+# Cap-CE1D 2027
+
+## Version 16.34.0 — Matière, air, eau et sol
+Confrontation pédagogique au référentiel Socles Éveil-Sciences et aux épreuves officielles de sciences 2022–2026. Renforcement des modèles moléculaires, techniques de séparation, masse/volume/pression de l'air, dioxygène dissous et perméabilité des sols. Voir `AUDIT_SCIENCES_MATIERE_AIR_EAU_SOL_V16.34.0.md` et la matrice CSV.
+
+# Cap-CE1D 2027
+
+## Version 16.33.0 — Audit officiel énergie, forces et chaleur
+Le chapitre énergie est confronté aux Socles et aux grilles CE1D 2022–2024. Une leçon spécifique sur les effets des forces et les interactions est ajoutée ; les attentes certificatives sont distinguées des approfondissements. La chaleur et la pression bénéficient d'exemples et de protocoles guidés. Voir `AUDIT_SCIENCES_ENERGIE_FORCES_V16.33.0.md`.
+
+
+## Version 16.32.0 — Consolidation pédagogique des sciences
+Audit interne des huit chapitres de sciences (152 questions) et ajout de cinq schémas explicatifs : états de la matière, chaîne alimentaire, transformation énergétique, coopération des appareils du corps et cycle de l'eau. Le rapport détaille les acquis, les limites et les prochaines vérifications.
+
+**Réserves :** cette passe ne constitue pas une certification officielle de conformité aux Socles de sciences ou aux épreuves CE1D de sciences. Aucun test E2E ni validation enseignante n'a été effectué.
+
+## Version 16.31.0 — Espace parent responsive et mode sombre
+
+- Sidebar parentale utilise désormais les couleurs du thème actif, y compris en mode sombre.
+- Grille du tableau de bord repliée en une colonne dès 1100 px pour éviter la coupure du contenu.
+- Grilles, cartes, formulaires et tableaux contraints à la largeur disponible ; défilement horizontal réservé aux tableaux qui le nécessitent.
+
 ## Version 16.30.0 — Corrections de présentation et d’export
 
 - Étapes de cours : suppression du numéro dans le titre lorsque le numéro vert le précède déjà.
