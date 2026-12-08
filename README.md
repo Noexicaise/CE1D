@@ -1,3 +1,11 @@
+## Version 16.53.0 — Audit des réponses alternatives et crédits partiels en sciences
+
+La V16.53.0 poursuit la consolidation pédagogique à partir de la V16.52.0 fonctionnelle. Elle précise la répartition des crédits partiels sur des critères de sciences qui réunissaient plusieurs éléments observables, sans augmenter les maxima des questions. Le critère de 2 points `environnement-var12` est ventilé en quatre critères de 0,5 point. La question courte de pression est désormais corrigée numériquement avec tolérance ; « liquéfaction » est accepté comme formulation équivalente à « condensation » dans le contexte vapeur → liquide.
+
+Le rapport détaillé `AUDIT_REPONSES_ALTERNATIVES_CREDITS_PARTIELS_SCIENCES_V16.53.0.md` documente le périmètre, les décisions et les limites. La correction IA continue d'appliquer les règles déjà présentes dans `supabase/functions/correct-writing/index.ts` : crédit partiel, acceptation des formulations scientifiques alternatives valides, preuve textuelle par critère, absence de double pénalisation et plafonnement des points.
+
+Les 900 questions des quatre matières sont conservées. Aucun profil, score, progression ou paramètre Supabase/RLS n'a été volontairement modifié. Les tests de syntaxe et de structure sont statiques ; les appels réels OpenAI/Supabase et la validation enseignante restent à effectuer.
+
 ## Version 16.52.0 — Réintégration des améliorations et restauration de l’initialisation
 
 Réintégration de l’application et des contenus pédagogiques de la V16.51.0 sur la base de la V16.30.1 dont l’écran de connexion a été confirmé fonctionnel. Réparation de la structure HTML autour du bloc principal : fermeture des sections de l’espace parent, restauration du pied de page et réouverture correcte du bloc JavaScript avant les banques de données. Le fragment de métadonnées pédagogiques dupliqué en fin de données a été retiré après vérification que les huit dimensions (matière, domaine, thème, niveau, priorité, type d’exercice, type de théorie et étape pédagogique) étaient déjà présentes dans l’objet valide.

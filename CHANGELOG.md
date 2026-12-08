@@ -1,3 +1,14 @@
+## Version 16.53.0 — Audit des réponses alternatives et crédits partiels en sciences (8 décembre 2026)
+
+- Relecture ciblée des 55 réponses construites et 14 réponses courtes de sciences.
+- Précision des modalités de crédits partiels pour les critères multi-éléments dans 15 familles d'activités.
+- Décomposition du critère de 2 points `environnement-var12` en quatre critères de 0,5 point, sans changer le total de la question.
+- Ajout de « liquéfaction » comme formulation scientifiquement équivalente à « condensation » pour le passage vapeur → liquide.
+- Conversion de la question de pression `energie-q015` (valeur numérique seule) en type `numeric` avec tolérance de 0,01.
+- Les consignes génériques de la fonction `correct-writing` relatives aux réponses alternatives, à la preuve et au crédit partiel sont conservées.
+- Aucun changement des points totaux des questions, des profils, des scores historiques, des progressions ou de Supabase/RLS.
+- Contrôles statiques : JSON, syntaxe JavaScript, 900 questions toutes matières, 178 questions de sciences et cohérence des grilles. Pas de test OpenAI/Supabase en direct ni de validation enseignante.
+
 ## Version 16.52.0 — Réintégration des améliorations et restauration de l’initialisation (8 décembre 2026)
 
 - Reprise de l’application V16.51.0 sur la base de la V16.30.1, confirmée fonctionnelle pour l’accès élève et parent.
