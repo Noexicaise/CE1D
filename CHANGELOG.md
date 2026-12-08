@@ -1,12 +1,193 @@
-## 16.30.1 — 2026-12-08
+## Version 16.52.0 — Réintégration des améliorations et restauration de l’initialisation (8 décembre 2026)
 
-- Correction de l’initialisation de l’accueil : les liaisons des boutons `adaptiveBtn` et `theoryPdfBtn` sont désormais conditionnelles lorsqu’ils ne sont pas présents dans le HTML.
-- Cette erreur interrompait le script principal avant le déplacement de la carte de connexion élève dans `authCards`, ce qui expliquait son absence sur l’écran d’accueil.
-- Déplacement de la carte de connexion élève rendu défensif et explicite ; elle est affichée dans la zone d’accueil si les deux conteneurs existent.
-- Liaison explicite du bouton « Ouvrir l’espace parent » à `openParentGate`.
-- Protection des liaisons de navigation associées à des contrôles absents dans certaines vues (`examHome`, `examPrint`, `backChapters`, `theoryBtn`, `exerciseBtn`, `goQuiz`, `chapterPdf`).
-- Aucun changement des banques d’exercices, des profils, des clés de progression locale, des barèmes, des seuils, de la configuration Supabase ou des politiques RLS.
-- Vérifications : syntaxe JavaScript des trois scripts intégrés, contrôle statique des éléments DOM et cohérence des fichiers de version. Test navigateur réel et authentification Supabase non exécutés dans cet environnement.
+- Reprise de l’application V16.51.0 sur la base de la V16.30.1, confirmée fonctionnelle pour l’accès élève et parent.
+- Réparation de la structure HTML : la V16.51.0 avait perdu la fermeture du bloc parent et l’ouverture du bloc `<script>` contenant les données et le code principal ; une partie des données était donc interprétée comme du HTML.
+- Restauration des fermetures de sections, du pied de page, des inclusions Supabase et de l’ouverture correcte de `const DATA`.
+- Suppression du fragment de métadonnées dupliqué après l’objet `DATA.taxonomy`, après vérification que les huit dimensions de classification étaient déjà présentes dans l’objet JSON valide.
+- Protection des associations aux boutons facultatifs `adaptiveBtn` et `theoryPdfBtn`, déplacement de la carte de connexion élève et association du bouton d’examens en mode défensif.
+- Conservation des contenus et améliorations de la V16.31.0 à la V16.51.0, dont les enrichissements des sciences et l’audit des 207 grilles de réponses construites avec garde-fou de correction IA.
+- Réintégration du `supabase-config.js` et des ressources complémentaires de la V16.30.1, sans modification de l’URL ni de la clé publishable.
+- Aucun profil, score, réussite, progression ou paramètre Supabase/RLS n’a été volontairement modifié.
+- Contrôles : syntaxe des trois blocs JavaScript intégrés, structure HTML, données des quatre matières, présence des éléments de connexion et intégrité ZIP. Authentification Supabase réelle, correction IA en direct et test sur appareils physiques non validés.
+
+## Version 16.51.0 — Contrôle des barèmes et garde-fou de correction IA (8 décembre 2026)
+
+- Audit transversal des grilles de réponses construites dans les quatre matières : 207 grilles contrôlées, sans écart entre la somme des critères et le total annoncé ; les 55 questions rédigées de sciences possèdent toutes une grille.
+- Ajout d’une validation côté client avant transmission à la correction IA : grille présente, critères renseignés, points positifs et somme égale au barème de la question. En cas d’écart, la transmission est bloquée.
+- Clarification dans le rapport : `environnement-var12` possède cinq critères totalisant bien six points (2 + 1 + 1 + 1 + 1) ; il n’y avait pas d’écart de barème.
+- Aucun contenu de question, barème, score historique, profil, progression ou paramètre Supabase/RLS n’a été modifié. Le code serveur `correct-writing` n’est pas inclus et n’a pas été testé en direct.
+- Rapport : `AUDIT_BAREMES_REPONSES_CONSTRUITES_V16.51.0.md` ; matrice : `MATRICE_BAREMES_REPONSES_CONSTRUITES_V16.51.0.csv`.
+- Contrôles : JSON intégré, contrôles des grilles, unicité des IDs sciences, syntaxe JS ciblée et intégrité ZIP. Pas de test E2E navigateur/mobile, IA live ou Supabase live.
+
+## Version 16.50.0 — Harmonisation des leçons de sciences (8 décembre 2026)
+
+- Enrichissement de 24 leçons fondatrices réparties dans les huit chapitres : démarche scientifique, vivant, matière, énergie, corps humain, air-eau-sol, environnement et histoire des sciences.
+- Ajout d’exemples guidés contextualisés pour aider l’élève à passer de la définition à l’observation, à la mesure ou au raisonnement attendu.
+- Harmonisation des métadonnées pédagogiques de ces sections (`explanation` / `understand`) afin de rendre explicite leur rôle dans la phase de compréhension.
+- Aucun nouvel exercice, aucun changement de réponse attendue, barème, score, progression, profil ou configuration Supabase/RLS.
+- Contrôles : JSON intégré, nombre et unicité des questions, présence des exemples, métadonnées, intégrité ZIP. Pas de test E2E navigateur/mobile, de validation enseignante, de correction IA en direct ni de test Supabase en direct.
+
+## V16.49.0 — Audit final transversal des sciences (8 décembre 2026)
+
+- Audit transversal des huit chapitres, des leçons et des 178 questions : théorie-pratique, difficulté, diversité des formats et qualité de traçabilité.
+- Matrice des questions actualisée avec le complément C14 V16.48.0 ; les associations non relues sont explicitement laissées comme à vérifier.
+- Conclusion prudente : architecture pédagogique complète, mais pas de certification exhaustive ; priorités restantes sur l’harmonisation des anciennes leçons, les rubriques des réponses ouvertes et l’équilibre de sous-domaines.
+- Aucun exercice, barème, score historique, profil, progression ou paramètre Supabase/RLS modifié. Pas de déploiement.
+- Contrôles navigateur/mobile, validation enseignante, IA live et Supabase live non effectués.
+- Rapport : `AUDIT_FINAL_SCIENCES_V16.49.0.md` ; matrice : `MATRICE_AUDIT_FINAL_SCIENCES_V16.49.0.csv`.
+
+# CHANGELOG — Cap-CE1D 2027
+
+## Version 16.48.0 — Choix du graphique adapté (8 décembre 2026)
+
+- Complément C14 : ajout d’une activité d’association qui distingue le graphique évolutif (mesures au fil du temps) du graphique répartitif (comparaison de catégories).
+- La question complète la construction de graphique déjà présente ; elle évite de réduire C14 au seul tracé d’une courbe.
+- Aucun barème officiel, profil, score antérieur, progression, paramètre Supabase/RLS ou déploiement n’a été modifié.
+- Validation : parsing du JSON intégré, unicité des identifiants, cohérence des associations et intégrité ZIP. Pas de test E2E navigateur/mobile, de validation enseignante ni de test IA/Supabase en direct.
+
+## V16.47.0 – Histoire de la vie et des sciences : numérotation et alignement
+
+- Corrige la numérotation des six leçons ajoutées aux Socles : elles deviennent les leçons 10 à 15, après les neuf leçons existantes.
+- Vérifie la présence d’une activité de réinvestissement pour chacun des six thèmes de la rubrique 6 des Socles.
+- Confirme la correspondance documentaire ciblée avec le CE1D Sciences 2024 (question 11, expérience historique de Spallanzani sur la digestion) et le CE1D Sciences 2026 (question 4, récupération de l’eau de rosée).
+- Aucun contenu de question, barème, score, progression ou paramètre Supabase/RLS n’est modifié.
+- Rapport : `AUDIT_HISTOIRE_VIE_SCIENCES_V16.47.0.md`.
+- Contrôles navigateur/mobile, E2E, IA en direct et Supabase non effectués.
+
+## V16.46.0 – Reproduction humaine : conformité et réinvestissement
+
+- Vérification du référentiel Socles Éveil-Sciences : maintien de la reproduction humaine dans le périmètre « sans anatomie exhaustive ».
+- Confrontation aux épreuves officielles de sciences 2022–2026, avec priorité aux attendus récents.
+- Ajout de trois QCM originaux sur les cellules reproductrices, les organes producteurs et la fécondation in vitro / le transfert embryonnaire.
+- Total sciences : 177 questions ; chapitre Corps humain : 26 questions.
+- Aucun changement de scoring global, progression, profils, Supabase/RLS ou déploiement.
+- Contrôles structurels et archive ZIP ; pas de test E2E navigateur/mobile, IA live ou Supabase live.
+
+## V16.45.0 – Relecture manuelle des leçons sans association lexicale forte
+
+- Relecture des 15 alertes issues de la matrice automatique : 13 réinvestissements confirmés, 1 leçon-support à conserver dans un rôle de représentation contextualisée, 1 point à vérifier au regard des attendus certificatifs (reproduction humaine).
+- Matrice enrichie avec le statut de relecture, les identifiants de questions qui réinvestissent la notion et la décision pédagogique.
+- Aucun ajout ou retrait de question : éviter les doublons et les exercices artificiels.
+- Aucun changement de scoring, progression, profils ou Supabase/RLS.
+- Contrôles de cohérence et intégrité de l’archive ; pas de test navigateur/mobile ni de test IA en direct.
+
+## V16.44.0 – Consolidation du lien entre espèces invasives et écosystèmes
+
+- Ajout d’une leçon explicite sur les espèces introduites et invasives, la compétition pour les ressources et les effets possibles sur les espèces locales.
+- Ajout d’un schéma de raisonnement et d’une mise en garde : une espèce non indigène n’est pas automatiquement invasive ; il faut des indices de propagation et de perturbation.
+- Renforcement de la question `vivant-q015` : explication, indice et remédiation renvoient désormais explicitement à la notion enseignée.
+- Aucun changement de scoring, de progression, de profils ou de configuration Supabase/RLS.
+- Contrôles limités aux données JSON, métadonnées et intégrité de l’archive ; pas de test navigateur/mobile ni de test IA en direct.
+
+
+## V16.43.0 – Audit traçabilité des sciences
+
+- Ajout de la matrice détaillée des 174 questions : compétence déclarée, difficulté, type, points, leçon candidate, correction, critères d’évaluation et remédiation.
+- Ajout du rapport d’audit des liens question-leçon et des associations faibles à vérifier.
+- Audit de traçabilité uniquement : aucun changement de questions, de scoring, de progression, de profils ou de configuration Supabase/RLS.
+- Validation technique limitée aux données JSON, métadonnées et intégrité de l’archive ; pas de test navigateur/mobile, de test IA en direct ni de validation enseignante.
+
+# Changelog
+
+## [16.42.0] - 2026-12-08
+### Ajouté
+- C12 : classification scientifique avec deux critères et sous-groupes.
+- C13 : relations entre variables, proportionnalité directe et conditions de validité.
+- C14 : choix et construction de graphiques évolutifs et répartitifs ; exercice interactif de placement de points.
+- Trois activités nouvelles, avec corrigés et remédiations.
+### Vérifications
+- Référentiel Socles C12-C14 et questionnaires sciences 2022-2026 consultés.
+- Structure JSON et identifiants contrôlés ; archive ZIP vérifiée.
+- Pas de test E2E navigateur, de test mobile réel, ni de test IA/Supabase en direct.
+
+
+## [16.41.0] - Consolidation de la démarche scientifique
+- Ajout de trois leçons sur la formulation d’une question scientifique, le statut des énoncés (fait, hypothèse, prédiction, jugement) et la qualité des mesures.
+- Ajout de trois activités écrites originales, chacune avec corrigé expliqué, indice, remédiation et barème analytique de 4 points.
+- Confrontation documentaire aux questionnaires officiels de sciences 2022–2026, avec pondération dégressive 2026→2022.
+- Conservation des 23 activités préexistantes, des profils, des progressions, des barèmes et de la configuration Supabase/RLS.
+- Ajout du rapport d’audit et de la matrice de correspondance C1-C8/C15.
+
+
+## [16.40.0] - Audit et consolidation du domaine Énergie
+- Ajout de quatre leçons ciblées : lumière, son, isolation/dilatation thermique et effets des forces.
+- Ajout de quatre questions de pratique directement liées aux nouvelles leçons (source/corps éclairé, propagation du son, isolation thermique, effet d’une force).
+- Distinction explicite entre attendus certificatifs des Socles et contenus complémentaires/exclus, notamment pour la lumière, les caractéristiques vectorielles des forces et la dilatation.
+- Audit documentaire des questionnaires officiels de sciences 2022–2026 ; les contextes d’épreuves sont distingués des compétences de théorie réellement évaluées.
+- Conservation des questions et leçons antérieures, profils, progression, barèmes et configuration Supabase/RLS.
+
+
+## [16.39.0] - Consolidation histoire de la vie et des sciences
+- Ajout de six leçons alignées sur les six thèmes des Socles.
+- Ajout de six questions originales de transfert, avec corrigés et rubriques analytiques sur 4 points chacune.
+- Enrichissement de la synthèse théorique, de la méthode, de l’exemple guidé et des erreurs fréquentes.
+- Maintien des questions existantes, des profils, des progressions, des barèmes et des paramètres Supabase/RLS.
+- Vérification documentaire ciblée des épreuves officielles 2022–2026 ; les rapprochements sont explicitement qualifiés dans le rapport.
+
+
+## [16.38.0] - Audit transversal Socles de sciences
+- Lecture directe du référentiel Socles Éveil-Initiation scientifique fourni : savoir-faire C1-C17 et six domaines de savoirs.
+- Création d'une matrice de couverture provisoire C1-C17.
+- Identification d'une lacune de couverture à contrôler dans histoire de la vie et des sciences : formation de l'Univers, apparition de la vie, évolution/extinction, place de l'humain, évolution des théories et conséquences des technologies.
+- Vérification des limites explicites du référentiel, notamment l'exclusion des atomes et molécules comme savoirs en soi et des dimensions éthiques/comportementales comme évaluation certificative.
+- Aucun changement des questions, contenus de cours, profils, progressions, barèmes ou paramètres Supabase/RLS.
+
+# CHANGELOG
+
+## [16.37.0] - Questions ciblées sur les nouvelles leçons de sciences
+- Ajout de six questions écrites de transfert : trois en environnement et trois en histoire de la vie/sciences.
+- Chaque question est associée à une nouvelle leçon et comprend réponse attendue, explication, indice, remédiation et grille analytique sur 4 points.
+- Ajout du rapport `AUDIT_QUESTIONS_NOUVELLES_LECONS_SCIENCES_V16.37.0.md` et de la matrice `MATRICE_QUESTIONS_NOUVELLES_LECONS_SCIENCES_V16.37.0.csv`.
+- Les questions existantes et les profils/progressions/barèmes/Supabase-RLS sont préservés.
+
+# CHANGELOG
+
+## [16.36.0] - Consolidation environnement et histoire de la vie/sciences
+- Confrontation ciblée aux questionnaires et corrigés CE1D Sciences 2022–2026 et au référentiel Socles Éveil-Sciences.
+- Ajout de trois leçons environnement : restauration d'un milieu, effets en chaîne dans les réseaux trophiques, décomposeurs/sol/végétation.
+- Ajout de trois leçons histoire : empreintes et fossiles comme indices, méthode affirmation-preuve-raisonnement, chronologies et échelles de temps.
+- Ajout du rapport `AUDIT_SCIENCES_ENVIRONNEMENT_HISTOIRE_V16.36.0.md` et de la matrice `MATRICE_CE1D_ENVIRONNEMENT_HISTOIRE_V16.36.0.csv`.
+- Aucune question existante, progression, profil, barème ou configuration Supabase/RLS modifiée.
+
+# CHANGELOG
+
+## [16.35.0] - Consolidation pédagogique du vivant et du corps humain
+- Confrontation aux questionnaires et corrigés officiels CE1D Sciences 2022–2026 et au référentiel Socles Éveil-Sciences.
+- Ajout de trois leçons au chapitre « vivant » : chaînes alimentaires et niveaux trophiques, reproduction sexuée, stimulus/récepteur/réaction.
+- Ajout de trois leçons au chapitre « corps humain » : digestion et absorption, reproduction humaine, coopération digestion-respiration-circulation.
+- Ajout du rapport `AUDIT_SCIENCES_VIVANT_CORPS_V16.35.0.md` et de la matrice `MATRICE_CE1D_VIVANT_CORPS_V16.35.0.csv`.
+- Aucune question existante, progression, profil, barème ou configuration Supabase/RLS modifiée.
+
+# CHANGELOG
+
+## [16.34.0] - Confrontation officielle matière, air, eau et sol
+- Confrontation au référentiel Socles Éveil-Sciences et aux CE1D Sciences 2022–2026.
+- Ajout de deux leçons sur modèles moléculaires et techniques de séparation.
+- Ajout de deux leçons sur propriétés de l’air, dioxygène dissous et perméabilité des sols.
+- Enrichissement des exemples, méthodes, erreurs fréquentes et vérifications formatives.
+- Rapport et matrice de confrontation inclus. Aucune question, progression, profil ou paramètre Supabase/RLS modifié.
+
+# CHANGELOG
+
+## [16.33.0] - Audit officiel énergie, forces et chaleur
+- Confrontation des notions aux Socles et aux grilles CE1D 2022–2024 disponibles.
+- Correction des pondérations : énergie 36/100 en 2023 ; 27,1/100 en 2024.
+- Ajout d'une leçon sur les effets des forces, les interactions et l'action-réaction.
+- Hiérarchisation masse/poids et exclusion explicite des caractéristiques vectorielles détaillées hors savoirs certificatifs.
+- Renforcement des expériences guidées sur la chaleur et l'isolation, et des exemples de pression.
+- Rapport `AUDIT_SCIENCES_ENERGIE_FORCES_V16.33.0.md`.
+
+
+## [16.32.0] - Consolidation pédagogique des sciences
+- Audit interne des 8 chapitres de sciences et de leurs 152 questions.
+- Ajout de 5 schémas pédagogiques : modèle particulaire, chaîne alimentaire, chaîne énergétique, coopération des appareils du corps, cycle de l'eau.
+- Renforcement des légendes et des points d'attention conceptuels.
+- Rapport `AUDIT_THEORIE_SCIENCES_V16.32.0.md`.
+- Aucun changement des questions, profils, historiques, seuils, barèmes ou paramètres Supabase/RLS.
+
+## 16.31.0 — 2026-12-08
+- Correction du contraste de la navigation parentale en thème sombre.
+- Adaptation responsive du tableau de bord parent et prévention des débordements horizontaux.
 
 ## 16.30.0 — 2026-12-08
 
