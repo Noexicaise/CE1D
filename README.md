@@ -1,3 +1,95 @@
+# Cap CE1D — V16.66.0
+
+## V16.66.0 — Fiabilisation des blocs de compte et de synchronisation
+
+Cette version conserve l’application et les contenus de V16.65.0, restaure les blocs d’authentification parent/élève et de synchronisation présents jusqu’à V16.62.0, puis réintègre les fonctions sociales. La fusion des progressions conserve la logique de restauration explicite introduite en V16.65.0.
+
+**Validation :** contrôles statiques JavaScript et intégrité de l’archive. Les essais réels avec Supabase (connexion, RLS, synchronisation multi-appareils, restauration et fonctions sociales) restent à réaliser dans un environnement de test.
+
+---
+
+## Version 16.65.0 — Restauration et import de sauvegardes fiabilisés
+
+- Vérification du profil cible avant import/restauration.
+- Pour les profils cloud, écriture Supabase réussie exigée avant mise à jour locale ; une erreur cloud laisse l'état local intact.
+- Copie de sécurité créée après restauration réussie et supprimée après restauration antérieure réussie.
+- `restoreRevision` distingue un remplacement explicite d'une fusion additive avec une ancienne progression.
+- Correction du script de synchronisation ; les deux scripts sont contrôlés syntaxiquement.
+- Aucun changement du login ou du schéma Supabase ; validation RLS réelle encore nécessaire.
+
+## Version 16.64.0 — Réinitialisation protégée
+
+- Marqueur de réinitialisation `resetAt` ajouté à la progression vide.
+- Fusion des progressions filtrant les tentatives et examens antérieurs à la réinitialisation la plus récente.
+- Validations de chapitres antérieures au marqueur ignorées ; données postérieures fusionnables.
+- Copie de sécurité locale du profil supprimée après réinitialisation réussie.
+- Aucun changement Supabase/login ; tests réels multi-appareils et hors ligne à effectuer.
+
+## Version 16.63.0 — Fusion cohérente des chapitres et examens
+
+- Fusion et dédoublonnage des tentatives et examens blancs, en conservant les historiques provenant des deux appareils.
+- Conservation additive des validations de chapitres ; la maîtrise reste calculée par le moteur pédagogique à partir des tentatives.
+- Fusion des réglages de badges masqués sans doublons et priorité conservée aux suppressions de badges personnalisés.
+- Pas de changement Supabase/login. Validation réelle multi-appareils encore requise.
+
+## Version 16.62.0 — Protection contre les conflits de synchronisation
+
+- Sauvegarde avec contrôle de concurrence sur `updated_at`, fusion et nouvelle tentative en cas de modification simultanée.
+- Capture de l'identifiant du profil avant les appels réseau pour empêcher le mélange de données entre profils.
+- En cas de conflit persistant après cinq tentatives, un message d'erreur est présenté ; aucune réussite de sauvegarde n'est annoncée à tort.
+- Login, règles RLS et schéma Supabase inchangés. Validation réelle multi-appareils encore nécessaire.
+
+## Version 16.61.0 — Synchronisation fiable et archivage des badges
+
+- Fusion additive des badges obtenus entre appareils, sans perte d’historique lors d’une synchronisation.
+- Conservation de la date d’obtention la plus ancienne pour un badge identique.
+- Fusion des objectifs personnalisés par identifiant et mémorisation des suppressions pour éviter leur réapparition.
+- Les objectifs personnalisés supprimés restent consultables dans « Réussites archivées » s’ils avaient été obtenus.
+- Aucun changement du login ni du schéma Supabase.
+- Contrôles statiques et intégrité de l’archive vérifiés ; la synchronisation réelle doit encore être validée sur deux appareils connectés au même projet Supabase.
+
+## Version 16.60.0 — Conservation permanente des badges
+
+- Lorsqu'un badge intégré ou personnalisé est débloqué, son identifiant, sa date d'obtention et ses informations d'affichage sont enregistrés dans le profil.
+- Les badges déjà débloqués restent acquis même si les résultats ultérieurs évoluent ou si le critère n'est plus satisfait.
+- Les compétences et statistiques pédagogiques restent recalculées selon les résultats actuels : aucune maîtrise n'est figée par l'obtention d'un badge.
+- Les badges masqués restent enregistrés ; les masquer n'efface pas leur attribution.
+- Stockage dans l'objet de progression existant (`earnedAchievementBadges`) : aucun changement de schéma Supabase.
+- Les anciens profils sont compatibles : leurs badges actuellement éligibles sont enregistrés lors du premier recalcul après mise à jour. Les badges déjà obtenus dans le passé mais qui ne sont plus éligibles ne peuvent pas être reconstitués si aucune trace historique n'existe.
+- Pieds de page application et rapport imprimable synchronisés en V16.60.0.
+
+Contrôles statiques : syntaxe JavaScript, 50 badges intégrés uniques, 4 banques et 904 questions, pied de page unique, synchronisation des versions et intégrité ZIP. Tests multi-appareils et profils réels à effectuer.
+## Version 16.59.0 — Audit et fiabilisation des badges
+
+- Collection de badges intégrés ramenée à exactement 50 (suppression de « Sans abandon », dont le libellé ne correspondait pas au critère réel de 10 chapitres distincts).
+- Correction de « Une semaine bien remplie » : les 5 jours doivent désormais être atteints au cours d'une même semaine, et non cumulés sur plusieurs semaines.
+- Harmonisation du calcul hebdomadaire : « Régularité hebdomadaire » (4 jours) et « Une semaine bien remplie » (5 jours) partagent le même regroupement des jours par semaine.
+- Les badges restent calculés à partir des activités et résultats du profil ; aucune remise à zéro ni modification des données de progression.
+- Aucun changement de schéma Supabase.
+- Pieds de page de l'application et du rapport imprimable synchronisés en V16.59.0.
+
+Contrôles : 50 badges intégrés uniques, syntaxe JavaScript, 4 banques et 904 questions, pied de page unique de l'application, synchronisation des versions et intégrité ZIP. Test visuel navigateur et test avec profils réels encore nécessaires.
+## Version 16.58.0 — Transparence des critères de maîtrise
+
+- Enrichissement du détail des compétences dans l'audit parent : chaque ligne indique maintenant le nombre de tentatives réellement prises en compte, le nombre de questions distinctes rencontrées et la taille de la banque disponible.
+- Clarification du tableau récapitulatif : « Tentatives du chapitre » désigne bien le nombre de tentatives de tout le chapitre, et non le nombre de tentatives de chaque compétence.
+- Aucun seuil, critère de maîtrise, mécanisme de validation humaine, score ou historique n'a été modifié.
+- Aucun changement de schéma Supabase et aucune remise à zéro des données.
+- Pieds de page de l'application et du rapport imprimable synchronisés en V16.58.0.
+
+Contrôles : syntaxe JavaScript, 4 banques et 904 questions, unicité des pieds de page de l'application, synchronisation des versions et intégrité ZIP. Validation visuelle navigateur à effectuer après déploiement.
+
+## Version 16.57.0 — Audit de l'espace parent : synthèse séparée des examens blancs
+
+- Ajout d'une synthèse dédiée aux examens blancs terminés dans l'espace parent.
+- Affichage du nombre d'examens terminés, de la moyenne globale pondérée par les points, du dernier résultat et du meilleur résultat.
+- Ajout d'un tableau de résultats par matière à partir des sous-résultats déjà enregistrés dans chaque examen.
+- Les examens blancs restent strictement séparés des entraînements dans les statistiques parentales.
+- Les anciennes données restent compatibles : si un examen ancien ne contient pas de détail par matière, les indicateurs globaux restent disponibles.
+- Aucun changement de schéma Supabase, aucune réinitialisation de progression et aucune modification des critères de maîtrise.
+
+Contrôles : syntaxe JavaScript, présence des quatre banques, intégrité ZIP, pied de page unique de l'application et synchronisation des versions. La validation visuelle dans un navigateur et la comparaison avec des profils réels restent à effectuer.
+
 ## Version 16.56.0 — Fiabilisation des réussites, du temps et des recommandations
 
 - Correction du double comptage du temps de révision : `usage.seconds` est le cumul global et inclut déjà `currentSeconds`, qui n'est que le sous-compteur de la session en cours. Les totaux élève, parent et le badge des cinq heures utilisent maintenant uniquement `usage.seconds`.

@@ -1,3 +1,82 @@
+## Version 16.65.0 — Restauration et import de sauvegardes fiabilisés (8 décembre 2026)
+
+- Import et restauration vérifient le profil cible et construisent les données restaurées avant de modifier l'état local.
+- Pour un profil cloud, l'écriture Supabase est attendue et doit réussir avant la mise à jour du profil local ; en cas d'erreur, les données locales restent inchangées.
+- La copie de sécurité n'est créée qu'après restauration réussie. La restauration de cette copie écrit elle aussi vers le cloud avant de valider localement, puis supprime la copie de sécurité.
+- Un marqueur `restoreRevision` permet à la fusion de reconnaître une restauration explicite comme un remplacement de l'historique des tentatives, examens et validations de chapitres, plutôt que de fusionner ces listes avec une ancienne copie.
+- Correction d'une erreur de syntaxe dans le script de synchronisation introduite par la version précédente ; les deux scripts sont désormais contrôlés.
+- Aucun changement de schéma Supabase ni de flux de connexion. Les tests de droits RLS et de restauration réelle sur Supabase restent à effectuer.
+
+## Version 16.64.0 — Réinitialisation protégée contre les anciennes synchronisations (8 décembre 2026)
+
+- La réinitialisation d'un parcours inscrit désormais un marqueur `resetAt` dans la progression vide.
+- La fusion des progressions respecte le marqueur de réinitialisation le plus récent : les tentatives et examens antérieurs ne sont pas réinjectés depuis une copie cloud ou locale plus ancienne.
+- Les validations de chapitres provenant d'une copie antérieure à la réinitialisation sont écartées ; les validations portées par une progression ayant le même marqueur restent fusionnables.
+- La copie de sécurité locale associée au profil est effacée après réinitialisation réussie afin d'éviter une restauration accidentelle.
+- Aucun changement de login, RLS ou schéma Supabase. Tests réels hors ligne/multi-appareils encore requis.
+
+## Version 16.63.0 — Fusion cohérente des chapitres et examens (8 décembre 2026)
+
+- La fusion des progressions conserve désormais l'historique des examens blancs (`examHistory`, et compatibilité avec `exams`) au lieu de laisser le dernier appareil remplacer toute la liste.
+- Les examens et tentatives sont dédoublonnés par identifiant lorsqu'il existe, sinon par une signature stable des champs disponibles.
+- Les validations de chapitres sont fusionnées de façon additive : une validation présente sur l'un des appareils n'est pas effacée par une copie locale plus ancienne. Le moteur de maîtrise continue de recalculer la maîtrise à partir des tentatives.
+- Les réglages de badges masqués sont fusionnés sans doublons ; les suppressions de badges personnalisés restent prioritaires.
+- Aucun changement de schéma Supabase ni de login. Les tests multi-appareils réels restent à effectuer.
+
+## Version 16.62.0 — Protection contre les conflits de synchronisation (8 décembre 2026)
+
+- Sauvegarde cloud avec contrôle optimiste de concurrence via `updated_at` : une écriture concurrente détectée déclenche une nouvelle lecture, une fusion des progressions et une nouvelle tentative.
+- Fusion des tentatives, badges obtenus, réglages et objectifs personnalisés avant l'écriture, afin de limiter les pertes lors d'utilisations simultanées.
+- La sauvegarde capture l'identifiant du profil au départ et ne réaffecte jamais les données d'un profil à un autre si l'utilisateur change de profil pendant l'appel réseau.
+- La sauvegarde réessaie jusqu'à cinq fois ; si les conflits persistent, elle signale explicitement l'échec au lieu d'annoncer une sauvegarde réussie.
+- Aucun changement du login, des règles RLS ou du schéma Supabase.
+- Les contrôles statiques ne remplacent pas un test réel sur deux appareils et le projet Supabase.
+
+## Version 16.61.0 — Synchronisation fiable et archivage des badges (8 décembre 2026)
+
+- Fusion additive de l’historique des badges obtenus : les synchronisations provenant de plusieurs appareils ne remplacent plus l’historique par le seul contenu du dernier appareil.
+- Conservation de la date d’obtention la plus ancienne lorsqu’un même badge est présent sur plusieurs appareils ; les métadonnées manquantes sont complétées sans écraser les informations existantes.
+- Fusion des objectifs personnalisés par identifiant, avec prise en compte des suppressions via une liste de suppression synchronisable (« tombstones »).
+- Un objectif personnalisé supprimé ne réapparaît pas lors d’une synchronisation ultérieure. S’il avait déjà été obtenu, il reste visible dans « Réussites archivées », avec sa date d’obtention.
+- Les paramètres d’affichage des badges restent déterminés par la version la plus récente ; les définitions personnalisées, elles, sont fusionnées de manière additive.
+- Aucun changement de schéma Supabase ni de mécanisme d’authentification/login.
+- README, CHANGELOG, VERSION.txt, pied de page de l’application et pied de page des rapports imprimables synchronisés en V16.61.0.
+- Contrôles effectués : syntaxe JavaScript, structure des quatre banques, présence des 904 questions, unicité des pieds de page et intégrité ZIP. Les tests de synchronisation réelle nécessitent deux sessions/appareils connectés au même projet Supabase.
+
+## Version 16.60.0 — Conservation permanente des badges (8 décembre 2026)
+
+- Enregistrement par profil de la date et des informations de chaque badge au premier déblocage.
+- Un badge obtenu reste obtenu même si les résultats ultérieurs baissent ; les compétences pédagogiques, elles, restent recalculables.
+- Les badges personnalisés bénéficient du même mécanisme.
+- Les badges masqués ne sont pas supprimés de l'historique.
+- Stockage dans la progression existante, sans migration Supabase ni remise à zéro.
+- Compatibilité anciens profils : les badges encore éligibles sont capturés au premier recalcul ; les attributions passées sans trace historique ne sont pas reconstituables.
+- Pieds de page application et rapport imprimable synchronisés en V16.60.0.
+
+## Version 16.59.0 — Fiabilisation des badges (8 décembre 2026)
+
+- Collection ramenée à 50 badges intégrés uniques ; retrait de « Sans abandon », dont le critère (10 chapitres) ne justifiait pas le nom.
+- Correction du badge « Une semaine bien remplie » : 5 jours distincts dans une même semaine.
+- Calcul hebdomadaire mutualisé avec « Régularité hebdomadaire » (4 jours dans une même semaine).
+- Aucun profil, score, historique ou réglage Supabase réinitialisé ; aucun changement de schéma.
+- Pieds de page application et rapport imprimable synchronisés en V16.59.0.
+
+## Version 16.58.0 — Transparence des réussites (8 décembre 2026)
+
+- L'audit parent affiche pour chaque compétence le nombre de tentatives prises en compte et le nombre de questions distinctes, comparé à la taille de la banque.
+- Le tableau de synthèse précise que le compteur affiché concerne les tentatives du chapitre, pas celles de chaque compétence.
+- Aucun changement aux critères de maîtrise, aux seuils, à la validation humaine ou aux données existantes.
+- Pieds de page application et rapport imprimable synchronisés en V16.58.0.
+
+## Version 16.57.0 — Audit de l'espace parent (8 décembre 2026)
+
+- Ajout d'un panneau « Examens blancs » distinct des résultats d'entraînement.
+- Synthèse : nombre d'examens terminés, moyenne pondérée par les points, dernier résultat et meilleur résultat.
+- Détail par matière calculé depuis les sous-résultats des examens complets.
+- Compatibilité avec les anciens enregistrements : les indicateurs globaux restent visibles même sans ventilation par matière.
+- Aucun changement Supabase et aucune remise à zéro des données.
+- Pied de page de l'application et du rapport imprimable synchronisés en V16.57.0.
+
 ## Version 16.56.0 — Fiabilisation des réussites, du temps et des recommandations (8 décembre 2026)
 
 - Corrigé le double comptage du temps : les compteurs cumulés et affichés utilisent désormais `usage.seconds` seul, car `currentSeconds` est déjà inclus dans ce cumul.
@@ -1549,3 +1628,13 @@ Correction d’une fuite de questions `practice-only` dans les pools complément
 - Grille interne de 15 points ; distinction explicite avec le barème officiel de 35 points.
 - Ajout au pool de tâches longues du générateur, sans remplacer ni repondérer les formats 2025–2026.
 - Ajout du rapport et de la matrice de confrontation 2024.
+
+## V16.66.0 — Restauration des blocs d’authentification, synchronisation et fonctions sociales
+
+- Rétablissement du script complet d’authentification parent/élève et de synchronisation à partir de la V16.62.0, dernière archive antérieure à la régression constatée en V16.63.0.
+- Conservation du script applicatif et des contenus de la V16.65.0.
+- Remplacement de l’ancienne fusion `mergeProgress()` par la logique V16.65.0 : prise en compte de `resetAt`, `restoreRevision`, fusion des tentatives et examens, validations de chapitres, critères, badges obtenus et paramètres de badges.
+- Rétablissement du script des groupes privés et défis depuis la V16.62.0.
+- Aucun changement de schéma Supabase.
+- Contrôles statiques : extraction des trois scripts inline, vérification syntaxique JavaScript, intégrité ZIP et inventaire des banques pédagogiques.
+- Tests réels du navigateur, de l’authentification Supabase, des politiques RLS et des opérations sociales à effectuer avant toute mise en production.
