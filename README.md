@@ -1,3 +1,69 @@
+## Nouveautés V16.91.0 — Questions officielles 2023, livret 1
+
+- 21 items officiels supplémentaires, issus des questions 8 à 12 et 15 à 18.
+- Réponses confrontées au guide officiel ; barèmes et crédits partiels préservés pour les réponses construites.
+- Calculatrice interdite (livret 1).
+- Aucun changement de connexion, Supabase ou données de progression.
+
+## Nouveautés V16.90.0 — Supports originaux et constructions CE1D 2024
+
+- Ajout des pages originales du questionnaire 2024, livret 2, aux items officiels Q11 à Q17 déjà intégrés dans la banque.
+- Ajout d'une fiche dédiée aux constructions Q18 à Q20, avec les figures originales et les critères de correction du guide officiel.
+- Q18 : bissectrice de l'angle ACB et médiatrice de [DF] (1 point chacune).
+- Q19 : parallélogramme en vraie grandeur, côtés 6 cm et 4 cm, angle 120° (barème 2 points).
+- Q20 : deux cercles disjoints extérieurement, centres R et S, rayons différents (barème 2 points).
+- Les constructions sont traitées comme tâches papier avec auto-vérification indicative ; aucune correction automatique fictive.
+- Les images du questionnaire Q11–Q20 sont conservées dans `assets/official/2024/`.
+- Aucun changement des données de progression, comptes, authentification ou Supabase.
+
+## Nouveautés V16.90.0 — CE1D Mathématiques 2024, livret 2
+
+- Ajout de 14 sous-items issus des questions 11 à 17 du livret 2 officiel 2024.
+- Réponses confrontées au guide officiel de correction, pages 16 à 18.
+- Données statistiques, calcul d’angles, périmètres, aires, volumes et raisonnement géométrique.
+- Les items sont identifiés par année, question et livret ; le livret 2 autorise la calculatrice et le matériel de géométrie.
+- Les constructions graphiques Q18 à Q20 et les items visuels Q6 à Q8 restent à intégrer avec les figures d’origine et un mode de réponse adapté.
+- Banque après intégration : 963 questions toutes matières, dont 344 en mathématiques.
+- Aucun changement des comptes, du login, de Supabase, des progressions ou des badges.
+
+# Cap CE1D 2027 — Version 16.91.0
+
+## Nouveautés V16.90.0 — CE1D Mathématiques 2024, livret 1
+
+- Intégration de 17 sous-items officiels du livret 1 2024 : questions 1 à 5, 9 et 10.
+- Énoncés, expressions et valeurs conservés ; réponses confrontées au guide officiel de correction 2024 (pages 14–16).
+- Les items de calcul, fractions, suites et algèbre sont séparés pour permettre un suivi précis par compétence ; les métadonnées distinguent leur année, livret et question d’origine.
+- Calculatrice explicitement non autorisée pour ce livret.
+- Les questions de construction et les exercices visuels du livret 2 ne sont pas inclus dans ce lot ; ils seront traités avec leurs supports originaux.
+- Banque : 949 questions toutes matières, dont 330 en mathématiques.
+- Aucun changement des comptes, du login, de Supabase, des progressions ou des badges.
+
+## Version 16.81.0 — Audit de couverture réelle des compétences en mathématiques
+
+Audit des 285 questions de mathématiques avec distinction entre compétence parente, micro-compétence taxonomique et codes Socles. Treize questions ne disposent pas de code Socles explicite ; aucun rattachement n’a été inventé. Matrice exhaustive et rapport détaillé inclus. Aucun contenu pédagogique ou donnée de progression modifié.
+
+## V16.84.0 — Questions officielles de mathématiques
+
+Ajout de la question officielle 2025 Q5 (livret 1), contrôlée sur la page originale du questionnaire. Elle comprend trois sous-items sur le signe d’une puissance et la division de puissances de même base, pour 3 points. Réponses : −5, −36 et 2⁴. La question est identifiée comme reprise verbatim et intégrable aux examens blancs.
+
+Historique conservé : les sections des versions antérieures restent ci-dessous.
+
+## Version 16.80.0 — Harmonisation des aides en néerlandais
+
+Correction des huit fragments de consignes néerlandaises résiduels dans les aides/remédiations. Les éléments linguistiques cibles restent en néerlandais. Rapport transversal actualisé dans `AUDIT_TRANSVERSAL_4_MATIERES_V16.80.0.md`.
+
+## Version 16.79.0 — Audit transversal des quatre matières
+
+Audit de la répartition et des métadonnées des 904 questions des quatre matières. Dix-neuf indices génériques en sciences ont été contextualisés. Les constats, limites et points à approfondir figurent dans `AUDIT_TRANSVERSAL_4_MATIERES_V16.79.0.md`.
+
+## Version 16.78.0 — Audit des réussites et badges
+
+Audit des 50 badges intégrés et de leurs conditions de déblocage. Les 50 intitulés et identifiants sont distincts. Fiabilisation des regroupements par jour et par semaine pour éviter les ambiguïtés de format régional et de fuseau horaire. Le détail figure dans `AUDIT_50_BADGES_V16.78.0.md`.
+
+## Version 16.77.0 — Consignes néerlandaises en français
+
+Relecture de la banque néerlandaise (226 questions) et traduction de 87 consignes ou formulations interrogatives vers le français. Les mots, phrases, textes et dialogues néerlandais qui constituent les supports d’apprentissage restent dans la langue cible. Voir `AUDIT_TRADUCTION_CONSIGNES_NEERLANDAIS_V16.77.0.md`.
+
 ## Version 16.76.0 — Audit transversal du néerlandais
 
 Audit interne de la banque Néerlandais (226 questions, dix chapitres). Le champ `type: choice` a été ajouté à 60 QCM incomplets au niveau des métadonnées. Les introductions précisent le rôle du français et de la langue cible. Voir `AUDIT_TRANSVERSAL_NEERLANDAIS_V16.76.0.md`. La traduction item par item des consignes et la conformité aux épreuves officielles restent à vérifier.
@@ -1610,3 +1676,10 @@ Ouvrir `index.html` depuis un serveur web statique ou déployer le contenu de l'
 - Grille interne de 15 points distinguant canal/destinataire, intention, arguments, exemples, cohérence et langue. Elle ne reproduit pas le barème officiel de 35 points.
 - La tâche est éligible au générateur d’examen blanc. Les tâches 2026 et 2025 restent disponibles et conservent leur priorité de préparation.
 - Audit de confrontation 2024 et matrice itemisée ajoutés.
+
+
+## V16.83.0 — Questions officielles CE1D intégrées (mathématiques)
+Premier lot de 9 questions reprises des livrets 1 officiels 2026 (5) et 2025 (4), avec consignes, barèmes et réponses attendues. La sélection des examens blancs applique désormais une priorité explicite 2026 > 2025 > 2024 > 2023 > 2022, fondée sur l’année de source explicite et non sur les étiquettes génériques « 2022-2026 ». Les questions du livret 1 rattachées au domaine officiel « Les nombres » peuvent provenir des modules numération, calcul et algèbre. Les autres questions officielles, notamment celles dépendant de figures et documents, restent à intégrer avec leurs supports visuels d'origine.
+
+## V16.82.0 — Rattachements Socles mathématiques
+Complément des 13 rattachements numériques absents : 11 liens directs et 2 liens indirects explicitement conservés comme tels. Voir `AUDIT_RATTACHEMENTS_SOCLES_MATHS_V16.82.0.md` et `MATRICE_AUDIT_QUESTION_PAR_QUESTION_MATHS_V16.82.0.csv`. La banque reste à 904 questions au total, dont 285 en mathématiques. Aucun contenu de question ni aucune donnée de progression n’a été modifié.

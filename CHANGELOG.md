@@ -1,3 +1,126 @@
+## V16.91.0 — Questions officielles CE1D Mathématiques 2023, livret 1
+
+- Ajout de 21 items issus des questions 8 à 12 et 15 à 18 du questionnaire officiel 2023, livret 1.
+- Réponses et explications confrontées au guide officiel de correction 2023 (livret 1).
+- Questions à réponses construites conservées avec un barème explicite et des critères de correction partielle lorsque le guide les décrit ; elles ne sont pas transformées en QCM.
+- Mention de la politique calculatrice : interdite pour le livret 1.
+- Pondération annuelle conservée : 2026 ×5, 2025 ×4, 2024 ×3, 2023 ×2, 2022 ×1 ; le moteur existant `mathSourcePriority()` reconnait déjà 2023.
+- Aucun changement des identifiants existants, du login, de Supabase, des comptes, des progressions ou des badges.
+- Contrôles statiques : JSON de la banque, unicité des identifiants, syntaxe JavaScript et intégrité ZIP. Aucun test navigateur/Supabase réel revendiqué.
+- Rapport : `INTEGRATION_QUESTIONS_OFFICIELLES_MATHS_2023_LIVRET1_V16.91.0.md`.
+
+## V16.90.0 — Supports visuels et constructions officielles 2024
+- Ajout des pages originales du questionnaire 2024, livret 2, pour Q11 à Q17 dans les exercices correspondants.
+- Création d'une fiche imprimable dédiée aux constructions Q18 à Q20 avec les supports originaux et les barèmes officiels.
+- Les constructions sont explicitement exclues de l'auto-correction textuelle ; validation humaine/papier requise.
+- Aucun changement de login, Supabase, progression ou badges.
+
+# CHANGELOG — Cap CE1D 2027
+
+## V16.90.0 — CE1D Mathématiques 2024, livret 2
+- Ajout de 14 sous-items officiels des questions 11 à 17 : droites remarquables, angles, statistiques, moyenne, aires et volumes.
+- Réponses et explications vérifiées au regard du guide officiel 2024 (pages 16 à 18).
+- Métadonnées de provenance et d’éligibilité aux examens blancs ; calculatrice autorisée.
+- Les questions visuelles Q6 à Q8 et les constructions Q18 à Q20 sont reportées pour préserver les supports originaux et la correction appropriée.
+- Aucun changement du login, de Supabase, des progressions ou des badges.
+
+# CHANGELOG — Cap CE1D 2027
+
+## V16.88.0 — CE1D Mathématiques 2024, livret 1
+- Ajout de 17 sous-items officiels des questions 1 à 5, 9 et 10 du livret 1 2024.
+- Réponses et explications confrontées au guide officiel de correction 2024.
+- Identification `official-verbatim`, session 2024, livret 1 ; éligibilité au générateur d’examens blancs selon la priorité annuelle 2026 > 2025 > 2024 > 2023 > 2022.
+- Politique calculatrice : non autorisée (livret 1).
+- Aucun changement de l’authentification, Supabase, des progressions, des badges ou des contenus des autres matières.
+
+## V16.87.0 — Questions officielles 2025 du livret 2 avec supports visuels (Q6, Q8, Q10, Q14, Q15)
+
+- Ajout de neuf items officiels issus du livret 2 2025 : quatre sous-items de Q6 (coordonnées sur une droite), deux sous-items de Q8 (symétrie d’axe vertical), Q10a (lecture du graphique), Q14 (aire d’une figure composée) et Q15 (estimation de superficie).
+- Conservation des pages originales du questionnaire pour les questions dépendant d’un graphique ou d’un repère : les figures ne sont pas remplacées par une description reconstruite.
+- Réponses et explications vérifiées à partir du guide officiel : Q6 A = (−1 ; 0), N = (3 ; 3), abscisse de F = −5, C = (−8 ; 5) ; Q8 B’ = (−5 ; −3), C’ = (56 ; 100) ; Q10a = équipe de Matéo ; Q14 = 50 unités carrées ; Q15 = estimation acceptée entre 900 et 1 000 km².
+- Q14 et Q15 conservent une réponse construite et un barème explicite ; elles ne sont pas présentées comme des QCM. La correction automatique/IA reste une estimation et ne remplace pas l’application intégrale du barème officiel.
+- Banque : 932 questions au total ; 313 questions de mathématiques ; 23 questions/sous-questions officielles de mathématiques intégrées.
+- Mise à jour des métadonnées de provenance, de l’historique, du fichier de version et des pieds de page. Aucun changement de compte, login, progression ou schéma Supabase.
+- Contrôles statiques : syntaxe JavaScript, identifiants uniques, présence des images et intégrité ZIP. Aucun test réel du navigateur ni des services connectés n’est revendiqué.
+
+## V16.86.0 — Questions officielles 2025 du livret 2 (Q9, Q13, Q17)
+
+- Ajout de la question 9 sur les effectifs, fréquences et le mode, avec les 40 choix reproduits et les résultats du guide officiel.
+- Ajout des deux items de la question 13 sur le volume du cylindre et l’effet du doublement de la hauteur.
+- Ajout des deux items de la question 17 sur l’erreur de priorité opératoire et sa justification.
+- Distinction conservée entre réponses fermées auto-corrigeables et réponse construite.
+- Source : CE1D Mathématiques 2025, Livret 2, questionnaire et guide de correction officiels.
+- Aucun changement des comptes, du login, de Supabase ou des données de progression.
+
+## V16.85.0 — Intégration de quatre sous-questions officielles 2026 avec supports visuels
+
+- Ajout de 4 sous-questions du livret 2 du CE1D Mathématiques 2026 : Q6a (vue de dessus), Q7a (développement de dé qui ne respecte pas la règle des faces opposées) et Q8a–Q8b (quadrilatère MNOP et triangle EHM).
+- Conservation des pages originales du questionnaire en images haute définition dans `assets/official/` ; les figures, couleurs, dispositions et propositions visuelles ne sont donc pas remplacées par une description textuelle.
+- Réponses et explications contrôlées avec le guide officiel de correction 2026 : Q6a = 3e proposition ; Q7a = 2e développement ; Q8a = carré ; Q8b = scalène rectangle.
+- Barème intégré : 1 point par sous-question ; politique calculatrice « autorisée » (livret 2). Métadonnées de provenance `official-verbatim`, année 2026, livret 2 et éligibilité au générateur d’examens blancs.
+- Les parties Q6b (construction de la vue de face, 2 points) et Q7b (compléter trois faces du dé, 2 points) restent visibles dans les supports originaux, mais ne sont pas transformées en exercices auto-corrigés : leur évaluation graphique exige une correction adaptée.
+- Banque : 918 questions au total ; 299 questions de mathématiques ; 14 questions officielles de mathématiques intégrées (10 précédentes + 4 nouvelles sous-questions).
+- Aucun compte, historique, progression, identifiant de réussite ni schéma Supabase modifié. Contrôles statiques uniquement ; aucun test réel du navigateur ou des services connectés n’est revendiqué.
+
+## V16.84.0 — Ajout de la question officielle 2025 Q5 en mathématiques
+
+- Ajout de la question 5 du livret 1 du CE1D Mathématiques 2025, vérifiée visuellement sur la page originale du questionnaire fourni. Les trois expressions et les choix proposés sont conservés.
+- Réponses attendues : −5 ; −36 ; 2⁴. Explication pédagogique ajoutée sur le signe devant une puissance et la division de puissances de même base.
+- Métadonnées de provenance `officialSource` et `taxonomy.sourceType=official-verbatim`, année 2025, Q5, livret 1 ; question éligible au générateur d’examens blancs et soumise à la priorité 2026 > 2025 > 2024 > 2023 > 2022.
+- La question est proposée en réponse construite à trois éléments (3 points), et non transformée en QCM : le document officiel demande d’entourer un choix pour chacune des trois expressions.
+- Aucun compte, historique, progression, identifiant de réussite ou schéma Supabase modifié.
+- Vérifications statiques et structurelles uniquement ; pas de test réel du navigateur ni des services connectés. Le guide de correction doit encore faire l’objet d’un repérage visuel précis pour rattacher une référence de page au corrigé officiel.
+
+## V16.83.0 — Intégration du premier lot de questions officielles de mathématiques
+
+- Intégration de 9 questions officielles des livrets 1 des CE1D 2026 (5 questions) et 2025 (4 questions), retranscrites à partir des questionnaires fournis.
+- Les questions conservent leur année, numéro officiel, livret, barème, consigne et corrigé attendu ; leur provenance est identifiée dans `officialSource` et `taxonomy.sourcePeriod`.
+- Réponses structurées pour les calculs et encadrements, sélection multiple pour la notation scientifique 2026, et réponse textuelle pour les comparaisons et fractions 2025.
+- Pondération de sélection renforcée dans l'examen blanc long : 2026 > 2025 > 2024 > 2023 > 2022 ; priorité calculée à partir de l'année officielle explicite, sans confondre les anciennes questions génériques marquées « 2022-2026 » avec des questions 2026.
+- Correction du filtre du livret 1 : les tâches de calcul littéral/équations du domaine officiel « Les nombres » peuvent désormais être sélectionnées, en plus de la numération et du calcul numérique.
+- Aucun compte, historique, progression ou schéma Supabase modifié.
+- Les questions officielles avec figures, tableaux ou documents graphiques ne sont pas encore importées dans ce lot : elles seront ajoutées avec leurs supports originaux pour éviter de perdre des informations visuelles lors de la transcription.
+
+## V16.82.0 — Complément des rattachements Socles en mathématiques
+- Complétion des 13 rattachements numériques manquants identifiés en V16.81.0, à partir de la matrice Socles de mathématiques déjà présente dans l’archive.
+- Distinction conservée entre 11 correspondances directes et 2 rattachements indirects (situation taxi non proportionnelle et fréquence observée/probabilité théorique).
+- Ajout du rapport `AUDIT_RATTACHEMENTS_SOCLES_MATHS_V16.82.0.md` et de la matrice exhaustive `MATRICE_AUDIT_QUESTION_PAR_QUESTION_MATHS_V16.82.0.csv`.
+- 285 questions conservées ; aucun énoncé, corrigé, barème, difficulté, politique calculatrice, progression ni donnée Supabase modifié.
+- Contrôles statiques uniquement ; pas de test réel du navigateur ou des services connectés.
+
+## [16.81.0] — Audit de couverture réelle des compétences en mathématiques
+- Revue des 285 questions en distinguant compétence parente, micro-compétence taxonomique et rattachement aux Socles.
+- Identification de 13 questions sans code Socles explicite ; aucun code ajouté par supposition.
+- Ajout d’une matrice exhaustive question par question et d’un rapport détaillé.
+- Aucun contenu pédagogique, barème, identifiant de maîtrise ou donnée de progression modifié.
+- Contrôles statiques uniquement ; PDF Socles et épreuves complètes non présents dans l’archive.
+
+## [16.80.0] — Harmonisation des aides en néerlandais
+- Correction de huit fragments de consignes néerlandaises restés dans les indices/remédiations après la traduction des questions.
+- Les mots et phrases cibles restent en néerlandais ; les indications adressées à l’élève sont en français.
+- Rapport transversal actualisé : `AUDIT_TRANSVERSAL_4_MATIERES_V16.80.0.md`.
+
+## [16.79.0] — Audit transversal des quatre matières
+- Analyse de la répartition des 904 questions, des formats, niveaux de difficulté, aides et métadonnées de compétences.
+- Personnalisation de 19 indices génériques en sciences ; aucun énoncé, choix, réponse, barème ou identifiant modifié.
+- Rapport : `AUDIT_TRANSVERSAL_4_MATIERES_V16.79.0.md`.
+- Les vérifications sont statiques ; la conformité aux Socles/CE1D et les tests navigateur/Supabase restent à effectuer.
+
+## [16.78.0] — Audit des 50 réussites et badges
+- Audit des 50 badges intégrés : 50 intitulés et identifiants distincts, seuils et conditions de déblocage examinés.
+- Vérification des calculs de progression, résultats, compétences, régularité et examens.
+- Fiabilisation des regroupements journaliers et hebdomadaires avec une clé de date locale explicite, indépendante du formatage régional et de la conversion UTC.
+- Rapport détaillé : `AUDIT_50_BADGES_V16.78.0.md`.
+- Aucune migration ni suppression de données ; les badges déjà acquis restent conservés.
+- Contrôles statiques uniquement ; aucun test navigateur/Supabase réel effectué.
+
+## [16.77.0] — Traduction française des consignes néerlandaises
+- Relecture des 226 questions de néerlandais.
+- Traduction en français de 87 consignes/formulations interrogatives initialement en néerlandais, sans traduire les mots, phrases, textes et dialogues cibles.
+- Nettoyage des introductions de chapitres dont les notes indiquaient à tort que certaines consignes restaient en néerlandais.
+- Aucun choix, réponse, explication, indice, remédiation, rubrique, barème, login, progression ou donnée Supabase modifié.
+- Contrôles statiques JavaScript et ZIP ; tests navigateur/audio non réalisés.
+
 ## [16.76.0] — Audit transversal du néerlandais
 - Audit interne des 226 questions réparties dans dix chapitres.
 - Ajout du champ `type: choice` à 60 QCM dont la taxonomie et les choix étaient présents mais le type explicite absent.
