@@ -1,3 +1,83 @@
+## [16.76.0] — Audit transversal du néerlandais
+- Audit interne des 226 questions réparties dans dix chapitres.
+- Ajout du champ `type: choice` à 60 QCM dont la taxonomie et les choix étaient présents mais le type explicite absent.
+- Clarification dans les introductions du rôle du français (explications) et du néerlandais (langue cible).
+- Aucun énoncé, choix, réponse, explication, barème, login, progression ou donnée Supabase modifié.
+- Contrôles statiques JavaScript et ZIP ; tests navigateur/audio non réalisés.
+
+## [16.75.0] — Audit transversal du français
+- Audit interne des 211 questions réparties dans huit chapitres.
+- Personnalisation des indices et remédiations de 20 questions qui utilisaient encore des aides génériques.
+- Vérification de la présence de rubriques sur les 36 tâches identifiées comme réponses construites ou productions écrites.
+- Aucun énoncé, choix, réponse, barème, progression, badge, login ou donnée Supabase modifié.
+- Contrôles statiques JavaScript et ZIP ; tests navigateur, audio et correction IA non réalisés.
+
+## [16.74.0] — Audit transversal des sciences
+- Audit interne des 182 questions réparties dans huit chapitres.
+- Correction du champ `type` manquant sur trois QCM du chapitre Corps humain et santé.
+- Ajout d’un rappel non bloquant des prérequis dans le chapitre Environnement.
+- Aucun énoncé, choix, réponse, explication, barème, login, progression ou donnée Supabase modifié.
+- Contrôles statiques des scripts et de l’intégrité de l’archive ; tests navigateur/Supabase non réalisés.
+
+## [16.73.0] — Audit transversal des prérequis mathématiques
+- Audit des 285 questions des neuf chapitres de mathématiques : volumes, difficultés, niveaux, formats et politiques calculatrice.
+- Ajout d’un rappel non bloquant des prérequis de fractions dans l’introduction du chapitre Grandeurs et proportionnalité.
+- Mise à jour de la matrice des prérequis.
+- Aucun changement des questions, réponses, barèmes, progression enregistrée, badges, login ou données Supabase.
+- Contrôles statiques : scripts JavaScript et intégrité ZIP. Tests navigateur/Supabase non réalisés.
+
+# Version 16.72.0 — Grandeurs, conversions, aires et volumes (09/12/2026)
+
+- Grandeurs et mesures : ajout d'une méthode distincte pour convertir les longueurs, les aires et les volumes (facteurs 10, 100 et 1 000), avec repères dm²/cm², dm³/cm³ et litres.
+- Solides : ajout d'une démarche pour résoudre les problèmes à plusieurs étapes, décomposer un solide composé, traiter les parties ajoutées ou retirées et contrôler les unités.
+- Exemple corrigé de volume d'un solide composé ; rappel du rôle de la calculatrice lorsqu'elle est autorisée.
+- Aucun exercice, réponse, barème ou profil de points n'a été ajouté ou modifié. Login, progression, réussites, examens et données Supabase inchangés.
+- Contrôles statiques : JSON, sections/taxonomies, scripts JavaScript, 904 questions, version/cache et intégrité ZIP. Tests navigateur réels non exécutés.
+
+# Version 16.71.0 — Raisonnement géométrique guidé (09/12/2026)
+
+- Géométrie : ajout d'une méthode en cinq étapes pour rédiger une justification (données, objectif, propriété et conditions, application, conclusion).
+- Ajout de deux exemples corrigés : angles à la base d'un triangle isocèle ; réciproque de la caractérisation du parallélogramme par ses diagonales.
+- Ajout d'un auto-contrôle qui distingue observation d'une figure et preuve, propriété directe et réciproque, et rappelle les conditions nécessaires.
+- Les ateliers existants de constructions au compas, raisonnement géométrique et solides restent inchangés. Les constructions papier demeurent soumises à correction humaine.
+- Aucune question, réponse, pondération, note, réussite, progression, connexion ou donnée Supabase n'a été modifiée.
+- Contrôles statiques : données JSON, section et taxonomie, syntaxe JavaScript, banque de questions, cache hors ligne et intégrité ZIP. Tests navigateur réels non exécutés.
+
+# Version 16.70.0 — Approfondissement statistiques et probabilités (09/12/2026)
+
+- Statistiques : ajout d'une méthode pour choisir entre moyenne, médiane, mode et étendue selon la question ; exemple d'une valeur extrême qui influence la moyenne.
+- Statistiques : explicitation des limites d'une enquête et de la représentativité d'un échantillon ; distinction entre fréquence observée et généralisation à une population.
+- Probabilités : ajout d'une méthode pour interpréter les écarts entre fréquence observée et probabilité théorique, comprendre l'indépendance des lancers et éviter le sophisme du joueur.
+- Les ateliers autonomes existants sont conservés ; aucune question de la banque n'est ajoutée ou modifiée.
+- Aucun changement des points, examens blancs, réussites, profils, authentification, synchronisation ou configuration Supabase.
+- Contrôles : données JSON, sections et taxonomies, syntaxe JavaScript, total des questions et intégrité ZIP. Tests navigateur réels non exécutés.
+
+# Version 16.69.0 — Approfondissement fractions et proportionnalité (09/12/2026)
+
+- Fractions : démarche en cinq étapes pour résoudre un problème à plusieurs fractions et changer correctement de tout de référence lorsque l'énoncé parle du « reste ».
+- Grandeurs et proportionnalité : contrôle préalable du rapport constant, du cas zéro et des frais fixes avant d'utiliser un produit en croix.
+- Ajouts intégrés aux leçons détaillées et à leur taxonomie ; aucune question n'a été ajoutée ou modifiée.
+- Aucun changement des scores, badges, examens, profils, authentification, synchronisation ou configuration Supabase.
+- Contrôles : données JSON, sections et taxonomies, syntaxe JavaScript et intégrité ZIP. Tests navigateur réels non exécutés.
+
+# Version 16.68.0 — Renvois pédagogiques entre prérequis (9 décembre 2026)
+
+- Ajout de rappels contextuels dans les leçons qui mobilisent des notions étudiées dans d’autres chapitres.
+- Mathématiques : renvoi des pourcentages/proportionnalité vers les fractions ; renvoi des volumes vers les grandeurs, conversions et calcul numérique.
+- Français : renvoi de la rédaction vers l’orthographe et la conjugaison ; renvoi de l’orthographe vers les classes et fonctions grammaticales.
+- Sciences : renvoi du chapitre Air-eau-sol vers Matière pour les états et changements d’état de l’eau.
+- Néerlandais : renvoi des productions écrites vers la construction de phrase (V2/négation) et le vocabulaire.
+- Les renvois sont facultatifs, n’imposent aucun nouvel ordre de chapitres et ne modifient ni les scores, ni les questions, ni les réussites, ni les progressions.
+- Aucun changement des mécanismes d’authentification, de synchronisation, de sauvegarde ou de Supabase.
+- Contrôles : vérification des identifiants de chapitres ciblés, présence des renvois, syntaxe JavaScript et intégrité ZIP. Les tests navigateur réels restent à effectuer.
+
+## Version 16.67.0 — Correction des pieds de page (9 décembre 2026)
+
+- Correction du pied de page principal : suppression des marqueurs de remplacement affichés littéralement (`\\g<1>` / `\\g<2>`) et affichage explicite de la version 16.67.0 et de la date.
+- Mise à jour du pied de page des rapports imprimables en 16.67.0.
+- Aucun changement des scripts d’authentification, de synchronisation, des fonctions sociales, des banques pédagogiques ou des données de progression.
+- Contrôles : comparaison exacte des deux pieds de page, syntaxe JavaScript des scripts inline et intégrité ZIP.
+
 ## Version 16.65.0 — Restauration et import de sauvegardes fiabilisés (8 décembre 2026)
 
 - Import et restauration vérifient le profil cible et construisent les données restaurées avant de modifier l'état local.

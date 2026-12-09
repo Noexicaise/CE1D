@@ -1,4 +1,44 @@
-# Cap CE1D — V16.66.0
+## Version 16.76.0 — Audit transversal du néerlandais
+
+Audit interne de la banque Néerlandais (226 questions, dix chapitres). Le champ `type: choice` a été ajouté à 60 QCM incomplets au niveau des métadonnées. Les introductions précisent le rôle du français et de la langue cible. Voir `AUDIT_TRANSVERSAL_NEERLANDAIS_V16.76.0.md`. La traduction item par item des consignes et la conformité aux épreuves officielles restent à vérifier.
+
+## Version 16.75.0 — Audit transversal du français
+
+Audit interne de la banque Français (211 questions, huit chapitres). Les indices et remédiations de 20 questions ont été rendus plus spécifiques à la compétence travaillée. Les 36 tâches identifiées comme réponses construites ou productions écrites possèdent une rubrique. Voir `AUDIT_TRANSVERSAL_FRANCAIS_V16.75.0.md`. La conformité externe aux Socles et épreuves officielles reste à confirmer à partir des sources.
+
+## Version 16.74.0 — Audit transversal des sciences
+
+Audit interne de la banque Sciences (182 questions, huit chapitres). Trois QCM du chapitre Corps humain avaient un champ `type` absent malgré leurs choix et leur taxonomie ; le champ `choice` a été ajouté. Un rappel de prérequis est ajouté au chapitre Environnement. Voir `AUDIT_TRANSVERSAL_SCIENCES_V16.74.0.md`. Les sources officielles devront être reprises pour certifier la conformité externe.
+
+## Version 16.73.0 — Audit transversal des prérequis mathématiques
+
+Audit des neuf chapitres et des 285 questions de mathématiques. Un rappel facultatif des prérequis de fractions est ajouté au début du chapitre Grandeurs et proportionnalité : lecture, fractions équivalentes et fraction d’une quantité. La matrice de progression est actualisée. Les questions, réponses, barèmes, comptes et données des élèves ne sont pas modifiés. Voir `AUDIT_TRANSVERSAL_PREREQUIS_MATHS_V16.73.0.md`.
+
+## Version 16.72.0 — Grandeurs, conversions, aires et volumes
+
+Ajout d'une méthode de conversion des unités linéaires, carrées et cubiques dans le chapitre Grandeurs ; ajout d'une démarche de résolution des problèmes d'aires et de volumes de solides composés dans le chapitre Solides. Les banques et barèmes restent inchangés.
+
+## Version 16.71.0 — Raisonnement géométrique guidé
+
+La leçon Géométrie comprend une méthode en cinq étapes pour rédiger une justification, deux exemples corrigés (triangle isocèle et diagonales d'un quadrilatère) et un auto-contrôle des conditions d'application des propriétés. Les ateliers papier et interactifs existants sont conservés ; aucune question de la banque n'est modifiée.
+
+## Version 16.70.0 — Approfondissement statistiques et probabilités
+
+Les leçons de statistiques explicitent le choix entre moyenne, médiane, mode et étendue, l'effet d'une valeur extrême et les limites de généralisation d'une enquête. La leçon de probabilités distingue davantage fréquence observée et probabilité théorique, explique l'indépendance des lancers et met en garde contre le sophisme du joueur. Les ateliers autonomes et les banques de questions sont conservés.
+
+## Version 16.69.0 — Approfondissement fractions et proportionnalité
+
+Les leçons de fractions et de grandeurs/proportionnalité comprennent une démarche supplémentaire : problèmes à étapes où le tout de référence change (« le reste »), et vérification qu'une situation est bien proportionnelle avant d'utiliser un produit en croix. Les banques de questions et les mécanismes de progression restent inchangés.
+
+## Version 16.68.0 — Renvois pédagogiques entre prérequis
+
+Les leçons affichent désormais des rappels facultatifs vers les chapitres utiles en amont : fractions avant proportionnalité/pourcentages, calcul et grandeurs avant les volumes, outils de langue pendant la rédaction, construction de phrase et vocabulaire en néerlandais, et états de l’eau en sciences. Ces liens n’imposent pas de parcours obligatoire et ne modifient pas les résultats ou les données des élèves.
+
+## V16.67.0 — Correction des pieds de page (9 décembre 2026)
+
+Correction du pied de page de l’application, qui affichait des marqueurs de remplacement au lieu de la version et de la date. Le pied de page des rapports imprimables est également synchronisé en V16.67.0. Aucun changement fonctionnel ou pédagogique.
+
+# Cap CE1D — V16.67.0
 
 ## V16.66.0 — Fiabilisation des blocs de compte et de synchronisation
 
