@@ -1,0 +1,95 @@
+﻿annee;question_officielle;livret;module;points;type;calculatrice;id_interne;source;eligible_examen_blanc
+2023;Q10a;1;calcul;1;text;interdite;official-math-2023-q10a;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2023;Q10b;1;calcul;1;text;interdite;official-math-2023-q10b;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2023;Q10c;1;calcul;1;text;interdite;official-math-2023-q10c;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2023;Q11;1;calcul;3;written;interdite;official-math-2023-q11;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2023;Q12a;1;probabilites;1;text;interdite;official-math-2023-q12a;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2023;Q12b;1;probabilites;1;text;interdite;official-math-2023-q12b;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2023;Q15a;1;algebre;3;written;interdite;official-math-2023-q15a;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2023;Q15b;1;algebre;3;written;interdite;official-math-2023-q15b;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2023;Q15c;1;algebre;3;written;interdite;official-math-2023-q15c;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2023;Q16;1;algebre;2;written;interdite;official-math-2023-q16;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2023;Q17a;1;algebre;1;text;interdite;official-math-2023-q17a;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2023;Q17b;1;algebre;1;text;interdite;official-math-2023-q17b;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2023;Q18a;1;algebre;1;text;interdite;official-math-2023-q18a;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2023;Q18b;1;algebre;1;text;interdite;official-math-2023-q18b;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2023;Q18c;1;algebre;1;text;interdite;official-math-2023-q18c;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2023;Q18d;1;algebre;1;text;interdite;official-math-2023-q18d;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2023;Q4a;1;geometrie;1;choice;interdite;official-math-2023-q4a;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2023;Q4b;1;geometrie;1;choice;interdite;official-math-2023-q4b;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2023;Q4c;1;geometrie;1;choice;interdite;official-math-2023-q4c;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2023;Q5b;1;geometrie;1;text;interdite;official-math-2023-q5b;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2023;Q8a;1;calcul;1;text;interdite;official-math-2023-q8a;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2023;Q8b;1;calcul;1;text;interdite;official-math-2023-q8b;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2023;Q9a;1;calcul;1;text;interdite;official-math-2023-q9a;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2023;Q9b;1;calcul;1;text;interdite;official-math-2023-q9b;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2023;Q9c;1;calcul;1;text;interdite;official-math-2023-q9c;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2024;QQ10A;1;algebre;1;text;non précisée;official-math-2024-q10a;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2024;QQ10B;1;algebre;1;text;non précisée;official-math-2024-q10b;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2024;QQ1A;1;calcul;2;numeric;non précisée;official-math-2024-q01a;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2024;QQ1B;1;calcul;2;numeric;non précisée;official-math-2024-q01b;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2024;QQ2;1;algebre;2;numeric;non précisée;official-math-2024-q02;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2024;QQ3A;1;fractions;2;text;non précisée;official-math-2024-q03a;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2024;QQ3B;1;fractions;2;text;non précisée;official-math-2024-q03b;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2024;QQ4A;1;calcul;1;numeric;non précisée;official-math-2024-q04a;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2024;QQ4B;1;calcul;1;numeric;non précisée;official-math-2024-q04b;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2024;QQ5A;1;calcul;1;numeric;non précisée;official-math-2024-q05a;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2024;QQ5B;1;fractions;2;text;non précisée;official-math-2024-q05b;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2024;QQ5C;1;calcul;1;numeric;non précisée;official-math-2024-q05c;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2024;QQ9A;1;algebre;1;text;non précisée;official-math-2024-q09a;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2024;QQ9B;1;algebre;1;text;non précisée;official-math-2024-q09b;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2024;QQ9C;1;algebre;1;text;non précisée;official-math-2024-q09c;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2024;QQ9D;1;algebre;1;text;non précisée;official-math-2024-q09d;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2024;QQ9E;1;algebre;1;text;non précisée;official-math-2024-q09e;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2024;QQ11A;2;geometrie;1;text;non précisée;official-math-2024-l2-q11a;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2024;QQ11B;2;geometrie;1;text;non précisée;official-math-2024-l2-q11b;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2024;QQ11C;2;geometrie;1;text;non précisée;official-math-2024-l2-q11c;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2024;QQ11D;2;geometrie;1;text;non précisée;official-math-2024-l2-q11d;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2024;QQ12B;2;geometrie;2;numeric;non précisée;official-math-2024-l2-q12b;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2024;QQ13A;2;donnees;1;text;non précisée;official-math-2024-l2-q13a;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2024;QQ13B;2;donnees;1;text;non précisée;official-math-2024-l2-q13b;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2024;QQ13C;2;donnees;1;numeric;non précisée;official-math-2024-l2-q13c;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2024;QQ13D;2;donnees;1;numeric;non précisée;official-math-2024-l2-q13d;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2024;QQ14A;2;donnees;1;numeric;non précisée;official-math-2024-l2-q14a;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2024;QQ14B;2;donnees;2;written;non précisée;official-math-2024-l2-q14b;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2024;QQ15;2;geometrie;3;numeric;non précisée;official-math-2024-l2-q15;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2024;QQ16;2;solides;2;numeric;non précisée;official-math-2024-l2-q16;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2024;QQ17;2;proportion;3;numeric;non précisée;official-math-2024-l2-q17;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2025;Q1;1;nombres;2;table;interdite;official-math-2025-q01;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2025;Q2;1;nombres;3;text;interdite;official-math-2025-q02;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2025;Q3;1;calcul;4;table;interdite;official-math-2025-q03;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2025;Q4;1;fractions;4;text;interdite;official-math-2025-q04;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2025;Q5;1;nombres;3;text;interdite;official-math-2025-q05;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2025;Q10a;2;donnees;1;text;non précisée;official-math-2025-q10a;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2025;Q14;2;proportion;3;written;non précisée;official-math-2025-q14;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2025;Q15;2;proportion;2;written;non précisée;official-math-2025-q15;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2025;Q6A;2;geometrie;1;text;non précisée;official-math-2025-q06a-A;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2025;Q6B;2;geometrie;1;text;non précisée;official-math-2025-q06b-N;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2025;Q6C;2;geometrie;1;numeric;non précisée;official-math-2025-q06c-F;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2025;Q6D;2;geometrie;1;text;non précisée;official-math-2025-q06d-C;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2025;Q8A;2;geometrie;1;text;non précisée;official-math-2025-q08a;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2025;Q8B;2;geometrie;1;text;non précisée;official-math-2025-q08b;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2026;Q1;1;nombres;2;table;interdite;official-math-2026-q01;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2026;Q2;1;calcul;4;table;interdite;official-math-2026-q02;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2026;Q3;1;algebre;2;table;interdite;official-math-2026-q03;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2026;Q4;1;nombres;2;multi;interdite;official-math-2026-q04;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2026;Q5;1;algebre;4;table;interdite;official-math-2026-q05;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2026;Q6a;2;solides;1;choice;autorisée;official-math-2026-q06a;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2026;Q7a;2;solides;1;choice;autorisée;official-math-2026-q07a;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2026;Q8a;2;solides;1;choice;autorisée;official-math-2026-q08a;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2026;Q8b;2;solides;1;choice;autorisée;official-math-2026-q08b;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2023;Q1a;1;nombres;1;numeric;interdite;official-math-2023-q1a;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2023;Q1b-i;1;nombres;1;numeric;interdite;official-math-2023-q1b-i;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2023;Q1b-ii;1;nombres;1;numeric;interdite;official-math-2023-q1b-ii;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2023;Q1b-iii;1;nombres;1;text;interdite;official-math-2023-q1b-iii;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2023;Q2a;1;nombres;1;text;interdite;official-math-2023-q2a;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2023;Q2b;1;nombres;1;text;interdite;official-math-2023-q2b;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2023;Q2c;1;nombres;1;numeric;interdite;official-math-2023-q2c;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2023;Q3a;1;fondations;1;choice;interdite;official-math-2023-q3a;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2023;Q3b;1;fondations;1;choice;interdite;official-math-2023-q3b;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2023;Q13b;1;donnees;1;numeric;interdite;official-math-2023-q13b;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2023;Q13c;1;donnees;1;numeric;interdite;official-math-2023-q13c;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2023;Q13d;1;donnees;1;numeric;interdite;official-math-2023-q13d;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2023;Q14a-i;1;donnees;1;numeric;interdite;official-math-2023-q14a-i;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2023;Q14a-ii;1;donnees;1;numeric;interdite;official-math-2023-q14a-ii;CE1D officiel – Fédération Wallonie-Bruxelles;eligible
+2023;Q14b;1;donnees;2;written;interdite;official-math-2023-q14b;CE1D officiel – Fédération Wallonie-Bruxelles;eligible

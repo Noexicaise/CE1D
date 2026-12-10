@@ -1,3 +1,31 @@
+## V16.96.0 — CE1D 2023, géométrie et fractions (Q19–Q23)
+
+- Ajout de 6 items officiels : propriété du triangle équilatéral, angles dans un parallélogramme et un triangle isocèle, fractions et assemblages de blocs.
+- Supports originaux des questions 19 à 23 conservés.
+- Q19 et Q21 gardent des barèmes de raisonnement avec crédits partiels.
+- Q22 accepte 11/12 et sa formulation en toutes lettres.
+- Q23 distingue les deux assemblages, avec 1 point par réponse.
+- Calculatrice interdite, conformément au livret 1.
+- Aucun changement au login, à Supabase, aux comptes, badges ou progressions.
+
+## V16.94.0 — Questions officielles 2023, numération et traitement de données
+
+- Ajout de 15 items issus des questions 1, 2, 3, 13 et 14 du livret 1 de 2023.
+- Supports originaux conservés pour la suite figurée, le tableau statistique et le graphique de freinage.
+- Q13 : effectif total 36, mode 2 et 10 familles ayant plus de 3 enfants ; le tracé du diagramme reste une tâche graphique non auto-corrigée.
+- Q14a : 50 m à 100 km/h et 80 km/h pour une distance de freinage de 32 m.
+- Q14b : barème en deux critères reprenant les distances officielles de 18 m et d’un peu plus de 12 m.
+- Réponses confrontées au guide officiel de correction, pages 14 et 17.
+- Livret 1 : calculatrice interdite. Aucun changement de compte, login, Supabase, badge ou progression.
+
+## V16.92.0 — Tolérance améliorée pour les réponses construites
+- Correction du contrôle des réponses textuelles : espaces, accents, ponctuation et variantes singulier/pluriel ne provoquent plus de faux négatifs lorsqu’ils ne changent pas le sens attendu.
+- Tolérance limitée aux petites fautes de frappe dans les réponses courtes : comparaison mot à mot, conservation stricte des nombres et de la structure de réponse.
+- Pour les expressions littérales mathématiques, normalisation des espaces, signes de multiplication et exposants usuels ; `8xy+12y` et `8xy + 12y` sont désormais reconnus comme identiques.
+- Aucun assouplissement des QCM, tableaux numériques, constructions géométriques ou réponses rédigées avec barème/IA. Les variantes pédagogiques explicites restent gérées par `accepted`.
+- Aucun changement des questions, identifiants, données de progression, badges, login ou Supabase.
+- Contrôles statiques et tests ciblés de la fonction de comparaison ; pas de test navigateur/Supabase réel revendiqué.
+
 ## V16.91.0 — Questions officielles CE1D Mathématiques 2023, livret 1
 
 - Ajout de 21 items issus des questions 8 à 12 et 15 à 18 du questionnaire officiel 2023, livret 1.
@@ -16,6 +44,14 @@
 - Aucun changement de login, Supabase, progression ou badges.
 
 # CHANGELOG — Cap CE1D 2027
+
+## V16.93.0 — Questions officielles CE1D Mathématiques 2023, livret 1 : géométrie visuelle
+- Ajout de trois items de Q4 : translation (triangle 5/13), symétrie orthogonale (triangles 2/20) et symétrie centrale (triangle 14).
+- Ajout de Q5b : angle de rotation du moulin 2, réponses officielles acceptées 72° ou −288°.
+- Intégration des pages originales Q4 et Q5 en ressources locales.
+- Correction officielle consultée : guide 2023, page 14 ; les questions graphiques non encore adaptées ne sont pas artificiellement converties en QCM.
+- Aucun changement des comptes, du login, de Supabase, des progressions ou des badges.
+
 
 ## V16.90.0 — CE1D Mathématiques 2024, livret 2
 - Ajout de 14 sous-items officiels des questions 11 à 17 : droites remarquables, angles, statistiques, moyenne, aires et volumes.

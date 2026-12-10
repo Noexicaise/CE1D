@@ -1,3 +1,34 @@
+## Nouveautés V16.96.0 — CE1D Mathématiques 2023, Q19 à Q23
+
+- Six items officiels intégrés : justification géométrique, calcul d’angles, fractions et blocs.
+- Réponses et barèmes confrontés au guide officiel de correction 2023, pages 18–19.
+- Supports originaux conservés : `assets/official/2023/livret1-page-15.png` à `livret1-page-18.png`.
+- Matrice : `MATRICE_QUESTIONS_OFFICIELLES_MATHS_V16.96.0.csv`.
+- Rapport : `INTEGRATION_QUESTIONS_OFFICIELLES_MATHS_2023_Q19_Q23_V16.96.0.md`.
+
+## Nouveautés V16.94.0 — CE1D Mathématiques 2023, Q1–Q3 et Q13–Q14
+
+- Ajout de 15 items officiels issus du livret 1 : régularités, encadrements, puissances, statistiques et lecture de graphique.
+- Supports originaux conservés pour Q1, Q13 et Q14.
+- Les réponses numériques sont validées avec les mécanismes de tolérance de la V16.92.0.
+- Q14b utilise un barème à deux critères pour préserver les crédits partiels du guide officiel.
+- La construction du diagramme de Q13 reste manuelle ; aucune correction automatique du tracé n’est simulée.
+- Matrice officielle mise à jour : `MATRICE_QUESTIONS_OFFICIELLES_MATHS_V16.94.0.csv`.
+- Rapport : `INTEGRATION_QUESTIONS_OFFICIELLES_MATHS_2023_LIVRET1_V16.94.0.md`.
+
+## Nouveautés V16.93.0 — Questions officielles 2023, géométrie visuelle
+- Ajout des trois items de la question 4 (transformations du pavage de 24 triangles) avec le support original du questionnaire.
+- Ajout de l’item 5b (rotation du moulin 2) : le guide officiel accepte 72° ou −288°.
+- Les supports visuels des questions 4 et 5 sont conservés dans `assets/official/2023/`.
+- Réponses et critères confrontés au guide officiel de correction 2023, page 14.
+- Livret 1 : calculatrice interdite. Aucun changement de progression, comptes, authentification ou Supabase.
+
+## Nouveautés V16.92.0 — Tolérance des réponses construites
+- Réduction des faux négatifs dus aux espaces, à la ponctuation, aux accents et aux variantes singulier/pluriel.
+- Petite tolérance aux fautes de frappe pour les réponses textuelles courtes, sans ignorer les nombres.
+- Normalisation des expressions algébriques saisies avec des espaces différents et des signes de multiplication équivalents.
+- Les réponses longues, justifications et productions écrites gardent leur correction par barème/IA ; les QCM et les exercices structurés conservent leur logique stricte.
+
 ## Nouveautés V16.91.0 — Questions officielles 2023, livret 1
 
 - 21 items officiels supplémentaires, issus des questions 8 à 12 et 15 à 18.
@@ -26,7 +57,7 @@
 - Banque après intégration : 963 questions toutes matières, dont 344 en mathématiques.
 - Aucun changement des comptes, du login, de Supabase, des progressions ou des badges.
 
-# Cap CE1D 2027 — Version 16.91.0
+# Cap CE1D 2027 — Version 16.93.0
 
 ## Nouveautés V16.90.0 — CE1D Mathématiques 2024, livret 1
 
