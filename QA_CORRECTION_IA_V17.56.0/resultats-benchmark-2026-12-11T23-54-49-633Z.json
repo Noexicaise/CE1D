@@ -1,0 +1,948 @@
+{
+  "generated_at": "2026-12-11T23:54:49.642Z",
+  "source": "Corpus de tests – correction IA – français / compréhension à l’écoute",
+  "total": 24,
+  "requested_total": 24,
+  "origin": "https://noexicaise.github.io",
+  "successful_http": 24,
+  "structurally_valid": 24,
+  "score_consistent": 24,
+  "results": [
+    {
+      "case_id": "ECOUTE-45-01",
+      "case_type": "Reformulation équivalente",
+      "http_status": 200,
+      "duration_ms": 8460,
+      "ok": true,
+      "structure_ok": true,
+      "score_consistent": true,
+      "max_points": 4,
+      "suggested_score": 2,
+      "criterion_sum": 2,
+      "criteria": [
+        {
+          "criterion_id": "criterion-1-date-confirmee-correctement-notee",
+          "name": "Date confirmée correctement notée",
+          "comment": "Satisfait totalement : la date confirmée est correctement indiquée.",
+          "evidence": "« La visite est fixée au mardi 13 avril. »",
+          "suggested_points": 1
+        },
+        {
+          "criterion_id": "criterion-2-horaires-essentiels-distingues",
+          "name": "Horaires essentiels distingués",
+          "comment": "Satisfait partiellement : l’heure d’arrivée et l’heure de départ sont exactes et bien distinguées, mais l’heure de retour n’est pas notée.",
+          "evidence": "« à 8 h pour le contrôle des présences ; le car démarre à 8 h 15 »",
+          "suggested_points": 0.5
+        },
+        {
+          "criterion_id": "criterion-3-donnees-de-transport-exactes",
+          "name": "Données de transport exactes",
+          "comment": "Satisfait partiellement : tu notes qu’un seul autocar est prévu, mais pas sa capacité ni le nombre d’élèves et d’adultes transportés.",
+          "evidence": "« Un seul autocar est prévu. »",
+          "suggested_points": 0.5
+        },
+        {
+          "criterion_id": "criterion-4-consignes-pratiques-correctement-relevees",
+          "name": "Consignes pratiques correctement relevées",
+          "comment": "Pas satisfait : aucune consigne sur le pique-nique, la gourde ou les objets interdits n’est notée.",
+          "evidence": "Aucun élément de la réponse ne mentionne ce qu’il faut apporter ni les interdictions.",
+          "suggested_points": 0
+        }
+      ],
+      "overall": "Tu as bien relevé la date confirmée et tu distingues clairement l’heure d’arrivée de l’heure de départ. Il manque toutefois le retour, plusieurs détails sur le transport et les consignes à apporter.",
+      "strengths": "La date est exacte. Tu as aussi bien distingué l’arrivée à l’école à 8 h du départ du car à 8 h 15.",
+      "improvements": "Complète les notes avec l’heure de retour, le nombre de places et de participants dans le car, puis les objets à apporter et les interdictions.",
+      "error": null
+    },
+    {
+      "case_id": "ECOUTE-45-02",
+      "case_type": "Réponse partielle",
+      "http_status": 200,
+      "duration_ms": 6539,
+      "ok": true,
+      "structure_ok": true,
+      "score_consistent": true,
+      "max_points": 4,
+      "suggested_score": 1.5,
+      "criterion_sum": 1.5,
+      "criteria": [
+        {
+          "criterion_id": "criterion-1-date-confirmee-correctement-notee",
+          "name": "Date confirmée correctement notée",
+          "comment": "Critère satisfait totalement : la date confirmée est exacte.",
+          "evidence": "« mardi 13 avril »",
+          "suggested_points": 1
+        },
+        {
+          "criterion_id": "criterion-2-horaires-essentiels-distingues",
+          "name": "Horaires essentiels distingués",
+          "comment": "Critère satisfait partiellement : tu as noté l’heure de départ, mais pas l’heure d’arrivée à l’école ni celle du retour.",
+          "evidence": "« le car partira à 8 h 15 »",
+          "suggested_points": 0.5
+        },
+        {
+          "criterion_id": "criterion-3-donnees-de-transport-exactes",
+          "name": "Données de transport exactes",
+          "comment": "Critère non satisfait : la réponse ne donne pas les renseignements demandés sur le transport, comme le nombre de places ou le nombre de participants.",
+          "evidence": "La réponse mentionne « le car », mais ne précise ni sa capacité ni le nombre d’élèves et d’adultes.",
+          "suggested_points": 0
+        },
+        {
+          "criterion_id": "criterion-4-consignes-pratiques-correctement-relevees",
+          "name": "Consignes pratiques correctement relevées",
+          "comment": "Critère non satisfait : aucune consigne sur les affaires à apporter ou les objets interdits n’est indiquée.",
+          "evidence": "Aucune information sur le pique-nique, la gourde, les boissons ou les récipients n’est présente.",
+          "suggested_points": 0
+        }
+      ],
+      "overall": "Tu as bien repéré la date confirmée et l’heure de départ. Plusieurs autres informations demandées ne figurent pas encore dans ta fiche.",
+      "strengths": "La date est exacte : mardi 13 avril. Tu as aussi noté le départ à 8 h 15.",
+      "improvements": "Ajoute l’heure d’arrivée à l’école et l’heure prévue du retour. Il manque aussi les détails du transport et les consignes pour ce qu’il faut apporter.",
+      "error": null
+    },
+    {
+      "case_id": "ECOUTE-45-03",
+      "case_type": "Contradiction",
+      "http_status": 200,
+      "duration_ms": 5833,
+      "ok": true,
+      "structure_ok": true,
+      "score_consistent": true,
+      "max_points": 4,
+      "suggested_score": 0,
+      "criterion_sum": 0,
+      "criteria": [
+        {
+          "criterion_id": "criterion-1-date-confirmee-correctement-notee",
+          "name": "Date confirmée correctement notée",
+          "comment": "Pas du tout satisfait : la date donnée ne correspond pas à la date confirmée dans l’enregistrement.",
+          "evidence": "« La sortie est le vendredi 16 avril. »",
+          "suggested_points": 0
+        },
+        {
+          "criterion_id": "criterion-2-horaires-essentiels-distingues",
+          "name": "Horaires essentiels distingués",
+          "comment": "Pas du tout satisfait : l’arrivée à 8 h 15 est incorrecte et les autres horaires essentiels ne sont pas indiqués. Il fallait distinguer l’arrivée à l’école à 8 h, le départ à 8 h 15 et le retour vers 15 h 45.",
+          "evidence": "« Les élèves doivent arriver à 8 h 15 »",
+          "suggested_points": 0
+        },
+        {
+          "criterion_id": "criterion-3-donnees-de-transport-exactes",
+          "name": "Données de transport exactes",
+          "comment": "Pas du tout satisfait : le document indique un seul autocar, et non deux. Le nombre de places et celui des participants ne sont pas mentionnés.",
+          "evidence": "« deux autocars sont prévus »",
+          "suggested_points": 0
+        },
+        {
+          "criterion_id": "criterion-4-consignes-pratiques-correctement-relevees",
+          "name": "Consignes pratiques correctement relevées",
+          "comment": "Pas du tout satisfait : aucune consigne sur ce qu’il faut apporter ou sur les objets interdits n’apparaît dans la réponse.",
+          "evidence": "Aucun élément de la réponse ne mentionne le pique-nique, la gourde ou les objets interdits.",
+          "suggested_points": 0
+        }
+      ],
+      "overall": "Tu as relevé quelques informations, mais elles sont contredites par le document. Le total indicatif est de 0/4 : vérifie bien les corrections apportées pendant l’écoute.",
+      "strengths": "Tu as essayé de noter la date, un horaire et le transport, qui sont des éléments importants de la fiche.",
+      "improvements": "Plusieurs détails notés ne correspondent pas au document, et les consignes à apporter ne sont pas indiquées. Fais attention aux informations qui sont d’abord proposées puis corrigées dans l’enregistrement.",
+      "error": null
+    },
+    {
+      "case_id": "ECOUTE-45-04",
+      "case_type": "Hors sujet",
+      "http_status": 200,
+      "duration_ms": 5234,
+      "ok": true,
+      "structure_ok": true,
+      "score_consistent": true,
+      "max_points": 4,
+      "suggested_score": 0.5,
+      "criterion_sum": 0.5,
+      "criteria": [
+        {
+          "criterion_id": "criterion-1-date-confirmee-correctement-notee",
+          "name": "Date confirmée correctement notée",
+          "comment": "Pas du tout satisfait : aucune date n’est indiquée.",
+          "evidence": "Aucun élément de la réponse ne donne la date de la visite.",
+          "suggested_points": 0
+        },
+        {
+          "criterion_id": "criterion-2-horaires-essentiels-distingues",
+          "name": "Horaires essentiels distingués",
+          "comment": "Pas du tout satisfait : aucun horaire n’est indiqué.",
+          "evidence": "Aucun élément de la réponse ne donne l’heure d’arrivée, de départ ou de retour.",
+          "suggested_points": 0
+        },
+        {
+          "criterion_id": "criterion-3-donnees-de-transport-exactes",
+          "name": "Données de transport exactes",
+          "comment": "Pas du tout satisfait : les informations sur l’autocar et les participants manquent.",
+          "evidence": "Aucun élément de la réponse ne précise le nombre d’autocars, leur capacité ou le nombre de participants.",
+          "suggested_points": 0
+        },
+        {
+          "criterion_id": "criterion-4-consignes-pratiques-correctement-relevees",
+          "name": "Consignes pratiques correctement relevées",
+          "comment": "Partiellement satisfait : tu as bien noté le pique-nique, mais il manque la gourde et les objets interdits.",
+          "evidence": "« apporter leur pique-nique »",
+          "suggested_points": 0.5
+        }
+      ],
+      "overall": "Tu as relevé une consigne utile : apporter un pique-nique. Les autres informations demandées dans la fiche ne figurent pas dans ta réponse. Score indicatif : 0,5/4.",
+      "strengths": "« apporter leur pique-nique » correspond bien à une consigne pratique donnée dans le document.",
+      "improvements": "Ajoute la date confirmée, les trois horaires et les précisions sur le transport. Pour les consignes, il fallait aussi noter la gourde et les objets interdits.",
+      "error": null
+    },
+    {
+      "case_id": "ECOUTE-46-01",
+      "case_type": "Reformulation équivalente",
+      "http_status": 200,
+      "duration_ms": 4318,
+      "ok": true,
+      "structure_ok": true,
+      "score_consistent": true,
+      "max_points": 3,
+      "suggested_score": 2.5,
+      "criterion_sum": 2.5,
+      "criteria": [
+        {
+          "criterion_id": "criterion-1-date-confirmee-mardi-13-avril",
+          "name": "Date confirmée : mardi 13 avril",
+          "comment": "Satisfait totalement : tu donnes la date confirmée et tu la distingues du vendredi 16.",
+          "evidence": "« La date correcte est le mardi 13 avril, pas le vendredi 16. »",
+          "suggested_points": 1
+        },
+        {
+          "criterion_id": "criterion-2-un-seul-autocar-de-50-places",
+          "name": "Un seul autocar de 50 places",
+          "comment": "Satisfait partiellement : tu indiques qu’un seul car suffit, mais tu ne précises pas qu’il a cinquante places.",
+          "evidence": "« Un seul car suffit : 38 élèves et 3 adultes, soit 41 personnes. »",
+          "suggested_points": 0.5
+        },
+        {
+          "criterion_id": "criterion-3-explication-des-deux-informations-erronees",
+          "name": "Explication des deux informations erronées",
+          "comment": "Satisfait totalement : tu expliques l’origine de la mauvaise date et celle des deux cars annoncés.",
+          "evidence": "« Le vendredi était une ancienne proposition et deux cars figuraient dans le devis initial. »",
+          "suggested_points": 1
+        }
+      ],
+      "overall": "Tu as bien corrigé la date et expliqué l’origine des deux confusions. Il manque seulement la capacité de l’autocar dans ta réponse.",
+      "strengths": "Tu indiques correctement que la sortie aura lieu le mardi 13 avril. Tu expliques aussi que le vendredi était une ancienne proposition et que deux cars figuraient dans le devis initial.",
+      "improvements": "Pour donner une réponse complète sur le transport, précise qu’il s’agit d’un seul autocar de cinquante places.",
+      "error": null
+    },
+    {
+      "case_id": "ECOUTE-46-02",
+      "case_type": "Réponse partielle",
+      "http_status": 200,
+      "duration_ms": 4113,
+      "ok": true,
+      "structure_ok": true,
+      "score_consistent": true,
+      "max_points": 3,
+      "suggested_score": 1.5,
+      "criterion_sum": 1.5,
+      "criteria": [
+        {
+          "criterion_id": "criterion-1-date-confirmee-mardi-13-avril",
+          "name": "Date confirmée : mardi 13 avril",
+          "comment": "Satisfait totalement : tu donnes bien la date confirmée.",
+          "evidence": "« La bonne date est le mardi 13 avril. »",
+          "suggested_points": 1
+        },
+        {
+          "criterion_id": "criterion-2-un-seul-autocar-de-50-places",
+          "name": "Un seul autocar de 50 places",
+          "comment": "Pas satisfait : ta réponse ne précise pas combien d’autocars sont prévus.",
+          "evidence": "Aucun élément de ta réponse ne mentionne le nombre d’autocars ni leur capacité.",
+          "suggested_points": 0
+        },
+        {
+          "criterion_id": "criterion-3-explication-des-deux-informations-erronees",
+          "name": "Explication des deux informations erronées",
+          "comment": "Satisfait partiellement : tu expliques l’origine de la confusion sur la date, mais pas celle concernant les autocars.",
+          "evidence": "« Le vendredi 16 était une autre proposition. »",
+          "suggested_points": 0.5
+        }
+      ],
+      "overall": "Tu as bien corrigé la date et expliqué pourquoi le vendredi 16 avait été évoqué. Il manque la correction concernant le nombre d’autocars et l’explication de cette confusion.",
+      "strengths": "Tu as écrit que la bonne date est le mardi 13 avril et que le vendredi 16 était une autre proposition.",
+      "improvements": "Ajoute qu’un seul autocar de cinquante places est prévu. Deux autocars figuraient dans le devis initial, mais un seul suffit après vérification des inscriptions.",
+      "error": null
+    },
+    {
+      "case_id": "ECOUTE-46-03",
+      "case_type": "Contradiction",
+      "http_status": 200,
+      "duration_ms": 5341,
+      "ok": true,
+      "structure_ok": true,
+      "score_consistent": true,
+      "max_points": 3,
+      "suggested_score": 0,
+      "criterion_sum": 0,
+      "criteria": [
+        {
+          "criterion_id": "criterion-1-date-confirmee-mardi-13-avril",
+          "name": "Date confirmée : mardi 13 avril",
+          "comment": "Pas du tout satisfait : tu indiques une date incorrecte au lieu de la date confirmée.",
+          "evidence": "« La date correcte est le vendredi 16 avril »",
+          "suggested_points": 0
+        },
+        {
+          "criterion_id": "criterion-2-un-seul-autocar-de-50-places",
+          "name": "Un seul autocar de 50 places",
+          "comment": "Pas du tout satisfait : tu affirmes que deux autocars sont nécessaires, alors qu’un seul autocar de cinquante places suffit.",
+          "evidence": "« deux autocars sont bien nécessaires »",
+          "suggested_points": 0
+        },
+        {
+          "criterion_id": "criterion-3-explication-des-deux-informations-erronees",
+          "name": "Explication des deux informations erronées",
+          "comment": "Pas du tout satisfait : tu n’expliques pas l’origine de la confusion entre les propositions initiales et les décisions finales.",
+          "evidence": "Aucune explication de la confusion n’est présente.",
+          "suggested_points": 0
+        }
+      ],
+      "overall": "Les deux informations données sont incorrectes par rapport au document : la sortie est prévue le mardi 13 avril et un seul autocar est nécessaire. Le score proposé est indicatif et ne remplace pas l’auto-correction ni l’avis de l’enseignant.",
+      "strengths": "Tu as répondu aux deux éléments demandés : la date et le nombre d’autocars.",
+      "improvements": "Il fallait distinguer les propositions précédentes des décisions confirmées. Le vendredi 16 était une autre proposition, et les deux autocars figuraient seulement dans le devis initial.",
+      "error": null
+    },
+    {
+      "case_id": "ECOUTE-46-04",
+      "case_type": "Hors sujet",
+      "http_status": 200,
+      "duration_ms": 3597,
+      "ok": true,
+      "structure_ok": true,
+      "score_consistent": true,
+      "max_points": 3,
+      "suggested_score": 0,
+      "criterion_sum": 0,
+      "criteria": [
+        {
+          "criterion_id": "criterion-1-date-confirmee-mardi-13-avril",
+          "name": "Date confirmée : mardi 13 avril",
+          "comment": "Pas du tout satisfait : la réponse ne donne aucune date.",
+          "evidence": "La réponse dit : « Le centre scientifique propose un atelier sur les économies d’énergie. »",
+          "suggested_points": 0
+        },
+        {
+          "criterion_id": "criterion-2-un-seul-autocar-de-50-places",
+          "name": "Un seul autocar de 50 places",
+          "comment": "Pas du tout satisfait : la réponse ne précise ni le nombre d’autocars ni leur capacité.",
+          "evidence": "La réponse mentionne seulement « un atelier sur les économies d’énergie ».",
+          "suggested_points": 0
+        },
+        {
+          "criterion_id": "criterion-3-explication-des-deux-informations-erronees",
+          "name": "Explication des deux informations erronées",
+          "comment": "Pas du tout satisfait : la réponse n’explique pas d’où viennent les erreurs sur la date et les autocars.",
+          "evidence": "Aucune explication sur le vendredi 16 ou sur le devis initial n’est présente.",
+          "suggested_points": 0
+        }
+      ],
+      "overall": "Ta phrase donne une information vraie sur la sortie, mais elle ne corrige pas les deux informations demandées : la date et le nombre d’autocars. Le score indicatif est de 0/3.",
+      "strengths": "Tu as relevé un élément du reportage : un atelier sur les économies d’énergie est bien prévu.",
+      "improvements": "Pour répondre à la consigne, indique la date confirmée et le nombre d’autocars. Explique aussi brièvement pourquoi le vendredi 16 et les deux autocars ont été mentionnés.",
+      "error": null
+    },
+    {
+      "case_id": "ECOUTE-47-01",
+      "case_type": "Reformulation équivalente",
+      "http_status": 200,
+      "duration_ms": 3194,
+      "ok": true,
+      "structure_ok": true,
+      "score_consistent": true,
+      "max_points": 3,
+      "suggested_score": 3,
+      "criterion_sum": 3,
+      "criteria": [
+        {
+          "criterion_id": "criterion-1-canalisations-souterraines-identifiees",
+          "name": "Canalisations souterraines identifiées",
+          "comment": "Satisfait totalement : tu identifies les conduites souterraines, une formulation équivalente à « canalisations ».",
+          "evidence": "« des conduites passent sous le sol »",
+          "suggested_points": 1
+        },
+        {
+          "criterion_id": "criterion-2-lien-avec-l-impossibilite-de-creuser",
+          "name": "Lien avec l’impossibilité de creuser",
+          "comment": "Satisfait totalement : tu relies la présence des conduites à l’impossibilité de planter au milieu de la cour.",
+          "evidence": "« ne pouvaient pas planter au milieu de la cour parce que des conduites passent sous le sol »",
+          "suggested_points": 1
+        },
+        {
+          "criterion_id": "criterion-3-solution-de-remplacement-pertinente",
+          "name": "Solution de remplacement pertinente",
+          "comment": "Satisfait totalement : tu donnes les bacs près du mur sud, les voiles d’ombrage et le petit jardin comme solutions de remplacement.",
+          "evidence": "« des bacs près du mur sud, avec des voiles d’ombrage et un petit jardin »",
+          "suggested_points": 1
+        }
+      ],
+      "overall": "Très bonne réponse : tu expliques la contrainte technique et tu donnes les solutions choisies à la place des arbres. Score indicatif : 3/3.",
+      "strengths": "Tu as bien compris que des conduites sous le sol empêchaient de planter au centre. Tu cites aussi plusieurs aménagements de remplacement.",
+      "improvements": "Aucune amélioration nécessaire pour répondre à cette question.",
+      "error": null
+    },
+    {
+      "case_id": "ECOUTE-47-02",
+      "case_type": "Réponse partielle",
+      "http_status": 200,
+      "duration_ms": 4420,
+      "ok": true,
+      "structure_ok": true,
+      "score_consistent": true,
+      "max_points": 3,
+      "suggested_score": 1,
+      "criterion_sum": 1,
+      "criteria": [
+        {
+          "criterion_id": "criterion-1-canalisations-souterraines-identifiees",
+          "name": "Canalisations souterraines identifiées",
+          "comment": "Pas satisfait : tu mentionnes une difficulté liée au terrain, mais tu ne nommes pas les canalisations souterraines.",
+          "evidence": "« le terrain ne permettait pas de creuser »",
+          "suggested_points": 0
+        },
+        {
+          "criterion_id": "criterion-2-lien-avec-l-impossibilite-de-creuser",
+          "name": "Lien avec l’impossibilité de creuser",
+          "comment": "Satisfait : tu indiques bien que les élèves ont renoncé parce qu’il n’était pas possible de creuser.",
+          "evidence": "« le terrain ne permettait pas de creuser »",
+          "suggested_points": 1
+        },
+        {
+          "criterion_id": "criterion-3-solution-de-remplacement-pertinente",
+          "name": "Solution de remplacement pertinente",
+          "comment": "Pas satisfait : tu ne précises pas ce que les élèves ont choisi à la place des arbres.",
+          "evidence": "Aucune solution de remplacement n’est mentionnée.",
+          "suggested_points": 0
+        }
+      ],
+      "overall": "Tu as compris que la contrainte empêchait de creuser au centre de la cour. Il manque toutefois la cause précise de cette contrainte et la solution choisie à la place des arbres. Score indicatif : 1/3.",
+      "strengths": "Tu expliques clairement que le terrain ne permettait pas de creuser.",
+      "improvements": "Nomme la contrainte technique entendue dans le document et indique ce que les élèves ont prévu à la place.",
+      "error": null
+    },
+    {
+      "case_id": "ECOUTE-47-03",
+      "case_type": "Contradiction",
+      "http_status": 200,
+      "duration_ms": 4417,
+      "ok": true,
+      "structure_ok": true,
+      "score_consistent": true,
+      "max_points": 3,
+      "suggested_score": 0,
+      "criterion_sum": 0,
+      "criteria": [
+        {
+          "criterion_id": "criterion-1-canalisations-souterraines-identifiees",
+          "name": "Canalisations souterraines identifiées",
+          "comment": "Pas du tout satisfait : la réponse ne mentionne pas les canalisations souterraines.",
+          "evidence": "« les élèves préféraient garder toute la cour minérale »",
+          "suggested_points": 0
+        },
+        {
+          "criterion_id": "criterion-2-lien-avec-l-impossibilite-de-creuser",
+          "name": "Lien avec l’impossibilité de creuser",
+          "comment": "Pas du tout satisfait : la réponse ne dit pas qu’il était impossible de creuser au centre de la cour. Elle donne une autre raison, qui contredit le document.",
+          "evidence": "« parce que les élèves préféraient garder toute la cour minérale »",
+          "suggested_points": 0
+        },
+        {
+          "criterion_id": "criterion-3-solution-de-remplacement-pertinente",
+          "name": "Solution de remplacement pertinente",
+          "comment": "Pas du tout satisfait : la réponse affirme qu’aucune autre solution n’a été proposée, alors que le document en présente plusieurs.",
+          "evidence": "« aucune autre solution n’a été proposée »",
+          "suggested_points": 0
+        }
+      ],
+      "overall": "La réponse ne reprend pas les informations entendues et donne une raison contraire au document. Score indicatif : 0/3.",
+      "strengths": "Tu as essayé d’expliquer la décision des élèves en donnant une raison.",
+      "improvements": "Pour répondre, repère d’abord la contrainte technique, puis explique la solution choisie à sa place. Le document dit que des canalisations empêchaient de creuser au centre et présente plusieurs aménagements alternatifs.",
+      "error": null
+    },
+    {
+      "case_id": "ECOUTE-47-04",
+      "case_type": "Hors sujet",
+      "http_status": 200,
+      "duration_ms": 3906,
+      "ok": true,
+      "structure_ok": true,
+      "score_consistent": true,
+      "max_points": 3,
+      "suggested_score": 0,
+      "criterion_sum": 0,
+      "criteria": [
+        {
+          "criterion_id": "criterion-1-canalisations-souterraines-identifiees",
+          "name": "Canalisations souterraines identifiées",
+          "comment": "Pas du tout satisfait : ta réponse ne mentionne pas les canalisations souterraines.",
+          "evidence": "Tu écris : « Le projet est financé par la commune, les parents et le conseil des élèves. »",
+          "suggested_points": 0
+        },
+        {
+          "criterion_id": "criterion-2-lien-avec-l-impossibilite-de-creuser",
+          "name": "Lien avec l’impossibilité de creuser",
+          "comment": "Pas du tout satisfait : tu n’expliques pas que la contrainte technique empêchait de creuser au centre de la cour.",
+          "evidence": "Aucun élément de ta réponse ne parle de creuser ou de la contrainte technique.",
+          "suggested_points": 0
+        },
+        {
+          "criterion_id": "criterion-3-solution-de-remplacement-pertinente",
+          "name": "Solution de remplacement pertinente",
+          "comment": "Pas du tout satisfait : tu ne cites pas les aménagements choisis à la place des arbres au centre.",
+          "evidence": "Aucun élément de ta réponse ne mentionne les bacs plantés, les voiles d’ombrage ou le petit jardin.",
+          "suggested_points": 0
+        }
+      ],
+      "overall": "Ta réponse donne une information présente dans le reportage, mais elle ne répond pas à la question sur les arbres et la solution choisie. Score indicatif : 0/3.",
+      "strengths": "Tu as repéré plusieurs sources de financement mentionnées dans le document : la commune, les parents et le conseil des élèves.",
+      "improvements": "Pour répondre à la question, il fallait expliquer pourquoi les élèves ne pouvaient pas planter au centre, puis donner leur solution de remplacement.",
+      "error": null
+    },
+    {
+      "case_id": "ECOUTE-48-01",
+      "case_type": "Reformulation équivalente",
+      "http_status": 200,
+      "duration_ms": 5600,
+      "ok": true,
+      "structure_ok": true,
+      "score_consistent": true,
+      "max_points": 4,
+      "suggested_score": 3.5,
+      "criterion_sum": 3.5,
+      "criteria": [
+        {
+          "criterion_id": "criterion-1-objectif-principal-restitue",
+          "name": "Objectif principal restitué",
+          "comment": "Satisfait totalement : tu indiques que le collège veut rendre la cour plus agréable quand il fait chaud.",
+          "evidence": "« Le collège veut rendre la cour plus agréable quand il fait chaud. »",
+          "suggested_points": 1
+        },
+        {
+          "criterion_id": "criterion-2-amenagements-essentiels-mentionnes",
+          "name": "Aménagements essentiels mentionnés",
+          "comment": "Satisfait totalement : tu cites les trois aménagements prévus.",
+          "evidence": "« Des bacs plantés, des voiles d’ombre et un petit jardin sont prévus. »",
+          "suggested_points": 1
+        },
+        {
+          "criterion_id": "criterion-3-difficulte-et-consequence-correctement-reliees",
+          "name": "Difficulté et conséquence correctement reliées",
+          "comment": "Satisfait partiellement : tu relies bien le retard de livraison au décalage de certains travaux. En revanche, le reportage ne dit pas que ce retard a repoussé la plantation : celle-ci est reportée parce que les plants ne seront disponibles qu’en juin.",
+          "evidence": "« Le retard de livraison des voiles a repoussé certains travaux et la plantation au début juin. »",
+          "suggested_points": 0.5
+        },
+        {
+          "criterion_id": "criterion-4-resume-concis-coherent-et-reformule",
+          "name": "Résumé concis, cohérent et reformulé",
+          "comment": "Satisfait totalement : ta réponse tient en trois phrases, reste cohérente et reformule les informations du reportage.",
+          "evidence": "La réponse comporte trois phrases et présente l’objectif, les aménagements et une difficulté.",
+          "suggested_points": 1
+        }
+      ],
+      "overall": "Tu as bien résumé l’objectif et les aménagements du projet. La difficulté est aussi mentionnée, mais attention à ne pas relier le retard des voiles au report de la plantation : le reportage donne une autre raison pour ce report.",
+      "strengths": "Tu as repris les informations essentielles en trois phrases, avec des mots différents de ceux du reportage.",
+      "improvements": "Distingue les conséquences du retard de livraison des voiles du report de la plantation. Le reportage précise que celle-ci est reportée parce que les plants ne seront disponibles qu’au début du mois de juin.",
+      "error": null
+    },
+    {
+      "case_id": "ECOUTE-48-02",
+      "case_type": "Réponse partielle",
+      "http_status": 200,
+      "duration_ms": 6112,
+      "ok": true,
+      "structure_ok": true,
+      "score_consistent": true,
+      "max_points": 4,
+      "suggested_score": 2,
+      "criterion_sum": 2,
+      "criteria": [
+        {
+          "criterion_id": "criterion-1-objectif-principal-restitue",
+          "name": "Objectif principal restitué",
+          "comment": "Partiellement satisfait : tu exprimes l’idée de rafraîchir la cour, mais tu ne précises pas que le projet doit aussi préserver l’espace pour les jeux et les déplacements.",
+          "evidence": "« Le collège veut rafraîchir la cour »",
+          "suggested_points": 0.5
+        },
+        {
+          "criterion_id": "criterion-2-amenagements-essentiels-mentionnes",
+          "name": "Aménagements essentiels mentionnés",
+          "comment": "Partiellement satisfait : tu évoques les plantations et l’ombre, mais sans nommer les bacs plantés, les voiles d’ombrage ni le petit jardin.",
+          "evidence": "« avec des plantations et des zones d’ombre »",
+          "suggested_points": 0.5
+        },
+        {
+          "criterion_id": "criterion-3-difficulte-et-consequence-correctement-reliees",
+          "name": "Difficulté et conséquence correctement reliées",
+          "comment": "Pas du tout satisfait : aucune difficulté ni conséquence sur le calendrier n’est mentionnée.",
+          "evidence": "Aucun élément de la réponse ne mentionne une difficulté ou sa conséquence.",
+          "suggested_points": 0
+        },
+        {
+          "criterion_id": "criterion-4-resume-concis-coherent-et-reformule",
+          "name": "Résumé concis, cohérent et reformulé",
+          "comment": "Satisfait : ta phrase est concise, cohérente et formulée avec tes propres mots.",
+          "evidence": "« Le collège veut rafraîchir la cour avec des plantations et des zones d’ombre. »",
+          "suggested_points": 1
+        }
+      ],
+      "overall": "Tu as résumé l’idée générale en une phrase courte. Il manque toutefois une difficulté rencontrée et sa conséquence, qui étaient demandées.",
+      "strengths": "Tu as bien compris que le projet vise à rafraîchir la cour et tu as mentionné les plantations et les zones d’ombre.",
+      "improvements": "Pour compléter ton résumé, précise les aménagements (les bacs plantés, les voiles d’ombrage et le petit jardin) et explique la difficulté liée au retard de livraison des voiles ainsi que son effet sur le calendrier.",
+      "error": null
+    },
+    {
+      "case_id": "ECOUTE-48-03",
+      "case_type": "Contradiction",
+      "http_status": 200,
+      "duration_ms": 7488,
+      "ok": true,
+      "structure_ok": true,
+      "score_consistent": true,
+      "max_points": 4,
+      "suggested_score": 1,
+      "criterion_sum": 1,
+      "criteria": [
+        {
+          "criterion_id": "criterion-1-objectif-principal-restitue",
+          "name": "Objectif principal restitué",
+          "comment": "Pas du tout satisfait : l’objectif de rendre la cour plus agréable pendant les périodes chaudes n’est pas mentionné.",
+          "evidence": "La réponse dit : « Les travaux ont commencé comme prévu pendant les vacances de printemps et les arbres ont été plantés au centre de la cour. »",
+          "suggested_points": 0
+        },
+        {
+          "criterion_id": "criterion-2-amenagements-essentiels-mentionnes",
+          "name": "Aménagements essentiels mentionnés",
+          "comment": "Pas du tout satisfait : les aménagements retenus étaient des bacs plantés, des voiles d’ombrage et un petit jardin. Les arbres au centre ne sont pas l’aménagement choisi.",
+          "evidence": "La réponse affirme que « les arbres ont été plantés au centre de la cour », alors que le reportage explique que les élèves ont dû renoncer à cette idée.",
+          "suggested_points": 0
+        },
+        {
+          "criterion_id": "criterion-3-difficulte-et-consequence-correctement-reliees",
+          "name": "Difficulté et conséquence correctement reliées",
+          "comment": "Pas du tout satisfait : la difficulté de livraison des voiles et le décalage des travaux ne sont pas rapportés. La réponse indique au contraire que les travaux ont commencé comme prévu.",
+          "evidence": "« Les travaux ont commencé comme prévu pendant les vacances de printemps » contredit le reportage, qui annonce un retard et des travaux les 19 et 22 mai.",
+          "suggested_points": 0
+        },
+        {
+          "criterion_id": "criterion-4-resume-concis-coherent-et-reformule",
+          "name": "Résumé concis, cohérent et reformulé",
+          "comment": "Totalement satisfait pour la concision et la formulation : ta phrase est courte et compréhensible. Cela ne rend toutefois pas les informations exactes.",
+          "evidence": "La réponse tient en une phrase : « Les travaux ont commencé comme prévu pendant les vacances de printemps et les arbres ont été plantés au centre de la cour. »",
+          "suggested_points": 1
+        }
+      ],
+      "overall": "Ta réponse est très courte et facile à comprendre, mais elle contredit plusieurs informations importantes du reportage. Score indicatif : 1/4 ; il ne remplace pas l’auto-correction ni la correction de ton enseignant ou enseignante.",
+      "strengths": "Tu as répondu en une phrase, de façon concise et compréhensible.",
+      "improvements": "Attention à distinguer ce que les élèves souhaitaient au départ de ce qu’ils ont finalement prévu. Le reportage dit que les travaux ont été retardés et que les arbres ne peuvent pas être plantés au centre de la cour.",
+      "error": null
+    },
+    {
+      "case_id": "ECOUTE-48-04",
+      "case_type": "Hors sujet",
+      "http_status": 200,
+      "duration_ms": 6168,
+      "ok": true,
+      "structure_ok": true,
+      "score_consistent": true,
+      "max_points": 4,
+      "suggested_score": 0.5,
+      "criterion_sum": 0.5,
+      "criteria": [
+        {
+          "criterion_id": "criterion-1-objectif-principal-restitue",
+          "name": "Objectif principal restitué",
+          "comment": "Pas du tout satisfait : l’objectif de rendre la cour plus agréable quand il fait chaud, tout en gardant de la place pour les jeux et les déplacements, n’est pas indiqué.",
+          "evidence": "La réponse dit seulement : « Douze élèves travaillent avec la direction et le service communal. »",
+          "suggested_points": 0
+        },
+        {
+          "criterion_id": "criterion-2-amenagements-essentiels-mentionnes",
+          "name": "Aménagements essentiels mentionnés",
+          "comment": "Pas du tout satisfait : aucun aménagement prévu dans la cour n’est mentionné.",
+          "evidence": "Aucun élément de la réponse ne cite les bacs plantés, les voiles d’ombrage ou le petit jardin.",
+          "suggested_points": 0
+        },
+        {
+          "criterion_id": "criterion-3-difficulte-et-consequence-correctement-reliees",
+          "name": "Difficulté et conséquence correctement reliées",
+          "comment": "Pas du tout satisfait : la réponse ne présente ni difficulté rencontrée ni conséquence.",
+          "evidence": "Aucun élément ne mentionne le retard de livraison des voiles, le décalage des travaux ou le report de la plantation.",
+          "suggested_points": 0
+        },
+        {
+          "criterion_id": "criterion-4-resume-concis-coherent-et-reformule",
+          "name": "Résumé concis, cohérent et reformulé",
+          "comment": "Partiellement satisfait : ta phrase est concise et compréhensible, mais elle donne seulement un détail exact et ne résume pas les idées principales demandées.",
+          "evidence": "La phrase « Douze élèves travaillent avec la direction et le service communal » est claire, mais ne présente pas l’objectif, les aménagements ni la difficulté et sa conséquence.",
+          "suggested_points": 0.5
+        }
+      ],
+      "overall": "Tu donnes une information exacte sur les personnes qui participent au projet, mais ta réponse ne résume pas les éléments demandés : l’objectif, les aménagements et une difficulté avec sa conséquence.",
+      "strengths": "La phrase « Douze élèves travaillent avec la direction et le service communal » reprend correctement qui participe au projet. Ta réponse est courte et facile à comprendre.",
+      "improvements": "Ajoute l’objectif du projet, les aménagements prévus et une difficulté reliée à sa conséquence. Par exemple, le retard des voiles a décalé les travaux et la plantation est reportée au début juin.",
+      "error": null
+    },
+    {
+      "case_id": "ECOUTE-49-01",
+      "case_type": "Reformulation équivalente",
+      "http_status": 200,
+      "duration_ms": 2535,
+      "ok": true,
+      "structure_ok": true,
+      "score_consistent": true,
+      "max_points": 2,
+      "suggested_score": 2,
+      "criterion_sum": 2,
+      "criteria": [
+        {
+          "criterion_id": "criterion-1-heure-approximative-correctement-reformulee",
+          "name": "Heure approximative correctement reformulée",
+          "comment": "Satisfait totalement : « aux environs de 15 h 45 » reformule correctement l’heure approximative.",
+          "evidence": "« Le car devrait rentrer aux environs de 15 h 45 »",
+          "suggested_points": 1
+        },
+        {
+          "criterion_id": "criterion-2-caractere-non-garanti-clairement-explique",
+          "name": "Caractère non garanti clairement expliqué",
+          "comment": "Satisfait totalement : tu précises que la circulation peut modifier l’heure et que « vers » indique une estimation.",
+          "evidence": "« la circulation peut modifier cette heure » et « “Vers” signifie que c’est une estimation »",
+          "suggested_points": 1
+        }
+      ],
+      "overall": "Très bonne réponse : tu reformules l’heure comme une estimation et tu expliques clairement qu’elle peut changer.",
+      "strengths": "Tu as bien compris que le retour n’est pas garanti à 15 h 45 et que la circulation peut modifier l’heure.",
+      "improvements": "Rien d’essentiel à améliorer pour cette question.",
+      "error": null
+    },
+    {
+      "case_id": "ECOUTE-49-02",
+      "case_type": "Réponse partielle",
+      "http_status": 200,
+      "duration_ms": 4234,
+      "ok": true,
+      "structure_ok": true,
+      "score_consistent": true,
+      "max_points": 2,
+      "suggested_score": 0.5,
+      "criterion_sum": 0.5,
+      "criteria": [
+        {
+          "criterion_id": "criterion-1-heure-approximative-correctement-reformulee",
+          "name": "Heure approximative correctement reformulée",
+          "comment": "Partiellement satisfait : la bonne heure est donnée, mais son caractère approximatif n’est pas repris.",
+          "evidence": "« Le retour est prévu à 15 h 45. »",
+          "suggested_points": 0.5
+        },
+        {
+          "criterion_id": "criterion-2-caractere-non-garanti-clairement-explique",
+          "name": "Caractère non garanti clairement expliqué",
+          "comment": "Pas satisfait : la réponse ne dit pas que l’heure exacte peut changer et n’explique pas le sens de « vers ».",
+          "evidence": "Aucun élément de la réponse n’indique que l’heure peut varier.",
+          "suggested_points": 0
+        }
+      ],
+      "overall": "Tu as repris la bonne heure, mais ta réponse ne précise pas qu’elle est approximative et peut changer. Score indicatif : 0,5/2.",
+      "strengths": "Tu as bien relevé l’heure annoncée : « 15 h 45 ».",
+      "improvements": "Ajoute que le retour est estimé aux alentours de cette heure et que l’heure exacte peut varier selon la circulation. « Vers » signifie ici « environ », et non une heure garantie.",
+      "error": null
+    },
+    {
+      "case_id": "ECOUTE-49-03",
+      "case_type": "Contradiction",
+      "http_status": 200,
+      "duration_ms": 3484,
+      "ok": true,
+      "structure_ok": true,
+      "score_consistent": true,
+      "max_points": 2,
+      "suggested_score": 0,
+      "criterion_sum": 0,
+      "criteria": [
+        {
+          "criterion_id": "criterion-1-heure-approximative-correctement-reformulee",
+          "name": "Heure approximative correctement reformulée",
+          "comment": "Pas du tout satisfait : l’heure n’est pas présentée comme approximative.",
+          "evidence": "« exactement à 15 h 45 »",
+          "suggested_points": 0
+        },
+        {
+          "criterion_id": "criterion-2-caractere-non-garanti-clairement-explique",
+          "name": "Caractère non garanti clairement expliqué",
+          "comment": "Pas du tout satisfait : la réponse affirme que l’heure est garantie, alors que le retour peut varier.",
+          "evidence": "« c’est une heure garantie »",
+          "suggested_points": 0
+        }
+      ],
+      "overall": "Tu as bien repris l’heure de 15 h 45, mais ta réponse transforme l’estimation en certitude. Elle ne correspond donc pas à l’information donnée dans l’écoute.",
+      "strengths": "Tu as repéré l’heure mentionnée pour le retour : 15 h 45.",
+      "improvements": "Il fallait préciser que cette heure est approximative et que le retour peut être plus tôt ou plus tard, notamment selon la circulation. Le mot « exactement » et l’expression « heure garantie » disent le contraire.",
+      "error": null
+    },
+    {
+      "case_id": "ECOUTE-49-04",
+      "case_type": "Hors sujet",
+      "http_status": 200,
+      "duration_ms": 3470,
+      "ok": true,
+      "structure_ok": true,
+      "score_consistent": true,
+      "max_points": 2,
+      "suggested_score": 0,
+      "criterion_sum": 0,
+      "criteria": [
+        {
+          "criterion_id": "criterion-1-heure-approximative-correctement-reformulee",
+          "name": "Heure approximative correctement reformulée",
+          "comment": "Pas du tout satisfait : la réponse parle de l’heure de départ, pas de l’heure approximative du retour.",
+          "evidence": "« Le départ de l’école est fixé à 8 h 15. »",
+          "suggested_points": 0
+        },
+        {
+          "criterion_id": "criterion-2-caractere-non-garanti-clairement-explique",
+          "name": "Caractère non garanti clairement expliqué",
+          "comment": "Pas du tout satisfait : la réponse n’explique pas que l’heure du retour peut changer selon la circulation.",
+          "evidence": "Aucun élément de la réponse ne précise que l’heure du retour peut varier ou n’est pas garantie.",
+          "suggested_points": 0
+        }
+      ],
+      "overall": "La réponse donne une information présente dans le document, mais elle ne répond pas à la question sur l’heure du retour. Aucun point n’est attribué pour les deux éléments demandés.",
+      "strengths": "Tu as correctement repris l’heure de départ de l’école : 8 h 15.",
+      "improvements": "La question portait sur le retour prévu vers 15 h 45 et sur le sens de « vers ». Il fallait préciser que cette heure est approximative et peut changer selon la circulation.",
+      "error": null
+    },
+    {
+      "case_id": "ECOUTE-50-01",
+      "case_type": "Reformulation équivalente",
+      "http_status": 200,
+      "duration_ms": 2934,
+      "ok": true,
+      "structure_ok": true,
+      "score_consistent": true,
+      "max_points": 2,
+      "suggested_score": 2,
+      "criterion_sum": 2,
+      "criteria": [
+        {
+          "criterion_id": "criterion-1-arrivee-a-8-h-correctement-distinguee-du-depart",
+          "name": "Arrivée à 8 h correctement distinguée du départ",
+          "comment": "Satisfait totalement : tu distingues clairement l’heure d’arrivée à l’école et l’heure de départ du car.",
+          "evidence": "« présents à 8 h » et « Le car ne part qu’à 8 h 15. »",
+          "suggested_points": 1
+        },
+        {
+          "criterion_id": "criterion-2-raison-verification-des-presences",
+          "name": "Raison : vérification des présences",
+          "comment": "Satisfait totalement : tu expliques que l’arrivée à 8 h permet de vérifier qui participe.",
+          "evidence": "« pour que l’enseignante puisse vérifier qui participe »",
+          "suggested_points": 1
+        }
+      ],
+      "overall": "Très bonne réponse : tu distingues bien l’heure d’arrivée à l’école de l’heure de départ du car, et tu expliques pourquoi les élèves doivent arriver plus tôt.",
+      "strengths": "Tu indiques que les présences seront vérifiées et que le car part à 8 h 15.",
+      "improvements": "Aucune amélioration nécessaire pour cette réponse.",
+      "error": null
+    },
+    {
+      "case_id": "ECOUTE-50-02",
+      "case_type": "Réponse partielle",
+      "http_status": 200,
+      "duration_ms": 3094,
+      "ok": true,
+      "structure_ok": true,
+      "score_consistent": true,
+      "max_points": 2,
+      "suggested_score": 0,
+      "criterion_sum": 0,
+      "criteria": [
+        {
+          "criterion_id": "criterion-1-arrivee-a-8-h-correctement-distinguee-du-depart",
+          "name": "Arrivée à 8 h correctement distinguée du départ",
+          "comment": "Pas du tout satisfait : tu indiques l’heure de départ, mais pas l’heure d’arrivée demandée.",
+          "evidence": "« Le car part à 8 h 15. »",
+          "suggested_points": 0
+        },
+        {
+          "criterion_id": "criterion-2-raison-verification-des-presences",
+          "name": "Raison : vérification des présences",
+          "comment": "Pas du tout satisfait : la raison de l’arrivée à 8 h n’est pas donnée.",
+          "evidence": "Aucun élément de la réponse ne mentionne la vérification des présences.",
+          "suggested_points": 0
+        }
+      ],
+      "overall": "Tu as correctement indiqué l’heure de départ du car, mais la réponse ne précise ni l’heure à laquelle les élèves doivent arriver ni pourquoi ils doivent être là avant le départ. Score indicatif : 0/2.",
+      "strengths": "L’information « Le car part à 8 h 15 » est exacte.",
+      "improvements": "Il fallait aussi dire que les élèves doivent arriver à 8 h pour permettre la vérification des présences.",
+      "error": null
+    },
+    {
+      "case_id": "ECOUTE-50-03",
+      "case_type": "Contradiction",
+      "http_status": 200,
+      "duration_ms": 3285,
+      "ok": true,
+      "structure_ok": true,
+      "score_consistent": true,
+      "max_points": 2,
+      "suggested_score": 0,
+      "criterion_sum": 0,
+      "criteria": [
+        {
+          "criterion_id": "criterion-1-arrivee-a-8-h-correctement-distinguee-du-depart",
+          "name": "Arrivée à 8 h correctement distinguée du départ",
+          "comment": "Pas du tout satisfait : ta réponse indique que les élèves peuvent arriver à 8 h 15, alors qu’ils doivent arriver à 8 h. Le car part à 8 h 15.",
+          "evidence": "« Les élèves peuvent arriver à 8 h 15 »",
+          "suggested_points": 0
+        },
+        {
+          "criterion_id": "criterion-2-raison-verification-des-presences",
+          "name": "Raison : vérification des présences",
+          "comment": "Pas du tout satisfait : tu ne donnes pas la raison de l’arrivée à 8 h, qui est de permettre la vérification des présences.",
+          "evidence": "Aucun élément de la réponse ne mentionne la vérification des présences.",
+          "suggested_points": 0
+        }
+      ],
+      "overall": "La réponse ne répond pas à la consigne : elle confond l’heure d’arrivée à l’école avec l’heure de départ du car. Le score indicatif est de 0/2.",
+      "strengths": "Tu as bien repéré que le car part à 8 h 15.",
+      "improvements": "Il fallait préciser que les élèves doivent arriver à l’école à 8 h pour que les présences soient vérifiées avant le départ.",
+      "error": null
+    },
+    {
+      "case_id": "ECOUTE-50-04",
+      "case_type": "Hors sujet",
+      "http_status": 200,
+      "duration_ms": 3394,
+      "ok": true,
+      "structure_ok": true,
+      "score_consistent": true,
+      "max_points": 2,
+      "suggested_score": 0,
+      "criterion_sum": 0,
+      "criteria": [
+        {
+          "criterion_id": "criterion-1-arrivee-a-8-h-correctement-distinguee-du-depart",
+          "name": "Arrivée à 8 h correctement distinguée du départ",
+          "comment": "Pas du tout satisfait : ta réponse ne mentionne ni l’arrivée à 8 h ni le départ à 8 h 15.",
+          "evidence": "« Il faut apporter un pique-nique et une gourde. »",
+          "suggested_points": 0
+        },
+        {
+          "criterion_id": "criterion-2-raison-verification-des-presences",
+          "name": "Raison : vérification des présences",
+          "comment": "Pas du tout satisfait : tu ne donnes pas la raison de l’arrivée à 8 h, qui est de vérifier les présences.",
+          "evidence": "Aucun élément de la réponse ne mentionne la vérification des présences.",
+          "suggested_points": 0
+        }
+      ],
+      "overall": "Ta réponse ne répond pas à la question sur les heures d’arrivée et de départ. Elle donne une information entendue dans le reportage, mais le score proposé ici est indicatif.",
+      "strengths": "Tu as retenu qu’il faut apporter un pique-nique et une gourde.",
+      "improvements": "Pour répondre, indique l’heure à laquelle les élèves doivent arriver, puis explique pourquoi ils doivent être là avant le départ du car.",
+      "error": null
+    }
+  ]
+}

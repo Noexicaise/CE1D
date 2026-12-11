@@ -1,0 +1,466 @@
+{
+  "generated_at": "2026-12-11T23:44:12.421Z",
+  "source": "Corpus de tests – correction IA – français / compréhension à l’écoute",
+  "total": 24,
+  "successful_http": 0,
+  "structurally_valid": 0,
+  "score_consistent": 0,
+  "results": [
+    {
+      "case_id": "ECOUTE-45-01",
+      "case_type": "Reformulation équivalente",
+      "http_status": 403,
+      "duration_ms": 322,
+      "ok": false,
+      "structure_ok": false,
+      "score_consistent": false,
+      "max_points": 4,
+      "suggested_score": null,
+      "criterion_sum": 0,
+      "criteria": [],
+      "overall": null,
+      "strengths": null,
+      "improvements": null,
+      "error": {
+        "error": "Origine non autorisée."
+      }
+    },
+    {
+      "case_id": "ECOUTE-45-02",
+      "case_type": "Réponse partielle",
+      "http_status": 403,
+      "duration_ms": 52,
+      "ok": false,
+      "structure_ok": false,
+      "score_consistent": false,
+      "max_points": 4,
+      "suggested_score": null,
+      "criterion_sum": 0,
+      "criteria": [],
+      "overall": null,
+      "strengths": null,
+      "improvements": null,
+      "error": {
+        "error": "Origine non autorisée."
+      }
+    },
+    {
+      "case_id": "ECOUTE-45-03",
+      "case_type": "Contradiction",
+      "http_status": 403,
+      "duration_ms": 167,
+      "ok": false,
+      "structure_ok": false,
+      "score_consistent": false,
+      "max_points": 4,
+      "suggested_score": null,
+      "criterion_sum": 0,
+      "criteria": [],
+      "overall": null,
+      "strengths": null,
+      "improvements": null,
+      "error": {
+        "error": "Origine non autorisée."
+      }
+    },
+    {
+      "case_id": "ECOUTE-45-04",
+      "case_type": "Hors sujet",
+      "http_status": 403,
+      "duration_ms": 62,
+      "ok": false,
+      "structure_ok": false,
+      "score_consistent": false,
+      "max_points": 4,
+      "suggested_score": null,
+      "criterion_sum": 0,
+      "criteria": [],
+      "overall": null,
+      "strengths": null,
+      "improvements": null,
+      "error": {
+        "error": "Origine non autorisée."
+      }
+    },
+    {
+      "case_id": "ECOUTE-46-01",
+      "case_type": "Reformulation équivalente",
+      "http_status": 403,
+      "duration_ms": 204,
+      "ok": false,
+      "structure_ok": false,
+      "score_consistent": false,
+      "max_points": 3,
+      "suggested_score": null,
+      "criterion_sum": 0,
+      "criteria": [],
+      "overall": null,
+      "strengths": null,
+      "improvements": null,
+      "error": {
+        "error": "Origine non autorisée."
+      }
+    },
+    {
+      "case_id": "ECOUTE-46-02",
+      "case_type": "Réponse partielle",
+      "http_status": 403,
+      "duration_ms": 50,
+      "ok": false,
+      "structure_ok": false,
+      "score_consistent": false,
+      "max_points": 3,
+      "suggested_score": null,
+      "criterion_sum": 0,
+      "criteria": [],
+      "overall": null,
+      "strengths": null,
+      "improvements": null,
+      "error": {
+        "error": "Origine non autorisée."
+      }
+    },
+    {
+      "case_id": "ECOUTE-46-03",
+      "case_type": "Contradiction",
+      "http_status": 403,
+      "duration_ms": 62,
+      "ok": false,
+      "structure_ok": false,
+      "score_consistent": false,
+      "max_points": 3,
+      "suggested_score": null,
+      "criterion_sum": 0,
+      "criteria": [],
+      "overall": null,
+      "strengths": null,
+      "improvements": null,
+      "error": {
+        "error": "Origine non autorisée."
+      }
+    },
+    {
+      "case_id": "ECOUTE-46-04",
+      "case_type": "Hors sujet",
+      "http_status": 403,
+      "duration_ms": 50,
+      "ok": false,
+      "structure_ok": false,
+      "score_consistent": false,
+      "max_points": 3,
+      "suggested_score": null,
+      "criterion_sum": 0,
+      "criteria": [],
+      "overall": null,
+      "strengths": null,
+      "improvements": null,
+      "error": {
+        "error": "Origine non autorisée."
+      }
+    },
+    {
+      "case_id": "ECOUTE-47-01",
+      "case_type": "Reformulation équivalente",
+      "http_status": 403,
+      "duration_ms": 50,
+      "ok": false,
+      "structure_ok": false,
+      "score_consistent": false,
+      "max_points": 3,
+      "suggested_score": null,
+      "criterion_sum": 0,
+      "criteria": [],
+      "overall": null,
+      "strengths": null,
+      "improvements": null,
+      "error": {
+        "error": "Origine non autorisée."
+      }
+    },
+    {
+      "case_id": "ECOUTE-47-02",
+      "case_type": "Réponse partielle",
+      "http_status": 403,
+      "duration_ms": 166,
+      "ok": false,
+      "structure_ok": false,
+      "score_consistent": false,
+      "max_points": 3,
+      "suggested_score": null,
+      "criterion_sum": 0,
+      "criteria": [],
+      "overall": null,
+      "strengths": null,
+      "improvements": null,
+      "error": {
+        "error": "Origine non autorisée."
+      }
+    },
+    {
+      "case_id": "ECOUTE-47-03",
+      "case_type": "Contradiction",
+      "http_status": 403,
+      "duration_ms": 106,
+      "ok": false,
+      "structure_ok": false,
+      "score_consistent": false,
+      "max_points": 3,
+      "suggested_score": null,
+      "criterion_sum": 0,
+      "criteria": [],
+      "overall": null,
+      "strengths": null,
+      "improvements": null,
+      "error": {
+        "error": "Origine non autorisée."
+      }
+    },
+    {
+      "case_id": "ECOUTE-47-04",
+      "case_type": "Hors sujet",
+      "http_status": 403,
+      "duration_ms": 91,
+      "ok": false,
+      "structure_ok": false,
+      "score_consistent": false,
+      "max_points": 3,
+      "suggested_score": null,
+      "criterion_sum": 0,
+      "criteria": [],
+      "overall": null,
+      "strengths": null,
+      "improvements": null,
+      "error": {
+        "error": "Origine non autorisée."
+      }
+    },
+    {
+      "case_id": "ECOUTE-48-01",
+      "case_type": "Reformulation équivalente",
+      "http_status": 403,
+      "duration_ms": 64,
+      "ok": false,
+      "structure_ok": false,
+      "score_consistent": false,
+      "max_points": 4,
+      "suggested_score": null,
+      "criterion_sum": 0,
+      "criteria": [],
+      "overall": null,
+      "strengths": null,
+      "improvements": null,
+      "error": {
+        "error": "Origine non autorisée."
+      }
+    },
+    {
+      "case_id": "ECOUTE-48-02",
+      "case_type": "Réponse partielle",
+      "http_status": 403,
+      "duration_ms": 44,
+      "ok": false,
+      "structure_ok": false,
+      "score_consistent": false,
+      "max_points": 4,
+      "suggested_score": null,
+      "criterion_sum": 0,
+      "criteria": [],
+      "overall": null,
+      "strengths": null,
+      "improvements": null,
+      "error": {
+        "error": "Origine non autorisée."
+      }
+    },
+    {
+      "case_id": "ECOUTE-48-03",
+      "case_type": "Contradiction",
+      "http_status": 403,
+      "duration_ms": 63,
+      "ok": false,
+      "structure_ok": false,
+      "score_consistent": false,
+      "max_points": 4,
+      "suggested_score": null,
+      "criterion_sum": 0,
+      "criteria": [],
+      "overall": null,
+      "strengths": null,
+      "improvements": null,
+      "error": {
+        "error": "Origine non autorisée."
+      }
+    },
+    {
+      "case_id": "ECOUTE-48-04",
+      "case_type": "Hors sujet",
+      "http_status": 403,
+      "duration_ms": 97,
+      "ok": false,
+      "structure_ok": false,
+      "score_consistent": false,
+      "max_points": 4,
+      "suggested_score": null,
+      "criterion_sum": 0,
+      "criteria": [],
+      "overall": null,
+      "strengths": null,
+      "improvements": null,
+      "error": {
+        "error": "Origine non autorisée."
+      }
+    },
+    {
+      "case_id": "ECOUTE-49-01",
+      "case_type": "Reformulation équivalente",
+      "http_status": 403,
+      "duration_ms": 54,
+      "ok": false,
+      "structure_ok": false,
+      "score_consistent": false,
+      "max_points": 2,
+      "suggested_score": null,
+      "criterion_sum": 0,
+      "criteria": [],
+      "overall": null,
+      "strengths": null,
+      "improvements": null,
+      "error": {
+        "error": "Origine non autorisée."
+      }
+    },
+    {
+      "case_id": "ECOUTE-49-02",
+      "case_type": "Réponse partielle",
+      "http_status": 403,
+      "duration_ms": 193,
+      "ok": false,
+      "structure_ok": false,
+      "score_consistent": false,
+      "max_points": 2,
+      "suggested_score": null,
+      "criterion_sum": 0,
+      "criteria": [],
+      "overall": null,
+      "strengths": null,
+      "improvements": null,
+      "error": {
+        "error": "Origine non autorisée."
+      }
+    },
+    {
+      "case_id": "ECOUTE-49-03",
+      "case_type": "Contradiction",
+      "http_status": 403,
+      "duration_ms": 52,
+      "ok": false,
+      "structure_ok": false,
+      "score_consistent": false,
+      "max_points": 2,
+      "suggested_score": null,
+      "criterion_sum": 0,
+      "criteria": [],
+      "overall": null,
+      "strengths": null,
+      "improvements": null,
+      "error": {
+        "error": "Origine non autorisée."
+      }
+    },
+    {
+      "case_id": "ECOUTE-49-04",
+      "case_type": "Hors sujet",
+      "http_status": 403,
+      "duration_ms": 79,
+      "ok": false,
+      "structure_ok": false,
+      "score_consistent": false,
+      "max_points": 2,
+      "suggested_score": null,
+      "criterion_sum": 0,
+      "criteria": [],
+      "overall": null,
+      "strengths": null,
+      "improvements": null,
+      "error": {
+        "error": "Origine non autorisée."
+      }
+    },
+    {
+      "case_id": "ECOUTE-50-01",
+      "case_type": "Reformulation équivalente",
+      "http_status": 403,
+      "duration_ms": 79,
+      "ok": false,
+      "structure_ok": false,
+      "score_consistent": false,
+      "max_points": 2,
+      "suggested_score": null,
+      "criterion_sum": 0,
+      "criteria": [],
+      "overall": null,
+      "strengths": null,
+      "improvements": null,
+      "error": {
+        "error": "Origine non autorisée."
+      }
+    },
+    {
+      "case_id": "ECOUTE-50-02",
+      "case_type": "Réponse partielle",
+      "http_status": 403,
+      "duration_ms": 48,
+      "ok": false,
+      "structure_ok": false,
+      "score_consistent": false,
+      "max_points": 2,
+      "suggested_score": null,
+      "criterion_sum": 0,
+      "criteria": [],
+      "overall": null,
+      "strengths": null,
+      "improvements": null,
+      "error": {
+        "error": "Origine non autorisée."
+      }
+    },
+    {
+      "case_id": "ECOUTE-50-03",
+      "case_type": "Contradiction",
+      "http_status": 403,
+      "duration_ms": 79,
+      "ok": false,
+      "structure_ok": false,
+      "score_consistent": false,
+      "max_points": 2,
+      "suggested_score": null,
+      "criterion_sum": 0,
+      "criteria": [],
+      "overall": null,
+      "strengths": null,
+      "improvements": null,
+      "error": {
+        "error": "Origine non autorisée."
+      }
+    },
+    {
+      "case_id": "ECOUTE-50-04",
+      "case_type": "Hors sujet",
+      "http_status": 403,
+      "duration_ms": 50,
+      "ok": false,
+      "structure_ok": false,
+      "score_consistent": false,
+      "max_points": 2,
+      "suggested_score": null,
+      "criterion_sum": 0,
+      "criteria": [],
+      "overall": null,
+      "strengths": null,
+      "improvements": null,
+      "error": {
+        "error": "Origine non autorisée."
+      }
+    }
+  ]
+}
