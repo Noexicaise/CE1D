@@ -1,0 +1,6 @@
+fonction;donnée;comportement;limite
+Disponibilités;ce1dGoal.availableDays;Jours autorisés 0-6;Au moins un jour requis
+Durée;ce1dGoal.weeklyMinutes;60 à 180 minutes;Valeurs prédéfinies
+Énergie;dailyCoach.energyToday;Normal 100%, réduite 75%, fatigué 50%;Déclaration de l’élève
+Jour non disponible;date locale;Propose le prochain jour disponible;Pas de cumul des séances manquées
+Validation;dailyCoach.completedDate;Marque la séance du jour;Ne modifie aucun score

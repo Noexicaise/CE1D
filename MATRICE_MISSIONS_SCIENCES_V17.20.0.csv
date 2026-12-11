@@ -1,0 +1,6 @@
+﻿id;chapter;title;points;type;skills;themes;status
+sci-mission-tri-001;vivant;Classer des êtres vivants à l’aide d’un organigramme;6;written;C12;"classification;organigramme;caracteres-observables";original task
+sci-mission-force-echelle-001;energie;Représenter une force par un vecteur à l’échelle;5;written;"C7;C8;C13";"forces;vecteur;echelle";original task
+sci-mission-circuit-001;energie;Analyser et corriger un circuit électrique simple;6;written;"C2;C9;C11;C17";"electricite;circuit;conducteurs-isolants";original task
+sci-mission-cycle-vie-001;vivant;Décrire un cycle de vie avec métamorphose complète;5;written;"C9;C12;C17";"cycle-de-vie;metamorphose;reproduction";original task
+sci-mission-tableau-energie-001;energie;Analyser les transformations et transferts d’énergie;6;written;"C9;C12;C17";"energie;transformations;tableau";original task

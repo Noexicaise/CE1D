@@ -1,0 +1,6 @@
+Element;Source;Regle;Effet
+Matiere prioritaire;Résultats pondérés existants;Plus faible ou non évaluée;Choix de la matière de la séance
+Chapitre;Unités de résultats d’exercices;Moins d’unités enregistrées;Choix du chapitre proposé
+Durée;Objectif hebdomadaire;Entre 10 et 25 minutes;Affichage indicatif
+Démarrer;Chapitre choisi;Clic utilisateur;Ouvre le chapitre dans Activité
+Terminer;Progression quotidienne;Clic utilisateur;Enregistre date matière chapitre sans modifier les scores

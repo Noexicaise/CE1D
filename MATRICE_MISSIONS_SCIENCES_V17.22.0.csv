@@ -1,0 +1,6 @@
+id;chapitre;mission;points;competence;difficulte;priorite
+matiere-var-separation01;matiere;Matière, mélanges et transformations;5.0;sci_matiere_melanges;2;very-high
+vivant-var-reseau02;vivant;Le vivant et les besoins des êtres vivants;6;sci_vivant_ecosystemes;3;very-high
+energie-var-consommation03;energie;Énergie, chaleur et électricité;6;sci_energie_electricite;2;very-high
+demarche-var-resultats04;demarche;La démarche scientifique;6;sci_dem_mesure;3;very-high
+environnement-var-dechets05;environnement;Les êtres humains et l’environnement;6;sci_environnement;2;high

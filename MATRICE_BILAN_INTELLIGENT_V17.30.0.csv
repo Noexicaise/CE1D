@@ -1,0 +1,5 @@
+Indicateur,Source,Calcul,Limite
+Tendance globale,Deux derniers examens valides,Différence en points de pourcentage,Des formats différents peuvent limiter la comparaison
+Tendance par matière,Résultats matière présents dans les deux examens,Dernier pourcentage moins précédent,Pas de comparaison si une matière est absente
+Orientation de révision,Matière comparable avec baisse la plus importante,Affichage d'une suggestion de révision,Ne prouve pas une faiblesse de compétence précise
+Seuil de préparation,Repère CE1D retenu dans le parcours,60 pour cent,Ne prédit pas le résultat officiel

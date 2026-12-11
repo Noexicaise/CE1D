@@ -1,0 +1,6 @@
+etape,action,fonction_reutilisee,effet,limite
+1,Réviser la théorie,openChapter,Affiche la leçon et ses méthodes,La lecture n'est pas certifiée
+2,5 exercices,startQuiz(false,false,5),Lance jusqu'à cinq questions du chapitre,Le nombre réel dépend du contenu disponible
+3,Défi adaptatif,startQuiz(true,false,5),Lance jusqu'à cinq questions avec difficulté adaptative,Adaptation selon l'historique déjà disponible
+Validation,Terminer ma séance,completeDailyCoach,Enregistre la réalisation déclarée,Ne modifie pas les scores ni la maîtrise
+Garde-fou,Jour non disponible,availableToday,Désactive les actions du coach,Respecte les disponibilités choisies

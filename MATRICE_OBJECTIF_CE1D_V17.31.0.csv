@@ -1,0 +1,9 @@
+champ,source,usage,limite
+weeklyMinutes,choix élève,répartit le temps hebdomadaire,60 à 180 minutes
+score matière,historique des exercices et examens,repère la matière à renforcer,non prédictif
+date première épreuve,calendrier CE1D 2027 retenu,compte à rebours,à confirmer officiellement
+néerlandais écrit,18/06/2027,repère d'échéance,oral distinct
+mathématiques,21/06/2027,repère d'échéance,à confirmer officiellement
+français,22/06/2027,repère d'échéance,à confirmer officiellement
+sciences,23/06/2027,repère d'échéance,à confirmer officiellement
+planning hebdomadaire,règle pédagogique générique,propose quatre séances,ne tient pas compte des disponibilités individuelles

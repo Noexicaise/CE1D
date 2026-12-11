@@ -1,0 +1,5 @@
+competence_derniere_note;intervalle_jours;regle;action
+0-59%;1;Reprise rapide;Jusqu’à 5 questions ciblées
+60-74%;3;Consolidation;Jusqu’à 5 questions ciblées
+75-84%;7;Vérification différée;Jusqu’à 5 questions ciblées
+85-100%;14;Entretien des acquis;Jusqu’à 5 questions ciblées

@@ -1,0 +1,8 @@
+priorite,matiere,chantier,base_documentee,action,controle,statut
+1,Néerlandais,Traduction française des consignes,60 QCM des cinq premiers chapitres signalés en V16.76.0,Relecture item par item sans traduire les supports-cibles néerlandais,60/60 consignes relues et aucun indice de réponse ajouté,À faire
+2,Néerlandais,Niveau avancé,9 questions de niveau 3 sur 226 en V16.76.0,Confronter aux épreuves CE1D récentes puis ajouter des tâches exigeantes justifiées,Répartition par niveau et type contrôlée,À faire
+3,Français,Lecture multi-documents,Audit V15.74.0 signale tâche documentaire à rendre plus authentique,Créer des dossiers croisant plusieurs documents,Indices et sources traçables dans le corrigé,À faire
+4,Français,Compréhension à l'écoute,Audit V15.74.0 signale synthèse vocale variable,Créer des audios originaux et standardisés,Débit pauses durée et nombre d'écoutes contrôlés,À faire
+5,Français,Production écrite,Audit V15.74.0 recommande tâches complètes,Créer parcours planification brouillon révision version finale,Barème explicite et variantes acceptées,À faire
+6,Français,Outils linguistiques,Audit V15.74.0 recommande contextualisation,Renforcer mobilisation autonome grammaire conjugaison orthographe,Ne pas sursegmenter sans échantillon suffisant,À faire
+7,Sciences,Couverture ciblée,Banque antérieure de 197 questions et 15 missions,Auditer avant tout ajout et compléter uniquement les lacunes établies,Alignement référentiel distingué des correspondances indicatives,À faire

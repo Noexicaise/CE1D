@@ -1,0 +1,6 @@
+Élément;Source;Calcul;Limite
+Nombre d’examens;attempts où exam=true;Nombre de tentatives valides;N’exclut pas les simulations partielles si elles sont enregistrées comme examen
+Dernier résultat;attempts.exam;Dernière tentative valide par date;Dépend de la date enregistrée
+Résultats par matière;attempts[].subjects;Somme earned / somme possible;Seulement les matières explicitement enregistrées
+Historique récent;attempts.exam;Huit dernières tentatives;Affichage informatif
+Repère 60 %;Seuil de préparation CE1D;Comparaison visuelle du score;Ne prédit pas le résultat officiel

@@ -1,0 +1,16 @@
+﻿id;chapitre_id;chapitre;competence;points;correspondances_Socles_indicatives;origine;frequence_simulation_20000_pct
+sci-mission-protocole-variables-002;demarche;La démarche scientifique;Concevoir une expérience en contrôlant les variables;6;C2,C9,C11,C17;Cap CE1D — tâche originale V17.21.0;6.9
+demarche-var-resultats04;demarche;La démarche scientifique;Mesurer, comparer et communiquer des résultats;6;C7,C8,C13;Cap CE1D — tâche originale V17.22.0;6.97
+sci-mission-tri-001;vivant;Le vivant et les besoins des êtres vivants;Classer des êtres vivants à l’aide d’un organigramme;6;C12;Cap CE1D — tâche originale V17.21.0;6.48
+sci-mission-cycle-vie-001;vivant;Le vivant et les besoins des êtres vivants;Décrire un cycle de vie avec métamorphose complète;5;C9,C12,C17;Cap CE1D — tâche originale V17.21.0;6.42
+vivant-var-reseau02;vivant;Le vivant et les besoins des êtres vivants;Expliquer les relations dans les écosystèmes;6;C9,C11,C13,C17;Cap CE1D — tâche originale V17.22.0;6.54
+sci-mission-graphique-chauffage-002;matiere;Matière, mélanges et transformations;Interpréter un tableau de mesures et un palier de température;6;C2,C9,C11,C17;Cap CE1D — tâche originale V17.21.0;6.88
+matiere-var-separation01;matiere;Matière, mélanges et transformations;Caractériser et séparer les mélanges;5.0;C5,C9,C17;Cap CE1D — tâche originale V17.22.0;6.85
+sci-mission-force-echelle-001;energie;Énergie, chaleur et électricité;Représenter une force par un vecteur à l’échelle;5;C7,C8,C13;Cap CE1D — tâche originale V17.21.0;6.43
+sci-mission-circuit-001;energie;Énergie, chaleur et électricité;Analyser et corriger un circuit électrique simple;6;C2,C9,C11,C17;Cap CE1D — tâche originale V17.21.0;6.24
+sci-mission-tableau-energie-001;energie;Énergie, chaleur et électricité;Analyser les transformations et transferts d’énergie;6;C9,C12,C17;Cap CE1D — tâche originale V17.21.0;6.83
+energie-var-consommation03;energie;Énergie, chaleur et électricité;Comprendre l’électricité et les formes d’énergie;6;C7,C8,C13,C17;Cap CE1D — tâche originale V17.22.0;6.45
+sci-mission-respiration-effort-002;corps;Corps humain et santé;Interpréter les échanges gazeux et leur lien avec l’effort;6;C2,C9,C11,C17;Cap CE1D — tâche originale V17.21.0;6.77
+sci-mission-infiltration-sol-002;air-eau-sol;L’air, l’eau et le sol;Interpréter des données sur l’infiltration et l’érosion;6;C2,C9,C11,C17;Cap CE1D — tâche originale V17.21.0;6.85
+sci-mission-biodiversite-donnees-002;environnement;Les êtres humains et l’environnement;Comparer des données de biodiversité et proposer une mesure de protection;6;C2,C9,C11,C17;Cap CE1D — tâche originale V17.21.0;6.62
+environnement-var-dechets05;environnement;Les êtres humains et l’environnement;Environnement et durabilité;6;C9,C13,C14,C17;Cap CE1D — tâche originale V17.22.0;6.77
