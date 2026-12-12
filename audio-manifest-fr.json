@@ -1,0 +1,58 @@
+[
+  {
+    "id": "fr-listening-01",
+    "language": "fr-BE",
+    "voice": "kokoro|ff_siwis",
+    "speed": 0.92,
+    "text": "La médiathèque du quartier organise, samedi prochain, une journée consacrée aux jeux de société. Les activités commenceront à dix heures et se termineront à seize heures. Une inscription est conseillée pour les ateliers, mais l’accès à l’exposition est libre. Selon la responsable, cette journée doit permettre aux familles de découvrir des jeux coopératifs et de rencontrer des créateurs locaux.",
+    "output": "assets/audio/fr-listening-01.mp3"
+  },
+  {
+    "id": "fr-listening-02",
+    "language": "fr-BE",
+    "voice": "kokoro|ff_siwis",
+    "speed": 0.92,
+    "text": "Le club de sciences du collège présentera vendredi une exposition sur les insectes pollinisateurs. Les élèves pourront découvrir des modèles, observer des photos prises dans la région et participer à un atelier de fabrication d’abris. L’exposition sera ouverte de 9 h à 15 h dans le hall principal. L’atelier, limité à vingt participants, nécessite une inscription auprès du professeur de sciences.",
+    "output": "assets/audio/fr-listening-02.mp3"
+  },
+  {
+    "id": "fr-listening-03",
+    "language": "fr-BE",
+    "voice": "kokoro|ff_siwis",
+    "speed": 0.92,
+    "text": "La ligne de bus 48 sera déviée pendant trois jours en raison de travaux dans la rue du Parc. Les arrêts Église et Mairie ne seront pas desservis. Deux arrêts temporaires seront installés avenue des Tilleuls. La société de transport conseille aux voyageurs de prévoir quelques minutes supplémentaires, surtout aux heures de pointe. Les horaires de départ au terminus restent inchangés.",
+    "output": "assets/audio/fr-listening-03.mp3"
+  },
+  {
+    "id": "fr-listening-04",
+    "language": "fr-BE",
+    "voice": "kokoro|ff_siwis",
+    "speed": 0.92,
+    "text": "Dans son émission, la journaliste explique que plusieurs communes ont installé des boites à livres dans les parcs. Les habitants peuvent y déposer un ouvrage et en prendre un autre gratuitement. Le principe repose sur l’échange et la confiance : aucun emprunt n’est enregistré. Certaines communes demandent toutefois de ne déposer que des livres en bon état, afin que chacun puisse en profiter.",
+    "output": "assets/audio/fr-listening-04.mp3"
+  },
+  {
+    "id": "fr-listening-05",
+    "language": "fr-BE",
+    "voice": "kokoro|ff_siwis",
+    "speed": 0.92,
+    "text": "La maison de jeunes organise une journée portes ouvertes le samedi 16 mai. L’accueil, initialement prévu à 10 heures, commencera finalement à 10 h 30 en raison d’un problème de transport du matériel. Les visiteurs pourront découvrir trois ateliers : photographie, réparation de vélos et création d’affiches. L’atelier de photographie se déroulera dans la grande salle, tandis que les deux autres auront lieu dans la cour couverte. Il n’est pas nécessaire de s’inscrire pour visiter les lieux, mais les personnes qui souhaitent participer à l’atelier de réparation doivent réserver une place avant le jeudi 14 mai. Les organisateurs conseillent d’apporter un vélo si l’on souhaite apprendre à régler les freins. Une collation sera proposée à midi, mais chacun doit apporter sa gourde.",
+    "output": "assets/audio/fr-listening-05.mp3"
+  },
+  {
+    "id": "fr-listening-06",
+    "language": "fr-BE",
+    "voice": "kokoro|ff_siwis",
+    "speed": 0.92,
+    "text": "Bonjour à toutes et à tous. Vous écoutez la chronique locale de Radio-Collège. Aujourd’hui, nous parlons du projet « Une cour plus fraîche », lancé au collège des Amandiers. Depuis septembre, un groupe de douze élèves de deuxième année travaille avec la direction et le service communal des espaces verts. Leur objectif est de rendre la cour plus agréable pendant les périodes chaudes, sans supprimer l’espace nécessaire aux jeux et aux déplacements. Au départ, les élèves souhaitaient planter des arbres au centre de la cour. Après une visite technique, ils ont appris que des canalisations souterraines empêchaient de creuser à cet endroit. Ils ont donc proposé une autre solution : installer trois grands bacs plantés près du mur sud, ajouter deux voiles d’ombrage au-dessus des bancs et transformer une partie de l’ancien terrain de pétanque en petit jardin. Le projet devait commencer pendant les vacances de printemps. Mais la livraison des voiles a été retardée. Les travaux légers auront finalement lieu le mercredi 19 mai, après les cours, et le samedi 22 mai au matin. La plantation, elle, est reportée au début du mois de juin, lorsque les plants seront disponibles. La direction précise que la cour restera accessible pendant toute cette période, même si une zone sera temporairement fermée. Le financement vient de trois sources : une aide de la commune de 1 800 euros, une collecte organisée par l’association des parents qui a rapporté 640 euros, et 300 euros provenant du budget du conseil des élèves. Cette somme ne couvre pas l’achat d’un système d’arrosage automatique. Les élèves ont donc prévu de créer un calendrier : chaque classe volontaire prendra en charge l’arrosage pendant une semaine. Nous avons interrogé Lina, l’une des élèves qui coordonnent le projet. Elle explique : [speaker:emma]Nous aurions préféré planter les arbres tout de suite, mais nous avons compris qu’il fallait respecter les contraintes du terrain. Le plus important, c’est que chacun puisse profiter de la cour.[/speaker] Elle ajoute que le groupe vérifiera, en septembre, si les nouveaux aménagements sont réellement utilisés. La directrice se réjouit de l’initiative, mais rappelle qu’il ne s’agit pas encore d’un projet définitif : si les bacs gênent les passages ou si les voiles résistent mal au vent, leur emplacement devra être adapté. Une réunion avec les élèves est prévue le 14 juin pour faire le point. Voilà pour cette chronique. Nous retrouverons les élèves à la rentrée pour connaître les premiers résultats.",
+    "output": "assets/audio/fr-listening-06.mp3"
+  },
+  {
+    "id": "fr-listening-07",
+    "language": "fr-BE",
+    "voice": "kokoro|ff_siwis",
+    "speed": 0.92,
+    "text": "Présentatrice : Bonjour et bienvenue dans « La vie du collège ». Aujourd’hui, nous parlons de la sortie des classes de deuxième année au centre scientifique. Avec nous, madame Renaud, professeure, Sami, délégué des élèves, et Nora, qui représente la société de transport. Quand aura lieu la visite ? [speaker:emma]Madame Renaud : Au départ, nous avions réservé le jeudi 8 avril. Mais le centre nous a informé que son exposition sur l’énergie serait fermée ce jour-là pour une maintenance. Nous avons donc déplacé la visite au mardi 13 avril.[/speaker] [speaker:lucas]Sami : C’est ce que nous avions annoncé dans le groupe de classe, mais certains élèves ont ensuite entendu parler du vendredi 16. Cette date correspondait à une autre proposition, avant que le centre confirme ses disponibilités. Le jour retenu est bien le mardi 13 avril.[/speaker] Présentatrice : Et le transport ? [speaker:emma]Nora : Le devis initial prévoyait deux autocars de cinquante places. Après vérification des inscriptions, un seul autocar de cinquante places suffit : trente-huit élèves et trois adultes participeront. Attention, les trois adultes sont compris dans le total des personnes transportées.[/speaker] [speaker:emma]Madame Renaud : Nous avions envisagé un départ à huit heures. Pour éviter les embouteillages près du centre, le départ de l’école est fixé à huit heures quinze. Le retour est prévu vers quinze heures quarante-cinq, mais il peut varier selon la circulation. Les élèves doivent arriver à l’école à huit heures, pas à huit heures quinze, afin que nous puissions vérifier les présences.[/speaker] Présentatrice : Que feront-ils sur place ? [speaker:lucas]Sami : Le matin, nous suivrons un atelier de cinquante minutes sur les économies d’énergie dans les bâtiments. Ensuite, nous visiterons l’exposition permanente. Après le repas, chaque groupe participera à un défi : imaginer une solution pour réduire la consommation d’électricité de l’école. Nous ne présenterons pas tous nos projets devant le public ; chaque groupe remettra une fiche à l’animatrice.[/speaker] [speaker:emma]Madame Renaud : Le repas n’est pas fourni. Les élèves apportent leur pique-nique et une gourde. Les boissons énergisantes et les récipients en verre ne sont pas autorisés. Le centre dispose d’un espace couvert pour manger si la météo est mauvaise.[/speaker] Présentatrice : Quel est le coût de la journée ? [speaker:emma]Nora : Le transport coûte au total 420 euros. Le centre scientifique demande 6 euros par élève pour l’atelier et la visite. L’école prend en charge la moitié du transport grâce à son fonds pédagogique. Le reste du transport sera réparti entre les participants, mais la contribution exacte sera communiquée après validation de la liste définitive. Il ne faut donc pas annoncer aujourd’hui un prix global par élève.[/speaker] [speaker:lucas]Sami : Plusieurs élèves pensaient que la sortie était gratuite parce que l’école paie une partie du car. Ce n’est pas le cas : l’entrée reste à six euros et une partie du transport sera également à payer.[/speaker] Présentatrice : Et si un élève est absent ? [speaker:emma]Madame Renaud : Les familles doivent prévenir l’école avant le lundi 12 avril à seize heures. Si un élève est malade le matin même, elles téléphonent au secrétariat dès que possible. Enfin, les élèves qui ont besoin d’un médicament pendant la journée doivent en parler à leurs parents et à l’école avant le départ ; ils ne doivent pas le confier à un camarade.[/speaker] Présentatrice : Pour résumer : la sortie aura lieu le mardi 13 avril. Rendez-vous à huit heures à l’école pour un départ à huit heures quinze. N’oubliez ni le pique-nique ni la gourde, et attendez la communication officielle pour connaître le montant exact à payer. Merci à tous les trois !",
+    "output": "assets/audio/fr-listening-07.mp3"
+  }
+]

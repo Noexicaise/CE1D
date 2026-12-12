@@ -1,5 +1,11 @@
 # Changelog Cap CE1D 2027
 
+## V17.61.0 – Préparation de la génération des audios français
+- Ajout du manifeste des sept scripts de compréhension à l’écoute en français, extrait des contenus existants.
+- Ajout du script de génération TTS qui remplace les MP3 français obsolètes en conservant leurs noms et chemins.
+- Intégration des changements d’interlocuteur pour le reportage et le dialogue.
+- Aucun exercice, contenu pédagogique, barème, compte, progression ou fichier audio néerlandais modifié.
+
 ## V17.59.0 – Préparation du lecteur audio TTS
 - Ajout de la lecture de MP3 néerlandais pré-générés via la propriété facultative `audioFile`.
 - Conservation de SpeechSynthesis comme solution de secours lorsqu’aucun fichier n’est associé.

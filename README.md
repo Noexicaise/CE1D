@@ -1,4 +1,12 @@
-# Cap CE1D 2027 – V17.59.0
+# Cap CE1D 2027 – V17.61.0
+
+## V17.61.0 – Préparation de la génération des audios français
+
+- Ajout du manifeste `audio-manifest-fr.json` contenant les sept scripts français actuellement associés aux exercices d’écoute.
+- Ajout de `generate_fr_audio.py` pour générer et remplacer directement les sept MP3 via le service TTS du NAS.
+- Les dialogues utilisent les balises de changement d’interlocuteur déjà prises en charge par l’API (voix Emma/Siwis et Lucas/Tom).
+- Les noms de fichiers et les associations audio de l’application sont conservés. Les audios NL ne sont pas modifiés.
+- La génération effective doit être lancée depuis un poste ayant accès au service TTS du NAS.
 
 ## V17.59.0 – Préparation du lecteur audio TTS
 
