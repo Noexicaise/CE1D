@@ -1,0 +1,210 @@
+[
+  {
+    "id": "nl-listening-01",
+    "language": "nl-BE",
+    "voice": "piper|nl_BE-nathalie-medium",
+    "speed": 0.88,
+    "text": "Sofie belt Noor. Ze spreken zaterdag om half twee af bij het station. Daarna gaan ze samen naar de bibliotheek. Noor moet haar broer om vier uur ophalen.",
+    "output": "assets/audio/nl-listening-01.mp3"
+  },
+  {
+    "id": "nl-listening-02",
+    "language": "nl-BE",
+    "voice": "piper|nl_BE-nathalie-medium",
+    "speed": 0.88,
+    "text": "Beste leerlingen, morgen begint de sportdag om negen uur. Breng sportkleren, een fles water en een lunchpakket mee. Bij regen blijven we in de sporthal.",
+    "output": "assets/audio/nl-listening-02.mp3"
+  },
+  {
+    "id": "nl-listening-03",
+    "language": "nl-BE",
+    "voice": "piper|nl_BE-nathalie-medium",
+    "speed": 0.88,
+    "text": "De trein naar Antwerpen heeft twintig minuten vertraging. De reizigers kunnen wachten op spoor drie. De volgende trein vertrekt om tien over elf.",
+    "output": "assets/audio/nl-listening-03.mp3"
+  },
+  {
+    "id": "nl-listening-04",
+    "language": "nl-BE",
+    "voice": "piper|nl_BE-nathalie-medium",
+    "speed": 0.88,
+    "text": "Hallo Mila, mijn verjaardag is op zondag 14 juni. We beginnen om drie uur in mijn tuin. Breng je zwemkleren mee, want we gaan misschien in het zwembad.",
+    "output": "assets/audio/nl-listening-04.mp3"
+  },
+  {
+    "id": "nl-listening-05",
+    "language": "nl-BE",
+    "voice": "piper|nl_BE-nathalie-medium",
+    "speed": 0.88,
+    "text": "Ik heb mijn blauwe rugzak in de bus laten liggen. Er zitten twee schoolboeken, een groene agenda en mijn sleutels in. De bus reed naar Gent.",
+    "output": "assets/audio/nl-listening-05.mp3"
+  },
+  {
+    "id": "nl-listening-06",
+    "language": "nl-BE",
+    "voice": "piper|nl_BE-nathalie-medium",
+    "speed": 0.88,
+    "text": "Zaterdag vertrekken we om acht uur met de bus naar Brugge. We bezoeken eerst het museum en eten daarna in het park. Neem vijf euro mee voor een drankje.",
+    "output": "assets/audio/nl-listening-06.mp3"
+  },
+  {
+    "id": "nl-listening-07",
+    "language": "nl-BE",
+    "voice": "piper|nl_BE-nathalie-medium",
+    "speed": 0.88,
+    "text": "De training begint dinsdag om kwart over zes. We oefenen in de kleine sportzaal. Breng je sportschoenen en een handdoek mee. De training eindigt om half acht.",
+    "output": "assets/audio/nl-listening-07.mp3"
+  },
+  {
+    "id": "nl-listening-08",
+    "language": "nl-BE",
+    "voice": "piper|nl_BE-nathalie-medium",
+    "speed": 0.88,
+    "text": "Ik wil graag een tafel reserveren voor vier personen, vrijdagavond om zeven uur. Is er nog plaats bij het raam?",
+    "output": "assets/audio/nl-listening-08.mp3"
+  },
+  {
+    "id": "nl-listening-09",
+    "language": "nl-BE",
+    "voice": "piper|nl_BE-nathalie-medium",
+    "speed": 0.88,
+    "text": "Onze school organiseert volgende week een boekenmarkt. Je kunt strips, romans en tijdschriften verkopen. De opbrengst gaat naar een goed doel.",
+    "output": "assets/audio/nl-listening-09.mp3"
+  },
+  {
+    "id": "nl-listening-10",
+    "language": "nl-BE",
+    "voice": "piper|nl_BE-nathalie-medium",
+    "speed": 0.88,
+    "text": "Hallo, de afspraak van woensdag gaat niet door. Kunnen we elkaar donderdag na school ontmoeten, om vier uur bij de ingang van het zwembad?",
+    "output": "assets/audio/nl-listening-10.mp3"
+  },
+  {
+    "id": "nl-listening-11",
+    "language": "nl-BE",
+    "voice": "piper|nl_BE-nathalie-medium",
+    "speed": 0.88,
+    "text": "Goedemorgen, u hebt een afspraak op donderdag om tien voor elf. Breng uw identiteitskaart mee. De dokter werkt op de eerste verdieping, naast de lift.",
+    "output": "assets/audio/nl-listening-11.mp3"
+  },
+  {
+    "id": "nl-listening-12",
+    "language": "nl-BE",
+    "voice": "piper|nl_BE-nathalie-medium",
+    "speed": 0.88,
+    "text": "Zondag gaan we wandelen in het bos. We vertrekken om negen uur aan de kerk. Neem stevige schoenen, een regenjas en een lunchpakket mee. We zijn terug om vier uur.",
+    "output": "assets/audio/nl-listening-12.mp3"
+  },
+  {
+    "id": "nl-listening-13",
+    "language": "nl-BE",
+    "voice": "piper|nl_BE-nathalie-medium",
+    "speed": 0.88,
+    "text": "Uw bestelling is klaar. U kunt ze vandaag ophalen tussen twee en zes uur. De winkel is gesloten op maandag. Vergeet uw bestelbon niet.",
+    "output": "assets/audio/nl-listening-13.mp3"
+  },
+  {
+    "id": "nl-listening-14",
+    "language": "nl-BE",
+    "voice": "piper|nl_BE-nathalie-medium",
+    "speed": 0.88,
+    "text": "Het schoolconcert vindt plaats op vrijdag 22 mei om half acht in de grote zaal. De toegang is gratis. De deuren openen om zeven uur.",
+    "output": "assets/audio/nl-listening-14.mp3"
+  },
+  {
+    "id": "nl-listening-15",
+    "language": "nl-BE",
+    "voice": "piper|nl_BE-nathalie-medium",
+    "speed": 0.88,
+    "text": "Onze ploeg speelt zaterdag tegen Leuven. De wedstrijd begint om kwart voor drie. Kom naar veld twee en draag een blauw T-shirt.",
+    "output": "assets/audio/nl-listening-15.mp3"
+  },
+  {
+    "id": "nl-listening-16",
+    "language": "nl-BE",
+    "voice": "piper|nl_BE-nathalie-medium",
+    "speed": 0.88,
+    "text": "Morgen begint de les niet om acht uur maar om negen uur. Het eerste uur valt weg. De leerlingen moeten wel hun boeken voor Nederlands meebrengen.",
+    "output": "assets/audio/nl-listening-16.mp3"
+  },
+  {
+    "id": "nl-listening-17",
+    "language": "nl-BE",
+    "voice": "piper|nl_BE-nathalie-medium",
+    "speed": 0.88,
+    "text": "We vertrekken vrijdag na het avondeten naar zee. We slapen in een klein hotel. Zaterdag bezoeken we de haven en zondag keren we na de lunch terug.",
+    "output": "assets/audio/nl-listening-17.mp3"
+  },
+  {
+    "id": "nl-listening-18",
+    "language": "nl-BE",
+    "voice": "piper|nl_BE-nathalie-medium",
+    "speed": 0.88,
+    "text": "Je gereserveerde boeken liggen klaar. Je kunt ze tot woensdag ophalen. Daarna gaat de reservatie naar de volgende lezer. De bibliotheek sluit om vijf uur.",
+    "output": "assets/audio/nl-listening-18.mp3"
+  },
+  {
+    "id": "nl-listening-19",
+    "language": "nl-BE",
+    "voice": "piper|nl_BE-nathalie-medium",
+    "speed": 0.88,
+    "text": "We zoeken helpers voor het buurtfeest op 6 september. Je kunt helpen bij de drankstand, de spelletjes of de opruiming. Schrijf je vóór 1 september in.",
+    "output": "assets/audio/nl-listening-19.mp3"
+  },
+  {
+    "id": "nl-listening-20",
+    "language": "nl-BE",
+    "voice": "piper|nl_BE-nathalie-medium",
+    "speed": 0.88,
+    "text": "Na de zwemles vond ik een zwarte sporttas naast het zwembad. Er zit een handdoek en een paar rode schoenen in. Je kunt de tas bij het onthaal ophalen.",
+    "output": "assets/audio/nl-listening-20.mp3"
+  },
+  {
+    "id": "nl-listening-21",
+    "language": "nl-BE",
+    "voice": "piper|nl_BE-nathalie-medium",
+    "speed": 0.88,
+    "text": "Morgen wordt het zonnig, maar er waait een sterke wind. In de namiddag kan het regenen.",
+    "output": "assets/audio/nl-listening-21.mp3"
+  },
+  {
+    "id": "nl-listening-22",
+    "language": "nl-BE",
+    "voice": "piper|nl_BE-nathalie-medium",
+    "speed": 0.88,
+    "text": "De bus naar het centrum vertrekt vandaag van halte vijf in plaats van halte twee.",
+    "output": "assets/audio/nl-listening-22.mp3"
+  },
+  {
+    "id": "nl-listening-23",
+    "language": "nl-BE",
+    "voice": "piper|nl_BE-nathalie-medium",
+    "speed": 0.88,
+    "text": "De supermarkt is vandaag open tot acht uur. Morgen is de winkel de hele dag gesloten.",
+    "output": "assets/audio/nl-listening-23.mp3"
+  },
+  {
+    "id": "nl-listening-24",
+    "language": "nl-BE",
+    "voice": "piper|nl_BE-nathalie-medium",
+    "speed": 0.88,
+    "text": "Ik ben tien minuten later. Wacht je op mij voor de ingang van het zwembad?",
+    "output": "assets/audio/nl-listening-24.mp3"
+  },
+  {
+    "id": "nl-listening-25",
+    "language": "nl-BE",
+    "voice": "piper|nl_BE-nathalie-medium",
+    "speed": 0.88,
+    "text": "De trein naar Gent vertrekt van spoor vier. De trein naar Brussel vertrekt van spoor zes.",
+    "output": "assets/audio/nl-listening-25.mp3"
+  },
+  {
+    "id": "nl-listening-26",
+    "language": "nl-BE",
+    "voice": "piper|nl_BE-nathalie-medium",
+    "speed": 0.88,
+    "text": "Hallo allemaal. Kleine wijziging voor onze uitstap van zaterdag. We vertrekken niet om tien uur, maar om elf uur. We spreken ook niet af aan het station. Iedereen moet rechtstreeks naar de hoofdingang van het museum komen. Breng je leerlingenkaart mee. De terugkeer blijft om vier uur.",
+    "output": "assets/audio/nl-listening-26.mp3"
+  }
+]

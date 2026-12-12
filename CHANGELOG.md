@@ -1,3 +1,12 @@
+# Changelog Cap CE1D 2027
+
+## V17.59.0 – Préparation du lecteur audio TTS
+- Ajout de la lecture de MP3 néerlandais pré-générés via la propriété facultative `audioFile`.
+- Conservation de SpeechSynthesis comme solution de secours lorsqu’aucun fichier n’est associé.
+- Conservation du déblocage de transcription après deux écoutes.
+- Aucun changement des contenus pédagogiques, barèmes, comptes, progressions ou backend.
+- Aucun nouveau fichier audio généré dans cette livraison.
+
 ## V17.58.0 – Déblocage du parcours après échec de correction IA
 
 - Correction du blocage des réponses rédigées lorsque le correcteur IA refuse une réponse (notamment trop courte), que l'élève annule la transmission ou qu'une erreur technique survient.
@@ -94,3 +103,10 @@
 - Ajout d’un dialogue d’écoute à plusieurs interlocuteurs, avec informations rectifiées, décisions finales, horaires, effectifs et consignes pratiques.
 - Sept exercices (14 points) : quatre QCM et trois réponses rédigées avec barèmes détaillés.
 
+
+
+## V17.60.0 — Préparation des audios néerlandais TTS
+- Association des 26 textes d'écoute néerlandais à des chemins MP3 dédiés.
+- Ajout du manifeste `audio-manifest-nl.json`.
+- Ajout du générateur `generate_nl_audio.py` utilisant une session HTTPS persistante.
+- Les MP3 doivent être générés avant publication ; les chemins sont préparés mais les fichiers audio ne sont pas inclus.

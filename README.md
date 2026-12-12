@@ -1,4 +1,12 @@
-# Cap CE1D 2027 – V17.58.0
+# Cap CE1D 2027 – V17.59.0
+
+## V17.59.0 – Préparation du lecteur audio TTS
+
+- Le lecteur néerlandais accepte désormais un fichier MP3 défini par la propriété facultative `audioFile` de la question.
+- En l’absence de `audioFile`, la lecture SpeechSynthesis existante reste disponible.
+- Le déblocage de la transcription après deux écoutes est conservé pour les MP3 et la lecture vocale navigateur.
+- Aucun contenu pédagogique, réponse, barème, compte, progression ou code Supabase n’a été modifié.
+- Aucun MP3 néerlandais n’est inclus : les chemins `audioFile` seront renseignés après génération et contrôle des enregistrements.
 
 ## V17.58.0 – Déblocage du parcours après échec de correction IA
 
