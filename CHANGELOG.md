@@ -1,3 +1,11 @@
+## V17.58.0 – Déblocage du parcours après échec de correction IA
+
+- Correction du blocage des réponses rédigées lorsque le correcteur IA refuse une réponse (notamment trop courte), que l'élève annule la transmission ou qu'une erreur technique survient.
+- Réactivation du champ de réponse et réaffichage du bouton de vérification après un échec ou une annulation.
+- L'élève peut modifier sa réponse et relancer la correction ; aucun point n'est attribué avant une analyse valide.
+- Aucun changement des questions, barèmes, données élèves, progression ou backend.
+- Vérifications locales : contrôle de syntaxe JavaScript, cohérence des versions et intégrité de l'archive. Aucun appel réel à Supabase/OpenAI et aucun test navigateur exécutés.
+
 ## V17.55.0 – Corpus de tests du correcteur IA
 
 - Ajout d’un corpus de 24 réponses synthétiques couvrant six questions ouvertes de compréhension à l’écoute.

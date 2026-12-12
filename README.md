@@ -1,3 +1,12 @@
+# Cap CE1D 2027 – V17.58.0
+
+## V17.58.0 – Déblocage du parcours après échec de correction IA
+
+- Lorsqu'une correction IA de réponse rédigée est refusée, annulée ou indisponible, le champ de réponse est de nouveau modifiable.
+- Le bouton de vérification est réaffiché afin que l'élève puisse corriger sa réponse et relancer l'analyse.
+- Aucun point n'est attribué tant que l'analyse IA obligatoire n'a pas abouti.
+- Aucun changement des questions, barèmes, profils, données de progression ou du backend.
+
 ## V17.55.0 – Corpus de tests du correcteur IA
 
 - Ajout d’un corpus de 24 réponses synthétiques couvrant six questions ouvertes de compréhension à l’écoute.
