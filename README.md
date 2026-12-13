@@ -1,3 +1,10 @@
+
+## V17.62.33 — 13/12/2026
+- Intégration de l’écoute néerlandaise 29 « De schooltuin » avec quatre questions multi-informations et barèmes analytiques.
+- Simulation d’audition étendue à 12 questions, 36 points et 45 minutes (écoutes 27 à 29).
+- Affichage de la progression chiffrée des badges de traitement de questions (ex. 132/500 et pourcentage).
+- Conservation des exercices et audios antérieurs, ainsi que de `assets/official/`.
+
 ## Nouveautés V17.62.32
 
 - Préparation d’une troisième écoute néerlandaise originale (`nl-listening-29`) : conversation à trois autour d’un projet de jardin scolaire, avec changement de programme, contraintes horaires et décision encore à confirmer.
