@@ -1,4 +1,85 @@
+# V17.62.2 – Résolution de problèmes expérimentaux
+
+- Ajout de deux situations d’investigation guidée : croissance de jeunes plants et perméabilité des sols.
+- Parcours explicite en six étapes : question, hypothèse, protocole, résultats, interprétation et conclusion.
+- Exercices sur les variables contrôlées, les données chiffrées, les limites d’une expérience et la conclusion prudente.
+- Données fictives clairement identifiées comme simulées.
+- Auto-vérification rédactionnelle locale, sans transmission ni persistance des réponses.
+- Intégration dans le portail Sciences, cache hors ligne et métadonnées de version.
+- Aucun exercice existant, identifiant, corrigé, barème ou historique de progression modifié.
+
+# V17.62.1 – Construction de représentations scientifiques
+
+- Nouvel atelier `atelier-construction-sciences.html` : placement de points sur un graphique, fermeture d’un circuit et construction d’une chaîne alimentaire.
+- Ajout d’explications sur les axes, unités, échelles, boucle conductrice et sens des flèches alimentaires.
+- Accès depuis le portail Sciences ; aucune donnée existante ni progression modifiée.
+- Contrôles : syntaxe JavaScript, intégration des liens et intégrité ZIP.
+
+# V17.62.0 – Manipulation des légendes scientifiques
+
+- Ajout d’un atelier de 16 associations à réaliser sur les quatre schémas : circuit électrique, cycle de l’eau, réseau alimentaire et appareil respiratoire.
+- Placement par glisser-déposer ou par sélection tactile/clavier, avec retour immédiat, explication par association et réinitialisation.
+- Scores conservés localement dans la page ; aucune modification des exercices, identifiants ou progressions existants.
+- Tests navigateur réel et validation enseignante non effectués.
+
+# V17.61.9 – Schémas scientifiques manipulables
+
+- Ajout de `schemas-manipulables-sciences.html` : quatre activités interactives pour lire, compléter mentalement et expliquer des schémas de circuit électrique, cycle de l’eau, réseau alimentaire et appareil respiratoire.
+- Chaque activité comprend une représentation vectorielle simplifiée, des questions à choix, une rétroaction explicative immédiate et un compteur de progression local à la page.
+- Accès ajouté depuis les leçons de Sciences ; ressource intégrée au cache hors ligne.
+- Les exercices, identifiants, réponses de référence, barèmes et progressions existants sont conservés.
+- Limites : schémas simplifiés, non manipulables par glisser-déposer ; pas de sauvegarde du score dans le profil élève. Tests navigateur réel et validation enseignante non effectués.
+# V17.61.8 – Laboratoire interactif Sciences
+
+- Création de trois simulations autonomes : choix d’instrument et écriture d’une mesure ; construction guidée d’un graphique à partir d’un tableau ; conception d’un protocole expérimental sur la lumière et simulation comparative de perméabilité des sols.
+- Chaque activité explicite les compétences mobilisées, la méthode, les variables à contrôler, les limites des données et les erreurs de raisonnement à éviter. Les résultats simulés sont clairement signalés comme modèles pédagogiques et non comme données expérimentales réelles.
+- Ajout d’un accès au laboratoire depuis chaque leçon Sciences, avec liens vers le livret d’ateliers pratiques et les fiches visuelles. Ressource ajoutée au cache hors ligne.
+- Aucun exercice existant, identifiant, corrigé, barème ou historique de progression n’a été modifié.
+- Contrôles locaux : présence des trois laboratoires, liens internes, syntaxe JavaScript des scripts, intégrité ZIP et comparaison de la banque de questions avant/après. Pas de test navigateur réel, de validation enseignante ni de test Supabase/OpenAI en production.
+
+# V17.61.7 – Ateliers pratiques et matériel didactique Sciences
+
+- Création d’un livret autonome de huit ateliers pratiques, un par chapitre Sciences, avec matériel courant, objectifs, protocole, variables à contrôler, tableaux de résultats, schémas et pistes de correction.
+- Ajout de fiches de manipulation et d’observation pour mesurer et construire un graphique, comparer la germination, séparer un mélange, construire un circuit basse tension, observer la respiration à visée pédagogique, comparer la perméabilité des sols, construire un réseau alimentaire et analyser des indices fossiles.
+- Consignes de sécurité intégrées : aucun produit dangereux, aucune prise secteur, encadrement adulte pour les manipulations concernées, activité corporelle facultative et non médicale.
+- Ajout d’un accès direct aux ateliers pratiques et aux fiches visuelles depuis chaque leçon de Sciences. Les ressources sont également intégrées au cache hors ligne.
+- Aucun exercice existant, identifiant, réponse, barème ou historique de progression n’a été modifié.
+- Contrôles : intégrité des données JSON, comparaison des questions avant/après, syntaxe JavaScript, cohérence des liens et test ZIP. Pas de test navigateur réel ni de validation enseignante.
+
+# V17.61.6 – Supports visuels et matériel didactique Sciences
+
+- Ajout dans les huit chapitres Sciences de schémas SVG pédagogiques accessibles et adaptatifs : démarche scientifique, vivant, états de la matière, circuit électrique/énergie, fonctions du corps, cycle de l’eau, réseau alimentaire et évolution des connaissances scientifiques.
+- Enrichissement des explications associées : vocabulaire, méthode de lecture du schéma, raisonnement attendu et confusions à éviter.
+- Création d’un document imprimable `fiches-visuelles-sciences.html`, avec une fiche A4 par chapitre et un lien depuis chaque théorie.
+- Aucun exercice, identifiant, réponse, barème, ordre de question ou donnée de progression n’a été modifié.
+- Contrôles : parsing JSON, comparaison intégrale des questions avant/après, présence des huit supports, validation des SVG, syntaxe JavaScript et intégrité ZIP.
+
+## V17.61.5 – Clarification de la préparation aux compétences de mesure et de représentation
+
+- Renforcement de la théorie du chapitre « Démarche scientifique » pour expliciter C7 (identifier la grandeur et choisir l’instrument), C8 (exprimer la mesure avec valeur, unité, précision et encadrement éventuel) et C14 (organiser les données et construire un graphique adapté).
+- Ajout de méthodes pas à pas, d’exemples concrets, de repères de choix d’instruments et de graphiques, ainsi que des erreurs fréquentes à éviter.
+- Les contenus de théorie sont alignés sur les formulations des Socles de compétences Sciences, sans étendre les attendus au-delà du niveau III.
+- Aucun exercice, identifiant, réponse, barème, progression ou historique élève n’a été modifié.
+- Contrôles : parsing JSON, comparaison intégrale des objets de questions avant/après, contrôle des sections pédagogiques et syntaxe des scripts. Pas de test navigateur réel, de validation enseignante ni de test Supabase/OpenAI en production.
+
+## V17.61.4 – Renforcement des domaines matière, air-eau-sol et lumière
+
+- Ajout de quatre missions documentaires originales : interprétation d’un bulletin météorologique et de l’évaporation ; lecture d’un profil de sol et classement de roches sur critères observables ; exploitation de mesures de masse et de volume ; interprétation de la formation et de la variation d’une ombre.
+- Compétences mobilisées : C7-C10, C12-C13, C15 et C17 selon une correspondance pédagogique indicative, non une attribution officielle item par item.
+- Les activités existantes, leurs identifiants, réponses, barèmes et progressions sont conservés sans modification. Les quatre nouvelles missions sont signalées au générateur documentaire.
+- Contrôles locaux : parsing JSON applicatif, unicité des nouveaux identifiants, cohérence des barèmes et somme des points (23 points). Pas de test navigateur réel, de validation enseignante ni de test Supabase/OpenAI en production.
+
 # Changelog Cap CE1D 2027
+
+## V17.61.3 – Renforcement de la démarche scientifique
+
+- Ajout de trois missions documentaires originales dans le chapitre « La démarche scientifique » : classement autonome de sols (C12), confrontation d’hypothèses à plusieurs résultats (C15), construction d’un concept d’isolant thermique à partir d’exemples et contre-exemples (C16), avec transfert à un nouveau matériau (C17).
+- Chaque mission comporte des documents, une réponse de référence, un corrigé explicatif et un barème analytique totalisant respectivement 6, 7 et 7 points.
+- Les 32 activités existantes, leurs identifiants, réponses, barèmes et progressions sont conservés sans modification.
+- Les trois nouvelles missions sont signalées au générateur documentaire (`missionDocumentary: true`) et ajoutées au chapitre Sciences.
+- Mise à jour de VERSION.txt, README.md, CHANGELOG.md, du pied de page, du manifeste et du cache du service worker.
+- Contrôles locaux : parsing JSON applicatif, unicité des identifiants, cohérence des barèmes et intégrité ZIP. Pas de test navigateur réel, de validation enseignante ni de test Supabase/OpenAI en production.
+
 
 ## V17.61.0 – Préparation de la génération des audios français
 - Ajout du manifeste des sept scripts de compréhension à l’écoute en français, extrait des contenus existants.

@@ -1,4 +1,67 @@
-# Cap CE1D 2027 – V17.61.0
+# Cap CE1D 2027 – V17.62.2
+
+## Nouveautés V17.62.2
+- Ajout d’un atelier de résolution de problèmes expérimentaux en Sciences : hypothèse, protocole équitable, variables, lecture de données, interprétation et conclusion argumentée.
+- Deux situations guidées avec données explicitement simulées : croissance de jeunes plants et perméabilité de sols.
+- Auto-vérification de la conclusion écrite, sans envoi ni sauvegarde des réponses.
+- Accès depuis le portail Sciences et prise en compte dans le cache hors ligne.
+
+## Nouveautés V17.62.1
+- Ajout d’un atelier de construction scientifique : graphique à partir de données, circuit électrique à compléter et chaîne alimentaire à ordonner.
+- Manipulations souris et tactile, rétroactions explicatives et méthodes guidées.
+- Accès intégré au portail Sciences ; aucun exercice ni aucune progression existante modifiés.
+
+
+## Nouveautés V17.62.0
+- Atelier de placement de 16 légendes sur quatre schémas scientifiques : circuit, cycle de l’eau, réseau alimentaire et appareil respiratoire.
+- Manipulation par glisser-déposer, avec alternative tactile/clavier par sélection puis cible, correction immédiate et explication.
+- Scores locaux à la page ; aucune donnée de progression existante modifiée.
+
+## Nouveautés V17.61.9
+- Atelier de schémas scientifiques interactifs : circuit électrique, cycle de l’eau, réseau alimentaire et appareil respiratoire.
+- Questions de compréhension avec rétroaction explicative et score local.
+- Accès depuis les leçons Sciences et disponibilité hors ligne via le service worker.
+- Aucun exercice existant ni aucune progression élève n’est modifié.
+
+
+## Nouveautés V17.61.8
+- Laboratoire interactif Sciences : mesure, construction de graphiques et conception d’expériences.
+- Trois simulations guidées, avec méthode et limites clairement expliquées : `laboratoire-interactif-sciences.html`.
+- Accès depuis les leçons Sciences aux simulations, aux ateliers pratiques et aux fiches visuelles.
+- Les exercices et les progressions existantes sont conservés.
+
+
+## Nouveautés V17.61.6
+- Huit supports visuels intégrés aux théories Sciences.
+- Fiches didactiques imprimables : `fiches-visuelles-sciences.html`.
+- Les exercices et les progressions existantes sont conservés.
+
+## V17.61.5 – Clarification de la préparation aux compétences de mesure et de représentation
+
+- Renforcement de la théorie du chapitre « Démarche scientifique » pour expliciter C7 (identifier la grandeur et choisir l’instrument), C8 (exprimer la mesure avec valeur, unité, précision et encadrement éventuel) et C14 (organiser les données et construire un graphique adapté).
+- Ajout de méthodes pas à pas, d’exemples concrets, de repères de choix d’instruments et de graphiques, ainsi que des erreurs fréquentes à éviter.
+- Les contenus de théorie sont alignés sur les formulations des Socles de compétences Sciences, sans étendre les attendus au-delà du niveau III.
+- Aucun exercice, identifiant, réponse, barème, progression ou historique élève n’a été modifié.
+- Contrôles : parsing JSON, comparaison intégrale des objets de questions avant/après, contrôle des sections pédagogiques et syntaxe des scripts. Pas de test navigateur réel, de validation enseignante ni de test Supabase/OpenAI en production.
+
+# Cap CE1D 2027 – V17.61.5
+
+## V17.61.4 – Renforcement des domaines matière, air-eau-sol et lumière
+
+- Ajout de quatre missions documentaires originales : météo et évaporation ; profil de sol, roches et érosion ; masse volumique ; formation et variation des ombres.
+- Les activités précédentes, leurs identifiants, réponses, barèmes et progressions sont conservés.
+- Audit détaillé : `Audit/AUDIT_RENFORCEMENT_SCIENCES_V17.61.4.md`.
+- Contrôles locaux : données JSON, unicité des quatre nouveaux identifiants, barèmes et intégrité de l’archive.
+
+## V17.61.3 – Renforcement de la démarche scientifique
+
+- Ajout de trois missions documentaires originales dans le chapitre « La démarche scientifique » : classement autonome de sols (C12), confrontation d’hypothèses à plusieurs résultats (C15), construction d’un concept d’isolant thermique à partir d’exemples et contre-exemples (C16), avec transfert à un nouveau matériau (C17).
+- Chaque mission comporte des documents, une réponse de référence, un corrigé explicatif et un barème analytique totalisant respectivement 6, 7 et 7 points.
+- Les 32 activités existantes, leurs identifiants, réponses, barèmes et progressions sont conservés sans modification.
+- Les trois nouvelles missions sont signalées au générateur documentaire (`missionDocumentary: true`) et ajoutées au chapitre Sciences.
+- Mise à jour de VERSION.txt, README.md, CHANGELOG.md, du pied de page, du manifeste et du cache du service worker.
+- Contrôles locaux : parsing JSON applicatif, unicité des identifiants, cohérence des barèmes et intégrité ZIP. Pas de test navigateur réel, de validation enseignante ni de test Supabase/OpenAI en production.
+
 
 ## V17.61.0 – Préparation de la génération des audios français
 
@@ -112,3 +175,10 @@
 - Compétences : prélèvement, combinaison, cohérence, rectifications et synthèse.
 - Support lu par la synthèse vocale du navigateur ; pas d’enregistrement professionnel.
 
+
+- Audit théorie et compétences C7/C8/C14 : `Audit/AUDIT_THEORIE_COMPETENCES_C7_C8_C14_V17.61.5.md`.
+
+
+## Supports pratiques Sciences – V17.61.7
+
+Le parcours Sciences propose désormais un livret de huit ateliers pratiques (`atelier-pratique-sciences.html`) en complément des fiches visuelles A4 (`fiches-visuelles-sciences.html`). Les deux ressources sont accessibles depuis les leçons de Sciences et prévues dans le cache hors ligne. Les ateliers comportent du matériel courant, des protocoles, des tableaux de mesures, des schémas et des pistes de correction.
