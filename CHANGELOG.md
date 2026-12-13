@@ -1,5 +1,10 @@
+## V17.62.34 — 13/12/2026
 
-## V17.62.33 — 13/12/2026
+- Badges quantifiés : la progression chiffrée (nombre atteint / objectif et pourcentage) reste visible après déblocage, avec la date d’obtention si disponible.
+- Les compteurs utilisent le nombre de résultats d’exercices enregistrés dans le profil ; les objectifs non quantifiés conservent leur affichage habituel.
+- Aucun contenu pédagogique, exercice, audio ou donnée de progression n’est modifié.
+
+
 - Intégration de l’écoute néerlandaise 29 « De schooltuin » avec quatre questions multi-informations et barèmes analytiques.
 - Simulation d’audition étendue à 12 questions, 36 points et 45 minutes (écoutes 27 à 29).
 - Affichage de la progression chiffrée des badges de traitement de questions (ex. 132/500 et pourcentage).
