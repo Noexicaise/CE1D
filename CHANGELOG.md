@@ -1,3 +1,15 @@
+## V17.62.36 — 13/12/2026
+- Ajout de l’écoute longue néerlandaise 30 au manifeste TTS NAS.
+- Correction du générateur : il traite désormais toutes les entrées du manifeste (27 à 30) et conserve les MP3 déjà présents ; seul le fichier 30 manquant sera généré.
+- Synchronisation de VERSION.txt, README, CHANGELOG, pieds de page, manifeste et cache service worker.
+
+## V17.62.35 — 13/12/2026
+
+- Préparation d’une quatrième écoute conversationnelle néerlandaise « De afspraak die verandert » : changement de salle et d’horaire, accès alternatif, distinction entre heure de début et heure limite, estimation et information confirmée.
+- Script TTS NAS ajouté dans `audio-scripts-nl-30.md` et rapport de préparation dans `Audit/PREPARATION_ECOUTE_NL_30_V17.62.35.md`.
+- Le MP3 n’est pas encore généré ; aucune question n’est ajoutée à la banque avant contrôle de l’enregistrement.
+- Aucun exercice, audio existant, historique élève ou fichier de `assets/official/` n’est modifié.
+
 ## V17.62.34 — 13/12/2026
 
 - Badges quantifiés : la progression chiffrée (nombre atteint / objectif et pourcentage) reste visible après déblocage, avec la date d’obtention si disponible.

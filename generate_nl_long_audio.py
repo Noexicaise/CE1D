@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Génère uniquement les deux nouvelles écoutes longues NL via le TTS NAS.
+"""Génère les écoutes longues NL listées dans audio-manifest-nl-long.json via le TTS NAS.
 Usage : python3 generate_nl_long_audio.py https://tts-dev.noexicaise.synology.me ./assets/audio
-Ajouter --force pour remplacer uniquement nl-listening-27/28.mp3.
+Les fichiers existants sont conservés ; ajouter --force pour les remplacer.
 Dépendance : python3 -m pip install requests
 """
 import json, sys, time
@@ -50,6 +50,6 @@ def main():
         if len(r.content) < 1000: raise RuntimeError(f"MP3 invalide : {item['id']}")
         target.write_bytes(r.content)
         print(f"[{i}/{len(items)}] Généré : {target.name} ({len(r.content)} octets)")
-    print("Terminé. Écouter et valider les deux MP3 avant leur intégration dans la banque CE1D.")
+    print("Terminé. Écouter et valider les MP3 nouvellement générés avant leur intégration dans la banque CE1D.")
 
 if __name__ == "__main__": main()
