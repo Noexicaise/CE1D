@@ -1,3 +1,19 @@
+## Nouveautés V17.62.32
+
+- Préparation d’une troisième écoute néerlandaise originale (`nl-listening-29`) : conversation à trois autour d’un projet de jardin scolaire, avec changement de programme, contraintes horaires et décision encore à confirmer.
+- Ajout du script détaillé `audio-scripts-nl-29.md` et de son entrée dans `audio-manifest-nl-long.json`, pour génération exclusivement via le TTS NAS du projet.
+- Aucune nouvelle question n’est encore intégrée : le MP3 doit d’abord être généré puis contrôlé afin de garantir la concordance exacte entre l’audio, les questions et les réponses attendues.
+- Les 46 activités néerlandaises existantes et les 28 MP3 néerlandais présents dans `assets/audio/` sont préservés.
+- Rapport : `Audit/PREPARATION_ECOUTE_NL_29_V17.62.32.md`.
+
+## Nouveautés V17.62.31
+
+- Ajout d’une simulation ciblée de compréhension à l’audition néerlandaise : 8 questions fixes (Q39–Q46), les deux nouveaux audios, 24 points et 35 minutes indicatives.
+- Les huit questions sont sélectionnées explicitement, dans l’ordre, et leurs barèmes analytiques de 3 points sont conservés.
+- La simulation est distincte du format long néerlandais de 22 questions ; les réponses construites restent évaluées par grille.
+- Rapport : `Audit/SIMULATION_AUDITION_NL_V17.62.31.md`.
+- Les banques de questions et les fichiers audio ne sont pas modifiés.
+
 ## Nouveautés V17.62.30
 
 - Intégration de deux nouveaux supports audio néerlandais fournis par Julien (`nl-listening-27.mp3` et `nl-listening-28.mp3`) dans `assets/audio/`.
