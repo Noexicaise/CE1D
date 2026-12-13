@@ -1,14 +1,46 @@
-const CACHE = "cap-ce1d-2027-v17-62-2";
+const CACHE = "cap-ce1d-2027-v17-62-27";
 const FILES = ["./", "./index.html", "./fiches-visuelles-sciences.html", "./atelier-pratique-sciences.html", "./laboratoire-interactif-sciences.html", "./schemas-manipulables-sciences.html", "./atelier-construction-sciences.html", "./atelier-problemes-experimentaux-sciences.html", "./manifest.webmanifest", "./supabase-config.js", "./maya-avatar.jpg", "./atelier-constructions-mesures.html", "./atelier-constructions-geometrie.html", "./atelier-raisonnement-geometrie.html", "./atelier-solides-espace.html", "./atelier-fractions-nombres-rationnels.html", "./atelier-nombres-calculs.html", "./atelier-algebre-mise-en-equation.html", "./atelier-statistiques-donnees.html", "./atelier-grandeurs-mesures.html", "./atelier-probabilites.html"];
+
 self.addEventListener("install", event => {
-  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES)));
-  self.skipWaiting();
+  event.waitUntil((async () => {
+    const cache = await caches.open(CACHE);
+    try { await cache.addAll(FILES); } catch (error) { console.warn("Pré-cache partiel : le réseau reste prioritaire", error); }
+    await self.skipWaiting();
+  })());
 });
+
 self.addEventListener("activate", event => {
-  event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(key => key !== CACHE).map(key => caches.delete(key)))));
-  self.clients.claim();
+  event.waitUntil((async () => {
+    const keys = await caches.keys();
+    await Promise.all(keys.filter(key => key.startsWith("cap-ce1d-2027-") && key !== CACHE).map(key => caches.delete(key)));
+    await self.clients.claim();
+  })());
 });
+
 self.addEventListener("fetch", event => {
-  if (event.request.method !== "GET") return;
-  event.respondWith(caches.match(event.request).then(cached => cached || fetch(event.request)));
+  const request = event.request;
+  if (request.method !== "GET") return;
+  const url = new URL(request.url);
+  if (url.origin !== self.location.origin || url.pathname.endsWith("/service-worker.js")) return;
+
+  // Network-first: the deployed HTML, questions, audio and assets take precedence.
+  // The cache is used only when the network is unavailable.
+  event.respondWith((async () => {
+    const cache = await caches.open(CACHE);
+    try {
+      const response = await fetch(request, { cache: "no-store" });
+      if (response && response.ok && response.type === "basic") {
+        await cache.put(request, response.clone());
+      }
+      return response;
+    } catch (error) {
+      const cached = await caches.match(request);
+      if (cached) return cached;
+      if (request.mode === "navigate") {
+        const fallback = await caches.match("./index.html");
+        if (fallback) return fallback;
+      }
+      throw error;
+    }
+  })());
 });

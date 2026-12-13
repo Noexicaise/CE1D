@@ -1,4 +1,170 @@
-# Cap CE1D 2027 – V17.62.2
+## Nouveautés V17.62.27
+- Préparation reproductible de la génération des deux nouvelles écoutes NL 27 et 28 avec `audio-manifest-nl-long.json` et `generate_nl_long_audio.py`.
+- Les scripts utilisent les marqueurs d'interlocuteurs `emma` et `lucas` déjà employés par l'intégration TTS du projet, et une voix néerlandaise belge Piper.
+- Le générateur ne remplace aucun MP3 existant par défaut ; `--force` ne cible que les deux nouveaux fichiers. Les audios restent à générer sur le NAS et à écouter/valider avant intégration dans la banque.
+- Aucune question active, aucun fichier MP3 existant et aucune progression élève ne sont modifiés. Les 38 activités et les 26 audios NL existants sont préservés.
+
+## Nouveautés V17.62.26
+- Préparation de deux scripts originaux d'écoutes longues néerlandaises à trois voix : sortie scolaire et activité au centre de jeunesse.
+- Ajout des compétences visées, questions proposées, réponses attendues et barèmes indicatifs dans `Audit/PREPARATION_ECOUTES_LONGUES_NL_V17.62.26.md`.
+- Les scripts sont prêts pour une génération audio avec le TTS NAS existant ; aucun MP3 n'a été généré ni intégré dans cette version. Les 38 activités actives et les 26 audios NL existants sont préservés.
+
+## Nouveautés V17.62.25
+
+- Néerlandais – compréhension à l’audition : ajout de trois activités (Q36 à Q38) ciblant l’intention du locuteur, la déduction d’une conséquence et la distinction entre ouverture des portes et début d’un événement.
+- Chaque activité s’appuie sur un extrait audio néerlandais existant, avec consigne et correction explicative en français et barème analytique de 2 points.
+- Ajout d’une méthode pour distinguer le sujet d’un message, son objectif, l’action attendue et les conséquences annoncées.
+- Aucun fichier audio n’a été créé ou remplacé ; les 26 audios néerlandais sont conservés. Les questions précédentes restent inchangées.
+- Rapport : `Audit/AUDIT_ECOUTE_NEERLANDAIS_INTENTION_V17.62.25.md`.
+
+## Nouveautés V17.62.24
+
+- Néerlandais – compréhension à l’audition : ajout de quatre activités originales (Q32 à Q35) construites à partir de quatre extraits audio néerlandais déjà présents dans la banque. Elles travaillent la distinction entre informations modifiées et inchangées, la chronologie, les dates limites et la sélection de plusieurs informations.
+- Chaque nouvelle activité comporte une réponse de référence, une explication en français et un barème analytique de 2 à 4 points.
+- Enrichissement de la méthode d’écoute : marqueurs d’opposition, échéances, chronologie et contrôle de complétude.
+- Les 26 fichiers audio néerlandais existants sont conservés. Aucun nouvel audio n’a été généré.
+- Les questions et données déjà présentes avant cette version sont conservées ; les nouvelles activités réutilisent des extraits audio existants.
+- Rapport : `Audit/AUDIT_ECOUTE_NEERLANDAIS_V17.62.24.md`.
+
+## Nouveautés V17.62.23
+
+- Audit transversal des 337 réponses construites des quatre matières : Français 95, Sciences 84, Mathématiques 87, Néerlandais 71.
+- Confirmation de 25 critères fractionnés en Français et 20 en Sciences ; toutes les sous-grilles contrôlées respectent le total de leur critère parent.
+- Identification de 13 grilles historiques de Mathématiques non exploitables automatiquement (3 absentes et 10 mal structurées ou incohérentes) ; elles restent accessibles via l’estimation manuelle.
+- Correctif : sauvegarde et restauration de la saisie manuelle des points dans les brouillons d’examens, y compris après interruption avant validation. Compatibilité conservée avec les anciens brouillons.
+- Aucun énoncé, corrigé attendu, identifiant ou barème maximal de question n’a été modifié.
+- Rapport : `Audit/AUDIT_TRANSVERSAL_BAREMES_QUATRE_MATIERES_V17.62.23.md`.
+
+## Nouveautés V17.62.22
+
+- Extension de la notation fractionnable au Français : 25 critères de réponses construites décomposés en 63 sous-critères pondérés.
+- Décomposition ciblée des réponses multi-éléments : exploitation de dossiers, interprétation de récits, arguments, exemples, avantages, conséquences et propositions.
+- Le total de chaque critère fractionné reste strictement identique au barème d’origine ; aucune consigne, réponse attendue ou note maximale n’est modifiée.
+- Les sélections utilisent le mécanisme de sous-critères déjà disponible dans les exercices et examens chronométrés.
+- Rapport : `Audit/AUDIT_NOTATION_FRACTIONNABLE_FRANCAIS_V17.62.22.md`.
+
+## Nouveautés V17.62.21
+
+- Ajout d'une notation fractionnable pour 20 critères de réponses construites en Sciences : chaque sous-élément peut être estimé séparément (0,25 ou 0,5 point selon le barème existant).
+- Le total de chaque critère fractionné reste strictement identique au barème d'origine.
+- Les sélections de sous-critères sont sauvegardées dans les brouillons d'examen et restituées dans le corrigé détaillé.
+- Les critères non fractionnés conservent leur fonctionnement antérieur ; aucune grille de Français, de Maths ou de Néerlandais n'est modifiée.
+- Rapport : `Audit/AUDIT_NOTATION_FRACTIONNABLE_SCIENCES_V17.62.21.md`.
+
+## Nouveautés V17.62.20
+
+- Audit de 179 réponses construites en Français et Sciences (773 critères). Toutes les grilles totalisent le barème annoncé.
+- 25 critères de Sciences annoncent un crédit partiel que l’interface à cases à cocher ne calcule pas encore ; correction fractionnable à prévoir après revue pédagogique.
+- Rapport : `Audit/AUDIT_QUALITE_BAREMES_REPONSES_CONSTRUITES_V17.62.20.md`.
+
+## Nouveautés V17.62.19
+
+- La grille de critères permet désormais de calculer une estimation personnelle provisoire pour les réponses construites.
+- Dans les examens chronométrés et les exercices, l’élève peut valider cette estimation et poursuivre sans dépendre de la disponibilité de Supabase ou de l’IA.
+- Le commentaire IA devient facultatif et n’intervient plus dans le score provisoire.
+- Les estimations par grille sont explicitement présentées comme des auto-évaluations, et non comme des corrections objectives.
+- Les grilles dont le total ne correspond pas au barème de la question ne peuvent pas être utilisées pour calculer une estimation.
+- Rapport : `Audit/AUDIT_CORRECTION_IA_OPTIONNELLE_V17.62.19.md`.
+
+## Nouveautés V17.62.18
+
+- Fiabilisation de la reprise des examens interrompus : sauvegarde d’une échéance absolue pour éviter de restituer du temps après une interruption.
+- Compatibilité maintenue avec les brouillons antérieurs (version 1) : leur échéance est reconstruite à partir de la date de sauvegarde et du temps restant enregistré.
+- Sauvegarde supplémentaire lors du masquage de l’application et de `pagehide`.
+- Rapport : `Audit/AUDIT_PASSATION_REPRISE_EXAMENS_V17.62.18.md`.
+
+## Nouveautés V17.62.17
+
+- Deuxième paire de dossiers documentaires pour l’examen blanc long de Sciences : pollinisation et séparation d’un mélange contenant des particules et une substance dissoute.
+- Les dossiers alternent avec la paire précédente entre deux passations successives. La structure de 30 questions et les deux blocs sont conservés.
+- Les deux nouvelles missions disposent chacune d’un barème détaillé sur 8 points.
+- Rapport : `Audit/AUDIT_EXAMEN_BLANC_SCIENCES_ALTERNATIF_V17.62.17.md`.
+
+## Nouveautés V17.62.16
+
+- L’examen blanc long de Sciences (30 questions, deux blocs de 20 + 10) intègre désormais systématiquement deux dossiers documentaires multi-documents distincts : isolation thermique dans le bloc 1 et qualité d’un ruisseau dans le bloc 2.
+- Chaque dossier est conservé s’il figure déjà dans la sélection de base ; sinon, il remplace une question non rédigée du même chapitre et du même bloc, sans augmenter le nombre total de questions.
+- Les autres quotas de chapitres, les banques de questions historiques et les progressions restent préservés.
+- Rapport : `Audit/AUDIT_EXAMEN_BLANC_SCIENCES_MULTI_DOSSIERS_V17.62.16.md`.
+
+# Cap CE1D 2027 – V17.62.19
+
+## Nouveautés V17.62.16
+
+- Deux dossiers documentaires Sciences originaux multi-documents.
+- Une mission multi-documents garantie dans chaque examen blanc Sciences.
+- Garde-fou du générateur long Sciences : une mission documentaire déjà sélectionnée ne peut pas être réinsérée lors d’une évolution future de la sélection.
+- Audit du code réel sur 10 000 simulations avant et après le garde-fou : aucun doublon observé ; 30 questions, blocs 20 + 10 et une mission par examen.
+- Aucun exercice, réponse, barème ou progression existante modifié.
+- Rapport : `Audit/AUDIT_GENERATEUR_EXAMENS_SCIENCES_V17.62.13.md`.
+
+## Nouveautés V17.62.12
+- Audit transversal des 205 questions Sciences : contrôle des 80 grilles de réponses construites et des 365 critères. Tous les totaux de barème sont cohérents.
+- Renforcement du correcteur IA pour l’évaluation des raisonnements scientifiques : observation/interprétation/conclusion, causalité prudente, équivalences et crédit de méthode.
+- Aucun exercice ni barème existant modifié.
+- Rapport : `Audit/AUDIT_CORRECTIONS_BAREMES_SCIENCES_V17.62.12.md`.
+
+## Nouveautés V17.62.11
+- Audit d’alignement du chapitre Histoire de la vie et des sciences avec les six attendus de la rubrique 6 des Socles. Aucun ajout redondant aux 21 questions existantes.
+- Rapport : `Audit/AUDIT_ALIGNEMENT_HISTOIRE_VIE_SCIENCES_V17.62.11.md`.
+
+## Nouveautés V17.62.10
+- Chapitre Sciences « Les êtres humains et l’environnement » : ajout d’un repère explicite sur le périmètre des Socles, la place du terme « écosystème » et la distinction entre sensibilisation environnementale et évaluation certificative.
+- Ajout d’une méthode de réponse en quatre temps : décrire, expliquer, proposer, justifier.
+- Les 17 questions du chapitre Environnement et toutes les banques d’exercices sont conservées.
+- Rapport : `Audit/AUDIT_ALIGNEMENT_SOCLES_ENVIRONNEMENT_V17.62.10.md`.
+
+# Cap CE1D 2027 – V17.62.9
+
+## Nouveautés V17.62.9
+- Renforcement du chapitre Sciences « Le vivant » : chaînes/réseaux alimentaires, reproduction, stimulus-récepteur-réaction et méthode de réponse CE1D.
+- Ajout de schémas didactiques SVG ; aucune question ni progression existante modifiée.
+- Rapport : `Audit/AUDIT_RENFORCEMENT_THEORIE_VIVANT_V17.62.9.md`.
+
+# Cap CE1D 2027 – V17.62.8
+
+## Nouveautés V17.62.8
+
+- Ajout d’une leçon et d’une mission documentaire originales pour la compétence C3 : agencer des indices et construire une piste de recherche.
+- Rapport : `Audit/AUDIT_RENFORCEMENT_C3_INDICES_V17.62.8.md`.
+
+## Nouveautés V17.62.7
+- Audit ciblé des compétences C3, C4, C7, C8 et C14 à partir des consignes, réponses de référence, explications et barèmes réels des questions Sciences V17.62.6.
+- C3 reste la priorité de développement ; C4, C8 et C14 disposent déjà d’activités explicites et ne nécessitent pas de série redondante immédiate.
+- Rapport détaillé : `Audit/AUDIT_COUVERTURE_C1_C17_CIBLAGE_V17.62.7.md`.
+- Aucun exercice, identifiant, réponse, correction, barème ou historique de progression modifié.
+
+# Cap CE1D 2027 – V17.62.6
+
+## Nouveautés V17.62.6
+- Renforcement du chapitre « Corps humain et santé » avec une leçon guidée consacrée à la coopération des appareils digestif, respiratoire, circulatoire et excréteur.
+- Parcours explicatifs des nutriments et du dioxygène, rôle du transport sanguin et distinction entre les voies d’élimination.
+- Schéma fonctionnel original, méthode de synthèse et erreurs fréquentes.
+- Cadrage sur les Socles : fonctions et complémentarité des appareils, sans anatomie exhaustive ni détails physiologiques hors niveau attendu.
+- Aucun exercice, identifiant, réponse, corrigé, barème ou historique de progression modifié.
+
+## Nouveautés V17.62.6
+- Renforcement de la théorie « Énergie, chaleur et électricité » : chaîne énergétique, méthode de diagnostic d’un circuit, distinction des trois transferts thermiques, rôle des isolants et exemples comparatifs.
+- Ajout de schémas explicatifs accessibles pour la chaîne énergétique et les circuits ouvert/fermé.
+- Clarification du vocabulaire masse/poids, force/pression et chaleur/température ; les calculs de mécanique sont explicitement contextualisés comme approfondissements lorsque l’énoncé ou le cours les mobilise.
+- Rappels proportionnés sur lumière et son, et méthode générale de réponse à une question CE1D.
+- Aucun exercice, identifiant, réponse, corrigé, barème ou historique de progression modifié.
+
+# Cap CE1D 2027 – V17.62.6
+
+## Nouveautés V17.62.4
+- Renforcement de la théorie du chapitre « Matière, mélanges et transformations » : dissolution illustrée en trois étapes, distinction soluté/solvant/solution, solubilité et miscibilité, exemples de mélanges et critères d’observation.
+- Méthode de calcul de la masse volumique explicitée : mesure de la masse, mesure du volume, déplacement d’eau, unités compatibles et interprétation prudente.
+- Ajout d’un tableau d’aide au choix des techniques de séparation selon les propriétés des constituants et l’objectif de récupération.
+- Aucun exercice, identifiant, réponse, corrigé, barème ou historique de progression modifié.
+
+## Nouveautés V17.62.3
+- Clarification des sections 7 et 8 du chapitre « L’air, l’eau et le sol » : la section 7 traite du volume, de la compressibilité et de la pression d’un gaz enfermé ; la section 8 traite de la masse de l’air et de la pression atmosphérique à l’aide de démonstrations distinctes.
+- Exemples guidés, précautions et distinction explicite entre pression d’un gaz enfermé et pression atmosphérique.
+- Service worker renforcé : stratégie réseau d’abord avec cache en secours pour les requêtes GET de même origine ; mise à jour des ressources en cache après réponse réseau réussie ; activation immédiate du nouveau worker, suppression des anciens caches et rechargement contrôlé de la page lors du changement de contrôleur.
+- Enregistrement avec `updateViaCache: 'none'` et vérification de mise à jour du service worker.
+- Aucun exercice, identifiant, réponse, barème ou historique de progression n’a été modifié.
+
 
 ## Nouveautés V17.62.2
 - Ajout d’un atelier de résolution de problèmes expérimentaux en Sciences : hypothèse, protocole équitable, variables, lecture de données, interprétation et conclusion argumentée.

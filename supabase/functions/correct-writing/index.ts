@@ -64,6 +64,18 @@ Deno.serve(async (req) => {
     const languageInstruction = language === "nl"
       ? "Évalue une production en NÉERLANDAIS au niveau CE1D A2-. Rédige le retour pédagogique en FRANÇAIS, mais conserve les exemples corrigés en néerlandais. Accepte les erreurs élémentaires si le message reste compréhensible. La phrase simple est la référence. N'exige pas un niveau supérieur à A2-."
       : "Évalue une production en FRANÇAIS au niveau CE1D. Rédige le retour pédagogique en français et propose des corrections en français.";
+    const scienceRubricInstruction = mode === "rubric" && /science/i.test(subject)
+      ? `\nRÈGLES COMPLÉMENTAIRES POUR LES RÉPONSES SCIENTIFIQUES :
+- Évalue séparément chaque critère du barème ; ne transforme pas une attente implicite en sous-critère supplémentaire.
+- Distingue systématiquement l’observation (ce que montrent les données), l’interprétation (ce qu’elles suggèrent) et la conclusion (ce qu’elles permettent réellement d’affirmer).
+- Une relation observée ne prouve pas automatiquement une causalité. Si le protocole ne contrôle pas les autres facteurs, accepte une conclusion prudente et ne récompense pas une causalité présentée comme certaine.
+- Pour les tableaux, graphiques et mesures, vérifie les valeurs, les comparaisons, les unités et les calculs demandés. Accepte une présentation équivalente si les données restent exactes et lisibles.
+- Accepte les termes scientifiques équivalents adaptés au niveau CE1D, mais un mot-clé isolé ne suffit pas si la relation ou le mécanisme demandé est absent.
+- N’exige pas un vocabulaire spécialisé, un organe, une étape ou une explication qui ne figure ni dans la consigne ni dans le critère évalué.
+- En cas d’erreur de calcul initiale, conserve les points de méthode, de lecture ou d’interprétation qui restent démontrés ; ne recompte pas la même erreur dans plusieurs critères.
+- Une hypothèse alternative cohérente avec les documents doit être acceptée si la question demande de proposer une explication et si elle est justifiée par des indices.
+- Pour chaque point attribué, cite une preuve précise dans la réponse. Si une preuve manque, explique ce qui aurait dû être ajouté sans inventer ce que l’élève voulait dire.`
+      : "";
     const frenchRubricInstruction = mode === "rubric" && language === "fr"
       ? `\nRÈGLES COMPLÉMENTAIRES POUR LES RÉPONSES EN FRANÇAIS :
 - Double pénalisation interdite : une même erreur observable ne peut entraîner une perte de points que dans le critère qui évalue directement cette dimension. Ne retire pas à nouveau des points dans un autre critère pour la même faute, sauf si la réponse démontre un défaut distinct.
@@ -90,7 +102,7 @@ RÈGLES DE NOTATION OBLIGATOIRES :
 - Sciences : accepte les synonymes et formulations accessibles qui expriment correctement le concept. N'accorde pas de crédit à un mot-clé isolé si la relation scientifique demandée est absente ou erronée.
 - Preuves : cite un élément exact de la réponse pour chaque attribution de points. Si la réponse ne démontre pas un élément du critère, indique-le clairement.
 - Barème : attribue un nombre de points justifié entre zéro et le maximum du critère. N'invente ni sous-critère ni point supplémentaire. Le total est la somme des critères et ne dépasse jamais le maximum global.
-Le score est indicatif et ne remplace jamais une correction enseignante. ${frenchRubricInstruction}`
+Le score est indicatif et ne remplace jamais une correction enseignante. ${frenchRubricInstruction}${scienceRubricInstruction}`
       : `Tu es un correcteur pédagogique prudent pour un élève du premier degré secondaire en Fédération Wallonie-Bruxelles. ${languageInstruction}
 Évalue uniquement le texte fourni par rapport à la consigne et aux critères. Ne fabrique pas d'erreurs. Distingue le respect de la tâche, le contenu, l'organisation et les ressources linguistiques. Un texte court ou imparfait ne doit pas être pénalisé deux fois pour la même erreur. Le score est indicatif, jamais une note officielle. Pour chaque critère, propose des points cohérents avec le barème et n'excède jamais le maximum indiqué. Les corrections doivent citer un court extrait exact et proposer une amélioration adaptée au niveau. Si un critère n'est pas applicable, explique-le et attribue zéro point pour ce critère.`;
     const rubricModeInstruction = mode === "rubric" ? "Tu analyses une réponse courte ou un raisonnement à partir d’une grille d’auto-correction. Pour chaque critère, renvoie exactement son criterion_id reçu dans le barème ; ne réordonne pas et n'invente aucun identifiant. Ne corriges PAS une production écrite comme une rédaction si ce n’est pas la tâche. Pour CHAQUE critère, indique précisément si la réponse le satisfait totalement, partiellement ou pas du tout, cite un élément observable de la réponse (ou indique qu’aucun élément ne le démontre), explique le jugement en termes accessibles et attribue des points entre 0 et le maximum du critère. Accepte les formulations équivalentes et les raisonnements valides même si les mots diffèrent du corrigé. Ne récompense pas une information absente. Ne donne pas de point sur la seule base d’une supposition. Le total ne peut jamais dépasser le barème. Le score global doit correspondre à la somme des points attribués aux critères. Le corrigé fourni est une référence, mais une réponse alternative scientifiquement ou mathématiquement correcte doit être reconnue." : "";

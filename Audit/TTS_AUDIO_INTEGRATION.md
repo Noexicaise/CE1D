@@ -46,3 +46,15 @@ python3 generate_fr_audio.py https://tts-dev.noexicaise.synology.me ./assets/aud
 ```
 
 Le script utilise `audio-manifest-fr.json`, vérifie la disponibilité des voix Kokoro Siwis et Piper Tom, puis remplace directement les sept fichiers `fr-listening-01.mp3` à `fr-listening-07.mp3`. Il ne saute pas les fichiers déjà présents. Les marqueurs `[speaker:emma]` et `[speaker:lucas]` sont transmis tels quels à l’API pour les changements d’interlocuteur. Les fichiers NL ne sont jamais touchés.
+
+
+## V17.62.27 — Deux nouvelles écoutes longues néerlandaises
+
+Depuis la racine du projet, sur un poste ayant accès au NAS :
+
+```bash
+python3 -m pip install requests
+python3 generate_nl_long_audio.py https://tts-dev.noexicaise.synology.me ./assets/audio
+```
+
+Ce générateur dédié ne traite que les identifiants 27 et 28. Il conserve les fichiers déjà présents ; `--force` est requis pour remplacer les deux MP3 cibles. Les marqueurs `[speaker:emma]` et `[speaker:lucas]` sont transmis à l'API pour le changement d'interlocuteur. Écouter et valider les MP3 avant d'ajouter `audioFile` aux questions de la banque.

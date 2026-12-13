@@ -1,0 +1,17 @@
+# NL-LISTENING-27 — De schooluitstap
+Niveau : A2 / CE1D, approfondissement.
+Deux voix (enseignante : emma ; élève : lucas). Durée cible : 75–95 secondes.
+
+[speaker:emma]Goedemorgen allemaal. Ik geef nog wat informatie over onze schooluitstap naar Gent op donderdag 14 mei. We vertrekken niet om acht uur, maar om kwart over acht. Iedereen verzamelt aan de hoofdingang van de school. De bus vertrekt om half negen precies.[/speaker]
+
+[speaker:lucas]Moeten we zelf lunch meenemen? En gaan we ook naar het Gravensteen?[/speaker]
+
+[speaker:emma]Neem een lunchpakket en een flesje water mee. We bezoeken eerst het museum voor natuurwetenschappen. Na de middag wandelen we naar het historische centrum. Het Gravensteen bezoeken we niet, want daarvoor hebben we vandaag geen tijd.[/speaker]
+
+[speaker:lucas]En hoeveel geld moet ik meenemen?[/speaker]
+
+[speaker:emma]De toegang tot het museum is inbegrepen, maar voor een drankje moet je zelf betalen. Neem dus maximaal vijf euro mee. We zijn terug op school om kwart voor vijf. Als de bus vertraging heeft, sturen we een bericht via het schoolplatform.[/speaker]
+
+[speaker:lucas]En wat doen we als het regent?[/speaker]
+
+[speaker:emma]De uitstap gaat gewoon door. Breng voor de wandeling een regenjas mee. Een paraplu is niet handig in de groep.[/speaker]
