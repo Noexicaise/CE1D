@@ -1,3 +1,21 @@
+## Nouveautés V17.62.30
+
+- Intégration de deux nouveaux supports audio néerlandais fournis par Julien (`nl-listening-27.mp3` et `nl-listening-28.mp3`) dans `assets/audio/`.
+- Ajout de huit questions de compréhension multi-informations (quatre par écoute), avec réponses attendues, explications et barèmes analytiques.
+- Les 38 activités antérieures et les 26 anciens fichiers audio sont préservés.
+- Rapport : `Audit/INTEGRATION_ECOUTES_NL_27_28_V17.62.30.md`.
+
+## Nouveautés V17.62.29
+
+- Audit transversal des 87 réponses construites en mathématiques : 74 grilles structurées valides, 3 absentes et 10 non conformes.
+- Rapport détaillé ajouté dans `Audit/AUDIT_REPONSES_CONSTRUITES_MATHS_V17.62.29.md`.
+- Aucune question, réponse attendue, grille existante, donnée ou progression n'a été modifiée. Les grilles officielles non conformes restent en saisie manuelle plutôt que d'être corrigées sans source.
+
+- Correctif du contrôle des réponses construites en mathématiques comportant plusieurs résultats : le moteur reconnaît désormais les résultats finaux attendus lorsqu'ils sont écrits à la fin de lignes de calcul distinctes, même si l'élève a détaillé ses étapes.
+- Le contrôle vérifie les résultats dans l'ordre et évite de confondre une valeur intermédiaire avec le résultat final. Les questions et leurs corrigés ne sont pas modifiés.
+- Test de régression sur la réponse de l'épreuve CE1D 2025, Q4 : les deux résultats finaux `23/12` et `2` sont reconnus malgré les étapes de calcul présentes ; une réponse avec un résultat manquant ou faux reste refusée.
+- Aucun contenu de banque, identifiant de question, barème, audio ou progression élève n'est modifié.
+
 ## Nouveautés V17.62.27
 - Préparation reproductible de la génération des deux nouvelles écoutes NL 27 et 28 avec `audio-manifest-nl-long.json` et `generate_nl_long_audio.py`.
 - Les scripts utilisent les marqueurs d'interlocuteurs `emma` et `lucas` déjà employés par l'intégration TTS du projet, et une voix néerlandaise belge Piper.
