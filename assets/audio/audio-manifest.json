@@ -469,6 +469,54 @@
       "file": "assets/audio/nl-listening-26.mp3",
       "transcriptSource": "exercise-data",
       "transcriptAfter": 2
+    },
+    "luisteren-q047": {
+      "language": "nl",
+      "file": "assets/audio/nl-listening-29.mp3",
+      "transcriptSource": "exercise-data",
+      "transcriptAfter": 2
+    },
+    "luisteren-q048": {
+      "language": "nl",
+      "file": "assets/audio/nl-listening-29.mp3",
+      "transcriptSource": "exercise-data",
+      "transcriptAfter": 2
+    },
+    "luisteren-q049": {
+      "language": "nl",
+      "file": "assets/audio/nl-listening-29.mp3",
+      "transcriptSource": "exercise-data",
+      "transcriptAfter": 2
+    },
+    "luisteren-q050": {
+      "language": "nl",
+      "file": "assets/audio/nl-listening-29.mp3",
+      "transcriptSource": "exercise-data",
+      "transcriptAfter": 2
+    },
+    "luisteren-q051": {
+      "language": "nl",
+      "file": "assets/audio/nl-listening-30.mp3",
+      "transcriptSource": "exercise-data",
+      "transcriptAfter": 2
+    },
+    "luisteren-q052": {
+      "language": "nl",
+      "file": "assets/audio/nl-listening-30.mp3",
+      "transcriptSource": "exercise-data",
+      "transcriptAfter": 2
+    },
+    "luisteren-q053": {
+      "language": "nl",
+      "file": "assets/audio/nl-listening-30.mp3",
+      "transcriptSource": "exercise-data",
+      "transcriptAfter": 2
+    },
+    "luisteren-q054": {
+      "language": "nl",
+      "file": "assets/audio/nl-listening-30.mp3",
+      "transcriptSource": "exercise-data",
+      "transcriptAfter": 2
     }
   }
 }

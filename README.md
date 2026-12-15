@@ -1,3 +1,47 @@
+# Cap CE1D 2027
+
+**Version : 17.62.49**
+
+## Nouveautés V17.62.49
+
+- Compréhension écrite néerlandaise : six nouvelles questions ouvertes Q046–Q051 dans la banque « Lezen – textes et documents du quotidien ».
+- Travail de l’intention de communication, du public cible, de l’inférence, de la comparaison d’avis et de la synthèse.
+- Six nouveaux documents authentiques de la vie quotidienne scolaire et associative, avec barèmes analytiques et points partiels.
+
+## Nouveautés V17.62.48
+
+- Compréhension écrite néerlandaise : huit nouvelles questions ouvertes Q038–Q045 dans la banque « Lezen – textes et documents du quotidien ».
+- Quatre documents fonctionnels inédits : bibliothèque, entraînement sportif, livraison/retour de colis et perturbation ferroviaire.
+- Barèmes analytiques à points partiels, avec formulations acceptées en français et en néerlandais.
+
+## Nouveautés V17.62.47
+
+- Compréhension écrite néerlandaise : ajout de quatre questions ouvertes Q048–Q051 fondées sur les trois documents « Herstelmiddag ».
+- Barèmes analytiques à points partiels : consignes, comparaison d’horaires, sécurité et croisement de documents.
+- Variantes de réponses acceptées en français et en néerlandais.
+
+## Nouveautés V17.62.46
+- Barèmes de l’audition NL Q039–Q046 affinés avec sous-critères et crédit partiel.
+- Ajout d’exemples de formulations équivalentes acceptées ; la fonction de correction IA les transmet et doit aussi accepter les synonymes pertinents non listés.
+- Validation renforcée de la cohérence des sous-critères et de leurs points dans la fonction Supabase correct-writing.
+- Nouvelle épreuve intégrée de néerlandais : 8 questions d’audition (audios 27–28) et 8 questions de lecture, 40 points, 60 minutes.
+- Les simulations de lecture et d’audition existantes sont conservées séparément.
+- Nouvelle simulation approfondie de lecture NL : 12 questions, 24 points, 45 minutes, à partir d’un e-mail, d’une affiche et d’un article informatif.
+- Ajout des exercices Q036–Q047 : compréhension globale, repérage, inférence, sécurité et croisement de documents.
+- Simulation de lecture néerlandaise : 12 questions, 24 points et 40 minutes à partir d’un e-mail, d’une affiche et d’un règlement.
+- Ajout des questions Q032–Q035 pour approfondir le croisement des documents et l’application des consignes.
+- Ajout de huit activités de compréhension écrite NL (Q016–Q023), avec deux textes complets et corrections en français.
+
+## Nouveautés V17.62.40
+- Simulation d’audition NL étendue de 12 à 16 questions (Q039–Q054), avec les écoutes 27 à 30 et 60 minutes.
+
+## Nouveautés V17.62.39
+- Préparation des scripts NL 32 et FR 08 ; dialogues multi-interlocuteurs, compétences et questions envisagées.
+- Les MP3 restent à générer via le TTS NAS ; le générateur français conserve les fichiers existants par défaut.
+
+## Nouveautés V17.62.38
+- Préparation de l’écoute NL 31 « De schoolpodcast » ; script et manifeste TTS NAS ajoutés. Le MP3 et les questions attendent le contrôle audio.
+
 ## V17.62.36 — 13/12/2026
 - Ajout de l’écoute longue néerlandaise 30 au manifeste TTS NAS.
 - Correction du générateur : il traite désormais toutes les entrées du manifeste (27 à 30) et conserve les MP3 déjà présents ; seul le fichier 30 manquant sera généré.

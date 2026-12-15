@@ -1,3 +1,92 @@
+# CHANGELOG — Cap CE1D 2027
+
+## V17.62.49 — Lecture : intention, inférence et comparaison
+
+- Ajout des questions lezen-a2-q046 à lezen-a2-q051 avec six documents courts inédits.
+- Compétences : comprendre la fonction d'une consigne, identifier le public cible, distinguer les informations explicites et implicites, comparer deux avis et déduire le but d'une action.
+- Barèmes analytiques de 2 points avec sous-critères et formulations acceptées en français et en néerlandais.
+
+
+## V17.62.48 — Lecture fonctionnelle : quatre nouveaux documents
+
+- Ajout des questions lezen-a2-q038 à lezen-a2-q045 : bibliothèque, entraînement sportif, livraison/retour et perturbation ferroviaire.
+- Huit réponses construites de 2 points avec barèmes analytiques, sous-critères et points partiels.
+- Variantes de réponses acceptées en français et en néerlandais.
+
+
+## V17.62.47 — Compréhension écrite : réponses construites et barèmes partiels
+
+- Ajout des questions lezen-q048 à lezen-q051 sur les documents « Herstelmiddag ».
+- Barèmes analytiques avec sous-critères et points partiels.
+- Variantes de réponses acceptées en français et en néerlandais.
+
+
+## V17.62.46 — 14 décembre 2026
+- Amélioration des barèmes des questions d'audition NL Q039–Q046 utilisées dans l'épreuve intégrée.
+- Décomposition des critères composites en sous-critères pondérés afin de permettre un crédit partiel explicite.
+- Ajout d'exemples de formulations équivalentes en français et en néerlandais ; ces exemples guident l'IA sans limiter les synonymes acceptables.
+- La fonction Supabase `correct-writing` transmet les sous-critères et formulations acceptées, contrôle leur cohérence et demande une évaluation séparée des éléments.
+- Les scores IA restent indicatifs et les auto-évaluations par cases à cocher restent provisoires.
+
+## V17.62.45 — 14 décembre 2026
+- Ajout d'une épreuve intégrée de néerlandais combinant compréhension à l'audition et compréhension écrite.
+- Partie audition : 8 questions Q039–Q046 liées aux audios NAS 27 et 28, avec barèmes existants.
+- Partie lecture : 8 questions Q036–Q043 du dossier fonctionnel « Herstelmiddag ».
+- Format : 16 questions, 40 points, 60 minutes. Les simulations séparées restent disponibles.
+
+## V17.62.44 — 14 décembre 2026
+- Ajout d'un second dossier de lecture néerlandaise plus exigeant, construit autour d'un e-mail, d'une affiche et d'un court article informatif.
+- Ajout de 12 activités Q036 à Q047 : compréhension globale, repérage, inférence, consignes de sécurité et croisement d'informations.
+- Nouvelle simulation accessible depuis Évaluations > Néerlandais : 12 questions, 24 points, 45 minutes.
+- La première simulation de lecture fonctionnelle et la simulation d'audition restent disponibles.
+
+## V17.62.43 — 14 décembre 2026
+- Création d'une simulation de compréhension écrite néerlandaise : 12 questions, 24 points, 40 minutes.
+- La simulation s'appuie sur trois documents fonctionnels (e-mail, affiche et règlement) et demande de croiser les informations.
+- Ajout des activités Q032 à Q035 ; la banque de lecture compte désormais 35 questions.
+- Ajout d'un accès direct à la simulation dans la rubrique Évaluations – Néerlandais.
+- Aucun MP3 n'est requis pour cette simulation de lecture.
+
+## V17.62.42 — 14 décembre 2026
+- Néerlandais – compréhension écrite : ajout de huit activités Q024 à Q031 basées sur trois documents fonctionnels complémentaires (e-mail, affiche et règlement).
+- Compétences : repérage d’informations, échéances, coûts, consignes, autorisations et croisement d’informations entre plusieurs documents.
+- Les documents sources sont intégralement intégrés aux questions ; consignes, explications et remédiations restent en français.
+- Les 23 activités précédentes et les autres contenus sont conservés.
+
+## V17.62.41 — 14 décembre 2026
+- Néerlandais – compréhension écrite : ajout de huit activités Q016 à Q023 basées sur deux documents complets (avis de bibliothèque et récit de sortie scolaire).
+- Compétences : repérage d’informations, cause-conséquence, échéances, vocabulaire en contexte, point de vue et inférence.
+- Chaque question contient le document complet, une consigne en français, des choix, une correction et une remédiation ciblée.
+- Les 15 activités précédentes et les autres matières sont conservées.
+
+
+## V17.62.40 — 14 décembre 2026
+- Mise à jour de la simulation de compréhension à l’audition néerlandaise : 16 questions fixes (Q039–Q054), couvrant les écoutes 27 à 30.
+- Durée indicative portée à 60 minutes ; les quatre supports audio sont annoncés explicitement dans le parcours.
+- La sélection vérifie la présence des 16 questions avant de démarrer, afin d’éviter une simulation partielle ou incohérente.
+- Aucun énoncé, corrigé, barème ou identifiant d’exercice n’est modifié ; aucune question liée aux audios 31 et suivants n’est incluse avant validation des MP3.
+
+
+## V17.62.39 — 14 décembre 2026
+- Préparation de l'écoute néerlandaise 32 « De bibliotheek verandert » : dialogue à trois voix, accès à la bibliothèque, horaires temporaires et réservations.
+- Préparation de l'écoute française 08 « Organiser la journée portes ouvertes » : dialogue long à trois voix, chronologie, contraintes, budget et échéances.
+- Ajout des deux scripts et des entrées correspondantes dans les manifestes TTS NAS. Les MP3 ne sont pas encore générés et les questions ne sont pas intégrées avant contrôle audio.
+- Le générateur français conserve désormais les MP3 existants par défaut ; `--force` est requis pour les remplacer.
+- Aucun exercice existant, historique élève, audio existant ou ressource officielle n'est modifié.
+- Rapport : `Audit/PREPARATION_ECOUTES_NL32_FR08_V17.62.39.md`.
+
+
+## V17.62.38 — 14 décembre 2026
+- Préparation de l’écoute néerlandaise 31 « De schoolpodcast » : déplacement d’un enregistrement, répartition des tâches, échéances et distinction entre décision confirmée et option soumise à autorisation.
+- Ajout du script `audio-scripts-nl-31.md`, de questions proposées et de l’entrée `nl-listening-31` dans le manifeste TTS NAS.
+- Le MP3 n’est pas encore généré ; aucune question n’est ajoutée à la banque avant écoute et contrôle du fichier.
+- Les audios 27 à 30, les exercices existants, les progressions et les ressources officielles sont conservés.
+- Rapport : `Audit/PREPARATION_ECOUTE_NL_31_V17.62.38.md`.
+
+## V17.62.37 — 14 décembre 2026
+- Intégration de l’audio néerlandais 30 et de quatre activités (12 points).
+- Conservation des contenus antérieurs.
+
 ## V17.62.36 — 13/12/2026
 - Ajout de l’écoute longue néerlandaise 30 au manifeste TTS NAS.
 - Correction du générateur : il traite désormais toutes les entrées du manifeste (27 à 30) et conserve les MP3 déjà présents ; seul le fichier 30 manquant sera généré.
