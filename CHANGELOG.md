@@ -1,5 +1,26 @@
 # Changelog
 
+## V17.62.64 — 18 décembre 2026
+- Correction de l'écran d'accueil : le formulaire de connexion élève est désormais présent directement dans le HTML de l'espace de connexion, sans dépendre d'un déplacement JavaScript tardif.
+- Renforcement du branchement du bouton « Ouvrir l’espace parent ».
+- Conservation de l'ensemble des contenus et ajouts précédents.
+- Incrément du cache du service worker pour forcer le chargement de la nouvelle version.
+
+
+## V17.62.63 — 18 décembre 2026
+- Ajout d'un document de préparation contenant 15 questions de compréhension pour NL45–NL47, avec réponses attendues et barèmes.
+- Les exercices restent hors de la banque active jusqu'à validation de la correspondance entre les MP3 et les scripts.
+- Conservation des audios NL45–NL47 dans `assets/audio/`.
+- Rappel du chantier des audios longs de français dans le suivi du projet.
+
+
+## V17.62.62 — 18 décembre 2026
+- Intégration des MP3 générés NL45, NL46 et NL47 dans `assets/audio/`.
+- Ajout des trois fichiers au pré-cache du service worker.
+- NL09 reçu à nouveau : fichier identique à celui déjà présent dans le projet, conservé sans duplication.
+- Les scripts et le manifeste TTS long restent synchronisés ; aucune question nouvelle n'est intégrée avant validation pédagogique des audios.
+
+
 ## V17.62.61 — 18 décembre 2026
 - Ajout des scripts NL45 à NL47 au manifeste TTS néerlandais long (voix Piper belge, vitesse 0,88).
 - Progression : adaptation d’un programme sportif, évaluation critique de sources documentaires et organisation d’une collecte avec solution de remplacement.

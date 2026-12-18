@@ -15,7 +15,13 @@
 - MP3 non générés et exercices non intégrés à la banque avant validation audio.
 
 
-**Version : 17.62.61**
+## Intégration des audios NL45–NL47
+
+- MP3 NL45, NL46 et NL47 générés et ajoutés au dossier audio.
+- NL09 contrôlé : identique au fichier déjà présent.
+- Les questions associées aux nouvelles écoutes restent à intégrer après validation de leur contenu.
+
+**Version : 17.62.62**
 
 ## Préparation des écoutes NL45–NL47 et suivi des audios longs français
 
@@ -516,3 +522,11 @@ Le parcours Sciences propose désormais un livret de huit ateliers pratiques (`a
 
 ## Mise à jour V17.62.53
 Audios néerlandais NL30–NL32 intégrés. Dix questions ouvertes supplémentaires (NL31–NL32, Q055–Q064) avec barèmes détaillés et corrections en français.
+
+
+### V17.62.63 — Préparation des écoutes NL45–NL47
+15 questions avec réponses attendues et barèmes sont préparées dans `questions-nl-listening-45-47-draft.md`. Elles seront intégrées à la banque après validation audio/script. Le chantier des longs audios de compréhension en français reste à poursuivre.
+
+
+### V17.62.64 — Réparation de l'écran de connexion
+Le formulaire élève est maintenant placé directement dans la zone d'accueil, plutôt que déplacé dynamiquement au démarrage. Le bouton d'accès parent bénéficie d'un branchement explicite. Le cache du service worker est renouvelé.
