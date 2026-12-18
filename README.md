@@ -1,5 +1,13 @@
 # Cap CE1D 2027
 
+## Intégration pédagogique des écoutes NL33–NL44
+
+- Ajout de 72 questions de compréhension (5 à 7 par écoute) à la banque néerlandaise.
+- Réponses attendues, explications, indices, remédiations et barèmes critériés rédigés en français.
+- Les questions suivent les scripts : horaires, conditions, responsabilités, hypothèses et inférences.
+- Les douze MP3 sont référencés dans les exercices et ajoutés au pré-cache du service worker.
+
+
 ## Préparation des écoutes néerlandaises NL42–NL44
 
 - Ajout de trois scripts au manifeste TTS NAS.
@@ -7,7 +15,13 @@
 - MP3 non générés et exercices non intégrés à la banque avant validation audio.
 
 
-**Version : 17.62.58**
+**Version : 17.62.61**
+
+## Préparation des écoutes NL45–NL47 et suivi des audios longs français
+
+- Trois scripts néerlandais ajoutés au manifeste TTS NAS ; MP3 à générer et valider avant intégration des questions.
+- Plan de production français ajouté : FR09 reste à générer/écouter, puis FR10 et suivants seront conçus comme des audios longs dédiés à la compréhension.
+
 
 ## Préparation des écoutes néerlandaises NL36–NL38
 

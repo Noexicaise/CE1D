@@ -1,5 +1,18 @@
 # Changelog
 
+## V17.62.61 — 18 décembre 2026
+- Ajout des scripts NL45 à NL47 au manifeste TTS néerlandais long (voix Piper belge, vitesse 0,88).
+- Progression : adaptation d’un programme sportif, évaluation critique de sources documentaires et organisation d’une collecte avec solution de remplacement.
+- MP3 non générés ; questions proposées dans les fiches de conception, sans intégration à la banque avant validation audio.
+- Ajout d’un plan de suivi dédié aux longs audios de compréhension française : FR09 à générer/valider, puis création progressive de FR10 et suivants.
+
+## V17.62.60 — 18 décembre 2026
+- Intégration de 72 questions de compréhension pour les écoutes NL33 à NL44.
+- Questions adaptées au contenu réel des scripts, avec réponses attendues, explications, aides, remédiations et barèmes critériés.
+- Ajout des douze MP3 NL33–NL44 au pré-cache du service worker.
+- Identifiants de questions : Q065 à Q136 ; banque existante conservée.
+
+
 ## V17.62.58 — 18 décembre 2026
 - Ajout des scripts NL42 à NL44 au manifeste de génération TTS NAS.
 - Progression : reconstruction d'événements à partir de témoignages, arbitrage entre contraintes et interprétation d'une intention dans un message ambigu.
