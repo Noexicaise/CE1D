@@ -530,3 +530,7 @@ Audios néerlandais NL30–NL32 intégrés. Dix questions ouvertes supplémentai
 
 ### V17.62.64 — Réparation de l'écran de connexion
 Le formulaire élève est maintenant placé directement dans la zone d'accueil, plutôt que déplacé dynamiquement au démarrage. Le bouton d'accès parent bénéficie d'un branchement explicite. Le cache du service worker est renouvelé.
+
+
+### V17.62.65 — Correction bloquante JavaScript
+Une accolade manquante dans la banque d'écoute a été corrigée. Elle empêchait le chargement du script principal, notamment des fonctions de connexion.

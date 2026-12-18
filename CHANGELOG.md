@@ -1,5 +1,12 @@
 # Changelog
 
+## V17.62.65 — Correction du JavaScript de connexion
+- Correction d'une accolade manquante dans la banque de questions d'écoute néerlandaise, après NL32.
+- Cette erreur empêchait l'analyse de tout le script principal et bloquait les gestionnaires des boutons de connexion.
+- Conservation de tous les contenus, audios et données du projet.
+- Cache du service worker renouvelé.
+
+
 ## V17.62.64 — 18 décembre 2026
 - Correction de l'écran d'accueil : le formulaire de connexion élève est désormais présent directement dans le HTML de l'espace de connexion, sans dépendre d'un déplacement JavaScript tardif.
 - Renforcement du branchement du bouton « Ouvrir l’espace parent ».
