@@ -1,5 +1,14 @@
 # Changelog
 
+## V17.62.66 — Première version du mode démo
+- Ajout d’un accès « Découvrir l’application » depuis l’écran d’accueil.
+- Création d’un profil fictif temporaire « Alex (démo) ».
+- Mise en place d’un stockage mémoire isolé : les écritures de stockage navigateur sont conservées uniquement en mémoire pendant la démo.
+- Désactivation des points d’entrée de synchronisation Supabase pendant le mode démo.
+- Ajout d’un bandeau permanent et d’une sortie explicite du mode démo.
+- Les données réelles déjà présentes dans le navigateur ne sont pas lues ni modifiées pendant la démo.
+
+
 ## V17.62.65 — Correction du JavaScript de connexion
 - Correction d'une accolade manquante dans la banque de questions d'écoute néerlandaise, après NL32.
 - Cette erreur empêchait l'analyse de tout le script principal et bloquait les gestionnaires des boutons de connexion.

@@ -534,3 +534,7 @@ Le formulaire élève est maintenant placé directement dans la zone d'accueil, 
 
 ### V17.62.65 — Correction bloquante JavaScript
 Une accolade manquante dans la banque d'écoute a été corrigée. Elle empêchait le chargement du script principal, notamment des fonctions de connexion.
+
+
+### V17.62.66 — Mode démo
+Le mode démo démarre avec un profil fictif temporaire et un stockage mémoire isolé. Les fonctions de synchronisation Supabase sont neutralisées pendant cette session. La démonstration ne doit pas être considérée comme validée sur toutes les fonctionnalités avant les tests fonctionnels dédiés.
