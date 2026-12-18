@@ -1,6 +1,53 @@
 # Cap CE1D 2027
 
-**Version : 17.62.49**
+## Préparation des écoutes néerlandaises NL42–NL44
+
+- Ajout de trois scripts au manifeste TTS NAS.
+- Progression vers le croisement d'indices, l'analyse de conséquences et l'interprétation d'un message ambigu.
+- MP3 non générés et exercices non intégrés à la banque avant validation audio.
+
+
+**Version : 17.62.58**
+
+## Préparation des écoutes néerlandaises NL36–NL38
+
+- Trois nouveaux scripts ajoutés au manifeste de génération TTS NAS.
+- Les audios ne sont pas générés et les exercices ne sont pas encore intégrés dans la banque : validation des MP3 requise.
+
+**Version : 17.62.55**
+
+## Préparation des écoutes néerlandaises NL33–NL35
+
+- Trois nouveaux scripts progressifs ajoutés au manifeste de génération TTS NAS.
+- Les audios ne sont pas inclus et les exercices ne sont pas encore publiés dans la banque : validation audio requise.
+
+**Version : 17.62.55**
+
+## Correctifs V17.62.54
+
+- Synchronisation de la version affichée dans le README et du numéro de version du manifeste web.
+- Date du pied de page alignée sur la version du 17 décembre 2026.
+- Contrôle de cohérence des audios NL30–NL32 et des questions d’écoute associées.
+
+**Version : 17.62.54**
+
+## Nouveautés V17.62.52
+
+- Préparation de l'audio français FR09 « Le journal de l’école » : dialogue à trois interlocuteurs, script et manifeste NAS prêts pour génération.
+- Ajout des questions Q058–Q063 : calendrier éditorial, arbitrages budgétaires, sélection des articles, autorisations photos, montage d'interview et validation finale.
+- Correction du générateur FR : syntaxe de `FORCE` et vérification limitée à la voix réellement utilisée (`kokoro|ff_siwis`).
+
+## Nouveautés V17.62.51
+
+- Ajout d'une simulation dédiée à l'audition française FR08 : 6 questions ouvertes, 15 points, 30 minutes.
+- Ajout du bouton « Simulation audition FR08 » dans les évaluations de français.
+- Suppression du script de l'audio dans les consignes visibles par l'élève : la compréhension doit reposer sur l'écoute du MP3.
+
+## Nouveautés V17.62.50
+
+- Intégration du fichier audio FR08 (`fr-listening-08.mp3`) dans les ressources de l'application.
+- Ajout des questions ouvertes Q052–Q057 sur la journée portes ouvertes : horaires, capacité, échéances, budget, inscriptions et validation.
+- Les huit MP3 français FR01–FR08 sont présents dans `assets/audio`.
 
 ## Nouveautés V17.62.49
 
@@ -451,3 +498,7 @@
 ## Supports pratiques Sciences – V17.61.7
 
 Le parcours Sciences propose désormais un livret de huit ateliers pratiques (`atelier-pratique-sciences.html`) en complément des fiches visuelles A4 (`fiches-visuelles-sciences.html`). Les deux ressources sont accessibles depuis les leçons de Sciences et prévues dans le cache hors ligne. Les ateliers comportent du matériel courant, des protocoles, des tableaux de mesures, des schémas et des pistes de correction.
+
+
+## Mise à jour V17.62.53
+Audios néerlandais NL30–NL32 intégrés. Dix questions ouvertes supplémentaires (NL31–NL32, Q055–Q064) avec barèmes détaillés et corrections en français.

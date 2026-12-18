@@ -1,4 +1,58 @@
+# Changelog
+
+## V17.62.58 — 18 décembre 2026
+- Ajout des scripts NL42 à NL44 au manifeste de génération TTS NAS.
+- Progression : reconstruction d'événements à partir de témoignages, arbitrage entre contraintes et interprétation d'une intention dans un message ambigu.
+- MP3 non générés ; questions proposées dans les fiches de conception, sans intégration à la banque d'exercices.
+
+
+## V17.62.56 — 18 décembre 2026
+- Ajout des scripts NL36 à NL38 au manifeste de génération TTS NAS.
+- Progression : objet perdu et vérification d'identité, sortie avec scénario météo alternatif, arbitrage d'un budget collectif.
+- MP3 non générés et exercices non publiés dans la banque avant écoute de validation.
+
+
+## V17.62.55 — 17 décembre 2026
+- Ajout des scripts d’écoute néerlandaise NL33, NL34 et NL35 au manifeste de génération TTS NAS.
+- Progression : organisation d’une foire scientifique, rectification d’informations contradictoires, décision collective sous contraintes.
+- Audios non générés ; questions non intégrées à la banque avant validation des MP3.
+
+
+## V17.62.54 — 17 décembre 2026
+- Synchronisation de la version dans le README, le manifeste web, le pied de page et le service worker.
+- Contrôle de cohérence de la série d'écoute néerlandaise NL30–NL32 : trois MP3 présents et questions associées avec barèmes détaillés.
+- Aucun changement apporté aux contenus pédagogiques déjà intégrés dans V17.62.53.
+
+
+## V17.62.53 — 17 décembre 2026
+- Intégration des audios néerlandais NL30, NL31 et NL32 dans les ressources locales.
+- Ajout de 10 questions ouvertes corrigées et barémées pour NL31 et NL32 (Q055–Q064), avec attribution des points par élément attendu.
+- Conservation des questions déjà présentes pour NL30 (Q051–Q054) ; audio et scripts NL30–NL32 conservés.
+- Les audios restent associés directement aux exercices ; aucune transcription n'est affichée à l'élève.
+- Mise à jour de la version de l'application.
+
 # CHANGELOG — Cap CE1D 2027
+
+## V17.62.52 — Préparation de l’audio FR09
+
+- Ajout du script FR09 « Le journal de l’école » au manifeste français et à sa documentation.
+- Ajout de six questions ouvertes Q058–Q063, avec barèmes détaillés et points partiels. L'audio FR09 sera disponible après génération sur le NAS.
+- Correction du générateur français : ligne `FORCE` valide et contrôle de la seule voix Kokoro configurée.
+
+
+## V17.62.51 — Simulation d’audition française FR08
+
+- Ajout d'une simulation dédiée : 6 questions, 15 points, 30 minutes.
+- Bouton d'accès depuis les évaluations de français.
+- Retrait du script de l'audio des consignes destinées aux élèves afin d'éviter de révéler les réponses avant l'écoute.
+
+
+## V17.62.50 — Intégration audio français 08 et questions
+
+- Intégration de `fr-listening-08.mp3` dans `assets/audio`.
+- Ajout de six questions ouvertes fr-ecoute-q052 à fr-ecoute-q057, avec barèmes analytiques et points partiels.
+- Les huit fichiers audio français FR01–FR08 sont intégrés aux ressources.
+
 
 ## V17.62.49 — Lecture : intention, inférence et comparaison
 

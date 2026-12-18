@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": "17.62.53",
   "description": "Manifeste central des ressources audio pédagogiques CE1D",
   "defaultPlayback": {
     "format": "mp3",
@@ -515,6 +515,24 @@
     "luisteren-q054": {
       "language": "nl",
       "file": "assets/audio/nl-listening-30.mp3",
+      "transcriptSource": "exercise-data",
+      "transcriptAfter": 2
+    },
+    "nl-listening-30": {
+      "language": "nl-BE",
+      "file": "assets/audio/nl-listening-30.mp3",
+      "transcriptSource": "exercise-data",
+      "transcriptAfter": 2
+    },
+    "nl-listening-31": {
+      "language": "nl-BE",
+      "file": "assets/audio/nl-listening-31.mp3",
+      "transcriptSource": "exercise-data",
+      "transcriptAfter": 2
+    },
+    "nl-listening-32": {
+      "language": "nl-BE",
+      "file": "assets/audio/nl-listening-32.mp3",
       "transcriptSource": "exercise-data",
       "transcriptAfter": 2
     }
