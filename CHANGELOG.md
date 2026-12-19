@@ -1,3 +1,82 @@
+# CHANGELOG
+
+## V17.62.77 – Intégration des derniers fichiers audio
+
+- Ajout des 15 MP3 néerlandais NL48 à NL62 et des 4 MP3 français FR09 à FR12.
+- Enregistrement des 19 ressources dans le manifeste audio central et le cache hors ligne.
+- FR09 dispose déjà de ses six questions actives ; les autres nouveaux audios restent inactifs jusqu’au raccordement de leurs questions et barèmes.
+- Aucun ancien MP3 ni exercice existant remplacé.
+
+
+## V17.62.76 – Variables contrôlées et validité expérimentale
+
+- Nouvel atelier de Sciences sur les variables et la validité expérimentale.
+
+# V17.62.75 – Analyse croisée de documents scientifiques
+
+- Ajout d’un dossier original combinant protocole expérimental, tableau de mesures et graphique comparatif.
+- Quatre activités interactives : interprétation des résultats, calcul de variations, critique d’une généralisation et amélioration du protocole.
+- Corrections détaillées et méthode de conclusion scientifique ; données fictives explicitement signalées.
+- Ressource autonome reliée à l’espace de leçon Sciences et ajoutée au cache du service worker.
+- Aucun exercice existant, audio, manifeste TTS ou résultat d’élève modifié.
+- Audit : `Audit/AUDIT_ANALYSE_CROISEE_SCIENCES_V17.62.75.md`.
+
+# V17.62.74 – Lecture et interprétation de graphiques en Sciences
+
+- Ajout de `lire-graphiques-sciences.html` : axes et unités, lecture de données, analyse d’une tendance et prudence dans les conclusions.
+- Ajout d’un accès depuis les ressources et le contenu de leçon Sciences.
+- Ajout au pré-cache du service worker et renouvellement du nom de cache.
+- Données pédagogiques fictives clairement identifiées ; aucun audio ou contenu actif existant remplacé.
+- Audit : `Audit/AUDIT_LECTURE_GRAPHIQUES_SCIENCES_V17.62.74.md`.
+
+# V17.62.73 – Fiabilité des mesures en Sciences
+
+- Ajout d’un atelier interactif : répétitions, dispersion, valeurs atypiques et interprétation prudente.
+- Intégration dans les accès pédagogiques Sciences et le cache du service worker.
+- Aucun contenu de banque de questions, résultat élève, audio ou progression modifié.
+- Jeux de données explicitement fictifs ; aucune sauvegarde de réponses.
+
+# V17.62.72 – Compréhension fine et fiabilité des informations
+
+- Ajout des écoutes préparatoires NL60 à NL62 : conditions et intentions, confrontation de témoignages, hiérarchie des sources et consignes actualisées.
+- Ajout de FR12 : reportage à trois voix distinguant témoignage, résultat vérifié et interprétation, avec analyse des limites d’une mesure.
+- Six questions et barème analytique de 12 points par écoute ; paraphrases sémantiquement correctes acceptées.
+- Scripts ajoutés aux manifestes TTS NAS uniquement : aucun MP3 généré, aucun exercice audio non validé activé.
+- Aucun ancien MP3 ni exercice actif remplacé.
+- Audit : `Audit/PREPARATION_ECOUTES_NL60_62_FR12_V17.62.72.md`.
+
+## V17.62.71 — Préparation NL57–NL59 et FR11
+- Trois écoutes néerlandaises préparées sur les inférences, les messages ambigus et les sources contradictoires.
+- FR11 : débat radiophonique à trois voix pour distinguer faits, opinions, arguments et conditions.
+- 24 questions avec corrigés et barèmes analytiques, 48 points au total.
+- Ajout des quatre scripts aux manifestes TTS ; génération et validation MP3 en attente.
+- Aucun ancien audio ni exercice actif remplacé.
+- Synchronisation du pied de page, VERSION.txt, README, CHANGELOG et cache service worker.
+
+## V17.62.70 — Préparation des écoutes NL54–NL56 et FR10
+- Création de trois scripts néerlandais longs (NL54–NL56), avec questions de compréhension, corrigés et barèmes sur 12 points chacun.
+- Création de FR10 : reportage français à trois interlocuteurs, six questions et barème sur 12 points.
+- Ajout des quatre scripts aux manifestes TTS pour génération sur le NAS.
+- Les MP3 restent à générer et valider ; les exercices restent hors de la banque active.
+- Aucun ancien audio, exercice, compte, résultat élève ou donnée Supabase modifié.
+- Synchronisation de VERSION.txt, pied de page, README, CHANGELOG et cache du service worker.
+
+## V17.62.69 — Préparation des écoutes NL51–NL53 et FR09
+- Création de trois scripts néerlandais longs (NL51–NL53), chacun avec six questions, corrigé et barème de 12 points.
+- Ajout des scripts NL51–NL53 au manifeste `audio-manifest-nl-long.json` pour génération via le TTS NAS.
+- Complément de FR09 : questions de compréhension, corrigé analytique, approfondissements et contrôles audio. L’entrée `fr-listening-09` existante est conservée.
+- Aucun MP3 généré/remplacé ; aucun exercice publié dans la banque active ; aucune donnée élève/Supabase modifiée.
+- Version du pied de page, VERSION.txt, README et cache du service worker synchronisés.
+
+## V17.62.68 — Préparation pédagogique des écoutes NL48–NL50
+- Création de trois dialogues néerlandais longs (NL48–NL50) avec trois interlocuteurs ou échanges multi-voix.
+- Ajout de 18 questions de compréhension en français, réponses attendues, explications et barèmes critériés (12 points par écoute).
+- Ajout des trois scripts au manifeste `audio-manifest-nl-long.json` pour génération via le TTS NAS.
+- Les MP3 restent à générer et écouter ; les exercices ne sont pas encore intégrés à la banque active.
+- Aucun ancien MP3, identifiant d'exercice, résultat élève ou donnée Supabase n'a été modifié.
+- Préparation FR09 et futurs dialogues français longs à trois interlocuteurs maintenue comme chantier suivant.
+- Version du pied de page, VERSION.txt et cache du service worker synchronisés.
+
 # Changelog
 
 ## V17.62.67 — Correction du démarrage du mode démo

@@ -1,3 +1,55 @@
+## Version 17.62.77
+
+Intégration des 19 fichiers audio fournis : NL48 à NL62 et FR09 à FR12. Les fichiers sont installés dans `assets/audio/`, enregistrés dans le manifeste central et ajoutés au cache hors ligne. FR09 est déjà associé à ses six questions actives. Les autres nouvelles écoutes restent enregistrées comme ressources audio, mais ne sont pas activées dans les parcours tant que leurs questions et barèmes ne sont pas raccordés à la banque d’exercices. Aucun ancien MP3 n’a été remplacé. Voir `Audit/INTEGRATION_AUDIO_NL48_62_FR09_12_V17.62.77.md`.
+
+## Version 17.62.77
+
+Ajout d’un atelier interactif sur les variables indépendantes, dépendantes et contrôlées, le groupe témoin et la validité d’une expérience. Un protocole volontairement biaisé compare deux engrais avec des conditions d’eau et de luminosité différentes ; cinq activités apprennent à identifier les facteurs confondus, formuler une conclusion prudente et reconstruire un protocole équitable. Ressource `variables-controlees-sciences.html`, accessible depuis les leçons de Sciences et intégrée au cache hors ligne. Données fictives. Voir `Audit/AUDIT_VARIABLES_CONTROLEES_SCIENCES_V17.62.76.md`.
+
+## Version 17.62.75
+
+Ajout d’un dossier interactif de Sciences pour apprendre à croiser un protocole expérimental, un tableau de mesures et un graphique. Quatre activités travaillent la comparaison quantitative, la distinction entre résultat et généralisation, ainsi que l’amélioration d’un protocole. Les données sont fictives. Ressource `analyse-croisee-sciences.html`, accessible depuis les leçons de Sciences et intégrée au cache hors ligne. Voir `Audit/AUDIT_ANALYSE_CROISEE_SCIENCES_V17.62.75.md`.
+
+## Version 17.62.74
+
+Ajout d’un atelier interactif de Sciences consacré à la lecture et à l’interprétation de graphiques expérimentaux : axes, unités, échelle, lecture de valeurs, tendances et limites de l’extrapolation. Ressource autonome `lire-graphiques-sciences.html`, reliée aux leçons de Sciences et intégrée au cache hors ligne. Les données sont fictives et signalées comme telles. Voir `Audit/AUDIT_LECTURE_GRAPHIQUES_SCIENCES_V17.62.74.md`.
+
+## Version 17.62.73
+
+Ajout d’un atelier interactif Sciences consacré à la fiabilité des mesures : répétitions, dispersion, valeurs inhabituelles et conclusions proportionnées aux données. Ressource autonome `fiabilite-mesures-sciences.html`, accessible depuis les leçons et intégrée au cache hors ligne. Les jeux de données sont fictifs et signalés comme tels. Voir `Audit/AUDIT_FIABILITE_MESURES_SCIENCES_V17.62.73.md`.
+
+## Version 17.62.72
+
+Nouveau lot de préparation audio : NL60–NL62 et FR12. Les scripts et questions sont prêts dans les fichiers `audio-scripts-...` et les manifestes TTS NAS. Les MP3 restent à générer et à valider avant activation. Voir `Audit/PREPARATION_ECOUTES_NL60_62_FR12_V17.62.72.md`.
+
+## V17.62.71 — Écoutes NL57–NL59 et FR11
+- Préparation de trois écoutes néerlandaises et d'un débat français à trois interlocuteurs.
+- 24 questions avec corrigés et barèmes (48 points).
+- Scripts ajoutés aux manifestes TTS ; MP3 à générer et valider sur le NAS.
+- Les nouveaux exercices restent hors de la banque active jusqu'à validation audio.
+
+## V17.62.70 — Écoutes NL54–NL56 et FR10
+
+- Préparation de trois écoutes longues néerlandaises : exposition scolaire, tournoi sportif et visite de musée.
+- Préparation de FR10, reportage à trois interlocuteurs sur un jardin partagé.
+- 24 questions au total, avec corrigés et barèmes analytiques (48 points).
+- Les scripts sont inscrits aux manifestes TTS ; génération et validation des MP3 restent à effectuer avec l'application TTS du NAS.
+- Aucun ancien MP3 ni exercice actif remplacé.
+
+## V17.62.69 — Préparation NL51–NL53 et FR09
+
+- Trois nouveaux scripts d’écoute NL51–NL53, avec dialogues multi-voix, questions en français, corrigés et barèmes (36 points au total).
+- FR09 complété par une fiche de compréhension de 12 points et une grille de contrôle audio.
+- MP3 en attente de génération et validation via le TTS NAS ; aucun contenu non validé n’est intégré à la banque active.
+
+## V17.62.68 — Préparation pédagogique NL48–NL50
+
+- Trois nouveaux scripts longs ajoutés au manifeste TTS NAS : comparaison critique de données (NL48), choix d'une liaison de transport sous conditions (NL49), répartition de responsabilités et gestion d'une contrainte de présentation (NL50).
+- 18 questions préparatoires en français avec corrigés et barèmes analytiques, totalisant 36 points.
+- Les contenus restent hors de la banque active jusqu'à génération et validation des trois MP3.
+- Les anciens audios et les exercices déjà intégrés sont conservés sans modification.
+- Le chantier des écoutes longues de français (FR09 puis dialogues à trois interlocuteurs) reste planifié.
+
 # Cap CE1D 2027
 
 ## V17.62.67 — Correctif du mode démo
