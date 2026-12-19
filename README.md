@@ -1,3 +1,7 @@
+## Version 17.62.78
+
+Activation pédagogique des 18 nouvelles écoutes : NL48 à NL62 et FR10 à FR12. Chaque document est associé à six questions rédigées en français, à un corrigé et à une grille de 12 points. Les critères reprennent les éléments de réponse des scripts préparatoires et valorisent les reformulations fidèles. FR09, déjà actif, est conservé sans modification. Les 19 MP3 reçus sont conservés ; aucun ancien fichier audio n’a été remplacé. Voir `Audit/ACTIVATION_ECOUTES_NL48_62_FR10_12_V17.62.78.md`.
+
 ## Version 17.62.77
 
 Intégration des 19 fichiers audio fournis : NL48 à NL62 et FR09 à FR12. Les fichiers sont installés dans `assets/audio/`, enregistrés dans le manifeste central et ajoutés au cache hors ligne. FR09 est déjà associé à ses six questions actives. Les autres nouvelles écoutes restent enregistrées comme ressources audio, mais ne sont pas activées dans les parcours tant que leurs questions et barèmes ne sont pas raccordés à la banque d’exercices. Aucun ancien MP3 n’a été remplacé. Voir `Audit/INTEGRATION_AUDIO_NL48_62_FR09_12_V17.62.77.md`.

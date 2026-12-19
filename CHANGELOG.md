@@ -1,5 +1,15 @@
 # CHANGELOG
 
+## V17.62.78 – Activation pédagogique des écoutes NL48–NL62 et FR10–FR12
+
+- Raccordement de 18 nouveaux documents audio à la banque active : 15 écoutes néerlandaises et 3 reportages français.
+- Six questions rédigées en français par écoute, soit 108 questions nouvelles.
+- Barème détaillé de 2 points par question et 12 points par écoute, avec critères issus des corrigés préparatoires.
+- Consignes rappelant que les reformulations fidèles sont acceptées ; distinction explicite entre faits, hypothèses et informations à confirmer.
+- FR09 et ses six questions existantes conservés sans modification.
+- Aucun MP3 antérieur, manifeste TTS ou exercice existant remplacé.
+- Audit : `Audit/ACTIVATION_ECOUTES_NL48_62_FR10_12_V17.62.78.md`.
+
 ## V17.62.77 – Intégration des derniers fichiers audio
 
 - Ajout des 15 MP3 néerlandais NL48 à NL62 et des 4 MP3 français FR09 à FR12.
