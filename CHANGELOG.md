@@ -1,5 +1,10 @@
 # Changelog
 
+## V17.62.67 — Correction du démarrage du mode démo
+- Déplacement du branchement des boutons de démonstration après la déclaration des fonctions `startDemoMode` et `exitDemoMode`.
+- Correction de l’erreur `ReferenceError: startDemoMode is not defined` causée par l’ordre d’exécution des scripts.
+- Conservation de l’isolation mémoire du mode démo et du blocage des synchronisations automatiques pendant cette session.
+
 ## V17.62.66 — Première version du mode démo
 - Ajout d’un accès « Découvrir l’application » depuis l’écran d’accueil.
 - Création d’un profil fictif temporaire « Alex (démo) ».

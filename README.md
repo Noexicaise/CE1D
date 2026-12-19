@@ -1,5 +1,11 @@
 # Cap CE1D 2027
 
+## V17.62.67 — Correctif du mode démo
+
+- Le bouton « Découvrir Cap CE1D » est maintenant raccordé après le chargement des fonctions du mode démo.
+- La sortie du mode démo est raccordée au même endroit, après déclaration de sa fonction.
+- Le stockage de démonstration reste isolé en mémoire et les synchronisations automatiques sont désactivées en mode démo.
+
 ## Intégration pédagogique des écoutes NL33–NL44
 
 - Ajout de 72 questions de compréhension (5 à 7 par écoute) à la banque néerlandaise.
