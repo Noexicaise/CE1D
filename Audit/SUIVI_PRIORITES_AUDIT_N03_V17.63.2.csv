@@ -1,0 +1,9 @@
+Point;Audit N°03 V17.62.77;V17.63.1 vérifiée;Action V17.63.2;Suite
+Images officielles;155 absentes;155 absentes;Aucune;Obtenir sources autorisées ou retirer références après arbitrage
+PDF officiels;9 liens cassés;9 liens cassés (+ PDF Socles);Aucune;Obtenir sources autorisées
+MP3 orphelins;21;3 (NL45-NL47);Conservés sans activation;Associer après validation des exercices/audio
+Pré-cache MP3;37/74;37/74;74/74;Tester sur Safari/iOS réel
+HTTP 206;cache.put pouvait échouer;défaut confirmé;cache uniquement statut 200;Tester navigateur réel
+Français lecture;textes courts;dossier ~1570 mots et récit ~1831 mots;Aucun changement;Audit pédagogique complet
+Mathématiques;domaines et formats à compléter;9 chapitres présents;Aucun changement;Audit couverture question par question
+Manifeste audio;version ancienne;17.62.77;17.63.2;Maintenir synchronisation

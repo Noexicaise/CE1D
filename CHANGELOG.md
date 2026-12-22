@@ -1,4 +1,231 @@
+## V17.63.12 – Revue Grandeurs et Probabilités
+
+- Audit statique des deux chapitres : 53 questions / 120 points en Grandeurs ; 26 questions / 37 points en Probabilités.
+- Analyse des formats, compétences, rattachements de domaine, politiques calculatrice et provenances.
+- Aucun exercice, corrigé, barème ni quota modifié.
+- Rapport : `Audit/REVUE_COUVERTURE_GRANDEURS_PROBABILITES_V17.63.12.md`.
+
+## V17.63.11 – Simulation du générateur d’examens de Mathématiques
+- 100 passations locales du générateur long de 41 questions.
+- Contrôle des domaines, chapitres, modèles, profils de tâches, barème et contraintes du livret sans calculatrice.
+- Résultats : moyenne 70,97 points ; 9 chapitres représentés dans chaque passation ; aucun modèle répété ; premier livret sous le plafond de 15 %.
+- Aucun exercice, barème, quota ou contenu actif modifié.
+- Rapport : `Audit/SIMULATION_GENERATEUR_EXAMENS_MATHS_V17.63.11.md`.
+
+## V17.63.10 – Analyse de couverture des domaines de l’examen de Mathématiques
+
+- Inventaire de 455 questions admissibles et 730 points cumulés dans la banque.
+- Analyse des quatre domaines des Socles, des neuf chapitres, des cibles de pondération et des règles de sélection de l’examen long de 41 questions.
+- Identification des limites nécessitant une simulation multi-passations avant toute modification pédagogique.
+- Aucun exercice, corrigé, audio, examen blanc ou progression élève modifié.
+- Rapport : `Audit/ANALYSE_COUVERTURE_DOMAINES_EXAMEN_MATHS_V17.63.10.md`.
+
+## V17.63.9 – Suites de figures illustrées en Mathématiques
+- Renforcement du chapitre Nombres : l’exercice de suite de carrés comporte désormais un schéma directement visible dans l’énoncé.
+- Ajout de deux exercices originaux de généralisation à partir de suites de figures : triangles accolés (côtés partagés) et mosaïque de carrés.
+- Les deux nouveaux exercices disposent chacun d’une grille de correction explicite sur 3 points et d’indices/remédiations.
+- La banque du chapitre Nombres passe de 53 à 55 questions. Aucun ancien identifiant, audio, examen blanc ou progression élève n’est supprimé.
+- Rapport : `Audit/SUITES_FIGURES_ILLUSTREES_MATHS_V17.63.9.md`.
+
+# V17.63.8 — Suites, régularités et invariants en Mathématiques
+- Ajout de quatre exercices originaux au chapitre Nombres : poursuite de suites, analyse des écarts, modélisation d’une suite de figures et identification d’un périmètre invariant.
+- Trois activités demandent une réponse construite et disposent d’une grille de correction explicite ; un QCM sert de vérification intermédiaire.
+- Compétences dédiées `math_sequences` et `math_invariants`, identifiables dans la taxonomie.
+- Les exercices existants, les examens blancs, les audios et la progression des élèves sont conservés.
+- Rapport : `Audit/COMPLEMENT_SUITES_REGULARITES_INVARIANTS_MATHS_V17.63.8.md`.
+
+# V17.63.7 — Revue de couverture de la lecture en Français
+- Inventaire de la banque Français : 310 questions dans huit chapitres.
+- Analyse des formats de réponse du chapitre Lecture : 33 QCM, 11 réponses rédigées et une réponse construite.
+- Contrôle documentaire des deux générateurs : examen pédagogique long de 40 questions et simulation CE1D 2026 de 23 questions / 95 points.
+- Identification des priorités : réponses construites appuyées sur des indices, confrontation réelle des documents et normalisation des compétences.
+- Aucun exercice, corrigé, barème actif, audio ou progression élève modifié.
+- Rapport : `Audit/REVUE_COUVERTURE_LECTURE_FRANCAIS_V17.63.7.md`.
+
+# V17.63.6 — Fiabilisation de la production écrite en Français
+- La simulation « Format CE1D 2026 » sélectionne explicitement la tâche `fr37-redaction-critique-lecture-01`.
+- Conservation du barème et de la grille natifs à 35 points ; suppression de la redistribution artificielle des points sur une tâche q041–q047.
+- Contrôle bloquant si le barème de la tâche ou la somme de sa grille ne vaut pas 35 points.
+- Aucun autre exercice, corrigé, audio ou progression modifié.
+
+# V17.63.5 — Audit de pondération de l’examen de Français
+
+- Confirmation de la sélection de la tâche longue `fr37-redaction-critique-lecture-01` (35 points).
+- Documentation des 40 questions, des deux blocs et des neuf activités préparatoires non `written`.
+- Mise en évidence du caractère variable du total de points selon les tirages.
+- Ajout du rapport et de la matrice de la banque française.
+- Aucun exercice, barème actif, audio ou progression élève modifié.
+
+# V17.63.4 — Pondération de la production écrite en Français
+
+## V17.63.4
+- Correction du générateur d’examen long de Français : sélection déterministe de la tâche `fr37-redaction-critique-lecture-01`, notée sur 35 points.
+- Les sept tâches `fr-redaction-q041` à `fr-redaction-q047` restent disponibles dans la banque d’entraînement, mais ne sont plus utilisées comme substitut aléatoire à la production longue de l’examen.
+- Ajout d’un audit détaillé des tâches longues et d’une matrice des barèmes.
+- Aucun audio, parcours élève, compte, ni contenu des neuf questions de préparation à l’écriture modifié.
+
+# V17.63.3 — Revue ciblée du Français
+
+## V17.63.3 – Revue ciblée du Français après l’audit externe N°03
+- Analyse du générateur d’examen long : 40 questions, avec 10 questions au bloc de production dont une seule tâche longue tirée parmi sept.
+- Cadrage de la vérification des points réels, des tâches d’écriture et de la longueur des supports de lecture.
+- Aucun exercice, corrigé, barème actif, audio ou progression modifié. Rapports : `Audit/REVUE_FRANCAIS_AUDIT_N03_V17.63.3.md` et `Audit/PLAN_CONTROLE_FRANCAIS_V17.63.3.csv`.
+
+# V17.63.2 — Comparaison avec l’audit externe N°03 et fiabilisation audio
+
+- Comparaison de l’audit externe (réalisé sur V17.62.77) avec l’archive V17.63.1.
+- Correction du service worker : seules les réponses HTTP 200 complètes sont mises en cache ; les réponses partielles HTTP 206 ne sont plus passées à `cache.put`.
+- Pré-cache des 74 fichiers MP3 présents dans `assets/audio/` (au lieu de 37). Les trois fichiers NL45–NL47 restent conservés mais ne sont pas déclarés comme exercices actifs.
+- Version du manifeste audio central alignée sur 17.63.2.
+- Rapport comparatif et inventaire détaillé ajoutés dans `Audit/`.
+- Aucun énoncé, corrigé, barème, progression ou fichier audio n’a été modifié ou supprimé.
+- Contrôles : références MP3, présence des fichiers pré-chargés, cohérence des versions, JSON, syntaxe JavaScript du service worker et intégrité ZIP.
+
+## V17.63.1 – Revue transversale des compétences de démarche scientifique
+- Analyse des huit chapitres Sciences : 209 questions, dont 84 de type « written ».
+- Matrice de répartition par chapitre et compétence ; repérage des compétences transversales mobilisées hors du chapitre « Démarche scientifique ».
+- Aucun exercice, corrigé, barème actif, progression ou audio modifié. Rapports : `Audit/REVUE_TRANSVERSALE_COMPETENCES_SCIENCES_V17.63.1.md` et `.csv`.
+
+## V17.63.0 – Revue qualitative du chapitre Histoire de la vie et des sciences
+- Revue des 21 questions du chapitre ; contrôle des grilles détaillées et points de vigilance sur hypothèses, preuves, chronologie, causalité et interprétation des modèles.
+- Aucun contenu actif ni barème modifié. Rapports : `Audit/REVUE_QUALITATIVE_HISTOIRE_VIE_SCIENCES_V17.63.0.md` et `.csv`.
+
+## V17.62.99 – 20/12/2026
+- Revue qualitative du chapitre Sciences « L’air, l’eau et le sol » (16 questions).
+- Six grilles vérifiées : totaux cohérents.
+- Quatre missions documentaires signalées : documents/mesures absents des énoncés ; aucun barème actif modifié. Rapports dans `Audit/`.
+
+## V17.62.98 – Revue qualitative du chapitre Corps humain et santé
+- Relecture des 27 questions ; contrôle arithmétique des 6 barèmes détaillés (6/6 cohérents).
+- Signalement de trois supports absents des énoncés : schéma de villosité, schémas du coude, tableau des échanges gazeux.
+- Aucun barème actif, exercice, corrigé, progression ou audio modifié. Rapports dans `Audit/`.
+
 # CHANGELOG
+
+## V17.62.97 – Revue qualitative des barèmes d’énergie
+- Relecture des 35 questions du chapitre « Énergie, chaleur et électricité », dont 13 grilles multicritères.
+- Totaux des 13 grilles cohérents avec les points annoncés.
+- Recommandations d’arbitrage enseignant ; aucun barème actif modifié.
+- Rapport et synthèse : `Audit/REVUE_QUALITATIVE_BAREMES_ENERGIE_V17.62.97.md` et `.csv`.
+
+## V17.62.95 – Arbitrage enseignant des barèmes de Sciences du vivant
+- Relecture ciblée de sept questions rédigées du chapitre Sciences du vivant.
+- Ajout d'une grille d'arbitrage pour harmoniser la correction et éviter les doubles pénalisations.
+- Aucun barème actif, énoncé, corrigé, progression ou audio modifié.
+- Rapport : `Audit/ARBITRAGE_ENSEIGNANT_SCIENCES_VIVANT_V17.62.95.md` ; synthèse CSV associée.
+
+
+- Ajout d’une grille d’arbitrage détaillée pour cinq activités rédigées : démarche-var01, démarche-var02, démarche-var07, environnement-var03 et histoire-var11.
+- Clarification des attentes, réponses équivalentes acceptables, limites scientifiques et points de vigilance pour éviter les doubles comptes.
+- Aucun barème actif, total de points, identifiant, énoncé, corrigé, progression, audio ou manifeste audio modifié. Les grilles restent des aides d’interprétation et ne créent pas de notation automatique partielle.
+- Rapports : `Audit/ARBITRAGE_ENSEIGNANT_BAREMES_SCIENCES_V17.62.94.md` et `.csv`.
+
+## V17.62.93 – Revue qualitative des barèmes de Sciences
+- Inventaire de 209 activités Sciences dans 8 chapitres, dont 84 questions rédigées avec grille de critères.
+- Contrôle arithmétique : les 84 sommes de critères correspondent aux points annoncés.
+- Revue qualitative des critères composites, seuils quantitatifs, protocoles, réponses alternatives et conclusions proportionnées aux données.
+- Aucun barème actif ni exercice modifié ; ajout d’un rapport et d’un inventaire CSV pour validation pédagogique.
+- Rapports : `Audit/REVUE_QUALITATIVE_BAREMES_SCIENCES_V17.62.93.md` et `Audit/INVENTAIRE_BAREMES_SCIENCES_V17.62.93.csv`.
+
+# V17.62.92 – Grille d’arbitrage pédagogique des barèmes de mathématiques
+
+- Ajout d’une grille opérationnelle pour les 12 points d’attention identifiés en V17.62.91 : preuves attendues, erreurs reportées, critères composites, interprétations et risques de double pénalisation.
+- Ajout d’une synthèse CSV pour faciliter la revue par un enseignant.
+- Aucun barème actif ni exercice modifié avant validation pédagogique.
+
+# V17.62.91 – Revue qualitative des barèmes de mathématiques
+
+- Relecture qualitative des 44 barèmes : 12 points d’attention consignés, notamment les critères regroupant plusieurs opérations, les preuves demandées mais non notées explicitement et les formulations à rendre observables.
+- Vérification ciblée des principaux résultats mathématiques; aucune erreur arithmétique manifeste relevée dans les calculs contrôlés.
+- Aucun barème ni exercice modifié avant validation pédagogique. Rapport : `Audit/REVUE_QUALITATIVE_BAREMES_MATHS_V17.62.91.md`.
+
+# V17.62.90 — Audit structurel des barèmes de mathématiques
+
+- Audit reproductible de 44 barèmes détaillés : sommes des critères et nombres de critères conformes aux totaux annoncés.
+- Rapport et matrice de résultats ajoutés ; les 44 entrées restent soumises à une revue pédagogique humaine.
+- Aucune attribution automatique de points partiels et aucun barème modifié.
+- Cache du service worker renouvelé ; aucun contenu audio ou exercice remplacé.
+
+# V17.62.89 – Valorisation prudente des étapes mathématiques
+
+- Ajout d’une consigne contextuelle dans les réponses construites de mathématiques : distinguer la justesse de la méthode de celle du résultat final.
+- Rappel explicite : les points partiels reposent sur une grille détaillée existante ; en l’absence de critères, l’application ne fabrique pas de barème implicite.
+- L’IA demeure un commentaire facultatif et indicatif ; elle ne modifie pas automatiquement l’estimation validée.
+- Aucun contenu d’exercice, corrigé, score historique, MP3 ou manifeste audio modifié.
+
+## V17.62.88 – Arrondis et tolérances numériques explicites
+- Le correcteur tient compte de la précision demandée lorsqu’elle est explicitement encodée (`roundingDecimals`/`decimals`) ou clairement formulée (unité, dixième, centième, millième).
+- Sans consigne d’arrondi explicite, la tolérance propre à la question reste inchangée.
+- Les conversions d’unités compatibles sont réalisées avant la comparaison ; les unités incompatibles restent refusées.
+- Cache du service worker renouvelé. Voir `Audit/AUDIT_ARRONDIS_TOLERANCES_NUMERIQUES_V17.62.88.md`.
+
+## V17.62.88 – Pourcentages, fractions et nombres décimaux
+
+- Reconnaissance contrôlée des équivalences (ex. 25 %, 1/4 et 0,25) uniquement lorsque la consigne traite explicitement de pourcentage, fraction ou proportion, ou que la question active ce comportement.
+- Refus des dénominateurs nuls ; conservation de la tolérance définie par la question.
+- Aucune conversion implicite hors contexte adapté.
+- Cache du service worker renouvelé.
+
+## V17.62.86 – Conversions d’unités contrôlées
+- Le correcteur des réponses numériques convertit les unités métriques reconnues lorsqu’elles appartiennent à la même grandeur (longueur, masse, durée, volume ou aire).
+- Exemples : `150 cm` est équivalent à `1,5 m` ; `150 mm` ne l’est pas.
+- Les unités incompatibles ou inconnues sont refusées lorsqu’une unité reconnue est fournie. Une unité absente conserve le comportement numérique antérieur.
+- Les tolérances propres aux questions sont conservées ; aucune conversion de pourcentage, de température, de vitesse ou de monnaie n’est ajoutée.
+
+## V17.62.85 – Reconnaissance contrôlée des fractions équivalentes
+- Le correcteur accepte les fractions numériques simples équivalentes à leur écriture décimale (ex. `1/2`, `0,5`, `2/4`).
+- Prise en charge dans les réponses numériques et dans les réponses mathématiques courtes.
+- Les dénominateurs nuls, les formats ambigus et les conversions implicites d’unités ou de pourcentages ne sont pas acceptés.
+- Tolérance numérique conservée ; aucun barème ni réponse attendue modifié.
+- Cache hors ligne renouvelé.
+
+## V17.62.84 – Tolérance contrôlée aux expressions algébriques équivalentes
+- Ajout d’une canonicalisation limitée aux sommes de monômes du premier degré, pour reconnaître le réordonnancement et la décomposition de termes semblables.
+- Exemples acceptés : `2a+b`, `b+2a`, `a+a+b`, `3x-2y` et `-2y+3x`.
+- Exemples distincts toujours refusés : `2a+b` et `2a-b`, `2a+b` et `2a+2b`, `a+b` et `ab`.
+- La ponctuation finale ne pénalise plus une expression correcte. Les expressions complexes non reconnues restent évaluées par les règles existantes ; aucune équivalence générale non démontrée n’est supposée.
+- Barèmes et réponses attendues inchangés. Cache hors ligne renouvelé.
+
+## V17.62.83 – Conseils méthodologiques adaptés à chaque question
+- Suppression du recours automatique au conseil méthodologique global du chapitre dans la rétroaction de chaque question : ce conseil pouvait être hors sujet (ex. équation dans une question de réduction d’expression).
+- Ajout d’une fonction de conseil contextualisé selon le type de réponse (numérique, rédigée, texte, tableau/construction, classement/association ou réponse standard).
+- Priorité conservée aux conseils spécifiques définis au niveau de la question.
+- Aucun barème, réponse attendue, exercice, audio ou manifeste modifié.
+- Cache hors ligne renouvelé.
+
+## V17.62.83 – Correction de l’évaluation des expressions littérales
+- Reconnaissance d’un résultat mathématique correct placé sur la dernière ligne d’une réponse développée (ex. « Donc 2a+b »).
+- Conseil méthodologique spécifique à la réduction d’expressions littérales pour la question officielle CE1D 2024 Q9A ; suppression du conseil hors sujet relatif aux deux membres d’une équation.
+- Amélioration du conseil et de la remédiation associés à cette question.
+- Cache hors ligne renouvelé.
+
+## V17.62.81 – Correction affichage du module Sciences
+
+- Remplacement du paragraphe contenant les liens par un conteneur flex dédié avec `gap` et retour à la ligne contrôlé.
+- Boutons en `inline-flex`, hauteur automatique, largeur bornée et comportement mobile en colonne.
+- Correction du chevauchement des liens dans le sélecteur de questionnaires.
+- Cache du service worker renouvelé ; version, README et footer synchronisés.
+- Audit : `Audit/AUDIT_AFFICHAGE_LIENS_SCIENCES_V17.62.81.md`.
+
+## V17.62.80 – Autonomie des productions écrites en français
+- Correction des questions FR-Q043 et FR-Q044 : ajout d’un récit-support autonome directement dans chaque question.
+- Suppression de la référence à une nouvelle lue dans un bloc antérieur.
+- Adaptation des indices et remédiations pour qu’ils renvoient au texte fourni dans la question.
+- Conservation des barèmes sur 15 points et des critères d’évaluation.
+- Cache hors ligne renouvelé ; aucun audio ni contenu antérieur supprimé.
+- Audit : `Audit/AUDIT_AUTONOMIE_QUESTIONS_REDACTION_FR_V17.62.80.md`.
+
+# CHANGELOG – Cap CE1D 2027
+
+## V17.62.79 – Mesures atypiques et traitement des données en Sciences
+
+- Ajout d’un atelier interactif sur les mesures atypiques et les répétitions expérimentales.
+- Dossier documentaire : protocole, tableau de résultats et note de laboratoire décrivant un courant d’air lors d’un essai.
+- Calcul comparé des moyennes avec et sans l’essai perturbé ; l’exclusion est justifiée par une information documentée et non par la seule apparence de la valeur.
+- Quatre activités avec corrections et rétroactions ; conclusion scientifique prudente et méthode transférable au CE1D.
+- Ressource reliée aux leçons de Sciences et ajoutée au cache hors ligne.
+- Synchronisation de VERSION.txt, README, footer et cache. Aucun MP3, manifeste audio ou exercice existant modifié.
+- Audit : `Audit/AUDIT_MESURES_ATYPIQUES_SCIENCES_V17.62.79.md`.
 
 ## V17.62.78 – Activation pédagogique des écoutes NL48–NL62 et FR10–FR12
 

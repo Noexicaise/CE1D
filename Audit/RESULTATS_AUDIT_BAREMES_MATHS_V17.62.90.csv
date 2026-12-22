@@ -1,0 +1,45 @@
+﻿id,points_question,points_barème,nb_criteres,somme_points_criteres,nombre_criteres_detectes,coherence_points,coherence_nombre,eligibilite_examen,revue_humaine_requise
+nombres-q021-v2,3,3,3,3,3,OK,OK,non renseignée,OUI
+nombres-q022,3,3,3,3,3,OK,OK,non renseignée,OUI
+math-nombres-multi-001,5,5,3,5,3,OK,OK,practice-only,OUI
+math-nombres-justif-001,2,2,2,2,2,OK,OK,non renseignée,OUI
+calcul-q022-v2,3,3,3,3,3,OK,OK,non renseignée,OUI
+calcul-q023,3,3,3,3,3,OK,OK,non renseignée,OUI
+math-calcul-multi-001,6,6,5,6,5,OK,OK,practice-only,OUI
+math-nombres-livret1-steps-001,2,2,2,2,2,OK,OK,non renseignée,OUI
+algebre-q021-v2,3,3,3,3,3,OK,OK,non renseignée,OUI
+algebre-q022,3,3,3,3,3,OK,OK,non renseignée,OUI
+math-algebre-multi-001,6,6,5,6,5,OK,OK,practice-only,OUI
+math-algebre-parentheses-001,4,4,4,4,4,OK,OK,practice-only,OUI
+math-algebre-erreur-signe-001,3,3,3,3,3,OK,OK,practice-only,OUI
+math-algebre-modelisation-001,5,5,4,5,4,OK,OK,practice-only,OUI
+geometrie-q041,3,3,3,3,3,OK,OK,non renseignée,OUI
+geometrie-q042,3,3,3,3,3,OK,OK,non renseignée,OUI
+math-geometrie-multi-001,5,5,5,5,5,OK,OK,practice-only,OUI
+math-geometrie-justif-001,2,2,2,2,2,OK,OK,non renseignée,OUI
+math-geometrie-paralleles-001,5,5,5,5,5,OK,OK,practice-only,OUI
+solides-q029,3,3,3,3,3,OK,OK,practice-only,OUI
+solides-q033-v2,3,3,3,3,3,OK,OK,non renseignée,OUI
+math-solides-multi-001,5,5,5,5,5,OK,OK,practice-only,OUI
+proportion-q024-v2,3,3,3,3,3,OK,OK,non renseignée,OUI
+proportion-q025,3,3,3,3,3,OK,OK,non renseignée,OUI
+math-proportion-multi-001,5,5,5,5,5,OK,OK,practice-only,OUI
+math-grandeurs-justif-001,2,2,2,2,2,OK,OK,non renseignée,OUI
+math-grandeurs-offres-001,5,5,5,5,5,OK,OK,practice-only,OUI
+math-echelle-carte-001,3,3,3,3,3,OK,OK,practice-only,OUI
+math-echelle-distance-002,3,3,3,3,3,OK,OK,practice-only,OUI
+math-agrandissement-aire-001,4,4,4,4,4,OK,OK,practice-only,OUI
+math-reduction-perimetre-aire-001,5,5,5,5,5,OK,OK,practice-only,OUI
+math-proportion-recette-001,3,3,3,3,3,OK,OK,practice-only,OUI
+math-proportion-taxi-001,4,4,4,4,4,OK,OK,practice-only,OUI
+fractions-q021-v2,3,3,3,3,3,OK,OK,non renseignée,OUI
+math-fractions-multi-001,5,5,5,5,5,OK,OK,practice-only,OUI
+math-fractions-participants-001,4,4,4,4,4,OK,OK,practice-only,OUI
+math-fractions-pourcentage-001,4,4,4,4,4,OK,OK,practice-only,OUI
+donnees-q033-v2,3,3,3,3,3,OK,OK,non renseignée,OUI
+math-donnees-multi-001,6,6,5,6,5,OK,OK,practice-only,OUI
+math-donnees-justif-001,2,2,2,2,2,OK,OK,non renseignée,OUI
+math-stats-mediane-001,3,3,3,3,3,OK,OK,practice-only,OUI
+math-stats-mediane-pair-001,4,4,4,4,4,OK,OK,practice-only,OUI
+math-probabilites-multi-001,5,5,5,5,5,OK,OK,practice-only,OUI
+math-probabilites-frequence-001,3,3,3,3,3,OK,OK,practice-only,OUI

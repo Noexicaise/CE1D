@@ -1,0 +1,13 @@
+identifiant;preuve_observable;decision_proposee;risque_a_eviter
+math-nombres-justif-001;Divisibilité de 6n par 3 et exemple valide;Preuve d'abord, exemple illustratif;Compter l'exemple comme preuve autonome
+nombres-q022;Coût ballons, coût chasubles, total réduit, comparaison budget;Annoter les opérations séparément sans inventer de fraction de point;Double pénalité pour erreur reportée
+calcul-q022-v2;Division exacte puis interprétation quotient-reste;Distinguer calcul et interprétation;Retirer deux fois le crédit du calcul
+math-calcul-multi-001;216 euros restants après paiement;Accepter les formulations équivalentes;Exiger les mots exacts
+algebre-q021-v2;Deux quantités et vérification des conditions;Accepter substitution équivalente;Compter deux fois une même vérification
+math-algebre-multi-001;Résultat et vérification ou conclusion;Une preuve suffisante si le critère dit « ou »;Exiger les deux
+math-geometrie-paralleles-001;Position explicite des angles;Afficher une figure numérotée ou reformuler;Noter une figure implicite/absente
+math-proportion-multi-001;Somme des volumes et rapport 3:8;Annoter les deux contrôles;Double pénalité pour incohérence propagée
+math-grandeurs-justif-001;Réduction 24 euros, prix final 96 euros;Distinguer calcul de réduction et prix final;Pénaliser deux fois l'erreur initiale
+math-agrandissement-aire-001;Dimensions agrandies et produit 54 cm²;Ne pas exiger l'aire initiale inutile;Imposer une étape non demandée
+math-stats-mediane-pair-001;Médiane et sensibilité de la moyenne à 14;Accepter explication sémantiquement équivalente;Double noter la mention de 14
+math-probabilites-multi-001;Produit 3/10 × 3/10 = 9/100;Réserver le dernier critère au produit;Doubler la justification de la remise

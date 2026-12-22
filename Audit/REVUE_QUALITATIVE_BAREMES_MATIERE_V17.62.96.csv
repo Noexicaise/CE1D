@@ -1,0 +1,11 @@
+identifiant,points,axe_de_revue,arbitrage
+matiere-q012,6,changements_etats,Accepter fusion et vaporisation/ebullition; palier stable pour eau pure a pression normale
+matiere-var02,6,transformations_physiques_chimiques,Ne pas conclure sur les bulles seules; nouvelles substances comme critere central
+matiere-var03,5,masse_volumique,Accepter conversions coherentes; eviter double penalisation; identification probable
+matiere-var04,4,melanges,Homogene ne signifie pas pur; transparence insuffisante
+matiere-var05,6,separation_melange_complexe,Ordre coherent et distinction residu/filtrat/sechage/evaporation
+matiere-var08,2,aimantation,Aimantation et explication du contraste fer/sable
+sci-mission-graphique-chauffage-002,6,lecture_palier,Accepter ebullition/vaporisation et explication energetique simple
+matiere-var-separation01,5,filtration_evaporation,Le sel dissous traverse le filtre; evaporation/cristallisation pour recuperer
+sci-mission-masse-volumique-002,6,masse_volumique_flottaison,Conclusion prudente pour le bloc C
+sci-dossier-traitement-eau-001,8,traitement_eau,Clarification ne vaut pas potabilite; dissous vs particules

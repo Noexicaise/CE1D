@@ -1,0 +1,55 @@
+﻿Chapitre;Intitulé;Identifiant compétence;Libellé compétence;Nombre de questions;Questions rédigées du chapitre
+demarche;La démarche scientifique;sci_dem_agencer_indices;Agencer des indices pour construire une piste de recherche;1;15
+demarche;La démarche scientifique;sci_dem_analyse;Analyser les résultats et conclure;6;15
+demarche;La démarche scientifique;sci_dem_analyse;Distinguer faits, hypothèses et jugements;1;15
+demarche;La démarche scientifique;sci_dem_analyse;Observer, questionner et formuler une hypothèse;1;15
+demarche;La démarche scientifique;sci_dem_classer;Comparer, trier et classer selon des critères scientifiques;1;15
+demarche;La démarche scientifique;sci_dem_concept;Élaborer un concept ou une règle à partir de caractéristiques communes;1;15
+demarche;La démarche scientifique;sci_dem_graphique;Choisir et construire un graphique adapté;1;15
+demarche;La démarche scientifique;sci_dem_graphique;Organiser des données et construire un graphique adapté;1;15
+demarche;La démarche scientifique;sci_dem_mesure;Mesurer et représenter des résultats;8;15
+demarche;La démarche scientifique;sci_dem_mesure;Mesurer, comparer et communiquer des résultats;2;15
+demarche;La démarche scientifique;sci_dem_protocole;Concevoir une investigation et un protocole;9;15
+demarche;La démarche scientifique;sci_dem_valider;Valider les résultats d’une recherche et confronter des hypothèses aux données;1;15
+demarche;La démarche scientifique;sci_dem_variables;Mettre en évidence et caractériser une relation entre deux variables;2;15
+demarche;La démarche scientifique;sci_demarche_concevoir_experience;Concevoir une expérience en contrôlant les variables;1;15
+vivant;Le vivant et les besoins des êtres vivants;sci_vivant_adaptation;Étudier la reproduction, la classification et l’adaptation;6;8
+vivant;Le vivant et les besoins des êtres vivants;sci_vivant_classer_organigramme;Classer des êtres vivants à l’aide d’un organigramme;1;8
+vivant;Le vivant et les besoins des êtres vivants;sci_vivant_classification;Classer des êtres vivants selon plusieurs critères scientifiques;2;8
+vivant;Le vivant et les besoins des êtres vivants;sci_vivant_cycle_vie_metamorphose;Décrire un cycle de vie avec métamorphose complète;1;8
+vivant;Le vivant et les besoins des êtres vivants;sci_vivant_ecosystemes;Expliquer les relations dans les écosystèmes;10;8
+vivant;Le vivant et les besoins des êtres vivants;sci_vivant_experimenter;Analyser une expérience sur la reproduction des plantes;1;8
+vivant;Le vivant et les besoins des êtres vivants;sci_vivant_organismes;Décrire les êtres vivants et leurs fonctions;9;8
+matiere;Matière, mélanges et transformations;sci_matiere_etats;Décrire les états et les changements d’état;8;10
+matiere;Matière, mélanges et transformations;sci_matiere_interpreter_mesures;Interpréter un tableau de mesures et un palier de température;1;10
+matiere;Matière, mélanges et transformations;sci_matiere_masse_volume;Utiliser des mesures de masse et de volume pour comparer des matériaux;1;10
+matiere;Matière, mélanges et transformations;sci_matiere_melanges;Caractériser et séparer les mélanges;12;10
+matiere;Matière, mélanges et transformations;sci_matiere_separer;Choisir et interpréter des techniques de séparation des mélanges;1;10
+matiere;Matière, mélanges et transformations;sci_matiere_transformations;Identifier les transformations et les propriétés des matériaux;4;10
+energie;Énergie, chaleur et électricité;sci_dem_experimenter;Concevoir et analyser une expérience équitable;1;13
+energie;Énergie, chaleur et électricité;sci_energie_chaleur;Expliquer les transferts thermiques et l’isolation;4;13
+energie;Énergie, chaleur et électricité;sci_energie_chaleur;Identifier le rôle d’un isolant thermique;1;13
+energie;Énergie, chaleur et électricité;sci_energie_circuit_diagnostiquer;Analyser et corriger un circuit électrique simple;1;13
+energie;Énergie, chaleur et électricité;sci_energie_electricite;Comprendre l’électricité et les formes d’énergie;15;13
+energie;Énergie, chaleur et électricité;sci_energie_force_vecteur_echelle;Représenter une force par un vecteur à l’échelle;1;13
+energie;Énergie, chaleur et électricité;sci_energie_forces;Reconnaître les effets perceptibles d’une force;1;13
+energie;Énergie, chaleur et électricité;sci_energie_forces;Étudier les forces, le mouvement et la pression;5;13
+energie;Énergie, chaleur et électricité;sci_energie_lumiere;Distinguer source lumineuse et corps éclairé;2;13
+energie;Énergie, chaleur et électricité;sci_energie_lumiere_ombres;Interpréter la formation et la variation d’une ombre;1;13
+energie;Énergie, chaleur et électricité;sci_energie_son;Expliquer la production et la propagation d’un son;2;13
+energie;Énergie, chaleur et électricité;sci_energie_tableau_transformations;Analyser les transformations et transferts d’énergie;1;13
+corps;Corps humain et santé;sci_corps_digestif;Expliquer la digestion, l’absorption et la nutrition;8;6
+corps;Corps humain et santé;sci_corps_expliquer_echanges_gazeux;Interpréter les échanges gazeux et leur lien avec l’effort;1;6
+corps;Corps humain et santé;sci_corps_reproduction;Distinguer fécondation et transfert embryonnaire;1;6
+corps;Corps humain et santé;sci_corps_reproduction;Expliquer les bases de la reproduction humaine;1;6
+corps;Corps humain et santé;sci_corps_reproduction;Identifier les cellules et organes reproducteurs;1;6
+corps;Corps humain et santé;sci_corps_respiration;Expliquer la respiration et la circulation sanguine;8;6
+corps;Corps humain et santé;sci_corps_sante;Relier les systèmes du corps et les comportements de santé;7;6
+air-eau-sol;L’air, l’eau et le sol;sci_air-eau-sol;Air, eau et sol;12;7
+air-eau-sol;L’air, l’eau et le sol;sci_air_meteo_evaporation;Interpréter un bulletin météorologique et relier les conditions à l’évaporation;1;7
+air-eau-sol;L’air, l’eau et le sol;sci_air_sol_roches_classer;Décrire un profil de sol et classer des roches selon des caractères observables;1;7
+air-eau-sol;L’air, l’eau et le sol;sci_dem_valider;Valider les résultats d’une recherche et confronter des indices;1;7
+air-eau-sol;L’air, l’eau et le sol;sci_sol_interpreter_infiltration;Interpréter des données sur l’infiltration et l’érosion;1;7
+environnement;Les êtres humains et l’environnement;sci_environnement;Environnement et durabilité;16;13
+environnement;Les êtres humains et l’environnement;sci_environnement_interpreter_biodiversite;Comparer des données de biodiversité et proposer une mesure de protection;1;13
+histoire;Histoire de la vie et des sciences;sci_histoire;Histoire de la vie et des sciences;21;12
