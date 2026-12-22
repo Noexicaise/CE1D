@@ -1,6 +1,6 @@
 # Cap CE1D 2027
 
-Version actuelle : **17.66.0** (22/12/2026)
+Version actuelle : **17.64.0** (22/12/2026)
 
 ## Évolutions de la version 17.64.0
 - Sciences : nouveaux exercices de classement et de schématisation, avec lecture de circuits, cycle de l’eau, système digestif et cycle de vie.
@@ -747,4 +747,20 @@ Le mode démo démarre avec un profil fictif temporaire et un stockage mémoire 
 Audit structurel reproductible de 44 barèmes : cohérence des totaux et du nombre de critères vérifiée. Les résultats détaillés sont dans `Audit/RESULTATS_AUDIT_BAREMES_MATHS_V17.62.90.csv` et les limites dans `Audit/AUDIT_BAREMES_MATHEMATIQUES_V17.62.90.md`. La revue pédagogique humaine reste nécessaire ; aucun barème ni exercice n’a été modifié.
 
 ### Simulation orale néerlandaise (V17.66.0)
-Une simulation complète est accessible depuis les chapitres « Spreken » et « Interactie ». Elle reprend 14 mises en situation déjà présentes dans la banque « Interactie », une première prise de parole, un dialogue guidé et une autoévaluation sur 30 points. Les relances sont des supports d’entraînement et non des questions officielles. La page ne capture ni ne note automatiquement la voix.
+Une simulation complète est accessible depuis les chapitres « Spreken » et « Interactie ». Elle propose huit situations inspirées des fiches officielles 2026, une première prise de parole, des questions d’interaction en néerlandais et une autoévaluation sur 30 points. Les relances sont des supports d’entraînement et non un script officiel.
+
+
+### Simulation orale néerlandaise (V17.67.0)
+La phase d’interaction propose désormais un entraînement guidé, question par question. Après sa réponse orale, l’élève choisit s’il a répondu brièvement, de façon développée ou s’il a demandé de répéter ; le partenaire fournit une réaction adaptée et une relance. Cette sélection est une auto-déclaration et non une reconnaissance ou une analyse de la parole.
+
+
+### Dialogue bilatéral néerlandais (V17.68.0)
+Pour chacune des huit situations, l’élève dispose de deux questions possibles à poser au partenaire et peut révéler une réponse modèle après avoir parlé. Ces réponses sont des exemples d’entraînement, pas un dialogue officiel ni une génération automatique.
+
+
+### Réponses modèles à trois niveaux – expression orale néerlandaise (V17.69.0)
+
+Les 16 questions que l’élève peut poser dans les huit situations disposent de trois réponses modèles progressives (courte, correcte, développée), chacune accompagnée de sa traduction française. Les réponses restent masquées jusqu’à leur demande. Les traductions servent à comprendre le sens et ne constituent pas un texte à mémoriser.
+
+### Mode examen blanc oral néerlandais (V17.70.0)
+Le module de simulation orale propose désormais un mode examen blanc : situation tirée au sort, préparation chronométrée (2 min), présentation (3 min), interaction (5 min), puis autoévaluation sur 30 points. Ces durées sont des paramètres d’entraînement et ne sont pas annoncées comme des durées officielles. Les aides et réponses modèles sont masquées pendant ce mode.

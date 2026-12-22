@@ -1,15 +1,36 @@
-## 17.66.0 — Simulation complète de l’oral néerlandais
-- Ajout d’une simulation interactive des mises en situation orales déjà présentes dans le parcours néerlandais.
-- Parcours en trois étapes : EOSI, EOEI et autoévaluation guidée sur 30 points.
-- Relances de dialogue identifiées comme aides d’entraînement, non comme questions officielles.
-- Accès direct depuis les chapitres « Spreken » et « Interactie ».
-- Précision pédagogique : aucune analyse automatique de la voix ou de la prononciation.
+## V17.70.0 – Mode examen blanc oral néerlandais
+- Ajout d’un mode examen blanc avec tirage aléatoire parmi les huit situations de la simulation.
+- Préparation chronométrée de 2 minutes, présentation de 3 minutes et interaction de 5 minutes (durées d’entraînement, explicitement non présentées comme durées officielles).
+- En mode examen, notes personnelles, relances guidées et réponses modèles masquées ; autoévaluation finale conservée sur 30 points.
+- Le mode entraînement guidé reste disponible sans modification de son parcours.
+- Version, pied de page et cache du Service Worker alignés sur V17.70.0.
+
+## V17.69.0 – Réponses modèles à trois niveaux en néerlandais
+
+- Dans les 8 situations d’expression orale, les 16 questions que l’élève peut poser disposent désormais de trois réponses possibles du partenaire : courte, correcte et développée.
+- Chaque réponse est accompagnée d’une traduction française pour soutenir la compréhension sans encourager la récitation.
+- Les réponses modèles sont révélées à la demande, après que l’élève a prononcé sa question.
+- Les 8 situations, les relances et la grille d’autoévaluation /30 sont conservées.
+- Version, pied de page, manifeste audio et cache du Service Worker alignés sur V17.69.0.
+
+## V17.68.0 – Questions posées par l’élève et réponses du partenaire
+- Ajout, pour chacune des huit situations de simulation orale, de deux questions que l’élève peut poser à son interlocuteur.
+- Ajout de réponses possibles du partenaire, révélées seulement après que l’élève a prononcé sa question ; les réponses sont des exemples d’entraînement, pas des réponses officielles.
+- Conservation de la phase de réponses aux six relances et de la grille d’autoévaluation sur 30 points.
+- Version, pied de page, manifeste audio et cache du Service Worker alignés sur V17.68.0.
+
+## V17.67.0 – Dialogue adaptatif pour l’expression orale néerlandaise
+- Ajout d’un parcours question par question dans la simulation orale.
+- Réactions du partenaire différenciées selon que l’élève a répondu brièvement, développé sa réponse ou demandé une répétition.
+- Ajout d’une relance encourageant l’élève à préciser sa réponse et d’un guidage de progression sur les six questions.
+- Le mécanisme repose sur l’auto-déclaration de l’élève : aucune analyse automatique de la voix n’est revendiquée.
+- Version, pied de page, manifeste audio et cache du Service Worker alignés sur V17.67.0.
 
 ## V17.66.0 – Simulation complète d’expression orale néerlandaise
-- Ajout d’une page de simulation en trois étapes, reprenant 14 jeux de rôle déjà présents dans la banque « Interactie ».
-- Ajout de relances génériques en néerlandais, identifiées comme aides d’entraînement et non comme questions officielles.
-- Ajout d’une autoévaluation sur 30 points : EOSI (6), EOEI (10), ressources lexicales (5), grammaticales (5), prosodiques (3) et stratégiques (1).
-- Accès depuis les chapitres « Spreken » et « Interactie » ; aucune composition d’examen blanc n’est modifiée. La voix n’est ni enregistrée ni évaluée par l’application.
+- Ajout d’une page de simulation en trois étapes, construite autour des huit situations d’expression orale du dossier CE1D 2026.
+- Ajout de relances d’entraînement en néerlandais, de la tâche sans interaction et de l’échange interactif.
+- Ajout d’une autoévaluation sur 30 points reprenant les critères EOSI (6), EOEI (10) et ressources mobilisées (14) de la grille de référence.
+- Ajout d’un accès depuis les chapitres « Spreken » et « Interactie » ; aucune composition d’examen blanc n’est modifiée.
 
 ## V17.65.0 – Atelier circuits et grilles d’expression orale néerlandaise
 
