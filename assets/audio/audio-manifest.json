@@ -1,5 +1,5 @@
 {
-  "version": "17.63.2",
+  "version": "17.66.0",
   "description": "Manifeste central des ressources audio pédagogiques CE1D",
   "defaultPlayback": {
     "format": "mp3",
@@ -188,6 +188,102 @@
       "transcriptSource": "exercise-data",
       "transcriptAfter": 2
     },
+    "fr-ecoute-q046": {
+      "language": "fr",
+      "file": "assets/audio/fr-listening-07.mp3",
+      "transcriptSource": "exercise-data",
+      "transcriptAfter": 2
+    },
+    "fr-ecoute-q047": {
+      "language": "fr",
+      "file": "assets/audio/fr-listening-07.mp3",
+      "transcriptSource": "exercise-data",
+      "transcriptAfter": 2
+    },
+    "fr-ecoute-q048": {
+      "language": "fr",
+      "file": "assets/audio/fr-listening-06.mp3",
+      "transcriptSource": "exercise-data",
+      "transcriptAfter": 2
+    },
+    "fr-ecoute-q049": {
+      "language": "fr",
+      "file": "assets/audio/fr-listening-06.mp3",
+      "transcriptSource": "exercise-data",
+      "transcriptAfter": 2
+    },
+    "fr-ecoute-q050": {
+      "language": "fr",
+      "file": "assets/audio/fr-listening-07.mp3",
+      "transcriptSource": "exercise-data",
+      "transcriptAfter": 2
+    },
+    "fr-ecoute-q051": {
+      "language": "fr",
+      "file": "assets/audio/fr-listening-07.mp3",
+      "transcriptSource": "exercise-data",
+      "transcriptAfter": 2
+    },
+    "fr-ecoute-q076": {
+      "language": "fr",
+      "file": "assets/audio/fr-listening-12.mp3",
+      "transcriptSource": "exercise-data",
+      "transcriptAfter": 2
+    },
+    "fr-ecoute-q077": {
+      "language": "fr",
+      "file": "assets/audio/fr-listening-12.mp3",
+      "transcriptSource": "exercise-data",
+      "transcriptAfter": 2
+    },
+    "fr-ecoute-q078": {
+      "language": "fr",
+      "file": "assets/audio/fr-listening-12.mp3",
+      "transcriptSource": "exercise-data",
+      "transcriptAfter": 2
+    },
+    "fr-ecoute-q079": {
+      "language": "fr",
+      "file": "assets/audio/fr-listening-12.mp3",
+      "transcriptSource": "exercise-data",
+      "transcriptAfter": 2
+    },
+    "fr-ecoute-q080": {
+      "language": "fr",
+      "file": "assets/audio/fr-listening-12.mp3",
+      "transcriptSource": "exercise-data",
+      "transcriptAfter": 2
+    },
+    "fr-ecoute-q081": {
+      "language": "fr",
+      "file": "assets/audio/fr-listening-12.mp3",
+      "transcriptSource": "exercise-data",
+      "transcriptAfter": 2
+    },
+    "fr-listening-09": {
+      "language": "fr-BE",
+      "file": "assets/audio/fr-listening-09.mp3",
+      "transcriptSource": "exercise-data",
+      "transcriptAfter": 2
+    },
+    "fr-listening-10": {
+      "language": "fr-BE",
+      "file": "assets/audio/fr-listening-10.mp3",
+      "transcriptSource": "exercise-data",
+      "transcriptAfter": 2
+    },
+    "fr-listening-11": {
+      "language": "fr-BE",
+      "file": "assets/audio/fr-listening-11.mp3",
+      "transcriptSource": "exercise-data",
+      "transcriptAfter": 2
+    },
+    "fr-listening-12": {
+      "language": "fr-BE",
+      "file": "assets/audio/fr-listening-12.mp3",
+      "transcriptSource": "exercise-data",
+      "transcriptAfter": 2
+    },
     "fr36-ecoute-synthese-01": {
       "language": "fr",
       "file": "assets/audio/fr-listening-05.mp3",
@@ -273,42 +369,6 @@
       "transcriptAfter": 2
     },
     "fr41-ecoute-dialogue-01-q07": {
-      "language": "fr",
-      "file": "assets/audio/fr-listening-07.mp3",
-      "transcriptSource": "exercise-data",
-      "transcriptAfter": 2
-    },
-    "fr-ecoute-q046": {
-      "language": "fr",
-      "file": "assets/audio/fr-listening-07.mp3",
-      "transcriptSource": "exercise-data",
-      "transcriptAfter": 2
-    },
-    "fr-ecoute-q047": {
-      "language": "fr",
-      "file": "assets/audio/fr-listening-07.mp3",
-      "transcriptSource": "exercise-data",
-      "transcriptAfter": 2
-    },
-    "fr-ecoute-q048": {
-      "language": "fr",
-      "file": "assets/audio/fr-listening-06.mp3",
-      "transcriptSource": "exercise-data",
-      "transcriptAfter": 2
-    },
-    "fr-ecoute-q049": {
-      "language": "fr",
-      "file": "assets/audio/fr-listening-06.mp3",
-      "transcriptSource": "exercise-data",
-      "transcriptAfter": 2
-    },
-    "fr-ecoute-q050": {
-      "language": "fr",
-      "file": "assets/audio/fr-listening-07.mp3",
-      "transcriptSource": "exercise-data",
-      "transcriptAfter": 2
-    },
-    "fr-ecoute-q051": {
       "language": "fr",
       "file": "assets/audio/fr-listening-07.mp3",
       "transcriptSource": "exercise-data",
@@ -625,30 +685,7 @@
       "file": "assets/audio/nl-listening-62.mp3",
       "transcriptSource": "exercise-data",
       "transcriptAfter": 2
-    },
-    "fr-listening-09": {
-      "language": "fr-BE",
-      "file": "assets/audio/fr-listening-09.mp3",
-      "transcriptSource": "exercise-data",
-      "transcriptAfter": 2
-    },
-    "fr-listening-10": {
-      "language": "fr-BE",
-      "file": "assets/audio/fr-listening-10.mp3",
-      "transcriptSource": "exercise-data",
-      "transcriptAfter": 2
-    },
-    "fr-listening-11": {
-      "language": "fr-BE",
-      "file": "assets/audio/fr-listening-11.mp3",
-      "transcriptSource": "exercise-data",
-      "transcriptAfter": 2
-    },
-    "fr-listening-12": {
-      "language": "fr-BE",
-      "file": "assets/audio/fr-listening-12.mp3",
-      "transcriptSource": "exercise-data",
-      "transcriptAfter": 2
     }
-  }
+  },
+  "appVersion": "17.66.0"
 }

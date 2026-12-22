@@ -1,4 +1,55 @@
-## V17.63.12 – Revue Grandeurs et Probabilités
+## 17.66.0 — Simulation complète de l’oral néerlandais
+- Ajout d’une simulation interactive des mises en situation orales déjà présentes dans le parcours néerlandais.
+- Parcours en trois étapes : EOSI, EOEI et autoévaluation guidée sur 30 points.
+- Relances de dialogue identifiées comme aides d’entraînement, non comme questions officielles.
+- Accès direct depuis les chapitres « Spreken » et « Interactie ».
+- Précision pédagogique : aucune analyse automatique de la voix ou de la prononciation.
+
+## V17.66.0 – Simulation complète d’expression orale néerlandaise
+- Ajout d’une page de simulation en trois étapes, reprenant 14 jeux de rôle déjà présents dans la banque « Interactie ».
+- Ajout de relances génériques en néerlandais, identifiées comme aides d’entraînement et non comme questions officielles.
+- Ajout d’une autoévaluation sur 30 points : EOSI (6), EOEI (10), ressources lexicales (5), grammaticales (5), prosodiques (3) et stratégiques (1).
+- Accès depuis les chapitres « Spreken » et « Interactie » ; aucune composition d’examen blanc n’est modifiée. La voix n’est ni enregistrée ni évaluée par l’application.
+
+## V17.65.0 – Atelier circuits et grilles d’expression orale néerlandaise
+
+- Sciences : ajout d’un défi interactif de placement des symboles conventionnels pile, interrupteur et lampe dans un circuit en série, accessible depuis l’atelier de construction de représentations scientifiques.
+- Néerlandais : harmonisation des 21 exercices de production orale sans interaction avec les critères EOSI de la grille CE1D 2026, sur 6 points.
+- Néerlandais : harmonisation des 14 jeux de rôle avec la grille d’expression orale CE1D 2026 sur 30 points (EOSI 6, EOEI 10, ressources 14).
+- Néerlandais : affichage de la note pédagogique et de la référence officielle sous les grilles d’autoévaluation.
+- Service Worker : cache renouvelé pour diffuser les nouvelles activités et grilles.
+
+## V17.64.0 – Renforcement des Sciences et du Néerlandais
+
+- Sciences : ajout de huit exercices ciblés sur le classement scientifique, la mise en ordre d’une investigation et la lecture/légendage de schémas (circuit électrique, cycle de l’eau, système digestif et cycle de vie).
+- Sciences : les nouveaux classements demandent d’annoncer un critère, de répartir les éléments et de justifier les choix à partir d’observations.
+- Néerlandais : refonte des 21 grilles de production écrite du chapitre « Schrijven – messages et textes courts » selon la structure de la grille CE1D 2026 sur 20 points.
+- Néerlandais : intégration des deux indicateurs incontournables (55 mots minimum et respect du sujet) et plafonnement automatique de l’autoévaluation à 8/20 si l’un d’eux n’est pas rencontré.
+- Service Worker : renouvellement de la clé de cache pour diffuser les nouvelles données et grilles.
+
+## V17.63.15 – Correction du manifeste audio Français
+
+- Déclaration des six exercices `fr-ecoute-q076` à `fr-ecoute-q081` dans le manifeste audio central.
+- Association de ces exercices au fichier existant `assets/audio/fr-listening-12.mp3`.
+- Le lecteur audio commun peut désormais charger le MP3 et afficher les commandes de lecture dans ces exercices.
+- Aucun fichier audio, contenu pédagogique, corrigé, barème ou progression élève n’a été modifié.
+- Cache du service worker renouvelé pour forcer le chargement du manifeste corrigé.
+
+## V17.63.14 – Renforcement des formats expérimentaux en Sciences
+
+- Ajout de trois tâches documentaires originales : clé de détermination, diagnostic d’un circuit à partir de mesures et comparaison de cycles de vie.
+- Barèmes détaillés de 5 points chacun, corrigés, indices et remédiations.
+- Exercices marqués `practice-only` : ils enrichissent l’entraînement sans modifier les examens blancs.
+- Rapport : `Audit/RENFORCEMENT_FORMATS_EXPERIMENTAUX_SCIENCES_V17.63.14.md`.
+
+## V17.63.13 – Complément pédagogique Probabilités
+
+- Ajout de trois exercices originaux de réponse construite : tirage sans remise, événement contraire et comparaison fréquence/probabilité théorique.
+- Barèmes détaillés : 4, 3 et 4 points ; corrigés, indices et remédiations intégrés.
+- Les trois exercices sont `practice-only` : aucun impact sur les examens blancs ni sur les quotas du générateur.
+- Rapport : `Audit/COMPLEMENT_PEDAGOGIQUE_PROBABILITES_V17.63.13.md`.
+
+## V17.63.13 – Complément pédagogique Probabilités
 
 - Audit statique des deux chapitres : 53 questions / 120 points en Grandeurs ; 26 questions / 37 points en Probabilités.
 - Analyse des formats, compétences, rattachements de domaine, politiques calculatrice et provenances.

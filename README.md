@@ -1,6 +1,19 @@
-## Version 17.63.12
+# Cap CE1D 2027
 
-Revue statique de la couverture des chapitres Grandeurs et Probabilités : 53 questions / 120 points en Grandeurs et 26 questions / 37 points en Probabilités. Analyse des formats, compétences, domaines, politiques calculatrice et provenances déclarées. Aucun contenu actif ni quota modifié. Rapport : `Audit/REVUE_COUVERTURE_GRANDEURS_PROBABILITES_V17.63.12.md`.
+Version actuelle : **17.66.0** (22/12/2026)
+
+## Évolutions de la version 17.64.0
+- Sciences : nouveaux exercices de classement et de schématisation, avec lecture de circuits, cycle de l’eau, système digestif et cycle de vie.
+- Sciences : ajout d’activités de classification des mélanges, des sources d’énergie et des animaux, avec justification fondée sur des critères observables.
+- Néerlandais : grilles de production écrite alignées sur la structure de l’épreuve CE1D 2026 (20 points), avec indicateurs incontournables et plafonnement à 8/20 selon la grille alternative.
+
+## Version 17.63.15
+
+Correction du manifeste audio central : ajout des références `fr-ecoute-q076` à `fr-ecoute-q081` vers le fichier existant `assets/audio/fr-listening-12.mp3`. Renouvellement du cache du service worker afin que le navigateur récupère le manifeste corrigé.
+
+## Version 17.63.13
+
+Ajout de trois exercices originaux de probabilités (tirage sans remise, événement contraire, fréquence observée et probabilité théorique), avec corrigés et barèmes détaillés. Tous sont réservés à l’entraînement (`practice-only`) et n’entrent pas dans les examens blancs. Rapport : `Audit/COMPLEMENT_PEDAGOGIQUE_PROBABILITES_V17.63.14.md`.
 
 ## Version 17.63.11
 
@@ -732,3 +745,6 @@ Le mode démo démarre avec un profil fictif temporaire et un stockage mémoire 
 ## Mise à jour V17.62.90 — Audit des barèmes mathématiques
 
 Audit structurel reproductible de 44 barèmes : cohérence des totaux et du nombre de critères vérifiée. Les résultats détaillés sont dans `Audit/RESULTATS_AUDIT_BAREMES_MATHS_V17.62.90.csv` et les limites dans `Audit/AUDIT_BAREMES_MATHEMATIQUES_V17.62.90.md`. La revue pédagogique humaine reste nécessaire ; aucun barème ni exercice n’a été modifié.
+
+### Simulation orale néerlandaise (V17.66.0)
+Une simulation complète est accessible depuis les chapitres « Spreken » et « Interactie ». Elle reprend 14 mises en situation déjà présentes dans la banque « Interactie », une première prise de parole, un dialogue guidé et une autoévaluation sur 30 points. Les relances sont des supports d’entraînement et non des questions officielles. La page ne capture ni ne note automatiquement la voix.
