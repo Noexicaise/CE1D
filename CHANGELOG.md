@@ -1,3 +1,9 @@
+## V17.75.0 – Extension des supports officiels néerlandais 2023–2024
+
+- Ajout de 87 pages officielles : documents de lecture 2023/2024 et fiches élèves des séries orales 2023/2024.
+- Images extraites directement des livrets PDF fournis, sans recréation du contenu.
+- Bibliothèque visuelle et cache hors ligne étendus.
+
 ## V17.74.0 – Bibliothèque de supports visuels officiels français et néerlandais
 
 - Ajout d’une bibliothèque filtrable de 59 pages originales contenant des supports visuels issus des questionnaires officiels fournis : français 2022–2026 et néerlandais 2025–2026.

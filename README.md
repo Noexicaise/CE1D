@@ -1,3 +1,9 @@
+## V17.75.0 – Extension des supports officiels néerlandais 2023–2024
+
+- Ajout de 87 pages officielles : documents de lecture 2023/2024 et fiches élèves des séries orales 2023/2024.
+- Images extraites directement des livrets PDF fournis, sans recréation du contenu.
+- Bibliothèque visuelle et cache hors ligne étendus.
+
 ## V17.74.0 – Bibliothèque de supports visuels officiels français et néerlandais
 
 - Ajout d’une bibliothèque filtrable de 59 pages originales contenant des supports visuels issus des questionnaires officiels fournis : français 2022–2026 et néerlandais 2025–2026.
@@ -30,7 +36,7 @@
 - Vérification de l’existence de toutes les références `assets/official/` utilisées dans les questions de l’application.
 - Les images restent chargées à la demande et sont mises en cache par le Service Worker lors de leur consultation ; aucun remplacement par une illustration générée n’a été effectué.
 
-Version actuelle : **17.74.0** (23/12/2026)
+Version actuelle : **17.75.0** (23/12/2026)
 
 ## Évolutions de la version 17.64.0
 - Sciences : nouveaux exercices de classement et de schématisation, avec lecture de circuits, cycle de l’eau, système digestif et cycle de vie.
