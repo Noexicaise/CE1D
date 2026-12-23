@@ -1,13 +1,20 @@
+## V17.72.0 – Réparation d’image corrompue et robustesse visuelle
+
+- Restauration de `assets/official/2024/31.png` depuis la page 31 du questionnaire officiel de Sciences 2024 (fichier précédent vide).
+- Ajout d’un contrôle d’intégrité des images et d’un script d’audit réutilisable.
+- Ajout d’un remplacement accessible lorsqu’une image échoue au chargement, y compris dans les questions injectées dynamiquement.
+- Cache Service Worker renouvelé.
+
 # Cap CE1D 2027
 
-## V17.71.0 – Restauration des images officielles
+## V17.72.0 – Réparation d’image corrompue et robustesse visuelle
 
 - Restauration de 155 pages officielles manquantes référencées dans les questions de Sciences CE1D 2022 à 2026.
 - Les images sont rendues directement depuis les questionnaires PDF fournis, en conservant les schémas, tableaux, graphiques et consignes d’origine.
 - Vérification de l’existence de toutes les références `assets/official/` utilisées dans les questions de l’application.
 - Les images restent chargées à la demande et sont mises en cache par le Service Worker lors de leur consultation ; aucun remplacement par une illustration générée n’a été effectué.
 
-Version actuelle : **17.71.0** (22/12/2026)
+Version actuelle : **17.72.0** (22/12/2026)
 
 ## Évolutions de la version 17.64.0
 - Sciences : nouveaux exercices de classement et de schématisation, avec lecture de circuits, cycle de l’eau, système digestif et cycle de vie.

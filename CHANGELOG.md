@@ -1,3 +1,10 @@
+## V17.72.0 – Réparation d’image corrompue et robustesse visuelle
+
+- Restauration de la page 31 du questionnaire officiel de Sciences 2024 (`assets/official/2024/31.png`) à partir du PDF fourni.
+- Détection des images vides ou illisibles dans l’audit des ressources.
+- Fallback accessible pour les images qui échouent au chargement dans l’application.
+- Mise à jour du cache Service Worker.
+
 ## V17.71.0 – Restauration des images officielles
 - Restauration de 155 pages de questionnaires officiels CE1D Sciences 2022–2026 manquantes dans `assets/official/`.
 - Pages extraites des PDF officiels fournis, avec correspondance entre le numéro de page affiché dans l’application et la page PDF correspondante.
