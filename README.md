@@ -1,3 +1,12 @@
+## V17.74.0 – Bibliothèque de supports visuels officiels français et néerlandais
+
+- Ajout d’une bibliothèque filtrable de 59 pages originales contenant des supports visuels issus des questionnaires officiels fournis : français 2022–2026 et néerlandais 2025–2026.
+- Couverture : 23 pages françaises et 36 pages néerlandaises, dont les fiches d’expression orale 2025.
+- Les pages sont rendues directement depuis les PDF originaux en WebP haute qualité ; aucun contenu, schéma ou visuel officiel n’a été redessiné.
+- Ajout d’un accès depuis les parcours Français et Néerlandais. Les images sont chargées à la demande et mises en cache après consultation.
+- Mise à jour du Service Worker, du manifeste audio et de la version.
+- Limite explicitée dans l’interface : les pages officielles sont proposées comme ressources documentaires et ne sont pas artificiellement associées à des exercices originaux de la banque.
+
 ## V17.73.0 – Restauration de deux supports visuels officiels en mathématiques
 
 - Restauration du schéma officiel des trois barrettes de la question 11 du CE1D Mathématiques 2022 (livret 1, page 10).
@@ -21,7 +30,7 @@
 - Vérification de l’existence de toutes les références `assets/official/` utilisées dans les questions de l’application.
 - Les images restent chargées à la demande et sont mises en cache par le Service Worker lors de leur consultation ; aucun remplacement par une illustration générée n’a été effectué.
 
-Version actuelle : **17.73.0** (22/12/2026)
+Version actuelle : **17.74.0** (23/12/2026)
 
 ## Évolutions de la version 17.64.0
 - Sciences : nouveaux exercices de classement et de schématisation, avec lecture de circuits, cycle de l’eau, système digestif et cycle de vie.

@@ -1,0 +1,595 @@
+{
+  "source": "Questionnaires CE1D officiels fournis par l’utilisateur",
+  "items": [
+    {
+      "subject": "fr",
+      "year": 2022,
+      "group": "lecture",
+      "label": "L’imprimante 3D Inventée à la fin des années 1980, l’imprimante 3D connait aujourd’hui de",
+      "page": 27,
+      "src": "assets/official/language-supports/fr/2022_lecture_p27.webp",
+      "source": "2022_CE1D_FR_quest_port.pdf",
+      "bytes": 73602
+    },
+    {
+      "subject": "fr",
+      "year": 2022,
+      "group": "lecture",
+      "label": "En 1948, George Orwell écrit un roman d’anticipation intitulé 1984 dans lequel il imagine",
+      "page": 33,
+      "src": "assets/official/language-supports/fr/2022_lecture_p33.webp",
+      "source": "2022_CE1D_FR_quest_port.pdf",
+      "bytes": 63270
+    },
+    {
+      "subject": "fr",
+      "year": 2022,
+      "group": "lecture",
+      "label": "Ce que ton smartphone sait à propos de toi Que ce soit ton ordinateur, ta tablette ou ton",
+      "page": 34,
+      "src": "assets/official/language-supports/fr/2022_lecture_p34.webp",
+      "source": "2022_CE1D_FR_quest_port.pdf",
+      "bytes": 71782
+    },
+    {
+      "subject": "fr",
+      "year": 2023,
+      "group": "lecture",
+      "label": "Document de lecture · page PDF 18",
+      "page": 18,
+      "src": "assets/official/language-supports/fr/2023_lecture_p18.webp",
+      "source": "2023_CE1D_FR_quest_port.pdf",
+      "bytes": 22222
+    },
+    {
+      "subject": "fr",
+      "year": 2024,
+      "group": "lecture",
+      "label": "Live Aid Qu’est-ce que le Live Aid ? Le Live Aid est un double concert donné conjointement",
+      "page": 29,
+      "src": "assets/official/language-supports/fr/2024_lecture_p29.webp",
+      "source": "2024_CE1D_FR_quest_port.pdf",
+      "bytes": 117110
+    },
+    {
+      "subject": "fr",
+      "year": 2024,
+      "group": "lecture",
+      "label": "Artur Bordalo, plus connu sous le nom de Bordalo II ou Bordalo Segundo, est né à Lisbonne",
+      "page": 30,
+      "src": "assets/official/language-supports/fr/2024_lecture_p30.webp",
+      "source": "2024_CE1D_FR_quest_port.pdf",
+      "bytes": 112410
+    },
+    {
+      "subject": "fr",
+      "year": 2024,
+      "group": "lecture",
+      "label": "Ils et elles s’engagent ! Soutenus par un public toujours plus nombreux, des célébrités on",
+      "page": 31,
+      "src": "assets/official/language-supports/fr/2024_lecture_p31.webp",
+      "source": "2024_CE1D_FR_quest_port.pdf",
+      "bytes": 90830
+    },
+    {
+      "subject": "fr",
+      "year": 2024,
+      "group": "lecture",
+      "label": "Document de lecture · page PDF 32",
+      "page": 32,
+      "src": "assets/official/language-supports/fr/2024_lecture_p32.webp",
+      "source": "2024_CE1D_FR_quest_port.pdf",
+      "bytes": 63048
+    },
+    {
+      "subject": "fr",
+      "year": 2025,
+      "group": "lecture",
+      "label": "Document de lecture · page PDF 43",
+      "page": 43,
+      "src": "assets/official/language-supports/fr/2025_lecture_p43.webp",
+      "source": "2025_CE1D_FR_quest_port.pdf",
+      "bytes": 161834
+    },
+    {
+      "subject": "fr",
+      "year": 2025,
+      "group": "lecture",
+      "label": "Document de lecture · page PDF 44",
+      "page": 44,
+      "src": "assets/official/language-supports/fr/2025_lecture_p44.webp",
+      "source": "2025_CE1D_FR_quest_port.pdf",
+      "bytes": 105758
+    },
+    {
+      "subject": "fr",
+      "year": 2025,
+      "group": "lecture",
+      "label": "Document de lecture · page PDF 45",
+      "page": 45,
+      "src": "assets/official/language-supports/fr/2025_lecture_p45.webp",
+      "source": "2025_CE1D_FR_quest_port.pdf",
+      "bytes": 101622
+    },
+    {
+      "subject": "fr",
+      "year": 2025,
+      "group": "lecture",
+      "label": "Document de lecture · page PDF 46",
+      "page": 46,
+      "src": "assets/official/language-supports/fr/2025_lecture_p46.webp",
+      "source": "2025_CE1D_FR_quest_port.pdf",
+      "bytes": 152648
+    },
+    {
+      "subject": "fr",
+      "year": 2025,
+      "group": "lecture",
+      "label": "Document de lecture · page PDF 47",
+      "page": 47,
+      "src": "assets/official/language-supports/fr/2025_lecture_p47.webp",
+      "source": "2025_CE1D_FR_quest_port.pdf",
+      "bytes": 150260
+    },
+    {
+      "subject": "fr",
+      "year": 2025,
+      "group": "lecture",
+      "label": "Document de lecture · page PDF 48",
+      "page": 48,
+      "src": "assets/official/language-supports/fr/2025_lecture_p48.webp",
+      "source": "2025_CE1D_FR_quest_port.pdf",
+      "bytes": 146604
+    },
+    {
+      "subject": "fr",
+      "year": 2025,
+      "group": "lecture",
+      "label": "Document de lecture · page PDF 49",
+      "page": 49,
+      "src": "assets/official/language-supports/fr/2025_lecture_p49.webp",
+      "source": "2025_CE1D_FR_quest_port.pdf",
+      "bytes": 171446
+    },
+    {
+      "subject": "fr",
+      "year": 2025,
+      "group": "lecture",
+      "label": "Document de lecture · page PDF 50",
+      "page": 50,
+      "src": "assets/official/language-supports/fr/2025_lecture_p50.webp",
+      "source": "2025_CE1D_FR_quest_port.pdf",
+      "bytes": 162874
+    },
+    {
+      "subject": "fr",
+      "year": 2026,
+      "group": "lecture",
+      "label": "Le Japon Le Japon est un pays asiatique au large de la Russie et de la Corée, dont la capi",
+      "page": 38,
+      "src": "assets/official/language-supports/fr/2026_lecture_p38.webp",
+      "source": "2026_CE1D_FR_quest_port.pdf",
+      "bytes": 85968
+    },
+    {
+      "subject": "fr",
+      "year": 2026,
+      "group": "lecture",
+      "label": "Le cosplay Qu’est-ce que le cosplay ? Le terme « cosplay » est né de la contraction des mo",
+      "page": 40,
+      "src": "assets/official/language-supports/fr/2026_lecture_p40.webp",
+      "source": "2026_CE1D_FR_quest_port.pdf",
+      "bytes": 76822
+    },
+    {
+      "subject": "fr",
+      "year": 2026,
+      "group": "lecture",
+      "label": "La Grande Vague de Kanagawa Surnommée La Vague, il s’agit incontestablement de l’estampe j",
+      "page": 42,
+      "src": "assets/official/language-supports/fr/2026_lecture_p42.webp",
+      "source": "2026_CE1D_FR_quest_port.pdf",
+      "bytes": 126908
+    },
+    {
+      "subject": "fr",
+      "year": 2026,
+      "group": "lecture",
+      "label": "L’origami et la légende des mille grues Fleurs, animaux, objets… toutes les formes sont po",
+      "page": 44,
+      "src": "assets/official/language-supports/fr/2026_lecture_p44.webp",
+      "source": "2026_CE1D_FR_quest_port.pdf",
+      "bytes": 114310
+    },
+    {
+      "subject": "fr",
+      "year": 2026,
+      "group": "lecture",
+      "label": "Document de lecture · page PDF 45",
+      "page": 45,
+      "src": "assets/official/language-supports/fr/2026_lecture_p45.webp",
+      "source": "2026_CE1D_FR_quest_port.pdf",
+      "bytes": 112794
+    },
+    {
+      "subject": "fr",
+      "year": 2026,
+      "group": "lecture",
+      "label": "Les sushis Délicats et raffinés, les sushis font partie des plats emblématiques du Japon e",
+      "page": 46,
+      "src": "assets/official/language-supports/fr/2026_lecture_p46.webp",
+      "source": "2026_CE1D_FR_quest_port.pdf",
+      "bytes": 110104
+    },
+    {
+      "subject": "fr",
+      "year": 2026,
+      "group": "lecture",
+      "label": "Document de lecture · page PDF 47",
+      "page": 47,
+      "src": "assets/official/language-supports/fr/2026_lecture_p47.webp",
+      "source": "2026_CE1D_FR_quest_port.pdf",
+      "bytes": 138728
+    },
+    {
+      "subject": "nl",
+      "year": 2025,
+      "group": "lecture",
+      "label": "Document de lecture · page PDF 8",
+      "page": 8,
+      "src": "assets/official/language-supports/nl/2025_lecture_p08.webp",
+      "source": "CE1D LANGUES 2025 - AS - NEDERLANDS.pdf",
+      "bytes": 65078
+    },
+    {
+      "subject": "nl",
+      "year": 2025,
+      "group": "lecture",
+      "label": "Document de lecture · page PDF 9",
+      "page": 9,
+      "src": "assets/official/language-supports/nl/2025_lecture_p09.webp",
+      "source": "CE1D LANGUES 2025 - AS - NEDERLANDS.pdf",
+      "bytes": 69300
+    },
+    {
+      "subject": "nl",
+      "year": 2025,
+      "group": "lecture",
+      "label": "Document de lecture · page PDF 10",
+      "page": 10,
+      "src": "assets/official/language-supports/nl/2025_lecture_p10.webp",
+      "source": "CE1D LANGUES 2025 - AS - NEDERLANDS.pdf",
+      "bytes": 74294
+    },
+    {
+      "subject": "nl",
+      "year": 2025,
+      "group": "lecture",
+      "label": "Document de lecture · page PDF 11",
+      "page": 11,
+      "src": "assets/official/language-supports/nl/2025_lecture_p11.webp",
+      "source": "CE1D LANGUES 2025 - AS - NEDERLANDS.pdf",
+      "bytes": 74110
+    },
+    {
+      "subject": "nl",
+      "year": 2025,
+      "group": "lecture",
+      "label": "Document de lecture · page PDF 14",
+      "page": 14,
+      "src": "assets/official/language-supports/nl/2025_lecture_p14.webp",
+      "source": "CE1D LANGUES 2025 - AS - NEDERLANDS.pdf",
+      "bytes": 103292
+    },
+    {
+      "subject": "nl",
+      "year": 2025,
+      "group": "lecture",
+      "label": "Document de lecture · page PDF 20",
+      "page": 20,
+      "src": "assets/official/language-supports/nl/2025_lecture_p20.webp",
+      "source": "CE1D LANGUES 2025 - AS - NEDERLANDS.pdf",
+      "bytes": 70354
+    },
+    {
+      "subject": "nl",
+      "year": 2025,
+      "group": "lecture",
+      "label": "Document de lecture · page PDF 21",
+      "page": 21,
+      "src": "assets/official/language-supports/nl/2025_lecture_p21.webp",
+      "source": "CE1D LANGUES 2025 - AS - NEDERLANDS.pdf",
+      "bytes": 21360
+    },
+    {
+      "subject": "nl",
+      "year": 2025,
+      "group": "lecture",
+      "label": "Document de lecture · page PDF 22",
+      "page": 22,
+      "src": "assets/official/language-supports/nl/2025_lecture_p22.webp",
+      "source": "CE1D LANGUES 2025 - AS - NEDERLANDS.pdf",
+      "bytes": 61028
+    },
+    {
+      "subject": "nl",
+      "year": 2025,
+      "group": "oral",
+      "label": "AU CAMP « AVENTURE SOUS TENTE » CONTEXTE Tu as participé à un camp « aventure sous tente » pendant l",
+      "page": 3,
+      "src": "assets/official/language-supports/nl/2025_oral_p03.webp",
+      "source": "CE1D LANGUES 2025 - DOSSIER EXPRESSION ORALE - Standard.pdf",
+      "bytes": 73286
+    },
+    {
+      "subject": "nl",
+      "year": 2025,
+      "group": "oral",
+      "label": "AU STADE CONTEXTE Samedi soir, tu as assisté à une célèbre compétition sportive",
+      "page": 4,
+      "src": "assets/official/language-supports/nl/2025_oral_p04.webp",
+      "source": "CE1D LANGUES 2025 - DOSSIER EXPRESSION ORALE - Standard.pdf",
+      "bytes": 57930
+    },
+    {
+      "subject": "nl",
+      "year": 2025,
+      "group": "oral",
+      "label": "SOUPER AU CLUB DE SPORT CONTEXTE Demain, ton club de sport organise un souper",
+      "page": 5,
+      "src": "assets/official/language-supports/nl/2025_oral_p05.webp",
+      "source": "CE1D LANGUES 2025 - DOSSIER EXPRESSION ORALE - Standard.pdf",
+      "bytes": 66956
+    },
+    {
+      "subject": "nl",
+      "year": 2025,
+      "group": "oral",
+      "label": "UN SAC OUBLIÉ CONTEXTE Hier, tu es allé(e) au cinéma",
+      "page": 6,
+      "src": "assets/official/language-supports/nl/2025_oral_p06.webp",
+      "source": "CE1D LANGUES 2025 - DOSSIER EXPRESSION ORALE - Standard.pdf",
+      "bytes": 49294
+    },
+    {
+      "subject": "nl",
+      "year": 2025,
+      "group": "oral",
+      "label": "LA SOIRÉE COSTUMÉE CONTEXTE Tu es invité(e) à une soirée costumée",
+      "page": 7,
+      "src": "assets/official/language-supports/nl/2025_oral_p07.webp",
+      "source": "CE1D LANGUES 2025 - DOSSIER EXPRESSION ORALE - Standard.pdf",
+      "bytes": 61756
+    },
+    {
+      "subject": "nl",
+      "year": 2025,
+      "group": "oral",
+      "label": "UN SÉJOUR À L’HÔPITAL CONTEXTE Ce weekend, tu devais aller loger chez ton meilleur ami mais malheure",
+      "page": 8,
+      "src": "assets/official/language-supports/nl/2025_oral_p08.webp",
+      "source": "CE1D LANGUES 2025 - DOSSIER EXPRESSION ORALE - Standard.pdf",
+      "bytes": 63800
+    },
+    {
+      "subject": "nl",
+      "year": 2025,
+      "group": "oral",
+      "label": "AIDER DES ÉLÈVES EN EXCURSION SCOLAIRE CONTEXTE Tu es chargé(e) d’accueillir un groupe d’élèves étra",
+      "page": 9,
+      "src": "assets/official/language-supports/nl/2025_oral_p09.webp",
+      "source": "CE1D LANGUES 2025 - DOSSIER EXPRESSION ORALE - Standard.pdf",
+      "bytes": 75232
+    },
+    {
+      "subject": "nl",
+      "year": 2025,
+      "group": "oral",
+      "label": "ACCUEIL D’UN ÉTUDIANT ÉTRANGER CONTEXTE Le mois prochain, tu vas accueillir chez toi un étudiant étr",
+      "page": 10,
+      "src": "assets/official/language-supports/nl/2025_oral_p10.webp",
+      "source": "CE1D LANGUES 2025 - DOSSIER EXPRESSION ORALE - Standard.pdf",
+      "bytes": 75962
+    },
+    {
+      "subject": "nl",
+      "year": 2025,
+      "group": "oral",
+      "label": "AU SPECTACLE CONTEXTE Le weekend passé, tu as assisté au spectacle de ton artiste préféré(e)",
+      "page": 25,
+      "src": "assets/official/language-supports/nl/2025_oral_p25.webp",
+      "source": "CE1D LANGUES 2025 - DOSSIER EXPRESSION ORALE - Standard.pdf",
+      "bytes": 57930
+    },
+    {
+      "subject": "nl",
+      "year": 2025,
+      "group": "oral",
+      "label": "PHOTOS DE VACANCES CONTEXTE Tu montres à ton amie des photos prises lors de tes dernières vacances",
+      "page": 26,
+      "src": "assets/official/language-supports/nl/2025_oral_p26.webp",
+      "source": "CE1D LANGUES 2025 - DOSSIER EXPRESSION ORALE - Standard.pdf",
+      "bytes": 80782
+    },
+    {
+      "subject": "nl",
+      "year": 2025,
+      "group": "oral",
+      "label": "UN SÉJOUR À LA MER AVEC MON CORRESPONDANT CONTEXTE La semaine prochaine, ton correspondant et toi al",
+      "page": 27,
+      "src": "assets/official/language-supports/nl/2025_oral_p27.webp",
+      "source": "CE1D LANGUES 2025 - DOSSIER EXPRESSION ORALE - Standard.pdf",
+      "bytes": 61142
+    },
+    {
+      "subject": "nl",
+      "year": 2025,
+      "group": "oral",
+      "label": "INSCRIPTION AU CLUB DE SPORT CONTEXTE Tu es nouveau/nouvelle dans le quartier",
+      "page": 28,
+      "src": "assets/official/language-supports/nl/2025_oral_p28.webp",
+      "source": "CE1D LANGUES 2025 - DOSSIER EXPRESSION ORALE - Standard.pdf",
+      "bytes": 48456
+    },
+    {
+      "subject": "nl",
+      "year": 2025,
+      "group": "oral",
+      "label": "UNE FÊTE D’ANNIVERSAIRE CONTEXTE Tu fêtes bientôt ton anniversaire",
+      "page": 29,
+      "src": "assets/official/language-supports/nl/2025_oral_p29.webp",
+      "source": "CE1D LANGUES 2025 - DOSSIER EXPRESSION ORALE - Standard.pdf",
+      "bytes": 61928
+    },
+    {
+      "subject": "nl",
+      "year": 2025,
+      "group": "oral",
+      "label": "EN ROUTE POUR LE MUSÉE CONTEXTE Tu as prévu de visiter un musée avec ton ami",
+      "page": 30,
+      "src": "assets/official/language-supports/nl/2025_oral_p30.webp",
+      "source": "CE1D LANGUES 2025 - DOSSIER EXPRESSION ORALE - Standard.pdf",
+      "bytes": 77118
+    },
+    {
+      "subject": "nl",
+      "year": 2025,
+      "group": "oral",
+      "label": "UN CADEAU POUR MA COUSINE CONTEXTE C’est l’anniversaire de ta cousine",
+      "page": 31,
+      "src": "assets/official/language-supports/nl/2025_oral_p31.webp",
+      "source": "CE1D LANGUES 2025 - DOSSIER EXPRESSION ORALE - Standard.pdf",
+      "bytes": 57442
+    },
+    {
+      "subject": "nl",
+      "year": 2025,
+      "group": "oral",
+      "label": "PROJET DE VACANCES CONTEXTE Vous discutez entre amis de vos prochaines vacances",
+      "page": 32,
+      "src": "assets/official/language-supports/nl/2025_oral_p32.webp",
+      "source": "CE1D LANGUES 2025 - DOSSIER EXPRESSION ORALE - Standard.pdf",
+      "bytes": 67940
+    },
+    {
+      "subject": "nl",
+      "year": 2025,
+      "group": "oral",
+      "label": "UNE JOURNÉE AU ZOO CONTEXTE À l'occasion de la fin de l’année scolaire, ta classe organise une journ",
+      "page": 47,
+      "src": "assets/official/language-supports/nl/2025_oral_p47.webp",
+      "source": "CE1D LANGUES 2025 - DOSSIER EXPRESSION ORALE - Standard.pdf",
+      "bytes": 58970
+    },
+    {
+      "subject": "nl",
+      "year": 2025,
+      "group": "oral",
+      "label": "VACANCES À LA CAMPAGNE CONTEXTE Tu passes une semaine de vacances dans une maison à la campagne",
+      "page": 48,
+      "src": "assets/official/language-supports/nl/2025_oral_p48.webp",
+      "source": "CE1D LANGUES 2025 - DOSSIER EXPRESSION ORALE - Standard.pdf",
+      "bytes": 80800
+    },
+    {
+      "subject": "nl",
+      "year": 2025,
+      "group": "oral",
+      "label": "PRÉPARATION D’UN BUFFET D’ANNIVERSAIRE CONTEXTE Tu organises une fête pour l’anniversaire de ton ami",
+      "page": 49,
+      "src": "assets/official/language-supports/nl/2025_oral_p49.webp",
+      "source": "CE1D LANGUES 2025 - DOSSIER EXPRESSION ORALE - Standard.pdf",
+      "bytes": 72940
+    },
+    {
+      "subject": "nl",
+      "year": 2025,
+      "group": "oral",
+      "label": "UN SUPER STAGE CONTEXTE Tu viens de recevoir une brochure pour un super stage sports-langues",
+      "page": 50,
+      "src": "assets/official/language-supports/nl/2025_oral_p50.webp",
+      "source": "CE1D LANGUES 2025 - DOSSIER EXPRESSION ORALE - Standard.pdf",
+      "bytes": 53802
+    },
+    {
+      "subject": "nl",
+      "year": 2025,
+      "group": "oral",
+      "label": "AU MARCHÉ EN VACANCES CONTEXTE Tu es sur un marché typique de la région dans laquelle tu es en vacan",
+      "page": 51,
+      "src": "assets/official/language-supports/nl/2025_oral_p51.webp",
+      "source": "CE1D LANGUES 2025 - DOSSIER EXPRESSION ORALE - Standard.pdf",
+      "bytes": 61620
+    },
+    {
+      "subject": "nl",
+      "year": 2025,
+      "group": "oral",
+      "label": "UN REPORTAGE PHOTOS CONTEXTE Tu réalises un reportage photos lors d’un voyage scolaire",
+      "page": 52,
+      "src": "assets/official/language-supports/nl/2025_oral_p52.webp",
+      "source": "CE1D LANGUES 2025 - DOSSIER EXPRESSION ORALE - Standard.pdf",
+      "bytes": 76716
+    },
+    {
+      "subject": "nl",
+      "year": 2025,
+      "group": "oral",
+      "label": "DES VACANCES EN CAMPING-CAR CONTEXTE De retour des vacances, tu te rends chez ton meilleur ami pour",
+      "page": 53,
+      "src": "assets/official/language-supports/nl/2025_oral_p53.webp",
+      "source": "CE1D LANGUES 2025 - DOSSIER EXPRESSION ORALE - Standard.pdf",
+      "bytes": 76986
+    },
+    {
+      "subject": "nl",
+      "year": 2025,
+      "group": "oral",
+      "label": "UNE VISITE CHEZ LE MÉDECIN CONTEXTE Tu es allé(e) hier dans un snack avec tes copains",
+      "page": 54,
+      "src": "assets/official/language-supports/nl/2025_oral_p54.webp",
+      "source": "CE1D LANGUES 2025 - DOSSIER EXPRESSION ORALE - Standard.pdf",
+      "bytes": 55370
+    },
+    {
+      "subject": "nl",
+      "year": 2026,
+      "group": "lecture",
+      "label": "Document de lecture · page PDF 7",
+      "page": 7,
+      "src": "assets/official/language-supports/nl/2026_lecture_p07.webp",
+      "source": "2026_CE1D_LM_NL_quest.pdf",
+      "bytes": 28212
+    },
+    {
+      "subject": "nl",
+      "year": 2026,
+      "group": "lecture",
+      "label": "Document de lecture · page PDF 8",
+      "page": 8,
+      "src": "assets/official/language-supports/nl/2026_lecture_p08.webp",
+      "source": "2026_CE1D_LM_NL_quest.pdf",
+      "bytes": 135060
+    },
+    {
+      "subject": "nl",
+      "year": 2026,
+      "group": "lecture",
+      "label": "Document de lecture · page PDF 12",
+      "page": 12,
+      "src": "assets/official/language-supports/nl/2026_lecture_p12.webp",
+      "source": "2026_CE1D_LM_NL_quest.pdf",
+      "bytes": 150264
+    },
+    {
+      "subject": "nl",
+      "year": 2026,
+      "group": "lecture",
+      "label": "Document de lecture · page PDF 13",
+      "page": 13,
+      "src": "assets/official/language-supports/nl/2026_lecture_p13.webp",
+      "source": "2026_CE1D_LM_NL_quest.pdf",
+      "bytes": 18378
+    }
+  ]
+}
