@@ -1,9 +1,16 @@
-## V17.83.0 – Rétablissement des lecteurs audio de compréhension
-- Le lecteur français s’affiche dès qu’un exercice d’écoute possède un fichier MP3, même lorsque le script n’est pas intégré au champ de consigne.
-- Le lecteur néerlandais s’affiche dès qu’un exercice d’audition possède un fichier MP3, même lorsque `audioText` n’est pas présent dans les données de la question.
-- Centralisation des associations question → fichier MP3 et des transcriptions FR/NL dans `assets/audio/audio-manifest.json`.
-- La transcription reste masquée jusqu’à deux écoutes complètes ; la lecture MP3 fonctionne indépendamment de la présence du texte.
-- Les cinq questions introductives NL sans fichier audio restent sans lecteur : elles portent sur la méthode d’écoute et non sur un document sonore.
+## V17.83.0 – Supports visuels complémentaires en sciences
+
+- Ajout d’un schéma explicatif du montage de la sonnette sous cloche, sans affirmer que le son disparaît instantanément.
+- Ajout d’un visuel comparatif des deux parcelles, limité aux variables et observations données dans l’énoncé.
+- Ajout d’un schéma du trajet de la rosée vers le récipient de collecte, sans inventer de résultats chiffrés.
+- Les supports sont des schémas pédagogiques originaux, non des documents officiels.
+- Base : V17.82.0. Les corrections audio de l’archive V17.83.0 antérieurement signalée comme corrompue ne sont pas reprises.
+
+## V17.82.0 – Supports visuels pédagogiques manquants en sciences
+- Ajout de quatre SVG pédagogiques originaux dans les exercices d’histoire de la vie et des sciences : frise des fossiles (300/180/60 Ma), frise géologique (180/125/70 Ma), frise qualitative Univers–Terre–fossile et arbre évolutif à ancêtre commun.
+- Les frises distinguent explicitement l’ordre chronologique de l’échelle temporelle ; aucune date absente de l’énoncé n’est inventée.
+- L’arbre évolutif montre deux lignées issues d’un ancêtre commun, sans présenter une espèce actuelle comme ancêtre direct des humains.
+- Mise à jour du pied de page, de VERSION.txt et du cache Service Worker.
 
 
 ## V17.81.0 – Consultation des supports et mode hors ligne

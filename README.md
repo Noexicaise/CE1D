@@ -1,12 +1,18 @@
 ### Version 17.83.0
-Lecteurs audio rétablis pour les exercices de compréhension en français et en néerlandais : affichage fondé sur la référence MP3, transcriptions centralisées dans le manifeste audio et disponibilité de la transcription après deux écoutes complètes.
 
-
-### Version 17.83.0
-Consultation agrandie des documents officiels, interface adaptée aux mobiles et préparation hors ligne facultative de la bibliothèque visuelle. Les pages sources associées aux questions sont également pré-cachées.
 ## Version actuelle : 17.83.0
 
 Version : 17.83.0
+
+
+Version : 17.83.0
+
+
+### Version 17.81.0
+Consultation agrandie des documents officiels, interface adaptée aux mobiles et préparation hors ligne facultative de la bibliothèque visuelle. Les pages sources associées aux questions sont également pré-cachées.
+## Version actuelle : 17.81.0
+
+Version : 17.81.0
 
 ## V17.78.0 – Bibliothèque des visuels officiels de mathématiques et sciences
 
