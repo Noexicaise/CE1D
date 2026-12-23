@@ -1,3 +1,10 @@
+## V17.73.0 – Restauration de deux supports visuels officiels en mathématiques
+
+- Restauration du schéma officiel des trois barrettes de la question 11 du CE1D Mathématiques 2022 (livret 1, page 10).
+- Ajout du support original de la suite de figures de la question 1 du CE1D Mathématiques 2023 (livret 1, page 4) à l’item de formulation de la règle générale, qui était autonome dans la banque mais dépendait du schéma.
+- Les deux images sont des pages extraites des questionnaires PDF fournis ; aucun dessin de substitution n’a été inventé.
+- Audit comparatif documenté pour les quatre matières ; les tâches purement calculatoires ou textuelles ne reçoivent pas artificiellement une image.
+
 ## V17.72.0 – Réparation d’image corrompue et robustesse visuelle
 
 - Restauration de la page 31 du questionnaire officiel de Sciences 2024 (`assets/official/2024/31.png`) à partir du PDF fourni.

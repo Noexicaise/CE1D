@@ -1,3 +1,10 @@
+## V17.73.0 – Restauration de deux supports visuels officiels en mathématiques
+
+- Restauration du schéma officiel des trois barrettes de la question 11 du CE1D Mathématiques 2022 (livret 1, page 10).
+- Ajout du support original de la suite de figures de la question 1 du CE1D Mathématiques 2023 (livret 1, page 4) à l’item de formulation de la règle générale, qui était autonome dans la banque mais dépendait du schéma.
+- Les deux images sont des pages extraites des questionnaires PDF fournis ; aucun dessin de substitution n’a été inventé.
+- Audit comparatif documenté pour les quatre matières ; les tâches purement calculatoires ou textuelles ne reçoivent pas artificiellement une image.
+
 ## V17.72.0 – Réparation d’image corrompue et robustesse visuelle
 
 - Restauration de `assets/official/2024/31.png` depuis la page 31 du questionnaire officiel de Sciences 2024 (fichier précédent vide).
@@ -14,7 +21,7 @@
 - Vérification de l’existence de toutes les références `assets/official/` utilisées dans les questions de l’application.
 - Les images restent chargées à la demande et sont mises en cache par le Service Worker lors de leur consultation ; aucun remplacement par une illustration générée n’a été effectué.
 
-Version actuelle : **17.72.0** (22/12/2026)
+Version actuelle : **17.73.0** (22/12/2026)
 
 ## Évolutions de la version 17.64.0
 - Sciences : nouveaux exercices de classement et de schématisation, avec lecture de circuits, cycle de l’eau, système digestif et cycle de vie.
