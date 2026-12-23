@@ -1,3 +1,9 @@
+## V17.77.0 — Extension des supports officiels de français
+- Ajout de 21 pages originales issues des dossiers documentaires français 2022, 2023, 2024 et 2026.
+- Titres de plusieurs pages françaises précisés à partir du contenu des livrets officiels, notamment le dossier océans 2025 et le dossier Japon 2026.
+- Conservation des pages originales, sans retouche ni illustration de remplacement.
+- Bibliothèque existante conservée ; les nouvelles pages sont filtrables par année et matière.
+
 ## V17.76.0 – Association des supports officiels aux exercices
 
 - Reclassification des pages néerlandaises 2023–2024 selon leur compétence réelle.

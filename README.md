@@ -1,3 +1,11 @@
+Version : 17.77.0
+
+## V17.77.0 – Extension des supports officiels de français
+
+- Ajout de 20 pages originales issues des dossiers documentaires français 2022, 2023, 2024 et 2026.
+- Précision des titres de plusieurs supports français existants, dont les dossiers océans 2025 et Japon 2026.
+- Les supports restent dans la bibliothèque officielle ; aucun rapprochement artificiel avec les exercices génériques n’a été créé.
+
 ## V17.76.0 – Association des supports officiels aux exercices
 
 - Classification des pages néerlandaises 2023–2024 par compétence réelle : audition, lecture, production écrite.
