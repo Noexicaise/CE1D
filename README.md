@@ -1,6 +1,9 @@
-## Version actuelle : 17.80.0
 
-Version : 17.80.0
+### Version 17.81.0
+Consultation agrandie des documents officiels, interface adaptée aux mobiles et préparation hors ligne facultative de la bibliothèque visuelle. Les pages sources associées aux questions sont également pré-cachées.
+## Version actuelle : 17.81.0
+
+Version : 17.81.0
 
 ## V17.78.0 – Bibliothèque des visuels officiels de mathématiques et sciences
 

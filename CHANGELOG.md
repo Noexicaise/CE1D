@@ -1,3 +1,10 @@
+
+## V17.81.0 – Consultation des supports et mode hors ligne
+- Ajout d’un agrandissement accessible des pages officielles depuis les questions et la bibliothèque (dialogue, fermeture clavier/écran, lien vers l’image originale).
+- Adaptation mobile des vignettes et de l’affichage plein écran.
+- Ajout d’une préparation hors ligne facultative de l’ensemble des pages de la bibliothèque.
+- Pré-cache des 102 fichiers sources distincts réellement associés aux questions officielles (environ 4,2 Mo), en complément des ressources déjà listées.
+- Mise à jour du cache Service Worker vers v17.81.0.
 ## 17.80.0 – Complément des pages originales des épreuves de mathématiques
 
 - Ajout des pages PDF originales pour les 32 questions officielles de mathématiques qui n'avaient pas encore de lien direct dans la banque.
