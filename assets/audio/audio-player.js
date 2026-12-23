@@ -48,7 +48,7 @@ window.CE1DAudio = (() => {
     const language = String(options.language || '').toLowerCase();
     const transcript = String(options.transcript || '').trim();
 
-    if (!id || !transcript || !['fr', 'nl'].includes(language)) {
+    if (!id || !['fr', 'nl'].includes(language)) {
       return '';
     }
 
@@ -89,7 +89,7 @@ window.CE1DAudio = (() => {
         </p>
 
         <button type="button" class="btn soft"
-                data-ce1d-reveal disabled>
+                data-ce1d-reveal disabled hidden>
           ${transcriptLabel} après 2 écoutes complètes
         </button>
 
@@ -130,7 +130,7 @@ window.CE1DAudio = (() => {
 
 
     function updateCount() {
-      if (completedPlays >= REQUIRED_PLAYS) {
+      if (transcriptPanel.querySelector('p')?.textContent?.trim() && completedPlays >= REQUIRED_PLAYS) {
         reveal.disabled = false;
         status.textContent = 'Deux écoutes complètes effectuées. Transcription disponible.';
       } else {
@@ -256,6 +256,16 @@ window.CE1DAudio = (() => {
     const manifest = await loadManifest();
     const asset = manifest?.assets?.[id];
     const file = String(asset?.file || '').trim();
+    const manifestTranscript = String(asset?.transcript || '').trim();
+    const transcriptText = transcriptPanel.querySelector('p');
+    if (transcriptText && !transcriptText.textContent.trim() && manifestTranscript) {
+      transcriptText.textContent = manifestTranscript;
+    }
+    const hasTranscript = Boolean(transcriptText?.textContent?.trim());
+    reveal.hidden = !hasTranscript;
+    if (!hasTranscript) {
+      reveal.textContent = language === 'fr' ? 'Script non disponible' : 'Transcript niet beschikbaar';
+    }
 
     if (asset && asset.language !== language) {
       console.error(`[CE1DAudio] Langue incorrecte pour ${id}.`);

@@ -1,3 +1,10 @@
+## V17.83.0 – Rétablissement des lecteurs audio de compréhension
+- Le lecteur français s’affiche dès qu’un exercice d’écoute possède un fichier MP3, même lorsque le script n’est pas intégré au champ de consigne.
+- Le lecteur néerlandais s’affiche dès qu’un exercice d’audition possède un fichier MP3, même lorsque `audioText` n’est pas présent dans les données de la question.
+- Centralisation des associations question → fichier MP3 et des transcriptions FR/NL dans `assets/audio/audio-manifest.json`.
+- La transcription reste masquée jusqu’à deux écoutes complètes ; la lecture MP3 fonctionne indépendamment de la présence du texte.
+- Les cinq questions introductives NL sans fichier audio restent sans lecteur : elles portent sur la méthode d’écoute et non sur un document sonore.
+
 
 ## V17.81.0 – Consultation des supports et mode hors ligne
 - Ajout d’un agrandissement accessible des pages officielles depuis les questions et la bibliothèque (dialogue, fermeture clavier/écran, lien vers l’image originale).
