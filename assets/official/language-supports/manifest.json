@@ -1660,6 +1660,2546 @@
       "src": "assets/official/language-supports/nl/2026_lecture_p13.webp",
       "source": "2026_CE1D_LM_NL_quest.pdf",
       "bytes": 18378
+    },
+    {
+      "subject": "math",
+      "year": 2022,
+      "group": "visual",
+      "label": "Question 1 – 4 Parmi les points : A, B, C, D, E, F et G ¡ DÉTERMINE le point dont l’ordonnée est nulle : _________…",
+      "page": 4,
+      "src": "assets/official/math-sciences/math/2022/page-04.webp",
+      "source": "2022_CE1D_MATH_quest.pdf",
+      "bytes": 40928
+    },
+    {
+      "subject": "math",
+      "year": 2022,
+      "group": "visual",
+      "label": "Question 2 – 5 DÉTERMINE les coordonnées des points A et B si les coordonnées du point P sont (–16 ; 12). ¡…",
+      "page": 5,
+      "src": "assets/official/math-sciences/math/2022/page-05.webp",
+      "source": "2022_CE1D_MATH_quest.pdf",
+      "bytes": 31980
+    },
+    {
+      "subject": "math",
+      "year": 2022,
+      "group": "visual",
+      "label": "Question 4 – 6 CALCULE. Toute solution fractionnaire doit être écrite sous forme irréductible. 24 : (–2) × (–3 +…",
+      "page": 6,
+      "src": "assets/official/math-sciences/math/2022/page-06.webp",
+      "source": "2022_CE1D_MATH_quest.pdf",
+      "bytes": 15612
+    },
+    {
+      "subject": "math",
+      "year": 2022,
+      "group": "visual",
+      "label": "Question 6 – 7 Au 01/01/2021, on a recensé les données suivantes : TRANSFORME la notation scientifique du nombre…",
+      "page": 7,
+      "src": "assets/official/math-sciences/math/2022/page-07.webp",
+      "source": "2022_CE1D_MATH_quest.pdf",
+      "bytes": 33310
+    },
+    {
+      "subject": "math",
+      "year": 2022,
+      "group": "visual",
+      "label": "Question 8 – 8 Trois élèves recherchent le nombre n qui vérifie l’égalité suivante : 4n + 5 = 2 • (3n – 1) + 7 ¡…",
+      "page": 8,
+      "src": "assets/official/math-sciences/math/2022/page-08.webp",
+      "source": "2022_CE1D_MATH_quest.pdf",
+      "bytes": 23962
+    },
+    {
+      "subject": "math",
+      "year": 2022,
+      "group": "visual",
+      "label": "Question 10 – 9 Voici une carte simplifiée de la Guadeloupe continentale. ESTIME la superficie (aire) en km2 de la…",
+      "page": 9,
+      "src": "assets/official/math-sciences/math/2022/page-09.webp",
+      "source": "2022_CE1D_MATH_quest.pdf",
+      "bytes": 31486
+    },
+    {
+      "subject": "math",
+      "year": 2022,
+      "group": "visual",
+      "label": "Question 11 – 10 Claude forme un triangle avec trois barrettes d'un jeu de construction en les reliant par leurs…",
+      "page": 10,
+      "src": "assets/official/math-sciences/math/2022/page-10.webp",
+      "source": "2022_CE1D_MATH_quest.pdf",
+      "bytes": 27490
+    },
+    {
+      "subject": "math",
+      "year": 2022,
+      "group": "visual",
+      "label": "Question 12 – 11 C est un cercle de centre O. d est la médiatrice du rayon [OA]. B est un point commun au cercle C…",
+      "page": 11,
+      "src": "assets/official/math-sciences/math/2022/page-11.webp",
+      "source": "2022_CE1D_MATH_quest.pdf",
+      "bytes": 16674
+    },
+    {
+      "subject": "math",
+      "year": 2022,
+      "group": "visual",
+      "label": "Question 15 – 13 Lors d’un spectacle, tous les danseurs montrent les figures de danse qu’ils maitrisent le mieux.…",
+      "page": 13,
+      "src": "assets/official/math-sciences/math/2022/page-13.webp",
+      "source": "2022_CE1D_MATH_quest.pdf",
+      "bytes": 31032
+    },
+    {
+      "subject": "math",
+      "year": 2022,
+      "group": "visual",
+      "label": "Question 18 – 15 Salima lance une pièce de monnaie (comprenant un côté « Pile » et un côté « Face »). Pedro lance…",
+      "page": 15,
+      "src": "assets/official/math-sciences/math/2022/page-15.webp",
+      "source": "2022_CE1D_MATH_quest.pdf",
+      "bytes": 34506
+    },
+    {
+      "subject": "math",
+      "year": 2022,
+      "group": "visual",
+      "label": "Question 20 – 16 Voici le nombre de lancers francs marqués par Dimitri lors de 5 rencontres de basketball. CALCULE…",
+      "page": 16,
+      "src": "assets/official/math-sciences/math/2022/page-16.webp",
+      "source": "2022_CE1D_MATH_quest.pdf",
+      "bytes": 28426
+    },
+    {
+      "subject": "math",
+      "year": 2022,
+      "group": "visual",
+      "label": "Question 22 – 17 CONSTRUIS le parallélogramme ABCD tel que : |A|= 50° |AB|= 5 cm |BC|= 2 cm CONSTRUIS le rectangle…",
+      "page": 17,
+      "src": "assets/official/math-sciences/math/2022/page-17.webp",
+      "source": "2022_CE1D_MATH_quest.pdf",
+      "bytes": 16200
+    },
+    {
+      "subject": "math",
+      "year": 2022,
+      "group": "visual",
+      "label": "Document visuel – CE1D2022 ÉPREUVE EXTERNE COMMUNE NOM : ________________________________ PRÉNOM :…",
+      "page": 21,
+      "src": "assets/official/math-sciences/math/2022/page-21.webp",
+      "source": "2022_CE1D_MATH_quest.pdf",
+      "bytes": 32294
+    },
+    {
+      "subject": "math",
+      "year": 2022,
+      "group": "visual",
+      "label": "Question 25 – 3 COMPLÈTE le programme de construction. 1. Construis un losange ABCD. 2. Construis les diagonales…",
+      "page": 23,
+      "src": "assets/official/math-sciences/math/2022/page-23.webp",
+      "source": "2022_CE1D_MATH_quest.pdf",
+      "bytes": 15242
+    },
+    {
+      "subject": "math",
+      "year": 2022,
+      "group": "visual",
+      "label": "Question 26 – 4 Chaque figure est composée d’un cercle et d’un carré. Voici un programme de construction simplifié…",
+      "page": 24,
+      "src": "assets/official/math-sciences/math/2022/page-24.webp",
+      "source": "2022_CE1D_MATH_quest.pdf",
+      "bytes": 34938
+    },
+    {
+      "subject": "math",
+      "year": 2022,
+      "group": "visual",
+      "label": "Question 29 – 6 Julie souhaite installer un ruban de lampes LED tout autour du comptoir. DÉTERMINE la longueur…",
+      "page": 26,
+      "src": "assets/official/math-sciences/math/2022/page-26.webp",
+      "source": "2022_CE1D_MATH_quest.pdf",
+      "bytes": 41748
+    },
+    {
+      "subject": "math",
+      "year": 2022,
+      "group": "visual",
+      "label": "Question 31 – 8 JUSTIFIE que les grandeurs x et y sont directement proportionnelles. QUESTION 31 x y 0 0 3 5 6 10…",
+      "page": 28,
+      "src": "assets/official/math-sciences/math/2022/page-28.webp",
+      "source": "2022_CE1D_MATH_quest.pdf",
+      "bytes": 30464
+    },
+    {
+      "subject": "math",
+      "year": 2022,
+      "group": "visual",
+      "label": "Question 36 – 11 COMPLÈTE le tableau ci-dessus. JUSTIFIE, par une propriété des angles, le calcul de l'amplitude de…",
+      "page": 31,
+      "src": "assets/official/math-sciences/math/2022/page-31.webp",
+      "source": "2022_CE1D_MATH_quest.pdf",
+      "bytes": 28138
+    },
+    {
+      "subject": "math",
+      "year": 2022,
+      "group": "visual",
+      "label": "Question 38 – 12 QUESTION 38 CG AE BF DH Les cercles C1 et C2 sont concentriques. DÉTERMINE la nature du triangle…",
+      "page": 32,
+      "src": "assets/official/math-sciences/math/2022/page-32.webp",
+      "source": "2022_CE1D_MATH_quest.pdf",
+      "bytes": 28314
+    },
+    {
+      "subject": "math",
+      "year": 2022,
+      "group": "visual",
+      "label": "Question 39 – 13 Le graphique ci-dessous illustre les motivations de la pratique d'un sport de 150 élèves de…",
+      "page": 33,
+      "src": "assets/official/math-sciences/math/2022/page-33.webp",
+      "source": "2022_CE1D_MATH_quest.pdf",
+      "bytes": 48458
+    },
+    {
+      "subject": "math",
+      "year": 2022,
+      "group": "visual",
+      "label": "Question 40 – 14 Ce tableau représente le nombre de garçons nés en Belgique avec les prénoms Noah, Liam, Adam et…",
+      "page": 34,
+      "src": "assets/official/math-sciences/math/2022/page-34.webp",
+      "source": "2022_CE1D_MATH_quest.pdf",
+      "bytes": 35044
+    },
+    {
+      "subject": "math",
+      "year": 2023,
+      "group": "visual",
+      "label": "Question 1 – 4 Observe cette série de figures. COMPLÈTE le tableau. DÉTERMINE le nombre de segments nécessaires…",
+      "page": 4,
+      "src": "assets/official/math-sciences/math/2023/page-04.webp",
+      "source": "2023_CE1D_MATH_quest.pdf",
+      "bytes": 25980
+    },
+    {
+      "subject": "math",
+      "year": 2023,
+      "group": "visual",
+      "label": "Question 2 – 5 ENCADRE par deux nombres entiers consécutifs. ________ < –12,4 < ________ ________ < 15 7 <…",
+      "page": 5,
+      "src": "assets/official/math-sciences/math/2023/page-05.webp",
+      "source": "2023_CE1D_MATH_quest.pdf",
+      "bytes": 18726
+    },
+    {
+      "subject": "math",
+      "year": 2023,
+      "group": "visual",
+      "label": "Question 4 – 6 Ce pavage est constitué de 24 triangles scalènes isométriques. ENTOURE, dans chaque cas, la…",
+      "page": 6,
+      "src": "assets/official/math-sciences/math/2023/page-06.webp",
+      "source": "2023_CE1D_MATH_quest.pdf",
+      "bytes": 39960
+    },
+    {
+      "subject": "math",
+      "year": 2023,
+      "group": "visual",
+      "label": "Question 5 – 7 Voici trois représentations simplifiées de moulins à vent. CONSTRUIS, en vert, tous les axes de…",
+      "page": 7,
+      "src": "assets/official/math-sciences/math/2023/page-07.webp",
+      "source": "2023_CE1D_MATH_quest.pdf",
+      "bytes": 27326
+    },
+    {
+      "subject": "math",
+      "year": 2023,
+      "group": "visual",
+      "label": "Question 6 – 8 COLORIE trois carrés pour que la droite m soit l’axe de symétrie de la figure 1. COLORIE six carrés…",
+      "page": 8,
+      "src": "assets/official/math-sciences/math/2023/page-08.webp",
+      "source": "2023_CE1D_MATH_quest.pdf",
+      "bytes": 16056
+    },
+    {
+      "subject": "math",
+      "year": 2023,
+      "group": "visual",
+      "label": "Question 7 – 9 QUESTION 7 La figure A’B’C’D’E’F’ est l’image de la figure ABCDEF par une symétrie orthogonale.…",
+      "page": 9,
+      "src": "assets/official/math-sciences/math/2023/page-09.webp",
+      "source": "2023_CE1D_MATH_quest.pdf",
+      "bytes": 15610
+    },
+    {
+      "subject": "math",
+      "year": 2023,
+      "group": "visual",
+      "label": "Question 8 – 10 COCHE, dans chaque cas, la proposition correcte. CALCULE. 24 : 6 • 2 = (7 – 9)3 + 4 = 5 – (2 +…",
+      "page": 10,
+      "src": "assets/official/math-sciences/math/2023/page-10.webp",
+      "source": "2023_CE1D_MATH_quest.pdf",
+      "bytes": 20052
+    },
+    {
+      "subject": "math",
+      "year": 2023,
+      "group": "visual",
+      "label": "Question 13 – 12 Des parents ont répondu à la question : « Combien d’enfants y a-t-il dans votre famille ? » Voici…",
+      "page": 12,
+      "src": "assets/official/math-sciences/math/2023/page-12.webp",
+      "source": "2023_CE1D_MATH_quest.pdf",
+      "bytes": 30034
+    },
+    {
+      "subject": "math",
+      "year": 2023,
+      "group": "visual",
+      "label": "Question 14 – 13 Voici la distance de freinage, sur sol sec, d’une voiture en fonction de sa vitesse. DÉTERMINE la…",
+      "page": 13,
+      "src": "assets/official/math-sciences/math/2023/page-13.webp",
+      "source": "2023_CE1D_MATH_quest.pdf",
+      "bytes": 43770
+    },
+    {
+      "subject": "math",
+      "year": 2023,
+      "group": "visual",
+      "label": "Question 15 – 14 RÉSOUS les équations suivantes. Voici deux équations.  6x + 24 = 90  3x – 3 = 27 – 2x DÉTERMINE…",
+      "page": 14,
+      "src": "assets/official/math-sciences/math/2023/page-14.webp",
+      "source": "2023_CE1D_MATH_quest.pdf",
+      "bytes": 14978
+    },
+    {
+      "subject": "math",
+      "year": 2023,
+      "group": "visual",
+      "label": "Question 17 – 15 FACTORISE (au maximum) en utilisant la mise en évidence. 50t + 35 = 11nx – 33n = EFFECTUE. 7b + 4a…",
+      "page": 15,
+      "src": "assets/official/math-sciences/math/2023/page-15.webp",
+      "source": "2023_CE1D_MATH_quest.pdf",
+      "bytes": 22180
+    },
+    {
+      "subject": "math",
+      "year": 2023,
+      "group": "visual",
+      "label": "Question 20 – 16 Dans la figure ci-dessous, les amplitudes des angles ne sont pas respectées. ABCD est un…",
+      "page": 16,
+      "src": "assets/official/math-sciences/math/2023/page-16.webp",
+      "source": "2023_CE1D_MATH_quest.pdf",
+      "bytes": 16810
+    },
+    {
+      "subject": "math",
+      "year": 2023,
+      "group": "visual",
+      "label": "Question 21 – 17 Dans la figure ci-dessous, les amplitudes des angles ne sont pas respectées. A, E et B sont…",
+      "page": 17,
+      "src": "assets/official/math-sciences/math/2023/page-17.webp",
+      "source": "2023_CE1D_MATH_quest.pdf",
+      "bytes": 18162
+    },
+    {
+      "subject": "math",
+      "year": 2023,
+      "group": "visual",
+      "label": "Question 22 – 18 COLORIE le quart du tiers de l’hexagone. DÉTERMINE la fraction de l’hexagone qui n’est pas…",
+      "page": 18,
+      "src": "assets/official/math-sciences/math/2023/page-18.webp",
+      "source": "2023_CE1D_MATH_quest.pdf",
+      "bytes": 28724
+    },
+    {
+      "subject": "math",
+      "year": 2023,
+      "group": "visual",
+      "label": "Document visuel – CE1D2023 ÉPREUVE EXTERNE COMMUNE NOM : ________________________________ PRÉNOM :…",
+      "page": 21,
+      "src": "assets/official/math-sciences/math/2023/page-21.webp",
+      "source": "2023_CE1D_MATH_quest.pdf",
+      "bytes": 32458
+    },
+    {
+      "subject": "math",
+      "year": 2023,
+      "group": "visual",
+      "label": "Question 24 – 4 COMPLÈTE le tableau de proportionnalité directe. JUSTIFIE que le coefficient de proportionnalité…",
+      "page": 24,
+      "src": "assets/official/math-sciences/math/2023/page-24.webp",
+      "source": "2023_CE1D_MATH_quest.pdf",
+      "bytes": 27608
+    },
+    {
+      "subject": "math",
+      "year": 2023,
+      "group": "visual",
+      "label": "Question 26 – 5 La longueur de l’ombre est proportionnelle à la hauteur du bloc correspondant. DÉTERMINE la…",
+      "page": 25,
+      "src": "assets/official/math-sciences/math/2023/page-25.webp",
+      "source": "2023_CE1D_MATH_quest.pdf",
+      "bytes": 15064
+    },
+    {
+      "subject": "math",
+      "year": 2023,
+      "group": "visual",
+      "label": "Question 27 – 6 Les trois batteries de téléphone ont la même autonomie maximale. La batterie du téléphone de Nicola…",
+      "page": 26,
+      "src": "assets/official/math-sciences/math/2023/page-26.webp",
+      "source": "2023_CE1D_MATH_quest.pdf",
+      "bytes": 27008
+    },
+    {
+      "subject": "math",
+      "year": 2023,
+      "group": "visual",
+      "label": "Question 29 – 7 ÉCRIS l’abscisse du point A. Abscisse du point A : _____ ÉCRIS les coordonnées du milieu du côté…",
+      "page": 27,
+      "src": "assets/official/math-sciences/math/2023/page-27.webp",
+      "source": "2023_CE1D_MATH_quest.pdf",
+      "bytes": 31426
+    },
+    {
+      "subject": "math",
+      "year": 2023,
+      "group": "visual",
+      "label": "Question 30 – 8 Un jeu de fléchettes est placé dans un repère. ÉCRIS les coordonnées du centre de la cible.…",
+      "page": 28,
+      "src": "assets/official/math-sciences/math/2023/page-28.webp",
+      "source": "2023_CE1D_MATH_quest.pdf",
+      "bytes": 40198
+    },
+    {
+      "subject": "math",
+      "year": 2023,
+      "group": "visual",
+      "label": "Question 31 – 9 Voici le déplacement d’un ballon de football sur un terrain. MESURE l’amplitude de chacun des trois…",
+      "page": 29,
+      "src": "assets/official/math-sciences/math/2023/page-29.webp",
+      "source": "2023_CE1D_MATH_quest.pdf",
+      "bytes": 15570
+    },
+    {
+      "subject": "math",
+      "year": 2023,
+      "group": "visual",
+      "label": "Question 32 – 10 CONSTRUIS un losange ABCD tel que : |AB| = 4 cm |A| = 75° CONSTRUIS, en vert, la bissectrice de…",
+      "page": 30,
+      "src": "assets/official/math-sciences/math/2023/page-30.webp",
+      "source": "2023_CE1D_MATH_quest.pdf",
+      "bytes": 16802
+    },
+    {
+      "subject": "math",
+      "year": 2023,
+      "group": "visual",
+      "label": "Question 34 – 11 Le point B est le centre du cercle C. CONSTRUIS un cercle concentrique au cercle C tel que le…",
+      "page": 31,
+      "src": "assets/official/math-sciences/math/2023/page-31.webp",
+      "source": "2023_CE1D_MATH_quest.pdf",
+      "bytes": 26202
+    },
+    {
+      "subject": "math",
+      "year": 2023,
+      "group": "visual",
+      "label": "Question 36 – 12 EFFECTUE les produits remarquables. (4 – 3b)2 =…",
+      "page": 32,
+      "src": "assets/official/math-sciences/math/2023/page-32.webp",
+      "source": "2023_CE1D_MATH_quest.pdf",
+      "bytes": 19622
+    },
+    {
+      "subject": "math",
+      "year": 2023,
+      "group": "visual",
+      "label": "Question 38 – 13 COMPLÈTE le tableau ci-dessous. Sacha, Justine et Hakim se partagent 250 €. Justine reçoit le…",
+      "page": 33,
+      "src": "assets/official/math-sciences/math/2023/page-33.webp",
+      "source": "2023_CE1D_MATH_quest.pdf",
+      "bytes": 22772
+    },
+    {
+      "subject": "math",
+      "year": 2023,
+      "group": "visual",
+      "label": "Question 40 – 14 Une enquête a été réalisée auprès d’adolescents sur leur loisir préféré. Parmi les 475 garçons…",
+      "page": 34,
+      "src": "assets/official/math-sciences/math/2023/page-34.webp",
+      "source": "2023_CE1D_MATH_quest.pdf",
+      "bytes": 31502
+    },
+    {
+      "subject": "math",
+      "year": 2023,
+      "group": "visual",
+      "label": "Question 41 – 15 Tatiana a participé 20 fois au jeu « pierre – papier – ciseaux ». Pour chaque partie, on a noté…",
+      "page": 35,
+      "src": "assets/official/math-sciences/math/2023/page-35.webp",
+      "source": "2023_CE1D_MATH_quest.pdf",
+      "bytes": 24154
+    },
+    {
+      "subject": "math",
+      "year": 2023,
+      "group": "visual",
+      "label": "Question 42 – 16 Voici le récapitulatif des températures relevées par Christina à midi dans son école. La…",
+      "page": 36,
+      "src": "assets/official/math-sciences/math/2023/page-36.webp",
+      "source": "2023_CE1D_MATH_quest.pdf",
+      "bytes": 19552
+    },
+    {
+      "subject": "math",
+      "year": 2024,
+      "group": "visual",
+      "label": "Question 1 – 2 CALCULE en écrivant des étapes si tu en as besoin. 35 – 6 • 23 = – 8 + (4 – 7)3 = QUESTION 1…",
+      "page": 2,
+      "src": "assets/official/math-sciences/math/2024/page-02.webp",
+      "source": "2024_CE1D_MATH_quest.pdf",
+      "bytes": 20248
+    },
+    {
+      "subject": "math",
+      "year": 2024,
+      "group": "visual",
+      "label": "Question 5 – 3 COMPLÈTE les suites de nombres. QUESTION 5 105 90 75 60 45 1 2 –1 4 1 8 1 32 –1 64 1 3 7 13 31…",
+      "page": 3,
+      "src": "assets/official/math-sciences/math/2024/page-03.webp",
+      "source": "2024_CE1D_MATH_quest.pdf",
+      "bytes": 16032
+    },
+    {
+      "subject": "math",
+      "year": 2024,
+      "group": "visual",
+      "label": "Document visuel – CE1D2024 ÉPREUVE EXTERNE COMMUNE NOM : ________________________________ PRÉNOM :…",
+      "page": 5,
+      "src": "assets/official/math-sciences/math/2024/page-05.webp",
+      "source": "2024_CE1D_MATH_quest.pdf",
+      "bytes": 33848
+    },
+    {
+      "subject": "math",
+      "year": 2024,
+      "group": "visual",
+      "label": "Question 6 – 3 Voici la perspective et deux vues d'un empilement de cubes identiques. ENTOURE le nombre de cubes…",
+      "page": 7,
+      "src": "assets/official/math-sciences/math/2024/page-07.webp",
+      "source": "2024_CE1D_MATH_quest.pdf",
+      "bytes": 21678
+    },
+    {
+      "subject": "math",
+      "year": 2024,
+      "group": "visual",
+      "label": "Question 7 – 4 Voici le développement d'un cube. Le cube représenté ci-dessous doit être complété grâce à ce…",
+      "page": 8,
+      "src": "assets/official/math-sciences/math/2024/page-08.webp",
+      "source": "2024_CE1D_MATH_quest.pdf",
+      "bytes": 21410
+    },
+    {
+      "subject": "math",
+      "year": 2024,
+      "group": "visual",
+      "label": "Question 8 – 5 Voici une représentation en perspective cavalière d’un parallélépipède rectangle. DÉTERMINE, avec…",
+      "page": 9,
+      "src": "assets/official/math-sciences/math/2024/page-09.webp",
+      "source": "2024_CE1D_MATH_quest.pdf",
+      "bytes": 39282
+    },
+    {
+      "subject": "math",
+      "year": 2024,
+      "group": "visual",
+      "label": "Question 11 – 7 Le triangle ABC est isocèle en A. [OA] et [PX] sont respectivement des rayons des cercles C1 et C2.…",
+      "page": 11,
+      "src": "assets/official/math-sciences/math/2024/page-11.webp",
+      "source": "2024_CE1D_MATH_quest.pdf",
+      "bytes": 32428
+    },
+    {
+      "subject": "math",
+      "year": 2024,
+      "group": "visual",
+      "label": "Question 12 – 8 Dans la figure ci-dessous, les amplitudes des angles ne sont pas respectées. DÉTERMINE, sans…",
+      "page": 12,
+      "src": "assets/official/math-sciences/math/2024/page-12.webp",
+      "source": "2024_CE1D_MATH_quest.pdf",
+      "bytes": 18292
+    },
+    {
+      "subject": "math",
+      "year": 2024,
+      "group": "visual",
+      "label": "Question 13 – 9 Ce tableau indique les températures relevées à Rome et à Paris chaque jour d’une semaine, à 13 h et…",
+      "page": 13,
+      "src": "assets/official/math-sciences/math/2024/page-13.webp",
+      "source": "2024_CE1D_MATH_quest.pdf",
+      "bytes": 38868
+    },
+    {
+      "subject": "math",
+      "year": 2024,
+      "group": "visual",
+      "label": "Question 14 – 10 Le graphique suivant représente le nombre (en milliers) de touristes ayant visité le parc Animalia…",
+      "page": 14,
+      "src": "assets/official/math-sciences/math/2024/page-14.webp",
+      "source": "2024_CE1D_MATH_quest.pdf",
+      "bytes": 29500
+    },
+    {
+      "subject": "math",
+      "year": 2024,
+      "group": "visual",
+      "label": "Question 16 – 12 Le solide 1 est un prisme droit à base carrée. Ce prisme a été coupé, en suivant les traits bleus,…",
+      "page": 16,
+      "src": "assets/official/math-sciences/math/2024/page-16.webp",
+      "source": "2024_CE1D_MATH_quest.pdf",
+      "bytes": 17712
+    },
+    {
+      "subject": "math",
+      "year": 2024,
+      "group": "visual",
+      "label": "Question 17 – 13 Dans les figures ci-dessous, les mesures ne sont pas respectées. Les deux figures ont la même…",
+      "page": 17,
+      "src": "assets/official/math-sciences/math/2024/page-17.webp",
+      "source": "2024_CE1D_MATH_quest.pdf",
+      "bytes": 18962
+    },
+    {
+      "subject": "math",
+      "year": 2024,
+      "group": "visual",
+      "label": "Question 18 – 14 CONSTRUIS la bissectrice de l’angle ACB. CONSTRUIS la médiatrice du segment [DF]. QUESTION 18 A B…",
+      "page": 18,
+      "src": "assets/official/math-sciences/math/2024/page-18.webp",
+      "source": "2024_CE1D_MATH_quest.pdf",
+      "bytes": 11660
+    },
+    {
+      "subject": "math",
+      "year": 2024,
+      "group": "visual",
+      "label": "Question 20 – 15 CONSTRUIS deux cercles disjoints extérieurement dont les points R et S sont les centres et dont…",
+      "page": 19,
+      "src": "assets/official/math-sciences/math/2024/page-19.webp",
+      "source": "2024_CE1D_MATH_quest.pdf",
+      "bytes": 20240
+    },
+    {
+      "subject": "math",
+      "year": 2024,
+      "group": "visual",
+      "label": "Document visuel – CE1D2024 ÉPREUVE EXTERNE COMMUNE NOM : ________________________________ PRÉNOM :…",
+      "page": 21,
+      "src": "assets/official/math-sciences/math/2024/page-21.webp",
+      "source": "2024_CE1D_MATH_quest.pdf",
+      "bytes": 33902
+    },
+    {
+      "subject": "math",
+      "year": 2024,
+      "group": "visual",
+      "label": "Question 21 – 3 ÉCRIS l’abscisse du point R. Abscisse du point R : _____ ÉCRIS les coordonnées du point T.…",
+      "page": 23,
+      "src": "assets/official/math-sciences/math/2024/page-23.webp",
+      "source": "2024_CE1D_MATH_quest.pdf",
+      "bytes": 34922
+    },
+    {
+      "subject": "math",
+      "year": 2024,
+      "group": "visual",
+      "label": "Question 22 – 4 Le point E a pour coordonnées (20 ; –12). DÉTERMINE les coordonnées du point C. Coordonnées du…",
+      "page": 24,
+      "src": "assets/official/math-sciences/math/2024/page-24.webp",
+      "source": "2024_CE1D_MATH_quest.pdf",
+      "bytes": 40066
+    },
+    {
+      "subject": "math",
+      "year": 2024,
+      "group": "visual",
+      "label": "Question 23 – 5 ÉCRIS l’abscisse du point A. Abscisse du point A : _____ PLACE le point B d’abscisse –7 5 .…",
+      "page": 25,
+      "src": "assets/official/math-sciences/math/2024/page-25.webp",
+      "source": "2024_CE1D_MATH_quest.pdf",
+      "bytes": 35894
+    },
+    {
+      "subject": "math",
+      "year": 2024,
+      "group": "visual",
+      "label": "Question 25 – 6 Un enseignant veut comparer les résultats de ses deux classes de 2e année à un test noté sur 10.…",
+      "page": 26,
+      "src": "assets/official/math-sciences/math/2024/page-26.webp",
+      "source": "2024_CE1D_MATH_quest.pdf",
+      "bytes": 31836
+    },
+    {
+      "subject": "math",
+      "year": 2024,
+      "group": "visual",
+      "label": "Question 26 – 7 RÉSOUS les équations suivantes. Si ta réponse est une fraction, écris-la sous la forme d'une…",
+      "page": 27,
+      "src": "assets/official/math-sciences/math/2024/page-27.webp",
+      "source": "2024_CE1D_MATH_quest.pdf",
+      "bytes": 22962
+    },
+    {
+      "subject": "math",
+      "year": 2024,
+      "group": "visual",
+      "label": "Question 33 – 11 Lors d’un jeu, les participants doivent répondre à l’énigme suivante : « Un collier a été caché…",
+      "page": 31,
+      "src": "assets/official/math-sciences/math/2024/page-31.webp",
+      "source": "2024_CE1D_MATH_quest.pdf",
+      "bytes": 26232
+    },
+    {
+      "subject": "math",
+      "year": 2024,
+      "group": "visual",
+      "label": "Question 34 – 12 QUESTION 34 Dans la figure ci-dessous, les mesures des côtés ne sont pas respectées. DÉTERMINE,…",
+      "page": 32,
+      "src": "assets/official/math-sciences/math/2024/page-32.webp",
+      "source": "2024_CE1D_MATH_quest.pdf",
+      "bytes": 18282
+    },
+    {
+      "subject": "math",
+      "year": 2024,
+      "group": "visual",
+      "label": "Question 35 – 13 Dans le rectangle ci-dessous, les mesures des côtés ne sont pas respectées. DÉTERMINE l'expression…",
+      "page": 33,
+      "src": "assets/official/math-sciences/math/2024/page-33.webp",
+      "source": "2024_CE1D_MATH_quest.pdf",
+      "bytes": 21596
+    },
+    {
+      "subject": "math",
+      "year": 2024,
+      "group": "visual",
+      "label": "Question 37 – 14 Ibrahim souhaite louer une trottinette électrique. L’activation de la trottinette coute 1 € et il…",
+      "page": 34,
+      "src": "assets/official/math-sciences/math/2024/page-34.webp",
+      "source": "2024_CE1D_MATH_quest.pdf",
+      "bytes": 40570
+    },
+    {
+      "subject": "math",
+      "year": 2025,
+      "group": "visual",
+      "label": "Question 4 – 3 CALCULE en écrivant des étapes si tu en as besoin. Si ta réponse est une fraction, écris-la sous…",
+      "page": 3,
+      "src": "assets/official/math-sciences/math/2025/page-03.webp",
+      "source": "2025_CE1D_MATH_quest.pdf",
+      "bytes": 16928
+    },
+    {
+      "subject": "math",
+      "year": 2025,
+      "group": "visual",
+      "label": "Document visuel – ÉPREUVE EXTERNE COMMUNE 2025 M MATHÉMATIQUES NOM : _________________________________________ PRÉNOM :…",
+      "page": 5,
+      "src": "assets/official/math-sciences/math/2025/page-05.webp",
+      "source": "2025_CE1D_MATH_quest.pdf",
+      "bytes": 39566
+    },
+    {
+      "subject": "math",
+      "year": 2025,
+      "group": "visual",
+      "label": "Question 6 – 4 DÉTERMINE les coordonnées du point A. Coordonnées du point A : ( _____ ; _____ ) PLACE le point N…",
+      "page": 8,
+      "src": "assets/official/math-sciences/math/2025/page-08.webp",
+      "source": "2025_CE1D_MATH_quest.pdf",
+      "bytes": 39408
+    },
+    {
+      "subject": "math",
+      "year": 2025,
+      "group": "visual",
+      "label": "Question 7 – 5 L’axe vertical y du repère orthonormé ci-dessous a été effacé. PLACE le point P de coordonnées (3 ;…",
+      "page": 9,
+      "src": "assets/official/math-sciences/math/2025/page-09.webp",
+      "source": "2025_CE1D_MATH_quest.pdf",
+      "bytes": 31080
+    },
+    {
+      "subject": "math",
+      "year": 2025,
+      "group": "visual",
+      "label": "Question 8 – 6 QUESTION 8 DÉTERMINE les coordonnées de B’, image du point B (5 ; –3) par la symétrie orthogonale…",
+      "page": 10,
+      "src": "assets/official/math-sciences/math/2025/page-10.webp",
+      "source": "2025_CE1D_MATH_quest.pdf",
+      "bytes": 35900
+    },
+    {
+      "subject": "math",
+      "year": 2025,
+      "group": "visual",
+      "label": "Question 9 – 7 Lors d’une journée de découverte, cinq personnes sont invitées à présenter leur métier : ¡ Une…",
+      "page": 11,
+      "src": "assets/official/math-sciences/math/2025/page-11.webp",
+      "source": "2025_CE1D_MATH_quest.pdf",
+      "bytes": 31864
+    },
+    {
+      "subject": "math",
+      "year": 2025,
+      "group": "visual",
+      "label": "Question 10 – 8 Ce graphique donne les résultats obtenus par deux équipes lors d’un quiz en 5 manches. DÉTERMINE…",
+      "page": 12,
+      "src": "assets/official/math-sciences/math/2025/page-12.webp",
+      "source": "2025_CE1D_MATH_quest.pdf",
+      "bytes": 32730
+    },
+    {
+      "subject": "math",
+      "year": 2025,
+      "group": "visual",
+      "label": "Question 11 – 9 Dans la figure ci-dessous, les amplitudes des angles ne sont pas respectées. Les points C, A et D…",
+      "page": 13,
+      "src": "assets/official/math-sciences/math/2025/page-13.webp",
+      "source": "2025_CE1D_MATH_quest.pdf",
+      "bytes": 16680
+    },
+    {
+      "subject": "math",
+      "year": 2025,
+      "group": "visual",
+      "label": "Question 12 – 10 Dans la figure ci-dessous, les amplitudes des angles ne sont pas respectées. E est l’intersection…",
+      "page": 14,
+      "src": "assets/official/math-sciences/math/2025/page-14.webp",
+      "source": "2025_CE1D_MATH_quest.pdf",
+      "bytes": 21988
+    },
+    {
+      "subject": "math",
+      "year": 2025,
+      "group": "visual",
+      "label": "Question 14 – 12 CALCULE l’aire de la figure colorée. ÉCRIS tous tes calculs. QUESTION 14 2 2 8 8 3 3 7 10 /3 14",
+      "page": 16,
+      "src": "assets/official/math-sciences/math/2025/page-16.webp",
+      "source": "2025_CE1D_MATH_quest.pdf",
+      "bytes": 11362
+    },
+    {
+      "subject": "math",
+      "year": 2025,
+      "group": "visual",
+      "label": "Question 15 – 13 ESTIME la superficie (aire) de l’ile en km2. Si tu en as besoin, annote le schéma. La réponse est…",
+      "page": 17,
+      "src": "assets/official/math-sciences/math/2025/page-17.webp",
+      "source": "2025_CE1D_MATH_quest.pdf",
+      "bytes": 14490
+    },
+    {
+      "subject": "math",
+      "year": 2025,
+      "group": "visual",
+      "label": "Question 16 – 14 Dans les figures ci-dessous, les mesures ne sont pas respectées. Margaux dit : « Si x = 2, l’aire…",
+      "page": 18,
+      "src": "assets/official/math-sciences/math/2025/page-18.webp",
+      "source": "2025_CE1D_MATH_quest.pdf",
+      "bytes": 28984
+    },
+    {
+      "subject": "math",
+      "year": 2025,
+      "group": "visual",
+      "label": "Question 18 – 15 Un cinéma propose les tarifs suivants. Noé, âgé de 6 ans, va avec son papa plusieurs fois par an…",
+      "page": 19,
+      "src": "assets/official/math-sciences/math/2025/page-19.webp",
+      "source": "2025_CE1D_MATH_quest.pdf",
+      "bytes": 37928
+    },
+    {
+      "subject": "math",
+      "year": 2025,
+      "group": "visual",
+      "label": "Question 19 – 16 Voici une carte représentative d’un chemin forestier. Le garde forestier a nommé chaque arbre à…",
+      "page": 20,
+      "src": "assets/official/math-sciences/math/2025/page-20.webp",
+      "source": "2025_CE1D_MATH_quest.pdf",
+      "bytes": 19774
+    },
+    {
+      "subject": "math",
+      "year": 2025,
+      "group": "visual",
+      "label": "Question 20 – 17 Les trios suivants représentent des mesures de segments (en cm). Louis veut construire des…",
+      "page": 21,
+      "src": "assets/official/math-sciences/math/2025/page-21.webp",
+      "source": "2025_CE1D_MATH_quest.pdf",
+      "bytes": 23500
+    },
+    {
+      "subject": "math",
+      "year": 2025,
+      "group": "visual",
+      "label": "Question 22 – 18 ABCD est un rectangle dont les diagonales se coupent en X. DÉTERMINE la mesure du segment [DX].…",
+      "page": 22,
+      "src": "assets/official/math-sciences/math/2025/page-22.webp",
+      "source": "2025_CE1D_MATH_quest.pdf",
+      "bytes": 18298
+    },
+    {
+      "subject": "math",
+      "year": 2025,
+      "group": "visual",
+      "label": "Document visuel – ÉPREUVE EXTERNE COMMUNE 2025 M MATHÉMATIQUES NOM : _________________________________________ PRÉNOM :…",
+      "page": 25,
+      "src": "assets/official/math-sciences/math/2025/page-25.webp",
+      "source": "2025_CE1D_MATH_quest.pdf",
+      "bytes": 39680
+    },
+    {
+      "subject": "math",
+      "year": 2025,
+      "group": "visual",
+      "label": "Question 23 – 4 Observe cette série d’hexagones réguliers dont les côtés mesurent 1 cm. Voici les premières…",
+      "page": 28,
+      "src": "assets/official/math-sciences/math/2025/page-28.webp",
+      "source": "2025_CE1D_MATH_quest.pdf",
+      "bytes": 37858
+    },
+    {
+      "subject": "math",
+      "year": 2025,
+      "group": "visual",
+      "label": "Question 24 – 5 QUESTION 24 QUESTION 25 RÉSOUS les équations suivantes. Si ta réponse est une fraction, écris-la…",
+      "page": 29,
+      "src": "assets/official/math-sciences/math/2025/page-29.webp",
+      "source": "2025_CE1D_MATH_quest.pdf",
+      "bytes": 28060
+    },
+    {
+      "subject": "math",
+      "year": 2025,
+      "group": "visual",
+      "label": "Question 26 – 6 Une enquête a été réalisée auprès de 130 adolescents. Le premier diagramme représente la…",
+      "page": 30,
+      "src": "assets/official/math-sciences/math/2025/page-30.webp",
+      "source": "2025_CE1D_MATH_quest.pdf",
+      "bytes": 38594
+    },
+    {
+      "subject": "math",
+      "year": 2025,
+      "group": "visual",
+      "label": "Question 28 – 8 Le segment [M’N’] est une réduction du côté [MN] du trapèze rectangle MNOP. CONSTRUIS l’image du…",
+      "page": 32,
+      "src": "assets/official/math-sciences/math/2025/page-32.webp",
+      "source": "2025_CE1D_MATH_quest.pdf",
+      "bytes": 26532
+    },
+    {
+      "subject": "math",
+      "year": 2025,
+      "group": "visual",
+      "label": "Question 29 – 9 QUESTION 29 P A’ P’ Le point P’ est l’image du point P par une symétrie orthogonale. CONSTRUIS le…",
+      "page": 33,
+      "src": "assets/official/math-sciences/math/2025/page-33.webp",
+      "source": "2025_CE1D_MATH_quest.pdf",
+      "bytes": 11924
+    },
+    {
+      "subject": "math",
+      "year": 2025,
+      "group": "visual",
+      "label": "Question 30 – 10 La symétrie orthogonale d’axe d applique le rectangle ABCD sur le rectangle EFGH. CALCULE la…",
+      "page": 34,
+      "src": "assets/official/math-sciences/math/2025/page-34.webp",
+      "source": "2025_CE1D_MATH_quest.pdf",
+      "bytes": 18060
+    },
+    {
+      "subject": "math",
+      "year": 2025,
+      "group": "visual",
+      "label": "Question 31 – 11 COMPLÈTE le tableau de proportionnalité directe. JUSTIFIE que le tableau ci-dessus est un tableau…",
+      "page": 35,
+      "src": "assets/official/math-sciences/math/2025/page-35.webp",
+      "source": "2025_CE1D_MATH_quest.pdf",
+      "bytes": 13810
+    },
+    {
+      "subject": "math",
+      "year": 2025,
+      "group": "visual",
+      "label": "Question 33 – 12 Tous les candidats d’un jeu télévisé ont répondu à une question :  16 candidats ont trouvé la…",
+      "page": 36,
+      "src": "assets/official/math-sciences/math/2025/page-36.webp",
+      "source": "2025_CE1D_MATH_quest.pdf",
+      "bytes": 35516
+    },
+    {
+      "subject": "math",
+      "year": 2025,
+      "group": "visual",
+      "label": "Question 37 – 14 QUESTION 37 ENTOURE, pour chaque expression littérale, celle qui lui correspond. (5a3)2 = 5a5 10a6…",
+      "page": 38,
+      "src": "assets/official/math-sciences/math/2025/page-38.webp",
+      "source": "2025_CE1D_MATH_quest.pdf",
+      "bytes": 13886
+    },
+    {
+      "subject": "math",
+      "year": 2025,
+      "group": "visual",
+      "label": "Question 38 – 15 Voici les nombres de points marqués par des joueurs lors de quatre matchs de basketball. Les…",
+      "page": 39,
+      "src": "assets/official/math-sciences/math/2025/page-39.webp",
+      "source": "2025_CE1D_MATH_quest.pdf",
+      "bytes": 32300
+    },
+    {
+      "subject": "math",
+      "year": 2025,
+      "group": "visual",
+      "label": "Question 39 – 16 Le diagramme suivant représente les résultats d’une enquête réalisée auprès de jeunes sur leur…",
+      "page": 40,
+      "src": "assets/official/math-sciences/math/2025/page-40.webp",
+      "source": "2025_CE1D_MATH_quest.pdf",
+      "bytes": 31794
+    },
+    {
+      "subject": "math",
+      "year": 2025,
+      "group": "visual",
+      "label": "Question 41 – 18 Le trapèze isocèle ci-dessous est tracé à main levée. CONSTRUIS ce trapèze isocèle en vraie…",
+      "page": 42,
+      "src": "assets/official/math-sciences/math/2025/page-42.webp",
+      "source": "2025_CE1D_MATH_quest.pdf",
+      "bytes": 17676
+    },
+    {
+      "subject": "math",
+      "year": 2026,
+      "group": "visual",
+      "label": "Question 1 – 2 ENCADRE chaque nombre par deux entiers consécutifs. CALCULE en écrivant les étapes. 12 + 4 • (–5 +…",
+      "page": 2,
+      "src": "assets/official/math-sciences/math/2026/page-02.webp",
+      "source": "2026_CE1D_MA_quest.pdf",
+      "bytes": 15890
+    },
+    {
+      "subject": "math",
+      "year": 2026,
+      "group": "visual",
+      "label": "Document visuel – épreuve externe commune M NOM : _________________________________________ Prénom :…",
+      "page": 5,
+      "src": "assets/official/math-sciences/math/2026/page-05.webp",
+      "source": "2026_CE1D_MA_quest.pdf",
+      "bytes": 40130
+    },
+    {
+      "subject": "math",
+      "year": 2026,
+      "group": "visual",
+      "label": "Question 6 – 3 COCHE la vue du dessus de ce solide. REPRÉSENTE la vue de face en vraie grandeur et en respectant…",
+      "page": 7,
+      "src": "assets/official/math-sciences/math/2026/page-07.webp",
+      "source": "2026_CE1D_MA_quest.pdf",
+      "bytes": 21874
+    },
+    {
+      "subject": "math",
+      "year": 2026,
+      "group": "visual",
+      "label": "Question 7 – 4 Sur un dé classique, le principe est que la somme des points sur deux faces opposées est toujours…",
+      "page": 8,
+      "src": "assets/official/math-sciences/math/2026/page-08.webp",
+      "source": "2026_CE1D_MA_quest.pdf",
+      "bytes": 22292
+    },
+    {
+      "subject": "math",
+      "year": 2026,
+      "group": "visual",
+      "label": "Question 8 – 5 question 8 Voici une représentation de l’armature d’un cube en perspective cavalière. COCHE le nom,…",
+      "page": 9,
+      "src": "assets/official/math-sciences/math/2026/page-09.webp",
+      "source": "2026_CE1D_MA_quest.pdf",
+      "bytes": 24860
+    },
+    {
+      "subject": "math",
+      "year": 2026,
+      "group": "visual",
+      "label": "Question 9 – 6 question 9 Ce diagramme représente la répartition de 300 jeunes lors d'une sortie de fin d'année.…",
+      "page": 10,
+      "src": "assets/official/math-sciences/math/2026/page-10.webp",
+      "source": "2026_CE1D_MA_quest.pdf",
+      "bytes": 27804
+    },
+    {
+      "subject": "math",
+      "year": 2026,
+      "group": "visual",
+      "label": "Question 11 – 8 question 11 Une enquête est réalisée auprès de 60 adolescents. À la question « Combien as-tu…",
+      "page": 12,
+      "src": "assets/official/math-sciences/math/2026/page-12.webp",
+      "source": "2026_CE1D_MA_quest.pdf",
+      "bytes": 31798
+    },
+    {
+      "subject": "math",
+      "year": 2026,
+      "group": "visual",
+      "label": "Question 12 – 9 Emilie souhaite acheter un smartphone avec un abonnement. Elle a repéré les deux offres ci-dessous.…",
+      "page": 13,
+      "src": "assets/official/math-sciences/math/2026/page-13.webp",
+      "source": "2026_CE1D_MA_quest.pdf",
+      "bytes": 28416
+    },
+    {
+      "subject": "math",
+      "year": 2026,
+      "group": "visual",
+      "label": "Question 13 – 10 Voici trois tubes de crème de contenances différentes. JUSTIFIE que la crème 2 contient le plus…",
+      "page": 14,
+      "src": "assets/official/math-sciences/math/2026/page-14.webp",
+      "source": "2026_CE1D_MA_quest.pdf",
+      "bytes": 30748
+    },
+    {
+      "subject": "math",
+      "year": 2026,
+      "group": "visual",
+      "label": "Question 15 – 11 EFFECTUE. 7b3 – 3y – 6b3 = 8n – (7b – 9) = –3x • (2y + 4a – 1) = 6a2 • 3ab = (–2t + 4) • (5 + 3m)…",
+      "page": 15,
+      "src": "assets/official/math-sciences/math/2026/page-15.webp",
+      "source": "2026_CE1D_MA_quest.pdf",
+      "bytes": 22850
+    },
+    {
+      "subject": "math",
+      "year": 2026,
+      "group": "visual",
+      "label": "Question 18 – 12 question 18 Dans la figure ci-dessous, les amplitudes des angles ne sont pas respectées. Pour…",
+      "page": 16,
+      "src": "assets/official/math-sciences/math/2026/page-16.webp",
+      "source": "2026_CE1D_MA_quest.pdf",
+      "bytes": 41534
+    },
+    {
+      "subject": "math",
+      "year": 2026,
+      "group": "visual",
+      "label": "Question 19 – 13 La figure ci-dessous a été tracée à main levée. JUSTIFIE les égalités suivantes. ¡ |ABC| = 74° car…",
+      "page": 17,
+      "src": "assets/official/math-sciences/math/2026/page-17.webp",
+      "source": "2026_CE1D_MA_quest.pdf",
+      "bytes": 16598
+    },
+    {
+      "subject": "math",
+      "year": 2026,
+      "group": "visual",
+      "label": "Question 20 – 14 Dans la figure ci-dessous, les amplitudes des angles ne sont pas respectées. ABCD est un…",
+      "page": 18,
+      "src": "assets/official/math-sciences/math/2026/page-18.webp",
+      "source": "2026_CE1D_MA_quest.pdf",
+      "bytes": 22968
+    },
+    {
+      "subject": "math",
+      "year": 2026,
+      "group": "visual",
+      "label": "Question 21 – 15 Voici une série de figures constituées de carrés orange entourés de carrés bleus. Pour t’aider à…",
+      "page": 19,
+      "src": "assets/official/math-sciences/math/2026/page-19.webp",
+      "source": "2026_CE1D_MA_quest.pdf",
+      "bytes": 40962
+    },
+    {
+      "subject": "math",
+      "year": 2026,
+      "group": "visual",
+      "label": "Document visuel – épreuve externe commune M NOM : _________________________________________ Prénom :…",
+      "page": 21,
+      "src": "assets/official/math-sciences/math/2026/page-21.webp",
+      "source": "2026_CE1D_MA_quest.pdf",
+      "bytes": 40246
+    },
+    {
+      "subject": "math",
+      "year": 2026,
+      "group": "visual",
+      "label": "Question 23 – 3 question 23 RÉSOUS les équations suivantes. Si ta réponse est une fraction, écris-la sous forme…",
+      "page": 23,
+      "src": "assets/official/math-sciences/math/2026/page-23.webp",
+      "source": "2026_CE1D_MA_quest.pdf",
+      "bytes": 26644
+    },
+    {
+      "subject": "math",
+      "year": 2026,
+      "group": "visual",
+      "label": "Question 24 – 4 Dans la figure ci-dessous, les mesures ne sont pas respectées. Le restaurateur a oublié la…",
+      "page": 24,
+      "src": "assets/official/math-sciences/math/2026/page-24.webp",
+      "source": "2026_CE1D_MA_quest.pdf",
+      "bytes": 34512
+    },
+    {
+      "subject": "math",
+      "year": 2026,
+      "group": "visual",
+      "label": "Question 25 – 5 question 25 DÉTERMINE les coordonnées du point A. Coordonnées du point A : ( _______ ; _______ )…",
+      "page": 25,
+      "src": "assets/official/math-sciences/math/2026/page-25.webp",
+      "source": "2026_CE1D_MA_quest.pdf",
+      "bytes": 40490
+    },
+    {
+      "subject": "math",
+      "year": 2026,
+      "group": "visual",
+      "label": "Question 26 – 6 PLACE le point C d’abscisse –5 4 . PLACE le point D dont l’abscisse est égale à la somme des…",
+      "page": 26,
+      "src": "assets/official/math-sciences/math/2026/page-26.webp",
+      "source": "2026_CE1D_MA_quest.pdf",
+      "bytes": 24460
+    },
+    {
+      "subject": "math",
+      "year": 2026,
+      "group": "visual",
+      "label": "Question 28 – 7 question 28 Aurélien a 70 € d’argent de poche. Au cinéma, Aurélien dépense les 3 14 de son argent…",
+      "page": 27,
+      "src": "assets/official/math-sciences/math/2026/page-27.webp",
+      "source": "2026_CE1D_MA_quest.pdf",
+      "bytes": 27516
+    },
+    {
+      "subject": "math",
+      "year": 2026,
+      "group": "visual",
+      "label": "Question 32 – 9 question 32 COCHE le tableau qui représente une situation de proportionnalité. DÉTERMINE le…",
+      "page": 29,
+      "src": "assets/official/math-sciences/math/2026/page-29.webp",
+      "source": "2026_CE1D_MA_quest.pdf",
+      "bytes": 35018
+    },
+    {
+      "subject": "math",
+      "year": 2026,
+      "group": "visual",
+      "label": "Question 34 – 10 Voici la vue du dessus de la cour d’une école. Le directeur souhaite planter un arbre dans la cour…",
+      "page": 30,
+      "src": "assets/official/math-sciences/math/2026/page-30.webp",
+      "source": "2026_CE1D_MA_quest.pdf",
+      "bytes": 21478
+    },
+    {
+      "subject": "math",
+      "year": 2026,
+      "group": "visual",
+      "label": "Question 35 – 11 Émilien affirme que l’on peut construire un losange de 4 cm de côté dont la grande diagonale…",
+      "page": 31,
+      "src": "assets/official/math-sciences/math/2026/page-31.webp",
+      "source": "2026_CE1D_MA_quest.pdf",
+      "bytes": 22982
+    },
+    {
+      "subject": "math",
+      "year": 2026,
+      "group": "visual",
+      "label": "Question 37 – 12 question 37 Sophie tire des cartes. Pour chaque tirage, elle a représenté le symbole obtenu. Dans…",
+      "page": 32,
+      "src": "assets/official/math-sciences/math/2026/page-32.webp",
+      "source": "2026_CE1D_MA_quest.pdf",
+      "bytes": 25238
+    },
+    {
+      "subject": "math",
+      "year": 2026,
+      "group": "visual",
+      "label": "Question 38 – 14 Le graphique ci-dessous représente les moyens de déplacement d’un groupe d’élèves. CALCULE…",
+      "page": 34,
+      "src": "assets/official/math-sciences/math/2026/page-34.webp",
+      "source": "2026_CE1D_MA_quest.pdf",
+      "bytes": 27930
+    },
+    {
+      "subject": "math",
+      "year": 2026,
+      "group": "visual",
+      "label": "Question 40 – 15 CONSTRUIS un losange dont : ¡ une diagonale mesure 6 cm ; ¡ l'amplitude d'un angle vaut 60°.…",
+      "page": 35,
+      "src": "assets/official/math-sciences/math/2026/page-35.webp",
+      "source": "2026_CE1D_MA_quest.pdf",
+      "bytes": 17634
+    },
+    {
+      "subject": "science",
+      "year": 2022,
+      "group": "visual",
+      "label": "Question 1 – QUESTION 1 Une machine à pain est un appareil électrique utilisé pour préparer et cuire le pain. Une…",
+      "page": 4,
+      "src": "assets/official/math-sciences/science/2022/page-04.webp",
+      "source": "2022_CE1D_SC_questionnaires.pdf",
+      "bytes": 27202
+    },
+    {
+      "subject": "science",
+      "year": 2022,
+      "group": "visual",
+      "label": "Question 2 – 5 QUESTION 2 De retour d’un stage d’exploration sous-marine en Méditerranée, Chloé réalise un exposé…",
+      "page": 5,
+      "src": "assets/official/math-sciences/science/2022/page-05.webp",
+      "source": "2022_CE1D_SC_questionnaires.pdf",
+      "bytes": 85048
+    },
+    {
+      "subject": "science",
+      "year": 2022,
+      "group": "visual",
+      "label": "Document visuel – 6 Animal Se nourrit notamment de : Araignée de mer Oursins violets Mérou brun Poulpes, saupes, sars à…",
+      "page": 6,
+      "src": "assets/official/math-sciences/science/2022/page-06.webp",
+      "source": "2022_CE1D_SC_questionnaires.pdf",
+      "bytes": 66340
+    },
+    {
+      "subject": "science",
+      "year": 2022,
+      "group": "visual",
+      "label": "Question 3 – 9 Une bouteille est fixée à l'arrosoir goutte à goutte QUESTION 3 Rose et Nicolas possèdent chacun…",
+      "page": 9,
+      "src": "assets/official/math-sciences/science/2022/page-09.webp",
+      "source": "2022_CE1D_SC_questionnaires.pdf",
+      "bytes": 31458
+    },
+    {
+      "subject": "science",
+      "year": 2022,
+      "group": "visual",
+      "label": "Document visuel – 10 ROSE NICOLAS Bouteille coupée air eau arrosoir Bouteille entière air eau arrosoir Document 2 – Les…",
+      "page": 10,
+      "src": "assets/official/math-sciences/science/2022/page-10.webp",
+      "source": "2022_CE1D_SC_questionnaires.pdf",
+      "bytes": 27334
+    },
+    {
+      "subject": "science",
+      "year": 2022,
+      "group": "visual",
+      "label": "Question 4 – 12 QUESTION 4 /5 ÉCRIS, dans chaque cadre, la substance principalement échangée entre les systèmes.…",
+      "page": 12,
+      "src": "assets/official/math-sciences/science/2022/page-12.webp",
+      "source": "2022_CE1D_SC_questionnaires.pdf",
+      "bytes": 19772
+    },
+    {
+      "subject": "science",
+      "year": 2022,
+      "group": "visual",
+      "label": "Question 5 – QUESTION 5 La centrale électrique située sur un fleuve français, la Rance, est une usine marémotrice.…",
+      "page": 13,
+      "src": "assets/official/math-sciences/science/2022/page-13.webp",
+      "source": "2022_CE1D_SC_questionnaires.pdf",
+      "bytes": 45544
+    },
+    {
+      "subject": "science",
+      "year": 2022,
+      "group": "visual",
+      "label": "Document visuel – 14 2. MARÉE HAUTE MER BASSIN BARRAGE 3. MARÉE DESCENDANTE MER BASSIN BARRAGE 4. MARÉE BASSE MER…",
+      "page": 14,
+      "src": "assets/official/math-sciences/science/2022/page-14.webp",
+      "source": "2022_CE1D_SC_questionnaires.pdf",
+      "bytes": 36224
+    },
+    {
+      "subject": "science",
+      "year": 2022,
+      "group": "visual",
+      "label": "Question 6 – 16 QUESTION 6 Lors d’un laboratoire, Raoul chauffe une substance, repère les températures toutes les…",
+      "page": 16,
+      "src": "assets/official/math-sciences/science/2022/page-16.webp",
+      "source": "2022_CE1D_SC_questionnaires.pdf",
+      "bytes": 37480
+    },
+    {
+      "subject": "science",
+      "year": 2022,
+      "group": "visual",
+      "label": "Question 7 – 17 Jeanne et Olivia se demandent d’où provient l’écoulement de sang lors des règles. Elles réalisent…",
+      "page": 17,
+      "src": "assets/official/math-sciences/science/2022/page-17.webp",
+      "source": "2022_CE1D_SC_questionnaires.pdf",
+      "bytes": 35374
+    },
+    {
+      "subject": "science",
+      "year": 2022,
+      "group": "visual",
+      "label": "Document visuel – 18 Document 3 – Les phases d'un cycle menstruel 1 2 3 4 5 6 7 8 9 1 0 1 1 1 2 1 3 1 4 15 16 17 18 19…",
+      "page": 18,
+      "src": "assets/official/math-sciences/science/2022/page-18.webp",
+      "source": "2022_CE1D_SC_questionnaires.pdf",
+      "bytes": 55216
+    },
+    {
+      "subject": "science",
+      "year": 2022,
+      "group": "visual",
+      "label": "Document visuel – 19 Document 4 – Succession de cycles menstruels 24 23 22 21 20 19 18 17 16 15 14 13 2 1 28 27 26 25…",
+      "page": 19,
+      "src": "assets/official/math-sciences/science/2022/page-19.webp",
+      "source": "2022_CE1D_SC_questionnaires.pdf",
+      "bytes": 39386
+    },
+    {
+      "subject": "science",
+      "year": 2022,
+      "group": "visual",
+      "label": "Question 8 – QUESTION 8 Némo observe un bateau qui avance sur l’eau grâce à un ballon qui se dégonfle. D É PART A…",
+      "page": 20,
+      "src": "assets/official/math-sciences/science/2022/page-20.webp",
+      "source": "2022_CE1D_SC_questionnaires.pdf",
+      "bytes": 24742
+    },
+    {
+      "subject": "science",
+      "year": 2022,
+      "group": "visual",
+      "label": "Document visuel – NOMME le principe physique mis en évidence dans cette expérience.…",
+      "page": 21,
+      "src": "assets/official/math-sciences/science/2022/page-21.webp",
+      "source": "2022_CE1D_SC_questionnaires.pdf",
+      "bytes": 18882
+    },
+    {
+      "subject": "science",
+      "year": 2022,
+      "group": "visual",
+      "label": "Question 9 – QUESTION 9 Anya s'est intéressée à un projet scientifique concernant l'enrichissement des sols où…",
+      "page": 22,
+      "src": "assets/official/math-sciences/science/2022/page-22.webp",
+      "source": "2022_CE1D_SC_questionnaires.pdf",
+      "bytes": 43396
+    },
+    {
+      "subject": "science",
+      "year": 2022,
+      "group": "visual",
+      "label": "Question 10 – QUESTION 10 Un designer italien, Gabriele Diamanti, a imaginé et construit un objet permettant de…",
+      "page": 24,
+      "src": "assets/official/math-sciences/science/2022/page-24.webp",
+      "source": "2022_CE1D_SC_questionnaires.pdf",
+      "bytes": 21668
+    },
+    {
+      "subject": "science",
+      "year": 2022,
+      "group": "visual",
+      "label": "Question 11 – Thomas a récupéré une partie des documents concernant une célèbre expérience de Pavlov, un médecin…",
+      "page": 26,
+      "src": "assets/official/math-sciences/science/2022/page-26.webp",
+      "source": "2022_CE1D_SC_questionnaires.pdf",
+      "bytes": 19430
+    },
+    {
+      "subject": "science",
+      "year": 2022,
+      "group": "visual",
+      "label": "Document visuel – CE1D2022 ÉPREUVE EXTERNE COMMUNE SCIENCES CE1D SCIENCES 2020 CE1D SCIENCES 2020 CE1D SCIENCES 2020…",
+      "page": 29,
+      "src": "assets/official/math-sciences/science/2022/page-29.webp",
+      "source": "2022_CE1D_SC_questionnaires.pdf",
+      "bytes": 16420
+    },
+    {
+      "subject": "science",
+      "year": 2022,
+      "group": "visual",
+      "label": "Document visuel – 6 PILE Liste du matériel : : Statif : Barre en aluminium : Bouchon en liège : Lamelle souple en…",
+      "page": 34,
+      "src": "assets/official/math-sciences/science/2022/page-34.webp",
+      "source": "2022_CE1D_SC_questionnaires.pdf",
+      "bytes": 10900
+    },
+    {
+      "subject": "science",
+      "year": 2022,
+      "group": "visual",
+      "label": "Document visuel – 7 COMPLÈTE le dispositif de l’alarme quand elle fonctionne à l’aide du matériel listé à la page…",
+      "page": 35,
+      "src": "assets/official/math-sciences/science/2022/page-35.webp",
+      "source": "2022_CE1D_SC_questionnaires.pdf",
+      "bytes": 13090
+    },
+    {
+      "subject": "science",
+      "year": 2022,
+      "group": "visual",
+      "label": "Question 13 – 8 Dans un livre de cuisine, Philippe découvre qu’une ancienne variété de pomme de terre, la Belle de…",
+      "page": 36,
+      "src": "assets/official/math-sciences/science/2022/page-36.webp",
+      "source": "2022_CE1D_SC_questionnaires.pdf",
+      "bytes": 31504
+    },
+    {
+      "subject": "science",
+      "year": 2022,
+      "group": "visual",
+      "label": "Document visuel – 9 Document 2 – La Belle de Fontenay : d’un tubercule à une nouvelle plante CITE les deux étapes de la…",
+      "page": 37,
+      "src": "assets/official/math-sciences/science/2022/page-37.webp",
+      "source": "2022_CE1D_SC_questionnaires.pdf",
+      "bytes": 21370
+    },
+    {
+      "subject": "science",
+      "year": 2022,
+      "group": "visual",
+      "label": "Document visuel – 10 Cette variété de pomme de terre, très sensible aux maladies, a été menacée de disparition. En…",
+      "page": 38,
+      "src": "assets/official/math-sciences/science/2022/page-38.webp",
+      "source": "2022_CE1D_SC_questionnaires.pdf",
+      "bytes": 29266
+    },
+    {
+      "subject": "science",
+      "year": 2022,
+      "group": "visual",
+      "label": "Document visuel – 11 ORDONNE les étapes du bouturage de la pomme de terre d’après le document 4. Étape du bouturage N°…",
+      "page": 39,
+      "src": "assets/official/math-sciences/science/2022/page-39.webp",
+      "source": "2022_CE1D_SC_questionnaires.pdf",
+      "bytes": 22890
+    },
+    {
+      "subject": "science",
+      "year": 2022,
+      "group": "visual",
+      "label": "Document visuel – 12 fleur femelle fleur mâle Document 5 – Cycle de vie du cornichon",
+      "page": 40,
+      "src": "assets/official/math-sciences/science/2022/page-40.webp",
+      "source": "2022_CE1D_SC_questionnaires.pdf",
+      "bytes": 18582
+    },
+    {
+      "subject": "science",
+      "year": 2022,
+      "group": "visual",
+      "label": "Question 14 – 14 Un mélange contenant du sable, de l’eau et de l’alcool est remis à chaque élève. Kenza doit isoler…",
+      "page": 42,
+      "src": "assets/official/math-sciences/science/2022/page-42.webp",
+      "source": "2022_CE1D_SC_questionnaires.pdf",
+      "bytes": 29642
+    },
+    {
+      "subject": "science",
+      "year": 2022,
+      "group": "visual",
+      "label": "Document visuel – NOMME la technique de séparation que Kenza utilise pour chaque étape. ÉTAPE 1:…",
+      "page": 43,
+      "src": "assets/official/math-sciences/science/2022/page-43.webp",
+      "source": "2022_CE1D_SC_questionnaires.pdf",
+      "bytes": 20018
+    },
+    {
+      "subject": "science",
+      "year": 2023,
+      "group": "visual",
+      "label": "Question 1 – question 1 Numéros et substances 1 Eau 2 Eau + Alcool 3 Huile 4 Eau + Savon 5 Eau + Huile Liquides…",
+      "page": 2,
+      "src": "assets/official/math-sciences/science/2023/page-02.webp",
+      "source": "2023_CE1D_SC_questionnaires.pdf",
+      "bytes": 21958
+    },
+    {
+      "subject": "science",
+      "year": 2023,
+      "group": "visual",
+      "label": "Document visuel – 3 COMPLÈTE l’organigramme pour trier les cinq liquides et ensuite les classer. 1b 1c OUI NON Critère…",
+      "page": 3,
+      "src": "assets/official/math-sciences/science/2023/page-03.webp",
+      "source": "2023_CE1D_SC_questionnaires.pdf",
+      "bytes": 19106
+    },
+    {
+      "subject": "science",
+      "year": 2023,
+      "group": "visual",
+      "label": "Question 2 – 4 question 2 Pour un spectacle, Mélanie propose un programme qui comprend de la danse classique, de…",
+      "page": 4,
+      "src": "assets/official/math-sciences/science/2023/page-04.webp",
+      "source": "2023_CE1D_SC_questionnaires.pdf",
+      "bytes": 29288
+    },
+    {
+      "subject": "science",
+      "year": 2023,
+      "group": "visual",
+      "label": "Question 3 – 6 Mise en situation La chouette est un rapace qui se nourrit de petits rongeurs tels que des…",
+      "page": 6,
+      "src": "assets/official/math-sciences/science/2023/page-06.webp",
+      "source": "2023_CE1D_SC_questionnaires.pdf",
+      "bytes": 46314
+    },
+    {
+      "subject": "science",
+      "year": 2023,
+      "group": "visual",
+      "label": "Question 4 – 8 question 4 Jade et Pierre souhaitent boire du café très chaud sans se brûler les doigts. Dans la…",
+      "page": 8,
+      "src": "assets/official/math-sciences/science/2023/page-08.webp",
+      "source": "2023_CE1D_SC_questionnaires.pdf",
+      "bytes": 17574
+    },
+    {
+      "subject": "science",
+      "year": 2023,
+      "group": "visual",
+      "label": "Question 5 – question 5 Au sud-ouest des états-Unis se situe une zone désertique qui abrite de nombreux êtres…",
+      "page": 10,
+      "src": "assets/official/math-sciences/science/2023/page-10.webp",
+      "source": "2023_CE1D_SC_questionnaires.pdf",
+      "bytes": 31818
+    },
+    {
+      "subject": "science",
+      "year": 2023,
+      "group": "visual",
+      "label": "Document visuel – La chevêchette des saguaros niche dans les grands cactus. Elle mange des insectes, des…",
+      "page": 11,
+      "src": "assets/official/math-sciences/science/2023/page-11.webp",
+      "source": "2023_CE1D_SC_questionnaires.pdf",
+      "bytes": 39204
+    },
+    {
+      "subject": "science",
+      "year": 2023,
+      "group": "visual",
+      "label": "Document visuel – Le grand géocoucou est un oiseau coureur qui peut maintenir une vitesse d'au moins 30 km/h. Il se…",
+      "page": 12,
+      "src": "assets/official/math-sciences/science/2023/page-12.webp",
+      "source": "2023_CE1D_SC_questionnaires.pdf",
+      "bytes": 30166
+    },
+    {
+      "subject": "science",
+      "year": 2023,
+      "group": "visual",
+      "label": "Document visuel – 13 5a 5b 5c Coche le régime alimentaire des animaux suivants. Animal Carnivore Omnivore Herbivore…",
+      "page": 13,
+      "src": "assets/official/math-sciences/science/2023/page-13.webp",
+      "source": "2023_CE1D_SC_questionnaires.pdf",
+      "bytes": 20978
+    },
+    {
+      "subject": "science",
+      "year": 2023,
+      "group": "visual",
+      "label": "Question 6 – 14 question 6 Jean, un agriculteur, souhaite réduire ses factures énergétiques. Il décide d’utiliser…",
+      "page": 14,
+      "src": "assets/official/math-sciences/science/2023/page-14.webp",
+      "source": "2023_CE1D_SC_questionnaires.pdf",
+      "bytes": 30278
+    },
+    {
+      "subject": "science",
+      "year": 2023,
+      "group": "visual",
+      "label": "Question 7 – 16 question 7 En Bretagne, les éleveurs de moules observent une diminution de leurs récoltes depuis…",
+      "page": 16,
+      "src": "assets/official/math-sciences/science/2023/page-16.webp",
+      "source": "2023_CE1D_SC_questionnaires.pdf",
+      "bytes": 44542
+    },
+    {
+      "subject": "science",
+      "year": 2023,
+      "group": "visual",
+      "label": "Question 8 – 18 question 8 /4 A A B D E F C G ENERGIE Machine à laver 232,0 kWh 100 203 min/cycle 8,0 kg 64 dB 5 L…",
+      "page": 18,
+      "src": "assets/official/math-sciences/science/2023/page-18.webp",
+      "source": "2023_CE1D_SC_questionnaires.pdf",
+      "bytes": 18946
+    },
+    {
+      "subject": "science",
+      "year": 2023,
+      "group": "visual",
+      "label": "Question 9 – 20 question 9 écris le terme scientifique qui désigne « l’ensemble des transformations des aliments…",
+      "page": 20,
+      "src": "assets/official/math-sciences/science/2023/page-20.webp",
+      "source": "2023_CE1D_SC_questionnaires.pdf",
+      "bytes": 27428
+    },
+    {
+      "subject": "science",
+      "year": 2023,
+      "group": "visual",
+      "label": "Document visuel – 21 CITE l’organe où s’effectue le passage des nutriments dans le sang chez les animaux.…",
+      "page": 21,
+      "src": "assets/official/math-sciences/science/2023/page-21.webp",
+      "source": "2023_CE1D_SC_questionnaires.pdf",
+      "bytes": 23866
+    },
+    {
+      "subject": "science",
+      "year": 2023,
+      "group": "visual",
+      "label": "Document visuel – 22 9d Coche, pour chaque proposition, s’il s’agit d’un fait, d’une hypothèse ou d’un jugement de…",
+      "page": 22,
+      "src": "assets/official/math-sciences/science/2023/page-22.webp",
+      "source": "2023_CE1D_SC_questionnaires.pdf",
+      "bytes": 18514
+    },
+    {
+      "subject": "science",
+      "year": 2023,
+      "group": "visual",
+      "label": "Document visuel – CE1D2023 épreuve externe commune SCIENCES NOM : −−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−− Prénom :…",
+      "page": 25,
+      "src": "assets/official/math-sciences/science/2023/page-25.webp",
+      "source": "2023_CE1D_SC_questionnaires.pdf",
+      "bytes": 16644
+    },
+    {
+      "subject": "science",
+      "year": 2023,
+      "group": "visual",
+      "label": "Document visuel – 5 numérote les modèles moléculaires qui correspondent chacun à une étape de la fabrication de la…",
+      "page": 29,
+      "src": "assets/official/math-sciences/science/2023/page-29.webp",
+      "source": "2023_CE1D_SC_questionnaires.pdf",
+      "bytes": 21342
+    },
+    {
+      "subject": "science",
+      "year": 2023,
+      "group": "visual",
+      "label": "Question 11 – 6 /10 Première partie : caractéristiques physiques de l'eau question 11 MONTAGE Relevés des mesures…",
+      "page": 30,
+      "src": "assets/official/math-sciences/science/2023/page-30.webp",
+      "source": "2023_CE1D_SC_questionnaires.pdf",
+      "bytes": 27482
+    },
+    {
+      "subject": "science",
+      "year": 2023,
+      "group": "visual",
+      "label": "Document visuel – 7 11a 11b complète le tableau et écris chronologiquement les mesures du document 1. Nom des variables…",
+      "page": 31,
+      "src": "assets/official/math-sciences/science/2023/page-31.webp",
+      "source": "2023_CE1D_SC_questionnaires.pdf",
+      "bytes": 18672
+    },
+    {
+      "subject": "science",
+      "year": 2023,
+      "group": "visual",
+      "label": "Document visuel – 8 11c détermine deux conditions qui permettent d'augmenter la quantité d'oxygène dissous dans l'eau…",
+      "page": 32,
+      "src": "assets/official/math-sciences/science/2023/page-32.webp",
+      "source": "2023_CE1D_SC_questionnaires.pdf",
+      "bytes": 16102
+    },
+    {
+      "subject": "science",
+      "year": 2023,
+      "group": "visual",
+      "label": "Document visuel – 9 deuxième partie : récolte d'êtres vivants dans une zone de la rivière par Pierre A T A T A T A T A…",
+      "page": 33,
+      "src": "assets/official/math-sciences/science/2023/page-33.webp",
+      "source": "2023_CE1D_SC_questionnaires.pdf",
+      "bytes": 18678
+    },
+    {
+      "subject": "science",
+      "year": 2023,
+      "group": "visual",
+      "label": "Document visuel – 10 Êtres vivants Oxygène Besoin faible Besoin élevé Larve de chironome Larve de perle Aselle Larve…",
+      "page": 34,
+      "src": "assets/official/math-sciences/science/2023/page-34.webp",
+      "source": "2023_CE1D_SC_questionnaires.pdf",
+      "bytes": 12592
+    },
+    {
+      "subject": "science",
+      "year": 2024,
+      "group": "visual",
+      "label": "Question 1 – 2 question 1 1. \u0007Mélanger les ingrédients avec un fouet pour obtenir une pâte. 2. \u0007Pétrir la pâte. 3.…",
+      "page": 2,
+      "src": "assets/official/math-sciences/science/2024/page-02.webp",
+      "source": "2024_CE1D_SC_questionnaires.pdf",
+      "bytes": 23410
+    },
+    {
+      "subject": "science",
+      "year": 2024,
+      "group": "visual",
+      "label": "Document visuel – 3 TRIE chacun des sept verbes d'action selon l'effet qu'il produit. Déformation Mise en mouvement…",
+      "page": 3,
+      "src": "assets/official/math-sciences/science/2024/page-03.webp",
+      "source": "2024_CE1D_SC_questionnaires.pdf",
+      "bytes": 8668
+    },
+    {
+      "subject": "science",
+      "year": 2024,
+      "group": "visual",
+      "label": "Question 2 – 4 question 2 /6 Document 2 – Coupe transversale de la baignoire Document 1 – Coupe longitudinale de…",
+      "page": 4,
+      "src": "assets/official/math-sciences/science/2024/page-04.webp",
+      "source": "2024_CE1D_SC_questionnaires.pdf",
+      "bytes": 28542
+    },
+    {
+      "subject": "science",
+      "year": 2024,
+      "group": "visual",
+      "label": "Question 3 – 6 question 3 Après s’être promenés dans un parc proche de l’école, Laëtitia et Raphaël veulent…",
+      "page": 6,
+      "src": "assets/official/math-sciences/science/2024/page-06.webp",
+      "source": "2024_CE1D_SC_questionnaires.pdf",
+      "bytes": 35758
+    },
+    {
+      "subject": "science",
+      "year": 2024,
+      "group": "visual",
+      "label": "Document visuel – 7 Les abeilles sont équipées de nombreux récepteurs gustatifs, situés sur différentes parties du…",
+      "page": 7,
+      "src": "assets/official/math-sciences/science/2024/page-07.webp",
+      "source": "2024_CE1D_SC_questionnaires.pdf",
+      "bytes": 29846
+    },
+    {
+      "subject": "science",
+      "year": 2024,
+      "group": "visual",
+      "label": "Document visuel – 8 ENTOURE le stimulus (ou les stimuli) activé(s) pour chaque partie de l'organisme utilisée par les…",
+      "page": 8,
+      "src": "assets/official/math-sciences/science/2024/page-08.webp",
+      "source": "2024_CE1D_SC_questionnaires.pdf",
+      "bytes": 20374
+    },
+    {
+      "subject": "science",
+      "year": 2024,
+      "group": "visual",
+      "label": "Question 4 – 9 question 4 Coche le type de mélange correspondant. /4 Mélange Mélange homogène Mélange hétérogène…",
+      "page": 9,
+      "src": "assets/official/math-sciences/science/2024/page-09.webp",
+      "source": "2024_CE1D_SC_questionnaires.pdf",
+      "bytes": 13160
+    },
+    {
+      "subject": "science",
+      "year": 2024,
+      "group": "visual",
+      "label": "Question 5 – 10 question 5 Alban a vu un reportage sur les loutres de mer vivant en Alaska. Il a appris qu’au 19e…",
+      "page": 10,
+      "src": "assets/official/math-sciences/science/2024/page-10.webp",
+      "source": "2024_CE1D_SC_questionnaires.pdf",
+      "bytes": 40842
+    },
+    {
+      "subject": "science",
+      "year": 2024,
+      "group": "visual",
+      "label": "Document visuel – 11 Explique comment la protection des loutres de mer a entrainé l’augmentation du nombre de harengs.…",
+      "page": 11,
+      "src": "assets/official/math-sciences/science/2024/page-11.webp",
+      "source": "2024_CE1D_SC_questionnaires.pdf",
+      "bytes": 22222
+    },
+    {
+      "subject": "science",
+      "year": 2024,
+      "group": "visual",
+      "label": "Question 6 – 12 question 6 /6 Document – Graphiques de changements d'état 200 0 400 600 800 1000 1200 1400 1600…",
+      "page": 12,
+      "src": "assets/official/math-sciences/science/2024/page-12.webp",
+      "source": "2024_CE1D_SC_questionnaires.pdf",
+      "bytes": 15170
+    },
+    {
+      "subject": "science",
+      "year": 2024,
+      "group": "visual",
+      "label": "Document visuel – 13 20 -20 0 40 60 80 100 120 140 160 180 200 220 240 260 280 300 Temps (min) 2 4 6 8 10 12 14 16 18…",
+      "page": 13,
+      "src": "assets/official/math-sciences/science/2024/page-13.webp",
+      "source": "2024_CE1D_SC_questionnaires.pdf",
+      "bytes": 13174
+    },
+    {
+      "subject": "science",
+      "year": 2024,
+      "group": "visual",
+      "label": "Document visuel – 14 -110 -130 -120 -100 -90 -80 -70 -60 -50 -40 -30 -20 -10 0 10 20 30 Temps (min) Température (°C)…",
+      "page": 14,
+      "src": "assets/official/math-sciences/science/2024/page-14.webp",
+      "source": "2024_CE1D_SC_questionnaires.pdf",
+      "bytes": 12704
+    },
+    {
+      "subject": "science",
+      "year": 2024,
+      "group": "visual",
+      "label": "Document visuel – 15 Complète le tableau sur base de l'analyse des trois graphiques. Température de fusion (°C)…",
+      "page": 15,
+      "src": "assets/official/math-sciences/science/2024/page-15.webp",
+      "source": "2024_CE1D_SC_questionnaires.pdf",
+      "bytes": 15818
+    },
+    {
+      "subject": "science",
+      "year": 2024,
+      "group": "visual",
+      "label": "Question 7 – 16 Dans leur milieu naturel, les dragons de Komodo sont des animaux solitaires. Cependant entre mai…",
+      "page": 16,
+      "src": "assets/official/math-sciences/science/2024/page-16.webp",
+      "source": "2024_CE1D_SC_questionnaires.pdf",
+      "bytes": 38404
+    },
+    {
+      "subject": "science",
+      "year": 2024,
+      "group": "visual",
+      "label": "Question 8 – 18 question 8 /4 Zachary utilise le jeu électronique de sa fille pour réaliser une activité…",
+      "page": 18,
+      "src": "assets/official/math-sciences/science/2024/page-18.webp",
+      "source": "2024_CE1D_SC_questionnaires.pdf",
+      "bytes": 26040
+    },
+    {
+      "subject": "science",
+      "year": 2024,
+      "group": "visual",
+      "label": "Document visuel – 19 Document 2 – Constitution d'un pointeur pile paroi en plastique lampe Vue externe Vue interne de…",
+      "page": 19,
+      "src": "assets/official/math-sciences/science/2024/page-19.webp",
+      "source": "2024_CE1D_SC_questionnaires.pdf",
+      "bytes": 16392
+    },
+    {
+      "subject": "science",
+      "year": 2024,
+      "group": "visual",
+      "label": "Document visuel – 21 Coche un matériau pouvant constituer le disque noir d'un matériau A.  Fer  Plastique  Mine de…",
+      "page": 21,
+      "src": "assets/official/math-sciences/science/2024/page-21.webp",
+      "source": "2024_CE1D_SC_questionnaires.pdf",
+      "bytes": 10780
+    },
+    {
+      "subject": "science",
+      "year": 2024,
+      "group": "visual",
+      "label": "Question 9 – 22 Marie-Cécile souhaite placer des volets solaires aux fenêtres de sa maison. question 9 /5 Document…",
+      "page": 22,
+      "src": "assets/official/math-sciences/science/2024/page-22.webp",
+      "source": "2024_CE1D_SC_questionnaires.pdf",
+      "bytes": 18908
+    },
+    {
+      "subject": "science",
+      "year": 2024,
+      "group": "visual",
+      "label": "Document visuel – CE1D2024 épreuve externe commune NOM : −−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−− Prénom :…",
+      "page": 25,
+      "src": "assets/official/math-sciences/science/2024/page-25.webp",
+      "source": "2024_CE1D_SC_questionnaires.pdf",
+      "bytes": 16222
+    },
+    {
+      "subject": "science",
+      "year": 2024,
+      "group": "visual",
+      "label": "Question 11 – 6 ATTENTION : Cette expérience a été réalisée en 1783 dans les conditions et avec les connaissances…",
+      "page": 30,
+      "src": "assets/official/math-sciences/science/2024/page-30.webp",
+      "source": "2024_CE1D_SC_questionnaires.pdf",
+      "bytes": 41966
+    },
+    {
+      "subject": "science",
+      "year": 2024,
+      "group": "visual",
+      "label": "Document visuel – 8 Légende : 1 suc digestif + morceau de viande (10 g) 2 suc digestif + viande hachée (10 g) * \u0007Le…",
+      "page": 32,
+      "src": "assets/official/math-sciences/science/2024/page-32.webp",
+      "source": "2024_CE1D_SC_questionnaires.pdf",
+      "bytes": 21934
+    },
+    {
+      "subject": "science",
+      "year": 2025,
+      "group": "visual",
+      "label": "Question 1 – 2 QUESTION 1 1 COMPLÈTE le tableau. Émetteur Forme d'énergie fournie au récepteur Récepteur…",
+      "page": 2,
+      "src": "assets/official/math-sciences/science/2025/page-02.webp",
+      "source": "2025_CE1D_SC_questionnaires.pdf",
+      "bytes": 20940
+    },
+    {
+      "subject": "science",
+      "year": 2025,
+      "group": "visual",
+      "label": "Question 2 – 3 QUESTION 2 2 /10 William cueille une poire dans son jardin. Dans cette situation : 1. REPRÉSENTE, à…",
+      "page": 3,
+      "src": "assets/official/math-sciences/science/2025/page-03.webp",
+      "source": "2025_CE1D_SC_questionnaires.pdf",
+      "bytes": 19976
+    },
+    {
+      "subject": "science",
+      "year": 2025,
+      "group": "visual",
+      "label": "Question 3 – 4 QUESTION 3 3 /10 Photo de l'animal Nom de l'animal Description de l'animal Coquille Saint-Jacques…",
+      "page": 4,
+      "src": "assets/official/math-sciences/science/2025/page-04.webp",
+      "source": "2025_CE1D_SC_questionnaires.pdf",
+      "bytes": 35494
+    },
+    {
+      "subject": "science",
+      "year": 2025,
+      "group": "visual",
+      "label": "Document visuel – 5 COMPLÈTE l'organigramme pour trier tous les animaux du document. Critère 1 : Milieu de vie…",
+      "page": 5,
+      "src": "assets/official/math-sciences/science/2025/page-05.webp",
+      "source": "2025_CE1D_SC_questionnaires.pdf",
+      "bytes": 20472
+    },
+    {
+      "subject": "science",
+      "year": 2025,
+      "group": "visual",
+      "label": "Question 4 – 6 QUESTION 4 4 /4 La pyrale du maïs est un papillon de nuit dont la chenille dévore les tiges, les…",
+      "page": 6,
+      "src": "assets/official/math-sciences/science/2025/page-06.webp",
+      "source": "2025_CE1D_SC_questionnaires.pdf",
+      "bytes": 29300
+    },
+    {
+      "subject": "science",
+      "year": 2025,
+      "group": "visual",
+      "label": "Question 5 – 8 QUESTION 5 5 Alexandre a visité une fabrique d’huile d’olive artisanale. À son tour, il décide de…",
+      "page": 8,
+      "src": "assets/official/math-sciences/science/2025/page-08.webp",
+      "source": "2025_CE1D_SC_questionnaires.pdf",
+      "bytes": 28064
+    },
+    {
+      "subject": "science",
+      "year": 2025,
+      "group": "visual",
+      "label": "Question 6 – 10 QUESTION 6 6 Pour participer au carnaval de Venise, Sylvia a revêtu un costume composé d’un corset…",
+      "page": 10,
+      "src": "assets/official/math-sciences/science/2025/page-10.webp",
+      "source": "2025_CE1D_SC_questionnaires.pdf",
+      "bytes": 28914
+    },
+    {
+      "subject": "science",
+      "year": 2025,
+      "group": "visual",
+      "label": "Document visuel – 11 ENTOURE « VRAI » ou « FAUX » pour chacune des affirmations en utilisant les documents et tes…",
+      "page": 11,
+      "src": "assets/official/math-sciences/science/2025/page-11.webp",
+      "source": "2025_CE1D_SC_questionnaires.pdf",
+      "bytes": 16366
+    },
+    {
+      "subject": "science",
+      "year": 2025,
+      "group": "visual",
+      "label": "Question 7 – 12 QUESTION 7 7 Un matin d’hiver, la température est de - 8 °C et il a neigé. Avant de partir…",
+      "page": 12,
+      "src": "assets/official/math-sciences/science/2025/page-12.webp",
+      "source": "2025_CE1D_SC_questionnaires.pdf",
+      "bytes": 27524
+    },
+    {
+      "subject": "science",
+      "year": 2025,
+      "group": "visual",
+      "label": "Question 8 – 14 QUESTION 8 8 /7 Dorothée a trouvé un ventilateur de poche dans son grenier. Elle appuie sur le…",
+      "page": 14,
+      "src": "assets/official/math-sciences/science/2025/page-14.webp",
+      "source": "2025_CE1D_SC_questionnaires.pdf",
+      "bytes": 14758
+    },
+    {
+      "subject": "science",
+      "year": 2025,
+      "group": "visual",
+      "label": "Document visuel – 15 Dorothée répare son ventilateur de poche et réalise le schéma du circuit électrique. Elle le…",
+      "page": 15,
+      "src": "assets/official/math-sciences/science/2025/page-15.webp",
+      "source": "2025_CE1D_SC_questionnaires.pdf",
+      "bytes": 16810
+    },
+    {
+      "subject": "science",
+      "year": 2025,
+      "group": "visual",
+      "label": "Question 9 – 16 QUESTION 9 9 La toundra arctique est une vaste zone rocheuse et sèche caractérisée par l’absence…",
+      "page": 16,
+      "src": "assets/official/math-sciences/science/2025/page-16.webp",
+      "source": "2025_CE1D_SC_questionnaires.pdf",
+      "bytes": 30426
+    },
+    {
+      "subject": "science",
+      "year": 2025,
+      "group": "visual",
+      "label": "Question 10 – 18 Des scientifiques ont découvert des empreintes de pas de différents dinosaures immortalisées dans…",
+      "page": 18,
+      "src": "assets/official/math-sciences/science/2025/page-18.webp",
+      "source": "2025_CE1D_SC_questionnaires.pdf",
+      "bytes": 24656
+    },
+    {
+      "subject": "science",
+      "year": 2025,
+      "group": "visual",
+      "label": "Document visuel – 19 1. COCHE ci-dessous le nom du dinosaure qui correspond à l’empreinte A du document 3. L’empreinte…",
+      "page": 19,
+      "src": "assets/official/math-sciences/science/2025/page-19.webp",
+      "source": "2025_CE1D_SC_questionnaires.pdf",
+      "bytes": 14772
+    },
+    {
+      "subject": "science",
+      "year": 2025,
+      "group": "visual",
+      "label": "Question 11 – 20 QUESTION 11 11 /4 1. COMPLÈTE le tableau et écris chronologiquement les mesures relevées. Nom des…",
+      "page": 20,
+      "src": "assets/official/math-sciences/science/2025/page-20.webp",
+      "source": "2025_CE1D_SC_questionnaires.pdf",
+      "bytes": 22152
+    },
+    {
+      "subject": "science",
+      "year": 2025,
+      "group": "visual",
+      "label": "Document visuel – 21 Oxygène dissous (mg/L) Temps (min) 2. COCHE le graphique dont l'allure générale correspond à…",
+      "page": 21,
+      "src": "assets/official/math-sciences/science/2025/page-21.webp",
+      "source": "2025_CE1D_SC_questionnaires.pdf",
+      "bytes": 10944
+    },
+    {
+      "subject": "science",
+      "year": 2025,
+      "group": "visual",
+      "label": "Question 12 – 22 COCHE le type de mélange présent sur chaque photo. Eau de source Mélange homogène Mélange…",
+      "page": 22,
+      "src": "assets/official/math-sciences/science/2025/page-22.webp",
+      "source": "2025_CE1D_SC_questionnaires.pdf",
+      "bytes": 14508
+    },
+    {
+      "subject": "science",
+      "year": 2025,
+      "group": "visual",
+      "label": "Document visuel – ÉPREUVE EXTERNE COMMUNE 2025 SCIENCES NOM : _________________________________________ PRÉNOM :…",
+      "page": 25,
+      "src": "assets/official/math-sciences/science/2025/page-25.webp",
+      "source": "2025_CE1D_SC_questionnaires.pdf",
+      "bytes": 20480
+    },
+    {
+      "subject": "science",
+      "year": 2025,
+      "group": "visual",
+      "label": "Question 13 – 3 QUESTION 13 13 /12 Rapport de l'expérience filmée Partie 1 : Mise en situation Anne et Andrée…",
+      "page": 27,
+      "src": "assets/official/math-sciences/science/2025/page-27.webp",
+      "source": "2025_CE1D_SC_questionnaires.pdf",
+      "bytes": 33690
+    },
+    {
+      "subject": "science",
+      "year": 2025,
+      "group": "visual",
+      "label": "Document visuel – 4 Partie 2 : Investigation 1. ORDONNE les étapes du mode opératoire. • Un bac relié à deux tubes…",
+      "page": 28,
+      "src": "assets/official/math-sciences/science/2025/page-28.webp",
+      "source": "2025_CE1D_SC_questionnaires.pdf",
+      "bytes": 24958
+    },
+    {
+      "subject": "science",
+      "year": 2025,
+      "group": "visual",
+      "label": "Document visuel – 5 2. COMPLÈTE la légende du schéma avec les numéros. Légende : 1. Bac relié à deux tubes contenant…",
+      "page": 29,
+      "src": "assets/official/math-sciences/science/2025/page-29.webp",
+      "source": "2025_CE1D_SC_questionnaires.pdf",
+      "bytes": 11034
+    },
+    {
+      "subject": "science",
+      "year": 2025,
+      "group": "visual",
+      "label": "Document visuel – 6 3. COCHE la case correspondant aux observations pour les différents cotons. Cotons Les fourmis ne…",
+      "page": 30,
+      "src": "assets/official/math-sciences/science/2025/page-30.webp",
+      "source": "2025_CE1D_SC_questionnaires.pdf",
+      "bytes": 12468
+    },
+    {
+      "subject": "science",
+      "year": 2025,
+      "group": "visual",
+      "label": "Question 14 – 8 Un professeur réalise une expérience pour expliquer un phénomène observé avec un paquet de chips…",
+      "page": 32,
+      "src": "assets/official/math-sciences/science/2025/page-32.webp",
+      "source": "2025_CE1D_SC_questionnaires.pdf",
+      "bytes": 13950
+    },
+    {
+      "subject": "science",
+      "year": 2025,
+      "group": "visual",
+      "label": "Document visuel – 9 La cloche à vide est en verre et son plateau est relié à une pompe à vide. La cloche doit être…",
+      "page": 33,
+      "src": "assets/official/math-sciences/science/2025/page-33.webp",
+      "source": "2025_CE1D_SC_questionnaires.pdf",
+      "bytes": 16136
+    },
+    {
+      "subject": "science",
+      "year": 2025,
+      "group": "visual",
+      "label": "Document visuel – 10 Étape A Étape B Étape C • Déposer le paquet de chips sur le plateau, sous la cloche à vide. •…",
+      "page": 34,
+      "src": "assets/official/math-sciences/science/2025/page-34.webp",
+      "source": "2025_CE1D_SC_questionnaires.pdf",
+      "bytes": 21596
+    },
+    {
+      "subject": "science",
+      "year": 2026,
+      "group": "visual",
+      "label": "Question 1 – 2 QUESTION 1 1 /8 Les pandas géants vivent dans les forêts de bambous dont ils se nourrissent. Depuis…",
+      "page": 2,
+      "src": "assets/official/math-sciences/science/2026/page-02.webp",
+      "source": "2026_CE1D_SC_questionnaires.pdf",
+      "bytes": 34964
+    },
+    {
+      "subject": "science",
+      "year": 2026,
+      "group": "visual",
+      "label": "Document visuel – 3 1. NOMME l’organe dans lequel l’embryon est introduit lors de la reproduction artificielle des…",
+      "page": 3,
+      "src": "assets/official/math-sciences/science/2026/page-03.webp",
+      "source": "2026_CE1D_SC_questionnaires.pdf",
+      "bytes": 23236
+    },
+    {
+      "subject": "science",
+      "year": 2026,
+      "group": "visual",
+      "label": "Question 2 – 4 QUESTION 2 2 /4 Un professeur de sciences réalise une expérience pour mettre en évidence une des…",
+      "page": 4,
+      "src": "assets/official/math-sciences/science/2026/page-04.webp",
+      "source": "2026_CE1D_SC_questionnaires.pdf",
+      "bytes": 25286
+    },
+    {
+      "subject": "science",
+      "year": 2026,
+      "group": "visual",
+      "label": "Question 3 – 6 QUESTION 3 3 /6 Partie 1 : Mise en situation Sophie invite Marc à voir son potager. Marc — « Il y a…",
+      "page": 6,
+      "src": "assets/official/math-sciences/science/2026/page-06.webp",
+      "source": "2026_CE1D_SC_questionnaires.pdf",
+      "bytes": 29450
+    },
+    {
+      "subject": "science",
+      "year": 2026,
+      "group": "visual",
+      "label": "Document visuel – 7 Milieu de vie Les larves vivent un certain temps sous terre dans les bois, les jardins, les champs,…",
+      "page": 7,
+      "src": "assets/official/math-sciences/science/2026/page-07.webp",
+      "source": "2026_CE1D_SC_questionnaires.pdf",
+      "bytes": 37926
+    },
+    {
+      "subject": "science",
+      "year": 2026,
+      "group": "visual",
+      "label": "Document visuel – 8 1. ENTOURE, dans le tableau, la profondeur à laquelle se trouve la larve de hanneton commun dans le…",
+      "page": 8,
+      "src": "assets/official/math-sciences/science/2026/page-08.webp",
+      "source": "2026_CE1D_SC_questionnaires.pdf",
+      "bytes": 27674
+    },
+    {
+      "subject": "science",
+      "year": 2026,
+      "group": "visual",
+      "label": "Question 4 – 10 QUESTION 4 4 Ming constate que de plus en plus d’habitants manquent d’eau dans de nombreuses…",
+      "page": 10,
+      "src": "assets/official/math-sciences/science/2026/page-10.webp",
+      "source": "2026_CE1D_SC_questionnaires.pdf",
+      "bytes": 39692
+    },
+    {
+      "subject": "science",
+      "year": 2026,
+      "group": "visual",
+      "label": "Document visuel – 11 Plus l’air est chaud, plus il est humide et contient de l’eau à l’état gazeux. La nuit, cet air se…",
+      "page": 11,
+      "src": "assets/official/math-sciences/science/2026/page-11.webp",
+      "source": "2026_CE1D_SC_questionnaires.pdf",
+      "bytes": 41870
+    },
+    {
+      "subject": "science",
+      "year": 2026,
+      "group": "visual",
+      "label": "Question 5 – 12 QUESTION 5 5 À la fin d’une visite guidée d’un terril très boisé, Éric est déçu de ne pas avoir…",
+      "page": 12,
+      "src": "assets/official/math-sciences/science/2026/page-12.webp",
+      "source": "2026_CE1D_SC_questionnaires.pdf",
+      "bytes": 40118
+    },
+    {
+      "subject": "science",
+      "year": 2026,
+      "group": "visual",
+      "label": "Question 6 – 14 QUESTION 6 6 /2 fumée conduit de cheminée feu socle avec ouverture pour l'air cylindre contenant…",
+      "page": 14,
+      "src": "assets/official/math-sciences/science/2026/page-14.webp",
+      "source": "2026_CE1D_SC_questionnaires.pdf",
+      "bytes": 17940
+    },
+    {
+      "subject": "science",
+      "year": 2026,
+      "group": "visual",
+      "label": "Question 7 – 15 Lyna reçoit une voiture solaire en kit. Il y a du soleil et elle s’empresse de la construire.…",
+      "page": 15,
+      "src": "assets/official/math-sciences/science/2026/page-15.webp",
+      "source": "2026_CE1D_SC_questionnaires.pdf",
+      "bytes": 26636
+    },
+    {
+      "subject": "science",
+      "year": 2026,
+      "group": "visual",
+      "label": "Question 8 – 16 QUESTION 8 8 /3 Les microplastiques sont des particules de plastique ayant une taille inférieure à…",
+      "page": 16,
+      "src": "assets/official/math-sciences/science/2026/page-16.webp",
+      "source": "2026_CE1D_SC_questionnaires.pdf",
+      "bytes": 20804
+    },
+    {
+      "subject": "science",
+      "year": 2026,
+      "group": "visual",
+      "label": "Question 9 – 18 QUESTION 9 9 /9 L’augmentation de la population humaine impose de trouver des moyens adaptés pour…",
+      "page": 18,
+      "src": "assets/official/math-sciences/science/2026/page-18.webp",
+      "source": "2026_CE1D_SC_questionnaires.pdf",
+      "bytes": 26504
+    },
+    {
+      "subject": "science",
+      "year": 2026,
+      "group": "visual",
+      "label": "Document visuel – 19 2. COMPLÈTE la légende des flèches du schéma par « organiques » ou « minérales ». Truites…",
+      "page": 19,
+      "src": "assets/official/math-sciences/science/2026/page-19.webp",
+      "source": "2026_CE1D_SC_questionnaires.pdf",
+      "bytes": 24848
+    },
+    {
+      "subject": "science",
+      "year": 2026,
+      "group": "visual",
+      "label": "Question 10 – 20 QUESTION 10 10 /5 Avant la rentrée scolaire, Emma souhaite acheter un nouveau cartable qui…",
+      "page": 20,
+      "src": "assets/official/math-sciences/science/2026/page-20.webp",
+      "source": "2026_CE1D_SC_questionnaires.pdf",
+      "bytes": 20104
+    },
+    {
+      "subject": "science",
+      "year": 2026,
+      "group": "visual",
+      "label": "Question 11 – 22 QUESTION 11 11 /5 Sauterelle Cerf Nèpe Gardon Branchies Poumons Trachée Document – Différents…",
+      "page": 22,
+      "src": "assets/official/math-sciences/science/2026/page-22.webp",
+      "source": "2026_CE1D_SC_questionnaires.pdf",
+      "bytes": 27452
+    },
+    {
+      "subject": "science",
+      "year": 2026,
+      "group": "visual",
+      "label": "Document visuel – 23 TRIE les différents animaux du document. Critère 1 : Milieu de vie Caractéristique 1 :…",
+      "page": 23,
+      "src": "assets/official/math-sciences/science/2026/page-23.webp",
+      "source": "2026_CE1D_SC_questionnaires.pdf",
+      "bytes": 16666
+    },
+    {
+      "subject": "science",
+      "year": 2026,
+      "group": "visual",
+      "label": "Question 12 – 24 QUESTION 12 12 /6 Yasmine a suivi un cours de sciences et a pris des notes qu’elle a…",
+      "page": 24,
+      "src": "assets/official/math-sciences/science/2026/page-24.webp",
+      "source": "2026_CE1D_SC_questionnaires.pdf",
+      "bytes": 21716
+    },
+    {
+      "subject": "science",
+      "year": 2026,
+      "group": "visual",
+      "label": "Document visuel – 25 Grâce à l'expérience réalisée en classe, Yasmine comprend le fonctionnement du sac à vêtements. Le…",
+      "page": 25,
+      "src": "assets/official/math-sciences/science/2026/page-25.webp",
+      "source": "2026_CE1D_SC_questionnaires.pdf",
+      "bytes": 29388
+    },
+    {
+      "subject": "science",
+      "year": 2026,
+      "group": "visual",
+      "label": "Document visuel – 26 4. COCHE la représentation des molécules des constituants de l’air à l’intérieur et à l’extérieur…",
+      "page": 26,
+      "src": "assets/official/math-sciences/science/2026/page-26.webp",
+      "source": "2026_CE1D_SC_questionnaires.pdf",
+      "bytes": 18634
+    },
+    {
+      "subject": "science",
+      "year": 2026,
+      "group": "visual",
+      "label": "Document visuel – Fédération Wallonie-Bruxelles / Ministère Administration générale de l’Enseignement Avenue du Port,…",
+      "page": 28,
+      "src": "assets/official/math-sciences/science/2026/page-28.webp",
+      "source": "2026_CE1D_SC_questionnaires.pdf",
+      "bytes": 9832
+    },
+    {
+      "subject": "science",
+      "year": 2026,
+      "group": "visual",
+      "label": "Document visuel – NOM : _________________________________________ PRÉNOM : ____________________________________ CLASSE…",
+      "page": 29,
+      "src": "assets/official/math-sciences/science/2026/page-29.webp",
+      "source": "2026_CE1D_SC_questionnaires.pdf",
+      "bytes": 20928
+    },
+    {
+      "subject": "science",
+      "year": 2026,
+      "group": "visual",
+      "label": "Question 13 – 2 QUESTION 13 13 /9 À la fin d'une séance de laboratoire, Amir réalise un graphique. 1. Couvrir la…",
+      "page": 30,
+      "src": "assets/official/math-sciences/science/2026/page-30.webp",
+      "source": "2026_CE1D_SC_questionnaires.pdf",
+      "bytes": 22590
+    },
+    {
+      "subject": "science",
+      "year": 2026,
+      "group": "visual",
+      "label": "Document visuel – 3 1. TRACE la courbe manquante sur le graphique à partir des données du tableau ci- dessous et…",
+      "page": 31,
+      "src": "assets/official/math-sciences/science/2026/page-31.webp",
+      "source": "2026_CE1D_SC_questionnaires.pdf",
+      "bytes": 21452
+    },
+    {
+      "subject": "science",
+      "year": 2026,
+      "group": "visual",
+      "label": "Document visuel – 4 2. ÉCRIS le titre du graphique.…",
+      "page": 32,
+      "src": "assets/official/math-sciences/science/2026/page-32.webp",
+      "source": "2026_CE1D_SC_questionnaires.pdf",
+      "bytes": 14328
+    },
+    {
+      "subject": "science",
+      "year": 2026,
+      "group": "visual",
+      "label": "Question 14 – 6 QUESTION 14 14 /11 Lors d'une activité scientifique, Valentine sépare les différents constituants…",
+      "page": 34,
+      "src": "assets/official/math-sciences/science/2026/page-34.webp",
+      "source": "2026_CE1D_SC_questionnaires.pdf",
+      "bytes": 30202
+    },
+    {
+      "subject": "science",
+      "year": 2026,
+      "group": "visual",
+      "label": "Document visuel – 7 5. Placer l’erlenmeyer n°1 dans le montage de distillation. réfrigérant bec Bunsen thermomètre…",
+      "page": 35,
+      "src": "assets/official/math-sciences/science/2026/page-35.webp",
+      "source": "2026_CE1D_SC_questionnaires.pdf",
+      "bytes": 19894
+    },
+    {
+      "subject": "science",
+      "year": 2026,
+      "group": "visual",
+      "label": "Document visuel – 8 1. COMPLÈTE le tableau des techniques de séparation et des ingrédients isolés. Étapes du mode…",
+      "page": 36,
+      "src": "assets/official/math-sciences/science/2026/page-36.webp",
+      "source": "2026_CE1D_SC_questionnaires.pdf",
+      "bytes": 14218
+    },
+    {
+      "subject": "science",
+      "year": 2026,
+      "group": "visual",
+      "label": "Document visuel – 9 3. ENTOURE la lettre du modèle moléculaire du document 2 qui représente ¡ le contenu de…",
+      "page": 37,
+      "src": "assets/official/math-sciences/science/2026/page-37.webp",
+      "source": "2026_CE1D_SC_questionnaires.pdf",
+      "bytes": 25504
+    },
+    {
+      "subject": "science",
+      "year": 2026,
+      "group": "visual",
+      "label": "Question 15 – 10 QUESTION 15 15 /6 La pêche à la carpe est fréquente dans nos régions. Des appâts en forme de…",
+      "page": 38,
+      "src": "assets/official/math-sciences/science/2026/page-38.webp",
+      "source": "2026_CE1D_SC_questionnaires.pdf",
+      "bytes": 31326
+    },
+    {
+      "subject": "science",
+      "year": 2026,
+      "group": "visual",
+      "label": "Document visuel – 11 1. COCHE les cases correctes se rapportant à l'observation des expériences 1 et 2. Les carpes…",
+      "page": 39,
+      "src": "assets/official/math-sciences/science/2026/page-39.webp",
+      "source": "2026_CE1D_SC_questionnaires.pdf",
+      "bytes": 20800
     }
   ],
   "classification_note": "Catégories vérifiées à partir du contenu réel des pages : listening=audition, reading=lecture, writing=production écrite, oral=expression orale."

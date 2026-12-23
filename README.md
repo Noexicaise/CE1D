@@ -1,4 +1,12 @@
-Version : 17.77.0
+Version : 17.78.0
+
+## V17.78.0 – Bibliothèque des visuels officiels de mathématiques et sciences
+
+- Ajout de 254 pages originales de questionnaires CE1D de mathématiques et de sciences (2022–2026), contenant des schémas, graphiques, tableaux ou documents illustrés.
+- Pages extraites directement des PDF officiels, sans recréation ni modification du contenu.
+- Bibliothèque filtrable par matière, année et type de support.
+- Chargement à la demande ; mise en cache après consultation grâce à la stratégie réseau-prioritaire existante.
+
 
 ## V17.77.0 – Extension des supports officiels de français
 

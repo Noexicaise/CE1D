@@ -1,3 +1,11 @@
+## V17.78.0 — Bibliothèque des visuels officiels de mathématiques et sciences
+
+- Ajout de 254 pages originales des questionnaires de mathématiques et de sciences (2022–2026).
+- Extraction directe des pages PDF comportant des éléments visuels substantiels.
+- Extension des filtres de la bibliothèque aux quatre matières.
+- Conservation des documents originaux et de leurs numéros de page PDF.
+- Mise en cache à la demande pour ne pas alourdir le pré-cache initial.
+
 ## V17.77.0 — Extension des supports officiels de français
 - Ajout de 21 pages originales issues des dossiers documentaires français 2022, 2023, 2024 et 2026.
 - Titres de plusieurs pages françaises précisés à partir du contenu des livrets officiels, notamment le dossier océans 2025 et le dossier Japon 2026.
