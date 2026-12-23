@@ -1,3 +1,9 @@
+## V17.76.0 – Association des supports officiels aux exercices
+
+- Classification des pages néerlandaises 2023–2024 par compétence réelle : audition, lecture, production écrite.
+- Liens contextuels vers les documents officiels ajoutés aux exercices concernés, avec distinction explicite entre correspondance thématique et reproduction d’une question officielle.
+- Bibliothèque filtrable par compétence et liens directs vers les supports d’expression orale.
+
 ## V17.75.0 – Extension des supports officiels néerlandais 2023–2024
 
 - Ajout de 87 pages officielles : documents de lecture 2023/2024 et fiches élèves des séries orales 2023/2024.
