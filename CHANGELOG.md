@@ -1,3 +1,11 @@
+## 17.80.0 – Complément des pages originales des épreuves de mathématiques
+
+- Ajout des pages PDF originales pour les 32 questions officielles de mathématiques qui n'avaient pas encore de lien direct dans la banque.
+- Les pages sont extraites des questionnaires fournis, avec une relation explicite « Page originale de l’épreuve ».
+- Aucune association thématique approximative n'a été transformée en correspondance exacte.
+- Audit recalculé à partir de la banque réellement présente dans `index.html` : 202 questions portant une source officielle, et non 204.
+- Version, manifeste audio et cache Service Worker synchronisés.
+
 ## 17.79.0 – Association question par question des supports officiels de mathématiques
 - Association des questions officielles de mathématiques aux pages exactes des questionnaires 2022–2026 lorsque la page visuelle correspondante est disponible.
 - Les liens précisent qu’il s’agit de la page originale, et non d’un corrigé ou d’un exercice similaire.

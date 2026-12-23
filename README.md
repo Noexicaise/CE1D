@@ -1,6 +1,6 @@
-## Version actuelle : 17.79.0
+## Version actuelle : 17.80.0
 
-Version : 17.79.0
+Version : 17.80.0
 
 ## V17.78.0 – Bibliothèque des visuels officiels de mathématiques et sciences
 
