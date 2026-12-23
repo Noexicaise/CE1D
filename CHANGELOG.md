@@ -1,3 +1,9 @@
+## V17.71.0 – Restauration des images officielles
+- Restauration de 155 pages de questionnaires officiels CE1D Sciences 2022–2026 manquantes dans `assets/official/`.
+- Pages extraites des PDF officiels fournis, avec correspondance entre le numéro de page affiché dans l’application et la page PDF correspondante.
+- Contrôle automatisé : toutes les références locales `assets/official/` présentes dans les questions de `index.html` pointent désormais vers un fichier existant.
+- Mise à jour du pied de page, de `VERSION.txt`, du manifeste audio, du README et du cache Service Worker.
+
 ## V17.70.0 – Mode examen blanc oral néerlandais
 - Ajout d’un mode examen blanc avec tirage aléatoire parmi les huit situations de la simulation.
 - Préparation chronométrée de 2 minutes, présentation de 3 minutes et interaction de 5 minutes (durées d’entraînement, explicitement non présentées comme durées officielles).
