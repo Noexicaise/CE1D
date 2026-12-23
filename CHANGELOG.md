@@ -1,3 +1,8 @@
+## 17.79.0 – Association question par question des supports officiels de mathématiques
+- Association des questions officielles de mathématiques aux pages exactes des questionnaires 2022–2026 lorsque la page visuelle correspondante est disponible.
+- Les liens précisent qu’il s’agit de la page originale, et non d’un corrigé ou d’un exercice similaire.
+- Ajout d’un audit de correspondance et des cas non associés.
+
 ## V17.78.0 — Bibliothèque des visuels officiels de mathématiques et sciences
 
 - Ajout de 254 pages originales des questionnaires de mathématiques et de sciences (2022–2026).
