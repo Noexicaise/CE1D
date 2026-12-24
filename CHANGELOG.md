@@ -1,11 +1,11 @@
-## V17.103.0 — Correction du correcteur Maths et affichage des audios NL
+## V17.104.0 — Correction du correcteur Maths et affichage des audios NL
 
 - Question officielle CE1D 2025 Mathématiques, livret 2, Q9 : ajout de la réponse de référence complète ; validation des 10 valeurs attendues (effectifs/fréquences) et du mode « Informaticien », indépendamment des retours à la ligne et de la présentation.
 - Correction de l’affichage « Réponse attendue : undefined ».
 - Lecteur audio commun : accepte un chemin MP3 direct et fonctionne sans transcription embarquée.
 - Néerlandais : affichage du lecteur dès qu’une question possède un `audioFile` ou un `audioText`. Les 221 références audio du corpus NL sont conservées ; les fichiers MP3 ne sont pas modifiés.
 - Les transcriptions ne sont proposées après deux écoutes que lorsqu’elles sont réellement disponibles.
-- Tests statiques et d’intégrité consignés dans `Audit/CORRECTION_MATHS_AUDIO_NL_V17.103.0.md`.
+- Tests statiques et d’intégrité consignés dans `Audit/CORRECTION_MATHS_AUDIO_NL_V17.104.0.md`.
 
 ## V17.99.0 — Consolidation du registre de taxonomie
 
@@ -923,13 +923,18 @@
 ## V17.94.0
 - Sciences : précision des crédits partiels et correction d'un barème incohérent (7 points de critères pour une question sur 6). Rapport dans `Audit/`.
 
-## V17.103.0 — Réparation audio FR/NL
+## V17.104.0 — Réparation audio FR/NL
 - Les exercices d'écoute en français transmettent désormais leur fichier MP3 directement au lecteur, comme les exercices néerlandais.
 - Le manifeste audio est résolu depuis l'emplacement réel du lecteur, et non depuis l'URL courante de la page.
 - Les fichiers audio sont résolus depuis le même répertoire de base, y compris sur un hébergement GitHub Pages sous un sous-chemin.
 - Les erreurs de chargement affichent un état explicite au lieu de laisser indéfiniment « Préparation de l'enregistrement… ».
 
-## V17.103.0 — Correction transmission du fichier audio
+## V17.104.0 — Correction transmission du fichier audio
 - Le chemin MP3 transmis à `CE1DAudio.render()` est maintenant stocké dans `data-audio-file`.
 - `initializeCard()` récupère ce chemin depuis `card.dataset.audioFile` avant de charger le MP3.
 - Les erreurs d'initialisation sont interceptées et affichées au lieu de laisser le lecteur bloqué sur son état de préparation.
+
+## V17.104.0 — Séparation des lecteurs audio FR/NL
+- Le lecteur audio néerlandais est désormais conditionné à la matière `nl`.
+- Les exercices de français ne reçoivent plus le second lecteur audio néerlandais.
+- Aucun fichier MP3, manifeste ou contenu de question n'a été modifié.
