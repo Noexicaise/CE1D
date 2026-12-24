@@ -4,7 +4,10 @@
  * Transcription déverrouillée après 2 lectures complètes.
  */
 window.CE1DAudio = (() => {
-  const MANIFEST_URL = 'assets/audio/audio-manifest.json';
+  const SCRIPT_URL = document.currentScript?.src || new URL('assets/audio/audio-player.js', document.baseURI).href;
+  const PLAYER_DIR_URL = new URL('./', SCRIPT_URL);
+  const APP_BASE_URL = new URL('../../', PLAYER_DIR_URL);
+  const MANIFEST_URL = new URL('audio-manifest.json', PLAYER_DIR_URL).href;
   const REQUIRED_PLAYS = 2;
 
   let manifestPromise = null;
@@ -229,7 +232,11 @@ window.CE1DAudio = (() => {
     });
 
     audio.addEventListener('error', () => {
-      showFallback('Enregistrement MP3 indisponible. Utilise la lecture vocale.');
+      const code = audio.error?.code;
+      console.error('[CE1DAudio] Échec du chargement MP3', {
+        id, language, src: audio.currentSrc || audio.src, code
+      });
+      showFallback('Impossible de charger le MP3. Vérifie la connexion ou réessaie.');
     });
 
     fallback.addEventListener('click', playSpeech);
@@ -242,7 +249,11 @@ window.CE1DAudio = (() => {
         : 'Masquer la transcription';
     });
 
-    const manifest = directFile ? null : await loadManifest();
+    let manifest = null;
+    if (!directFile) {
+      status.textContent = 'Chargement du manifeste audio…';
+      manifest = await loadManifest();
+    }
     const asset = manifest?.assets?.[id];
     const file = directFile || String(asset?.file || '').trim();
 
@@ -253,7 +264,9 @@ window.CE1DAudio = (() => {
     }
 
     if (!file) {
-      showFallback('Aucun MP3 référencé. Lecture vocale disponible.');
+      showFallback(manifest
+        ? 'Aucun MP3 référencé pour cet exercice. Lecture vocale disponible.'
+        : 'Le manifeste audio est inaccessible. Lecture vocale disponible.');
       return;
     }
 
@@ -266,7 +279,7 @@ window.CE1DAudio = (() => {
 
     // Résout les chemins depuis l'URL effective de l'application,
     // y compris lorsque GitHub Pages sert l'app depuis un sous-chemin.
-    audio.src = new URL(file, document.baseURI).href;
+    audio.src = new URL(file, APP_BASE_URL).href;
     status.textContent = 'Chargement de l’enregistrement…';
     audio.load();
   }

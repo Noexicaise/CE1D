@@ -1,11 +1,11 @@
-## V17.101.0 — Correction du correcteur Maths et affichage des audios NL
+## V17.102.0 — Correction du correcteur Maths et affichage des audios NL
 
 - Question officielle CE1D 2025 Mathématiques, livret 2, Q9 : ajout de la réponse de référence complète ; validation des 10 valeurs attendues (effectifs/fréquences) et du mode « Informaticien », indépendamment des retours à la ligne et de la présentation.
 - Correction de l’affichage « Réponse attendue : undefined ».
 - Lecteur audio commun : accepte un chemin MP3 direct et fonctionne sans transcription embarquée.
 - Néerlandais : affichage du lecteur dès qu’une question possède un `audioFile` ou un `audioText`. Les 221 références audio du corpus NL sont conservées ; les fichiers MP3 ne sont pas modifiés.
 - Les transcriptions ne sont proposées après deux écoutes que lorsqu’elles sont réellement disponibles.
-- Tests statiques et d’intégrité consignés dans `Audit/CORRECTION_MATHS_AUDIO_NL_V17.101.0.md`.
+- Tests statiques et d’intégrité consignés dans `Audit/CORRECTION_MATHS_AUDIO_NL_V17.102.0.md`.
 
 ## V17.99.0 — Consolidation du registre de taxonomie
 
@@ -922,3 +922,9 @@
 
 ## V17.94.0
 - Sciences : précision des crédits partiels et correction d'un barème incohérent (7 points de critères pour une question sur 6). Rapport dans `Audit/`.
+
+## V17.102.0 — Réparation audio FR/NL
+- Les exercices d'écoute en français transmettent désormais leur fichier MP3 directement au lecteur, comme les exercices néerlandais.
+- Le manifeste audio est résolu depuis l'emplacement réel du lecteur, et non depuis l'URL courante de la page.
+- Les fichiers audio sont résolus depuis le même répertoire de base, y compris sur un hébergement GitHub Pages sous un sous-chemin.
+- Les erreurs de chargement affichent un état explicite au lieu de laisser indéfiniment « Préparation de l'enregistrement… ».
