@@ -1,8 +1,40 @@
-### Version 17.83.0
+# Cap CE1D 2027 — Version 17.96.0
+
+## Version actuelle : 17.96.0
+
+Correction du cycle de vie d’une plante à fleurs : support illustré avec quatre étapes biologiquement ordonnées, clé de correction et explications alignées.
+
+# Cap CE1D 2027 — Version 17.87.0
+
+## Version actuelle : 17.87.0
+
+Correction d’accessibilité du graphique de chauffage de l’eau pure : le texte alternatif décrivait une hausse après le palier à 100 °C alors que la portion représentée reste sur ce palier. Le graphique, les données, les questions et le barème sont inchangés.
+
+# Cap CE1D 2027 — Version 17.86.0
+
+## Version actuelle : 17.86.0
+
+Correction de cohérence du bilan hydrique dans `sci-mission-infiltration-sol-002` : ruissellement du sol B corrigé de 45 mL à 15 mL pour un volume versé de 100 mL et 80 mL infiltrés. Le barème reste inchangé.
+
+# Cap CE1D 2027 — Version 17.85.0
+
+## Version actuelle : 17.85.0
+
+Ajout de deux schémas pédagogiques à `sci-mission-circuit-001` : interrupteur ouvert et fil de retour débranché. Les énoncés, réponses, barèmes et compétences sont inchangés.
+
+### Version 17.84.0
+
+## Version actuelle : 17.84.0
+
+Version : 17.84.0
+
+Schéma qualitatif ajouté à l’exercice sur l’évolution d’une population d’insectes. Le visuel distingue clairement une illustration pédagogique de données expérimentales : aucun effectif ni pourcentage n’est inventé.
+
+### Version 17.84.0
 
 ## Version actuelle : 17.83.0
 
-Version : 17.83.0
+Version : 17.84.0
 
 
 Version : 17.83.0
@@ -836,3 +868,19 @@ Les 16 questions que l’élève peut poser dans les huit situations disposent d
 
 ### Mode examen blanc oral néerlandais (V17.70.0)
 Le module de simulation orale propose désormais un mode examen blanc : situation tirée au sort, préparation chronométrée (2 min), présentation (3 min), interaction (5 min), puis autoévaluation sur 30 points. Ces durées sont des paramètres d’entraînement et ne sont pas annoncées comme des durées officielles. Les aides et réponses modèles sont masquées pendant ce mode.
+
+
+## V17.94.0 — Audit des protocoles expérimentaux
+- Précision de l’exercice `sci-mission-protocole-variables-002` : le protocole B est le meilleur des trois, mais la distance à la lampe peut aussi modifier la température et un seul plant par distance ne permet pas de répétitions. La correction, l’indice, la remédiation et le barème intègrent désormais ces limites et les améliorations attendues.
+
+
+## V17.94.0 — Audit de cohérence des données et résultats
+- Contrôle ciblé de cinq exercices de sciences comportant mesures, tableaux ou calculs. Aucune incohérence numérique ou contradiction réponse/barème détectée ; aucun contenu pédagogique modifié.
+
+
+## V17.94.0 — Précision des barèmes de sciences
+- Précision des crédits partiels dans trois barèmes écrits : comparaison physico-chimique et biologique du ruisseau, classement des sources d'énergie et propositions de réduction des déchets. Les totaux et réponses attendues restent inchangés.
+
+
+## V17.94.0 — Précision des barèmes de sciences
+- Précision des crédits partiels dans trois barèmes écrits : comparaison du ruisseau, classement des sources d'énergie et propositions de réduction des déchets. Correction d'un barème qui totalisait 7 points pour une question annoncée sur 6. Les réponses attendues et les totaux des exercices restent inchangés.

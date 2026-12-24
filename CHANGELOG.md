@@ -1,3 +1,48 @@
+## V17.96.0 — Audit transversal du Français
+
+- Audit de 310 questions dans 8 chapitres ; contrôle de 125 rubriques et de 81 références audio.
+- Correction d'une indication temporelle inventée dans un exemple de rédaction, contraire à la consigne.
+- Les autres contrôles structurels n'ont pas révélé d'anomalie.
+- Rapport : `Audit/AUDIT_TRANSVERSAL_FRANCAIS_V17.96.0.md`.
+
+## V17.95.0 — Audit transversal des Sciences
+
+- Audit de 220 questions réparties dans 8 chapitres.
+- Contrôle de 90 rubriques et de leurs sous-points, ainsi que des références aux supports visuels et officiels.
+- Aucune anomalie structurelle détectée dans le périmètre contrôlé ; aucun contenu pédagogique modifié.
+- Rapport détaillé : `Audit/AUDIT_TRANSVERSAL_SCIENCES_V17.95.0.md`.
+
+## V17.94.0 — Cycle de vie d’une plante à fleurs
+
+- Support SVG complété pour rendre visibles les étapes A à D.
+- Ordre corrigé : germination, croissance, pollinisation, formation du fruit et des graines.
+- Clé de correction, indice, remédiation et explication synchronisés.
+
+## V17.87.0 — Cohérence du texte alternatif du graphique de chauffage
+
+- Correction du texte alternatif du graphique de chauffage de l’eau pure : suppression de l’affirmation d’une hausse après le palier à 100 °C, non visible sur la portion représentée.
+- Les tracés, valeurs, énoncés, réponses, barèmes et compétences ne changent pas.
+
+## V17.86.0 — Cohérence des mesures d’infiltration
+
+- Correction de la valeur de ruissellement du sol B : 45 mL → 15 mL.
+- Motif : 100 mL versés, 80 mL infiltrés et 45 mL ruisselés conduisaient à un bilan impossible de 125 mL.
+- La nouvelle valeur permet un bilan compatible (80 + 15 = 95 mL).
+- Correction de la réponse modèle ; barème de 6 points et compétences inchangés.
+
+## V17.85.0 — Schéma du circuit électrique
+
+- Ajout de deux schémas SVG dans le support de `sci-mission-circuit-001`.
+- Le premier représente une coupure par interrupteur ouvert ; le second, une connexion de retour débranchée.
+- Conservation du tableau des matériaux conducteurs et isolants.
+- Aucun changement des énoncés, réponses, explications, points, rubriques ou compétences.
+
+## V17.84.0 – Schéma qualitatif sur l’évolution d’une population
+
+- Ajout d’un schéma à `histoire-v1639-q03` pour illustrer le changement de proportion d’insectes foncés au fil des générations.
+- Représentation strictement qualitative : aucun effectif, pourcentage ou résultat expérimental n’est ajouté.
+- Le visuel précise qu’il s’agit d’une illustration pédagogique et non d’un relevé de données.
+
 ## V17.83.0 – Supports visuels complémentaires en sciences
 
 - Ajout d’un schéma explicatif du montage de la sonnette sous cloche, sans affirmer que le son disparaît instantanément.
@@ -831,3 +876,19 @@
 - Le générateur des examens blancs Sciences privilégie désormais les missions explicitement balisées comme dossiers multi-documents et en intègre une par simulation.
 - Les questions existantes, leurs identifiants, leurs corrigés et les progressions ne sont pas modifiés.
 - Rapport : `Audit/AUDIT_DOSSIERS_DOCUMENTAIRES_SCIENCES_V17.62.16.md`.
+
+
+## V17.94.0
+- Sciences : correction pédagogique de l’analyse du protocole comparant l’éclairement de plants de haricot. Ajout des limites liées à la température et à l’absence de répétitions par niveau d’éclairement ; mise à jour de la réponse, de l’explication, de l’indice, de la remédiation et du barème.
+
+
+## V17.94.0
+- Audit ciblé de cohérence des données et résultats dans cinq exercices de sciences ; aucun défaut nécessitant une modification du contenu n'a été relevé. Rapport ajouté dans `Audit/`.
+
+
+## V17.94.0
+- Sciences : détail des crédits partiels dans trois barèmes écrits, sans modification des totaux ni des réponses attendues. Rapport dans `Audit/`.
+
+
+## V17.94.0
+- Sciences : précision des crédits partiels et correction d'un barème incohérent (7 points de critères pour une question sur 6). Rapport dans `Audit/`.
