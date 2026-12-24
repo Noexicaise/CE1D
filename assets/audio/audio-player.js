@@ -75,6 +75,7 @@ window.CE1DAudio = (() => {
            data-ce1d-audio-card
            data-audio-id="${escapeHtml(id)}"
            data-language="${language}"
+           data-audio-file="${escapeHtml(directFile)}"
            style="border:1px solid var(--line);border-radius:12px;padding:12px;margin:12px 0;background:var(--green2)">
         <strong>${title}</strong>
         <p>${escapeHtml(description)}</p>
@@ -100,13 +101,20 @@ window.CE1DAudio = (() => {
     root.querySelectorAll('[data-ce1d-audio-card]').forEach(card => {
       if (card.dataset.ce1dBound === 'true') return;
       card.dataset.ce1dBound = 'true';
-      initializeCard(card);
+      initializeCard(card).catch(error => {
+        console.error('[CE1DAudio] Erreur d’initialisation du lecteur :', error);
+        const status = card.querySelector('[data-ce1d-status]');
+        if (status) status.textContent = 'Erreur lors de l’initialisation audio. Réessaie ou utilise la lecture vocale.';
+        const fallback = card.querySelector('[data-ce1d-fallback]');
+        if (fallback) fallback.hidden = false;
+      });
     });
   }
 
   async function initializeCard(card) {
     const id = card.dataset.audioId;
     const language = String(card.dataset.language || '').toLowerCase().split('-')[0];
+    const directFile = String(card.dataset.audioFile || '').trim();
     const audio = card.querySelector('[data-ce1d-player]');
     const fallback = card.querySelector('[data-ce1d-fallback]');
     const reveal = card.querySelector('[data-ce1d-reveal]');
