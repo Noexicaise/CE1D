@@ -47,8 +47,9 @@ window.CE1DAudio = (() => {
     const id = String(options.id || '').trim();
     const language = String(options.language || '').toLowerCase();
     const transcript = String(options.transcript || '').trim();
+    const directFile = String(options.file || '').trim();
 
-    if (!id || !transcript || !['fr', 'nl'].includes(language)) {
+    if (!id || (!transcript && !directFile) || !['fr', 'nl'].includes(language)) {
       return '';
     }
 
@@ -88,19 +89,7 @@ window.CE1DAudio = (() => {
           Préparation de l'enregistrement…
         </p>
 
-        <button type="button" class="btn soft"
-                data-ce1d-reveal disabled>
-          ${transcriptLabel} après 2 écoutes complètes
-        </button>
-
-        <div data-ce1d-transcript hidden>
-          <strong>${language === 'fr' ? 'Script :' : 'Transcription :'}</strong>
-          <p>${escapeHtml(transcript)}</p>
-        </div>
-
-        <small class="muted">
-          Réécoute illimitée. La transcription est disponible après deux écoutes complètes.
-        </small>
+        ${transcript ? `<button type="button" class="btn soft" data-ce1d-reveal disabled>${transcriptLabel} après 2 écoutes complètes</button><div data-ce1d-transcript hidden><strong>${language === 'fr' ? 'Script :' : 'Transcription :'}</strong><p>${escapeHtml(transcript)}</p></div><small class="muted">Réécoute illimitée. La transcription est disponible après deux écoutes complètes.</small>` : '<small class="muted">Réécoute illimitée.</small>'}
       </div>`;
   }
 
@@ -121,7 +110,7 @@ window.CE1DAudio = (() => {
     const transcriptPanel = card.querySelector('[data-ce1d-transcript]');
     const status = card.querySelector('[data-ce1d-status]');
 
-    if (!audio || !fallback || !reveal || !transcriptPanel) return;
+    if (!audio || !fallback) return;
 
     let completedPlays = 0;
     let speechActive = false;
@@ -130,13 +119,13 @@ window.CE1DAudio = (() => {
 
 
     function updateCount() {
+      if (!reveal) return;
       if (completedPlays >= REQUIRED_PLAYS) {
         reveal.disabled = false;
         status.textContent = 'Deux écoutes complètes effectuées. Transcription disponible.';
       } else {
         reveal.disabled = true;
-        status.textContent =
-          `Écoutes complètes : ${completedPlays}/${REQUIRED_PLAYS}.`;
+        status.textContent = `Écoutes complètes : ${completedPlays}/${REQUIRED_PLAYS}.`;
       }
     }
 
@@ -147,12 +136,12 @@ window.CE1DAudio = (() => {
 
     function showFallback(message) {
       audio.hidden = true;
-      fallback.hidden = false;
+      fallback.hidden = !transcriptPanel;
       status.textContent = message;
     }
 
     function playSpeech() {
-      const text = transcriptPanel.querySelector('p')?.textContent?.trim() || '';
+      const text = transcriptPanel?.querySelector('p')?.textContent?.trim() || '';
       if (!text || speechActive) return;
 
       if (!('speechSynthesis' in window) ||
@@ -245,7 +234,7 @@ window.CE1DAudio = (() => {
 
     fallback.addEventListener('click', playSpeech);
 
-    reveal.addEventListener('click', () => {
+    if (reveal && transcriptPanel) reveal.addEventListener('click', () => {
       if (completedPlays < REQUIRED_PLAYS) return;
       transcriptPanel.hidden = !transcriptPanel.hidden;
       reveal.textContent = transcriptPanel.hidden
@@ -253,9 +242,9 @@ window.CE1DAudio = (() => {
         : 'Masquer la transcription';
     });
 
-    const manifest = await loadManifest();
+    const manifest = directFile ? null : await loadManifest();
     const asset = manifest?.assets?.[id];
-    const file = String(asset?.file || '').trim();
+    const file = directFile || String(asset?.file || '').trim();
 
     if (asset && asset.language !== language) {
       console.error(`[CE1DAudio] Langue incorrecte pour ${id}.`);

@@ -1,3 +1,33 @@
+## V17.100.0 — Correction du correcteur Maths et affichage des audios NL
+
+- Question officielle CE1D 2025 Mathématiques, livret 2, Q9 : ajout de la réponse de référence complète ; validation des 10 valeurs attendues (effectifs/fréquences) et du mode « Informaticien », indépendamment des retours à la ligne et de la présentation.
+- Correction de l’affichage « Réponse attendue : undefined ».
+- Lecteur audio commun : accepte un chemin MP3 direct et fonctionne sans transcription embarquée.
+- Néerlandais : affichage du lecteur dès qu’une question possède un `audioFile` ou un `audioText`. Les 221 références audio du corpus NL sont conservées ; les fichiers MP3 ne sont pas modifiés.
+- Les transcriptions ne sont proposées après deux écoutes que lorsqu’elles sont réellement disponibles.
+- Tests statiques et d’intégrité consignés dans `Audit/CORRECTION_MATHS_AUDIO_NL_V17.100.0.md`.
+
+## V17.99.0 — Consolidation du registre de taxonomie
+
+- Ajout des 22 domaines manquants, du niveau 4 et des trois types d'exercices non déclarés.
+- Vérification de la couverture des valeurs utilisées dans les taxonomies des 1 504 questions : aucune valeur manquante.
+- Modification limitée au registre global ; questions, corrections, barèmes, audios et médias inchangés.
+- Rapport : `Audit/CONSOLIDATION_TAXONOMIE_V17.99.0.md`.
+
+## V17.98.0 — Audit transversal global des quatre matières
+
+- Audit de 1 504 questions : 498 en Mathématiques, 310 en Français, 220 en Sciences et 476 en Néerlandais.
+- Contrôle des énoncés, réponses, points, identifiants, niveaux, priorités et barèmes.
+- Écarts documentés dans le registre global de taxonomie : domaines manquants, niveau 4 et types oraux non déclarés.
+- Aucun contenu pédagogique, audio ou média modifié ; rapport : `Audit/AUDIT_TRANSVERSAL_GLOBAL_QUATRE_MATIERES_V17.98.0.md`.
+
+## V17.97.0 — Audit transversal du Néerlandais
+
+- Audit de 476 questions dans 10 chapitres ; 221 références audio contrôlées et 59 fichiers distincts présents.
+- Modèles écrits allongés pour respecter les consignes de 55 mots minimum et de 70 à 90 mots.
+- Modèle oral de 1 à 2 minutes développé (141 mots).
+- Aucun audio ni barème modifié ; rapport : `Audit/AUDIT_TRANSVERSAL_NEERLANDAIS_V17.97.0.md`.
+
 ## V17.96.0 — Audit transversal du Français
 
 - Audit de 310 questions dans 8 chapitres ; contrôle de 125 rubriques et de 81 références audio.

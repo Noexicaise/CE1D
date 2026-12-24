@@ -1,6 +1,16 @@
-# Cap CE1D 2027 — Version 17.96.0
+# Cap CE1D 2027 — Version 17.100.0
 
-## Version actuelle : 17.96.0
+## Version actuelle : 17.100.0
+
+Correction du correcteur de la question officielle de mathématiques CE1D 2025, livret 2, Q9 : ajout d’une réponse de référence explicite et validation structurée des effectifs, fréquences et du mode, quelle que soit la mise en forme de la réponse.
+
+Restauration de l’affichage des lecteurs MP3 néerlandais : les questions peuvent désormais utiliser directement leur champ `audioFile`, même lorsque la transcription n’est pas embarquée. La transcription reste proposée uniquement lorsqu’elle existe. Les fichiers audio existants sont conservés.
+
+## Version actuelle : 17.100.0
+
+Consolidation additive du registre global de taxonomie : tous les domaines, niveaux et types d’exercices présents dans les quatre matières sont désormais déclarés. Aucun contenu pédagogique ni média modifié.
+
+Audit transversal des quatre matières : 1 504 questions dans 35 chapitres. Contrôle structurel des réponses, points, taxonomies, priorités et barèmes. Les écarts de registre global sont documentés ; aucun contenu pédagogique n’a été modifié.
 
 Correction du cycle de vie d’une plante à fleurs : support illustré avec quatre étapes biologiquement ordonnées, clé de correction et explications alignées.
 
