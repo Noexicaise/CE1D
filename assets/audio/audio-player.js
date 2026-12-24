@@ -103,7 +103,7 @@ window.CE1DAudio = (() => {
 
   async function initializeCard(card) {
     const id = card.dataset.audioId;
-    const language = card.dataset.language;
+    const language = String(card.dataset.language || '').toLowerCase().split('-')[0];
     const audio = card.querySelector('[data-ce1d-player]');
     const fallback = card.querySelector('[data-ce1d-fallback]');
     const reveal = card.querySelector('[data-ce1d-reveal]');
@@ -246,7 +246,7 @@ window.CE1DAudio = (() => {
     const asset = manifest?.assets?.[id];
     const file = directFile || String(asset?.file || '').trim();
 
-    if (asset && asset.language !== language) {
+    if (asset && String(asset.language || '').toLowerCase().split('-')[0] !== language) {
       console.error(`[CE1DAudio] Langue incorrecte pour ${id}.`);
       showFallback('Configuration audio incorrecte. Lecture vocale disponible.');
       return;
@@ -257,15 +257,36 @@ window.CE1DAudio = (() => {
       return;
     }
 
-    audio.addEventListener('canplay', () => {
+    const markReady = () => {
       audio.hidden = false;
       status.textContent = 'Enregistrement prêt.';
-    }, { once: true });
+    };
+    audio.addEventListener('loadedmetadata', markReady, { once: true });
+    audio.addEventListener('canplay', markReady, { once: true });
 
-    audio.src = file;
-    audio.load();
+    // Résout les chemins depuis l'URL effective de l'application,
+    // y compris lorsque GitHub Pages sert l'app depuis un sous-chemin.
+    audio.src = new URL(file, document.baseURI).href;
     status.textContent = 'Chargement de l’enregistrement…';
+    audio.load();
   }
 
+  // Les questions sont injectées dynamiquement dans #activity.
+  // L'observateur initialise aussi les lecteurs après chaque nouveau rendu.
+  function observe() {
+    const start = () => {
+      if (!document.body || window.__ce1dAudioObserver) return;
+      window.__ce1dAudioObserver = new MutationObserver(() => bind(document));
+      window.__ce1dAudioObserver.observe(document.body, {
+        childList: true,
+        subtree: true
+      });
+      bind(document);
+    };
+    if (document.body) start();
+    else document.addEventListener('DOMContentLoaded', start, { once: true });
+  }
+
+  observe();
   return { render, bind, loadManifest };
 })();
