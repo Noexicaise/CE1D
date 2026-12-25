@@ -1,11 +1,59 @@
-## V17.104.0 — Correction du correcteur Maths et affichage des audios NL
+## V17.114.0 — Barèmes à niveaux alternatifs
+
+- Prise en charge des niveaux exclusifs pour les barèmes CE1D 2023 Mathématiques, livret 1 Q19 et livret 2 Q35.
+- Interface en boutons radio : un seul niveau sélectionnable par groupe.
+- Calcul des points et validation du retour IA adaptés : les niveaux alternatifs ne sont jamais additionnés.
+- Les grilles cumulatives existantes conservent leur fonctionnement.
+- Rapport : `Audit/GESTION_BAREMES_ALTERNATIFS_V17.114.0.md`.
+
+## V17.113.0 — Barèmes officiels de mathématiques structurés
+
+- Conversion de 11 barèmes CE1D 2022 (Q1, Q2, Q3, Q11, Q12, Q15, Q16, Q18, Q19, Q20 et Q21) en critères structurés et cumulables.
+- Transcription fondée sur le guide officiel de correction 2022, pages 20 à 25.
+- Les barèmes à niveaux alternatifs restent non convertis tant que l'application ne sait pas représenter explicitement des choix exclusifs.
+- Aucun énoncé, corrigé, total de points, média ou audio modifié.
+- Rapport : `Audit/REPRISE_BAREMES_MATHS_V17.113.0.md`.
+
+## V17.112.0 — Audit des raisonnements en plusieurs étapes
+
+- Audit statique des 109 questions de mathématiques disposant d'un barème.
+- Mise en évidence de 22 grilles historiques textuelles et de 2 grilles à paliers alternatifs incompatibles avec le validateur strict.
+- Clarification du fonctionnement réel : réponse finale déterministe, auto-évaluation par critères et commentaire IA encadré ; pas de validation automatique générale de chaque étape.
+- Aucun énoncé, corrigé, barème, média ou comportement de notation n'a été modifié.
+- Rapport : `Audit/AUDIT_ETAPES_MATHEMATIQUES_V17.112.0.md`.
+
+## V17.111.0 — Équivalences algébriques
+
+- Reconnaissance d'expressions polynomiales équivalentes malgré la distributivité, les parenthèses et l'ordre des termes.
+- Réduction des termes semblables et prise en charge de puissances entières limitées (0 à 6).
+- Prise en charge de la multiplication implicite (ex. `2x`) et de la division par une constante non nulle.
+- Correction du retrait abusif de la parenthèse fermante dans le comparateur d'expressions.
+- Garde-fous : grammaire limitée, pas de fonctions, pas de variable au dénominateur, degré maximal 8 et nombre de termes limité.
+- Aucun énoncé, corrigé, barème, média ou fichier audio modifié.
+
+## V17.110.0 — Calculs équivalents dans les réponses rédigées
+
+- Ajout d'une comparaison arithmétique stricte pour les réponses mathématiques de référence contenant une égalité numérique.
+- Prise en charge des parenthèses, des signes +, −, ×, ÷, des fractions écrites comme divisions et de la virgule décimale.
+- Exige une égalité valide des deux côtés lorsque le corrigé demande un calcul ; le résultat seul n'est pas accepté comme équivalent.
+- Évaluateur limité aux expressions numériques simples ; aucune exécution de code ou fonction.
+- Aucun contenu de question, barème, média ou fichier audio modifié.
+
+## V17.109.0 — Fiabilisation des réponses rédigées en mathématiques
+
+- Suppression du mécanisme qui pouvait attribuer automatiquement tous les points à une réponse explicative sur la seule base d'un recouvrement lexical de 68 % avec le corrigé.
+- Conservation des réponses de référence, variantes acceptées et équivalences algébriques déjà gérées.
+- Les questions `written` avec barème conservent leur évaluation par critères ; le commentaire IA reste facultatif et indicatif.
+- Aucun énoncé, corrigé, barème, média ou fichier audio modifié.
+
+## V17.108.0 — Correction du correcteur Maths et affichage des audios NL
 
 - Question officielle CE1D 2025 Mathématiques, livret 2, Q9 : ajout de la réponse de référence complète ; validation des 10 valeurs attendues (effectifs/fréquences) et du mode « Informaticien », indépendamment des retours à la ligne et de la présentation.
 - Correction de l’affichage « Réponse attendue : undefined ».
 - Lecteur audio commun : accepte un chemin MP3 direct et fonctionne sans transcription embarquée.
 - Néerlandais : affichage du lecteur dès qu’une question possède un `audioFile` ou un `audioText`. Les 221 références audio du corpus NL sont conservées ; les fichiers MP3 ne sont pas modifiés.
 - Les transcriptions ne sont proposées après deux écoutes que lorsqu’elles sont réellement disponibles.
-- Tests statiques et d’intégrité consignés dans `Audit/CORRECTION_MATHS_AUDIO_NL_V17.104.0.md`.
+- Tests statiques et d’intégrité consignés dans `Audit/CORRECTION_MATHS_AUDIO_NL_V17.108.0.md`.
 
 ## V17.99.0 — Consolidation du registre de taxonomie
 
@@ -923,18 +971,38 @@
 ## V17.94.0
 - Sciences : précision des crédits partiels et correction d'un barème incohérent (7 points de critères pour une question sur 6). Rapport dans `Audit/`.
 
-## V17.104.0 — Réparation audio FR/NL
+## V17.108.0 — Réparation audio FR/NL
 - Les exercices d'écoute en français transmettent désormais leur fichier MP3 directement au lecteur, comme les exercices néerlandais.
 - Le manifeste audio est résolu depuis l'emplacement réel du lecteur, et non depuis l'URL courante de la page.
 - Les fichiers audio sont résolus depuis le même répertoire de base, y compris sur un hébergement GitHub Pages sous un sous-chemin.
 - Les erreurs de chargement affichent un état explicite au lieu de laisser indéfiniment « Préparation de l'enregistrement… ».
 
-## V17.104.0 — Correction transmission du fichier audio
+## V17.108.0 — Correction transmission du fichier audio
 - Le chemin MP3 transmis à `CE1DAudio.render()` est maintenant stocké dans `data-audio-file`.
 - `initializeCard()` récupère ce chemin depuis `card.dataset.audioFile` avant de charger le MP3.
 - Les erreurs d'initialisation sont interceptées et affichées au lieu de laisser le lecteur bloqué sur son état de préparation.
 
-## V17.104.0 — Séparation des lecteurs audio FR/NL
+## V17.108.0 — Séparation des lecteurs audio FR/NL
 - Le lecteur audio néerlandais est désormais conditionné à la matière `nl`.
 - Les exercices de français ne reçoivent plus le second lecteur audio néerlandais.
 - Aucun fichier MP3, manifeste ou contenu de question n'a été modifié.
+
+## V17.108.0 — Complétude des filtres d’activités
+- Ajout du niveau 4 « Inférence approfondie » au filtre de difficulté des activités.
+- Ajout de la priorité « Complémentaire » au filtre de priorité CE1D.
+- Les types d’exercice restent générés à partir des questions présentes dans chaque matière, y compris les deux types d’expression orale en néerlandais.
+
+## V17.108.0 — Fiabilisation des corrections mathématiques
+- Correction de la validation de la question officielle CE1D 2025, mathématiques, livret 2, Q9 : contrôle des effectifs et fréquences par métier, avec virgule décimale française et ordre des lignes variable.
+- Ajout de la réponse de référence manquante pour la question officielle Q17b sur les priorités opératoires.
+- Protection de l’affichage « Réponse attendue » : recours à une réponse acceptée ou à l’explication si le champ `answer` est absent.
+
+## V17.108.0 — Correction du schéma de circuit électrique
+- Correction du schéma de l’exercice de légendage : une seule pile à gauche, un interrupteur ouvert en haut, une lampe à droite et les fils de connexion.
+- Les repères A à D correspondent désormais exactement aux composants demandés dans les choix et le corrigé.
+- Aucun barème, aucune réponse attendue ni autre question n’a été modifié.
+
+## V17.108.0 — Tolérance aux écritures numériques françaises
+- Le parseur numérique ignore désormais les espaces de groupement des milliers (espace standard, insécable et insécable fine), sans supprimer les espaces entre la valeur et son unité.
+- Ajout des conversions de volume entre cm³, dm³, m³ et litres (1 dm³ = 1 L).
+- Les comparaisons restent limitées aux unités de même dimension ; aucune conversion de dimension différente n'est autorisée.

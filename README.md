@@ -1,12 +1,24 @@
-# Cap CE1D 2027 — Version 17.104.0
+# Cap CE1D 2027 — Version 17.111.0
 
-## Version actuelle : 17.104.0
+## Version actuelle : 17.114.0
+
+Extension prudente de la reconnaissance des expressions algébriques équivalentes : développement de parenthèses, distributivité, réduction des termes semblables et puissances entières limitées. Correction également d'un retrait de parenthèse finale qui empêchait certaines expressions parenthésées d'être comparées correctement.
+
+## Version actuelle : 17.110.0
+
+Amélioration ciblée de la reconnaissance des calculs équivalents dans les réponses rédigées en mathématiques. Pour les réponses de référence qui contiennent une égalité numérique, l'application peut reconnaître une autre écriture arithmétique correcte donnant le même résultat (parenthèses, virgule décimale, multiplication et division). Une simple valeur finale ne remplace pas un calcul demandé. L'évaluateur est limité aux opérations numériques simples ; il n'exécute ni code ni fonctions.
+
+## Version actuelle : 17.109.0
+
+Fiabilisation du contrôle des réponses rédigées en mathématiques : suppression de l'attribution automatique de tous les points sur la seule base d'un recouvrement lexical avec le corrigé. Les réponses exactes, variantes acceptées et équivalences algébriques déjà prises en charge restent reconnues. Les questions avec barème restent évaluées par critères ; le commentaire IA demeure facultatif.
+
+## Version actuelle : 17.109.0
 
 Correction du correcteur de la question officielle de mathématiques CE1D 2025, livret 2, Q9 : ajout d’une réponse de référence explicite et validation structurée des effectifs, fréquences et du mode, quelle que soit la mise en forme de la réponse.
 
 Restauration de l’affichage des lecteurs MP3 néerlandais : les questions peuvent désormais utiliser directement leur champ `audioFile`, même lorsque la transcription n’est pas embarquée. La transcription reste proposée uniquement lorsqu’elle existe. Les fichiers audio existants sont conservés.
 
-## Version actuelle : 17.104.0
+## Version actuelle : 17.108.0
 
 Consolidation additive du registre global de taxonomie : tous les domaines, niveaux et types d’exercices présents dans les quatre matières sont désormais déclarés. Aucun contenu pédagogique ni média modifié.
 
