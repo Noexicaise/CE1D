@@ -1,3 +1,7 @@
+## Version actuelle : 17.118.0
+
+Le format long de mathématiques impose désormais 41 questions et 130 points exactement, avec un premier livret de cinq questions sans calculatrice plafonné à 15 % du total. La sélection est bloquée si la banque ne permet pas de respecter ces contraintes.
+
 ## Version actuelle : 17.117.0
 
 Correction de l’affichage des documents intégrés aux questions documentaires, avertissement de transmission IA mémorisé après accord sur l’appareil, et remédiation renforcée après une réponse incorrecte. Intégration du correctif des pages 5 et 22 des sciences CE1D 2025 et synchronisation du manifeste.

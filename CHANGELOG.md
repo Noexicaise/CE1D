@@ -1,3 +1,12 @@
+## V17.118.0 — Calibration stricte de l’examen blanc de mathématiques
+
+- Le format long sélectionne 41 questions totalisant exactement 130 points.
+- Le premier livret comporte cinq questions du domaine Nombres, sans calculatrice, pour un maximum de 19,5 points (15 % de 130).
+- Sélection des 36 autres questions par programmation dynamique avec pondération des domaines, profils de tâches et priorité des sources officielles récentes.
+- Si les contraintes ne peuvent pas être satisfaites, l’examen n’est pas lancé : aucun examen incomplet n’est présenté comme conforme.
+- Synchronisation de VERSION, README, CHANGELOG, pied de page, manifeste et cache service worker.
+- Les contenus des questions, réponses, barèmes et médias ne sont pas modifiés.
+
 ## V17.117.0 — Supports documentaires, information IA et remédiation
 
 - Affichage du champ `supportHtml` des questions dans les parcours d’entraînement et les autres rendus de questions : les documents annoncés dans `sci-mission-sol-roches-001` sont désormais visibles.
