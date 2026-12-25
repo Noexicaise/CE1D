@@ -1,4 +1,4 @@
-## Version actuelle : 17.119.0
+## Version actuelle : 17.120.0
 
 Le format long de mathématiques impose désormais 41 questions et 130 points exactement. La simulation longue de sciences impose 30 questions et 90 points, tout en conservant les quotas par chapitre et les deux dossiers documentaires. Les sélections sont bloquées si les contraintes ne peuvent pas être respectées.
 

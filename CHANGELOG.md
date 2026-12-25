@@ -1,3 +1,11 @@
+## V17.120.0 — Audit de couverture des compétences en sciences
+
+- Analyse de la couverture par chapitre, compétence et type d’exercice sur la banque éligible.
+- Mise en évidence des limites du générateur : quotas par chapitre mais absence de contraintes fines par compétence et type après rééquilibrage à 90 points.
+- Identification des incohérences taxonomiques à vérifier dans les chapitres Corps et Matière, ainsi que de trois questions sans sourcePeriod dans Corps.
+- Aucun contenu de question ni règle de sélection modifié : les pondérations devront être rapprochées des épreuves officielles avant toute correction.
+- Rapports : `Audit/AUDIT_COUVERTURE_COMPETENCES_SCIENCES_V17.120.0.md`, `Audit/COUVERTURE_COMPETENCES_SCIENCES_V17.120.0.csv` et `Audit/DETAIL_COMPETENCES_SCIENCES_V17.120.0.csv`.
+
 ## V17.119.0 — Calibration de l’examen blanc de sciences
 
 - La simulation pédagogique longue de sciences conserve 30 questions, les quotas par chapitre et les deux dossiers documentaires multi-sources.
