@@ -1,3 +1,31 @@
+## V17.117.0 — Supports documentaires, information IA et remédiation
+
+- Affichage du champ `supportHtml` des questions dans les parcours d’entraînement et les autres rendus de questions : les documents annoncés dans `sci-mission-sol-roches-001` sont désormais visibles.
+- Après une réponse incorrecte, ajout d’un accès direct à la leçon associée, en conservant la session et la question à reprendre.
+- Remédiation renforcée pour la mission sur le sol et les roches : couches du sol, choix d’un critère observable, gel, fragmentation et érosion sont expliqués étape par étape.
+- Avertissement de transmission à OpenAI affiché lors de la première demande IA uniquement après acceptation ; le choix est mémorisé localement sur l’appareil. Les contrôles d’authentification parent et les limites de confidentialité restent inchangés.
+- Intégration des pages corrigées 5 et 22 du questionnaire officiel de sciences 2025 ; ajout au préchargement hors ligne.
+- Synchronisation de `VERSION.txt`, `README.md`, `CHANGELOG.md`, du pied de page, du manifeste et du cache du service worker.
+- Aucun barème ni corrigé officiel n’a été modifié.
+
+## V17.116.0 — Barèmes alternatifs des équations 2023–2024
+
+- Structuration des six barèmes officiels CE1D 2023 Q15a, Q15b et Q15c et CE1D 2024, livret 3, Q26a, Q26b et Q26c.
+- Les niveaux complets (3 pts), partiels (2 pts) et incomplets (1 pt) sont regroupés sous `exclusiveGroup: "niveau"` : un seul niveau peut être sélectionné.
+- Pour 2024, distinction du cas « réponse non irréductible » (2 pts), conformément au guide.
+- Sources : guides officiels de correction CE1D Mathématiques 2023, pages imprimées 17–18, et 2024, pages imprimées 19–20.
+- Aucun énoncé, réponse attendue, total de points, audio ou média modifié.
+- Rapport : `Audit/BAREMES_EQUATIONS_2023_2024_V17.116.0.md`.
+
+## V17.115.0 — Barèmes historiques 2022 à niveaux alternatifs
+
+- Conversion des 11 derniers barèmes textuels officiels de 2022 : Q5, Q8, Q9a–c, Q10, Q13, Q14 et Q22–24.
+- Les alternatives de notation sont modélisées comme un groupe exclusif : un seul niveau peut être retenu et les points ne sont jamais additionnés entre niveaux.
+- Q9a–c distinguent les paliers 3, 2 et 1 point, y compris les deux situations alternatives à 1 point.
+- Q10 distingue l’estimation dans l’intervalle attendu, le comptage sans unité correcte et les intervalles d’aire adjacents.
+- Critères transcrits du guide officiel CE1D Mathématiques 2022, pages imprimées 20 à 25.
+- Rapport : `Audit/BAREMES_ALTERNATIFS_2022_V17.115.0.md`.
+
 ## V17.114.0 — Barèmes à niveaux alternatifs
 
 - Prise en charge des niveaux exclusifs pour les barèmes CE1D 2023 Mathématiques, livret 1 Q19 et livret 2 Q35.

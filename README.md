@@ -1,6 +1,18 @@
-# Cap CE1D 2027 — Version 17.111.0
+## Version actuelle : 17.117.0
 
-## Version actuelle : 17.114.0
+Correction de l’affichage des documents intégrés aux questions documentaires, avertissement de transmission IA mémorisé après accord sur l’appareil, et remédiation renforcée après une réponse incorrecte. Intégration du correctif des pages 5 et 22 des sciences CE1D 2025 et synchronisation du manifeste.
+
+## Version actuelle : 17.116.0
+
+Structuration des six barèmes officiels d’équations à niveaux alternatifs : CE1D 2023 Q15a–c et CE1D 2024 Q26a–c. Les paliers de démarche, erreurs et réponse seule sont exclusifs et ne s’additionnent pas.
+
+# Cap CE1D 2027 — Version 17.116.0
+
+## Version actuelle : 17.116.0
+
+Structuration des 11 derniers barèmes textuels des mathématiques CE1D 2022 : alternatives de calcul, niveaux de démarche, tolérances d’estimation et paliers de construction. Les niveaux d’une même grille sont exclusifs et ne s’additionnent pas.
+
+## Version actuelle : 17.115.0
 
 Extension prudente de la reconnaissance des expressions algébriques équivalentes : développement de parenthèses, distributivité, réduction des termes semblables et puissances entières limitées. Correction également d'un retrait de parenthèse finale qui empêchait certaines expressions parenthésées d'être comparées correctement.
 
