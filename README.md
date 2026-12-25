@@ -1,6 +1,6 @@
-## Version actuelle : 17.118.0
+## Version actuelle : 17.119.0
 
-Le format long de mathématiques impose désormais 41 questions et 130 points exactement, avec un premier livret de cinq questions sans calculatrice plafonné à 15 % du total. La sélection est bloquée si la banque ne permet pas de respecter ces contraintes.
+Le format long de mathématiques impose désormais 41 questions et 130 points exactement. La simulation longue de sciences impose 30 questions et 90 points, tout en conservant les quotas par chapitre et les deux dossiers documentaires. Les sélections sont bloquées si les contraintes ne peuvent pas être respectées.
 
 ## Version actuelle : 17.117.0
 

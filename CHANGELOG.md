@@ -1,3 +1,13 @@
+## V17.119.0 — Calibration de l’examen blanc de sciences
+
+- La simulation pédagogique longue de sciences conserve 30 questions, les quotas par chapitre et les deux dossiers documentaires multi-sources.
+- La sélection est recalibrée pour totaliser exactement 90 points, valeur centrale de la plage de référence récente (88 à 92 points).
+- Les remplacements restent dans le même chapitre et le même bloc ; les dossiers obligatoires ne peuvent pas être remplacés.
+- Le lancement est bloqué si 30 questions et 90 points ne peuvent pas être réunis.
+- Le format reste explicitement présenté comme une simulation originale Cap CE1D, et non comme la reproduction d’une épreuve officielle.
+- Aucun énoncé, corrigé, barème de question ou média n’est modifié.
+- Synchronisation de VERSION, README, CHANGELOG, pied de page, manifeste et cache service worker.
+
 ## V17.118.0 — Calibration stricte de l’examen blanc de mathématiques
 
 - Le format long sélectionne 41 questions totalisant exactement 130 points.
