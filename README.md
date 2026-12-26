@@ -1,3 +1,13 @@
+# Cap CE1D 2027
+
+## Version actuelle : V17.121.0
+
+### Correction prioritaire de la notation IA
+- Le score IA validé est désormais prioritaire pour les réponses construites dans les examens et les exercices.
+- L'auto-évaluation de l'élève est conservée séparément à titre informatif.
+- Si l'IA est indisponible, l'auto-évaluation validée reste une solution de secours explicitement identifiée.
+- Les brouillons d'examen sont rétrocompatibles : les anciennes valeurs `aiScores` étaient en réalité des auto-évaluations et sont migrées vers `selfScores`.
+
 ## Version actuelle : 17.120.0
 
 Le format long de mathématiques impose désormais 41 questions et 130 points exactement. La simulation longue de sciences impose 30 questions et 90 points, tout en conservant les quotas par chapitre et les deux dossiers documentaires. Les sélections sont bloquées si les contraintes ne peuvent pas être respectées.

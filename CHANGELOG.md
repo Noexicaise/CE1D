@@ -1,3 +1,14 @@
+## V17.121.0 — Priorité de la correction IA dans la notation
+
+- Séparation des scores IA et des auto-évaluations dans les examens blancs.
+- Lorsqu'une correction IA est disponible, validée et comprise dans le barème, son score est utilisé pour les points, les pourcentages, les bilans par matière et par compétence.
+- L'auto-évaluation reste enregistrée séparément et n'écrase plus le score IA.
+- En cas d'indisponibilité de l'IA, l'auto-évaluation validée est utilisée comme solution de secours, avec une indication explicite dans le bilan.
+- Dans les exercices, une correction IA valide remplace le score provisoire dans le résultat et recalcule le score de la séance.
+- Migration rétrocompatible des brouillons d'examen antérieurs.
+- Mise à jour des libellés pour distinguer correction IA et auto-évaluation.
+- Audit transversal initial : les parcours d'examens et d'exercices ont été repérés ; les cas limites de notation et les grilles manquantes restent à valider avec les tests automatisés et les passations.
+
 ## V17.120.0 — Audit de couverture des compétences en sciences
 
 - Analyse de la couverture par chapitre, compétence et type d’exercice sur la banque éligible.
