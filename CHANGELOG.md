@@ -1,10 +1,10 @@
-## V17.121.2 — Affichage des supports partagés
+## V17.121.3 — Rattachement fiable des supports partagés
 
-- Correction du support absent pour les questions `fr39-lecture-fiction-long-02` à `fr39-lecture-fiction-long-07` et pour la tâche autonome `fr-redaction-q047` qui renvoie à un récit étudié.
-- Ajout d'un résolveur de support commun, utilisé dans les exercices et les examens.
-- Le récit original est extrait de la question source `fr39-lecture-fiction-long-01` ; il n'est pas réécrit ni dupliqué dans la banque. Pour `fr-redaction-q047`, le support n'est affiché que si aucun support spécifique n'est déjà fourni.
-- Contrôle syntaxique JavaScript et tests de résolution du support ajoutés à la validation de livraison.
-- Audit documentaire : d'autres questions qui font référence à un contexte antérieur restent à examiner, notamment certaines consignes de production écrite.
+- Résolution du récit « La maison des heures perdues » pour les questions `fr39-lecture-fiction-long-02` à `fr39-lecture-fiction-long-07`, dans les exercices et les examens.
+- Le texte original est extrait de la question source `fr39-lecture-fiction-long-01`, sans copie divergente.
+- Correction d'un rattachement trop large : `fr-redaction-q047` ne reçoit plus automatiquement le récit d'Inès, car la consigne parle d'un récit étudié sans identifier celui-ci.
+- Inventaire transversal des ressources déclarées : aucun fichier audio déclaré ni aucun visuel officiel déclaré ne manque dans l'archive.
+- Les références textuelles à un schéma ou à un document doivent encore être contrôlées visuellement ; leur simple présence dans la consigne ne prouve pas qu'un support graphique est rendu.
 
 ## V17.121.0 — Priorité de la correction IA dans la notation
 

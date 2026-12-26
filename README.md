@@ -1,11 +1,11 @@
 # Cap CE1D 2027
 
-## Version actuelle : V17.121.2
+## Version actuelle : V17.121.3
 
-### Supports documentaires partagés
-- Les questions 2 à 7 du récit « La maison des heures perdues » affichent désormais le texte intégral commun, même lorsqu'elles sont lancées individuellement.
-- Le récit source reste stocké une seule fois dans la première question : aucune copie divergente du texte n'est créée.
-- Le même support est injecté dans le parcours d'exercices et dans les examens blancs.
+### Supports documentaires — rattachement explicite
+- Les questions `fr39-lecture-fiction-long-02` à `fr39-lecture-fiction-long-07` réutilisent le récit source `fr39-lecture-fiction-long-01`.
+- Le récit est rendu dans les parcours d'exercices et d'examens lorsqu'une question secondaire est ouverte seule.
+- La tâche générique `fr-redaction-q047` n'est volontairement pas associée au récit d'Inès : son intitulé ne désigne pas ce récit précis. Son support doit être choisi ou fourni explicitement avant de la traiter comme autonome.
 
 # Cap CE1D 2027
 
