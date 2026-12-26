@@ -1,5 +1,15 @@
 # Cap CE1D 2027
 
+## Version actuelle : V17.121.1
+
+### Supports communs des questions de lecture
+- Le récit intégral « La maison des heures perdues » est désormais rattaché à chacune des sept questions de compréhension qui l'exploitent.
+- Le texte est affiché comme document commun, indépendamment de la question tirée dans le parcours d'exercices.
+- Le texte n'est pas dupliqué dans chaque consigne et son contenu original est conservé.
+- Audit ciblé des références locales : les chemins audio et supports officiels explicitement référencés dans les banques contrôlées existent dans l'archive.
+
+# Cap CE1D 2027
+
 ## Version actuelle : V17.121.0
 
 ### Correction prioritaire de la notation IA

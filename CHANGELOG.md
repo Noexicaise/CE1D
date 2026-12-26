@@ -1,3 +1,11 @@
+## V17.121.1 — Rattachement des documents communs aux questions
+
+- Correction du parcours de lecture français : le récit « La maison des heures perdues » est désormais affiché comme support commun pour chacune des sept questions associées.
+- La première question conserve son énoncé propre ; le récit intégral est rendu séparément dans le bloc documentaire.
+- Les questions 2 à 7 ne dépendent plus de l'affichage préalable de la question 1.
+- Contrôle statique des ressources référencées dans les banques : 173 chemins de fichiers explicites contrôlés, aucun chemin manquant détecté dans l'archive.
+- Les questions de rédaction qui renvoient à un « premier bloc » ou à un « récit étudié » sans support attaché restent à examiner dans l'audit pédagogique complémentaire.
+
 ## V17.121.0 — Priorité de la correction IA dans la notation
 
 - Séparation des scores IA et des auto-évaluations dans les examens blancs.
