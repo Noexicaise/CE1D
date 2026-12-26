@@ -1,10 +1,10 @@
-## V17.121.1 — Rattachement des supports documentaires partagés
+## V17.121.2 — Affichage des supports partagés
 
-- Correction du récit « La maison des heures perdues » : son texte intégral est attaché aux questions 2 à 7, qui le nécessitent pour répondre.
-- Le récit original est réutilisé directement depuis la question 1 ; aucun contenu n'a été réécrit ni inventé.
-- La correction s'applique aux exercices et aux examens, car les deux parcours affichent `supportHtml`.
-- Audit des références de ressources locales : les références contrôlées dans la banque sont présentes dans l'archive.
-- Mise à jour du pied de page, de VERSION, du README, du manifeste et du cache Service Worker.
+- Correction du support absent pour les questions `fr39-lecture-fiction-long-02` à `fr39-lecture-fiction-long-07` et pour la tâche autonome `fr-redaction-q047` qui renvoie à un récit étudié.
+- Ajout d'un résolveur de support commun, utilisé dans les exercices et les examens.
+- Le récit original est extrait de la question source `fr39-lecture-fiction-long-01` ; il n'est pas réécrit ni dupliqué dans la banque. Pour `fr-redaction-q047`, le support n'est affiché que si aucun support spécifique n'est déjà fourni.
+- Contrôle syntaxique JavaScript et tests de résolution du support ajoutés à la validation de livraison.
+- Audit documentaire : d'autres questions qui font référence à un contexte antérieur restent à examiner, notamment certaines consignes de production écrite.
 
 ## V17.121.0 — Priorité de la correction IA dans la notation
 
