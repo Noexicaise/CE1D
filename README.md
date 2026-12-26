@@ -1,16 +1,11 @@
+### Supports documentaires partagés — V17.121.1
+- Le récit intégral « La maison des heures perdues » est désormais automatiquement associé aux questions 2 à 7 de la même série, dans les exercices et les examens qui réutilisent ces questions.
+- Le texte original reste stocké une seule fois dans la banque ; il est réutilisé sans duplication et sans réécriture.
+- Ajout d'un audit ciblé des ressources et supports associés aux questions.
+
 # Cap CE1D 2027
 
 ## Version actuelle : V17.121.1
-
-### Supports communs des questions de lecture
-- Le récit intégral « La maison des heures perdues » est désormais rattaché à chacune des sept questions de compréhension qui l'exploitent.
-- Le texte est affiché comme document commun, indépendamment de la question tirée dans le parcours d'exercices.
-- Le texte n'est pas dupliqué dans chaque consigne et son contenu original est conservé.
-- Audit ciblé des références locales : les chemins audio et supports officiels explicitement référencés dans les banques contrôlées existent dans l'archive.
-
-# Cap CE1D 2027
-
-## Version actuelle : V17.121.0
 
 ### Correction prioritaire de la notation IA
 - Le score IA validé est désormais prioritaire pour les réponses construites dans les examens et les exercices.
