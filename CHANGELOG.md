@@ -1,10 +1,20 @@
-## V17.121.3 — Rattachement fiable des supports partagés
+## V17.123.0 — Notation indépendante de l’auto-évaluation et retours pédagogiques
 
-- Résolution du récit « La maison des heures perdues » pour les questions `fr39-lecture-fiction-long-02` à `fr39-lecture-fiction-long-07`, dans les exercices et les examens.
-- Le texte original est extrait de la question source `fr39-lecture-fiction-long-01`, sans copie divergente.
-- Correction d'un rattachement trop large : `fr-redaction-q047` ne reçoit plus automatiquement le récit d'Inès, car la consigne parle d'un récit étudié sans identifier celui-ci.
-- Inventaire transversal des ressources déclarées : aucun fichier audio déclaré ni aucun visuel officiel déclaré ne manque dans l'archive.
-- Les références textuelles à un schéma ou à un document doivent encore être contrôlées visuellement ; leur simple présence dans la consigne ne prouve pas qu'un support graphique est rendu.
+- L’auto-évaluation personnelle n’est plus comptabilisée dans les exercices ni les examens blancs.
+- Les rédactions ne sont intégrées au score que lorsqu’une correction IA valide est disponible ; sinon elles restent en attente et sont exclues du dénominateur.
+- Les bilans par matière et compétence excluent les réponses écrites non corrigées.
+- La reprise d’un brouillon d’exercice recalcule le score depuis les réponses admissibles au lieu de restaurer le compteur historique.
+- Une correction IA obtenue dans un exercice est conservée avec ses commentaires pédagogiques : points forts, améliorations, conseils et corrections ciblées.
+- Les corrigés d’examen signalent explicitement les rédactions en attente ; les auto-évaluations restent consultables mais informatives uniquement.
+- Les questions objectives conservent leur correction automatique.
+- Les anciennes tentatives ne sont pas réécrites ; les historiques ambigus restent à traiter séparément.
+
+## V17.122.0 — Supports partagés et repères interactifs
+
+- Affichage automatique du texte source « La maison des heures perdues » dans les six questions secondaires concernées, en entraînement et en examen blanc.
+- Résolution du support partagé à partir de la question source de la banque : le récit n’est pas dupliqué dans les données.
+- Ajout de libellés visibles pour les axes horizontal (abscisses) et vertical (ordonnées) dans les repères interactifs de construction.
+- Aucun document officiel ni contenu pédagogique d’origine n’a été remplacé.
 
 ## V17.121.0 — Priorité de la correction IA dans la notation
 

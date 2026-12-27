@@ -1,13 +1,10 @@
 # Cap CE1D 2027
 
-## Version actuelle : V17.121.3
+## Version actuelle : V17.123.0
 
-### Supports documentaires — rattachement explicite
-- Les questions `fr39-lecture-fiction-long-02` à `fr39-lecture-fiction-long-07` réutilisent le récit source `fr39-lecture-fiction-long-01`.
-- Le récit est rendu dans les parcours d'exercices et d'examens lorsqu'une question secondaire est ouverte seule.
-- La tâche générique `fr-redaction-q047` n'est volontairement pas associée au récit d'Inès : son intitulé ne désigne pas ce récit précis. Son support doit être choisi ou fourni explicitement avant de la traiter comme autonome.
-
-# Cap CE1D 2027
+### Supports partagés et repères interactifs
+- Le récit « La maison des heures perdues » est désormais affiché automatiquement dans chacune des six questions secondaires qui s’y réfèrent, en entraînement comme en examen blanc, sans duplication dans la banque.
+- Les repères interactifs indiquent explicitement l’axe horizontal (abscisses) et l’axe vertical (ordonnées). Les unités spécifiques restent celles définies par chaque énoncé.
 
 ## Version actuelle : V17.121.0
 
