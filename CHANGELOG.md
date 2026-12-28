@@ -1,3 +1,10 @@
+## V17.135.0 — Renforcement pédagogique Sciences
+- Ajout d’une tâche de schématisation d’un circuit électrique fonctionnel avec symboles conventionnels (5 points).
+- Ajout d’une tâche sur deux forces réciproques, leurs vecteurs et l’échelle (6 points).
+- Ajout d’une tâche de construction d’une clé de détermination à partir de caractères observables (6 points).
+- Les trois tâches sont des exercices originaux `practice` ; elles ne sont pas intégrées aux examens officiels.
+- Barèmes analytiques vérifiés : 5/5, 6/6 et 6/6 points.
+
 # CHANGELOG
 
 ## V17.134.0 — Références officielles Sciences et atelier expérimental

@@ -1,4 +1,4 @@
-# Cap CE1D 2027 — V17.134.0
+# Cap CE1D 2027 — V17.135.0
 
 ## Documents officiels de Sciences
 Les questionnaires et corrigés officiels Sciences 2022 à 2025, ainsi que le questionnaire 2026, sont présents dans `references/official/`. Les pages utilisées dans les questions de Sciences 2025 restent les reproductions originales du livret ; la page 22 est référencée et préchargée pour la question 12.
@@ -1000,3 +1000,6 @@ Le module de simulation orale propose désormais un mode examen blanc : situatio
 ### V17.130.0 — Préservation des brouillons concurrents
 
 Lorsqu'une synchronisation rencontre deux versions différentes d'un même brouillon d'exercice ou d'examen, la version la plus récente reste la version active et les autres sont conservées dans `conflictVersions` (`hasConflict: true`). Cela évite leur suppression silencieuse. La comparaison et la résolution interactive des conflits restent à développer.
+
+## Renforcement pédagogique Sciences — V17.135.0
+Trois tâches originales d’entraînement ont été ajoutées : schématisation d’un circuit avec symboles conventionnels (5 points), forces réciproques et vecteurs à l’échelle (6 points), construction d’un organigramme de détermination (6 points). Elles sont identifiées comme entraînement original et ne modifient pas les épreuves officielles.
