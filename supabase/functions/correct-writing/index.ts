@@ -36,8 +36,8 @@ Deno.serve(async (req) => {
     const authHeader = req.headers.get("Authorization") || "";
     const token = authHeader.startsWith("Bearer ") ? authHeader.slice(7) : "";
     if (!token) return json({ error: "Authentification requise." }, 401);
-    const supabaseUrl = Deno.env.get("SUPABASE_URL"), supabaseAnonKey = Deno.env.get("SUPABASE_ANON_KEY"), apiKey = Deno.env.get("OPENAI_API_KEY");
-    if (!supabaseUrl || !supabaseAnonKey || !apiKey || !configuredOrigin) return json({ error: "Configuration serveur incomplète.", details: "Vérifie les secrets SUPABASE_URL, SUPABASE_ANON_KEY, OPENAI_API_KEY et APP_ORIGIN." }, 500);
+    const supabaseUrl = Deno.env.get("SUPABASE_URL"), supabaseAnonKey = Deno.env.get("SUPABASE_ANON_KEY"), serviceRoleKey = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY"), apiKey = Deno.env.get("OPENAI_API_KEY");
+    if (!supabaseUrl || !supabaseAnonKey || !serviceRoleKey || !apiKey || !configuredOrigin) return json({ error: "Configuration serveur incomplète.", details: "Vérifie les secrets SUPABASE_URL, SUPABASE_ANON_KEY, SUPABASE_SERVICE_ROLE_KEY, OPENAI_API_KEY et APP_ORIGIN." }, 500);
     const supabase = createClient(supabaseUrl, supabaseAnonKey, { global: { headers: { Authorization: `Bearer ${token}` } }, auth: { persistSession: false } });
     const { data: userData, error: userError } = await supabase.auth.getUser(token);
     if (userError || !userData.user) return json({ error: "Session invalide ou expirée." }, 401);
@@ -67,7 +67,17 @@ Deno.serve(async (req) => {
       const rubricTotal = rubric.reduce((sum: number, r: any) => sum + r.points, 0);
       if (Math.abs(rubricTotal - points) > 0.001) return json({ error: "Le total des critères ne correspond pas au maximum de la question." }, 400);
     }
-    // Aucun quota applicatif : les appels sont contrôlés par les limites et la facturation du compte OpenAI.
+    // Quota journalier atomique par compte parent. Fail closed si le compteur serveur est indisponible.
+    const dailyLimitRaw = Number(Deno.env.get("CORRECT_WRITING_DAILY_LIMIT") || 20);
+    const dailyLimit = Number.isInteger(dailyLimitRaw) ? Math.max(1, Math.min(100, dailyLimitRaw)) : 20;
+    const admin = createClient(supabaseUrl, serviceRoleKey, { auth: { persistSession: false } });
+    const { data: quotaRows, error: quotaError } = await admin.rpc("consume_correct_writing_quota", { p_user_id: userData.user.id, p_daily_limit: dailyLimit });
+    if (quotaError || !Array.isArray(quotaRows) || !quotaRows.length) {
+      console.error("correct-writing quota error", quotaError?.message || "No quota result");
+      return json({ error: "Le contrôle du quota est momentanément indisponible. Réessaie plus tard ; aucun appel IA n’a été lancé." }, 503);
+    }
+    const quota = quotaRows[0];
+    if (!quota.allowed) return json({ error: "Quota quotidien de corrections IA atteint.", quota: { used: quota.used, daily_limit: quota.daily_limit, resets_at: "00:00 UTC" } }, 429);
     const languageInstruction = language === "nl"
       ? "Évalue une production en NÉERLANDAIS au niveau CE1D A2-. Rédige le retour pédagogique en FRANÇAIS, mais conserve les exemples corrigés en néerlandais. Accepte les erreurs élémentaires si le message reste compréhensible. La phrase simple est la référence. N'exige pas un niveau supérieur à A2-."
       : "Évalue une production en FRANÇAIS au niveau CE1D. Rédige le retour pédagogique en français et propose des corrections en français.";

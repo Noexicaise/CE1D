@@ -1,3 +1,11 @@
+## V17.132.0 – Repli provisoire de notation et quota IA serveur
+
+- Les examens et exercices affichent désormais une estimation provisoire issue de la grille d’auto-évaluation lorsqu’une correction IA n’est pas disponible. Le nombre de questions et le total de points utilisés sont explicitement affichés.
+- Les résultats provisoires ne sont pas intégrés aux moyennes ni aux validations d’acquis.
+- Ajout d’un quota quotidien atomique par compte parent dans Supabase (20 appels/jour UTC par défaut, configurable jusqu’à 100). Le service refuse l’appel avant OpenAI si le quota est atteint ou si le compteur ne peut pas être vérifié.
+- Ajout de la migration SQL et mise à jour de l’Edge Function.
+- Déploiement Supabase nécessaire : exécuter la migration et redéployer `correct-writing` avec le secret `SUPABASE_SERVICE_ROLE_KEY`.
+
 ## V17.131.0 – Fusion question par question des brouillons divergents
 - Ajout d’un écran de comparaison par question lorsque les deux brouillons ont exactement la même structure.
 - Fusion des réponses, grilles et évaluations associées pour les examens ; fusion des réponses d’exercice par position de question lorsque la file est identique.

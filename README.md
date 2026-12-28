@@ -1,3 +1,10 @@
+## V17.132.0
+
+- Repli de notation explicitement provisoire quand une correction IA manque : estimation par grille affichée avec son dénominateur, sans intégration aux moyennes ni aux acquis confirmés.
+- Quota quotidien atomique côté serveur pour `correct-writing` : 20 appels par compte parent et par jour UTC par défaut, configurable par le secret `CORRECT_WRITING_DAILY_LIMIT` (1 à 100).
+- Migration Supabase requise : `supabase/migrations/20261228_correct_writing_quota.sql`.
+- Déploiement Edge Function requis : `supabase/functions/correct-writing/index.ts`. Ajouter le secret `SUPABASE_SERVICE_ROLE_KEY` à la fonction.
+
 ## V17.131.0
 Résolution détaillée des brouillons divergents : comparaison et sélection par question lorsque les structures correspondent, avec conservation des versions d’origine. Si les structures diffèrent, le choix entre versions complètes reste disponible.
 
