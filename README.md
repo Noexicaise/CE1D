@@ -1,3 +1,6 @@
+## V17.131.0
+Résolution détaillée des brouillons divergents : comparaison et sélection par question lorsque les structures correspondent, avec conservation des versions d’origine. Si les structures diffèrent, le choix entre versions complètes reste disponible.
+
 ### V17.130.0 — Résolution explicite des brouillons divergents
 
 - Lorsqu’un brouillon d’exercice ou d’examen comporte plusieurs variantes, une boîte de dialogue présente les versions disponibles, leur date et le nombre de réponses enregistrées.

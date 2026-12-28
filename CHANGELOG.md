@@ -1,3 +1,8 @@
+## V17.131.0 – Fusion question par question des brouillons divergents
+- Ajout d’un écran de comparaison par question lorsque les deux brouillons ont exactement la même structure.
+- Fusion des réponses, grilles et évaluations associées pour les examens ; fusion des réponses d’exercice par position de question lorsque la file est identique.
+- Conservation des versions sources dans l’archive du brouillon ; maintien du choix de version complète si les structures diffèrent.
+
 ## V17.130.0 — 28/12/2026
 
 - Ajout d’une interface de résolution des brouillons divergents pour les exercices et les examens blancs.
