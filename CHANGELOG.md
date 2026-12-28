@@ -1,3 +1,10 @@
+## V17.129.0 — 28/12/2026
+
+- Synchronisation des brouillons : les copies divergentes d’un même brouillon ne sont plus éliminées silencieusement lors de la fusion locale/cloud.
+- La copie la plus récente reste celle proposée par le parcours existant, mais les autres versions sont conservées dans `conflictVersions` et signalées par `hasConflict`.
+- La conservation couvre les brouillons d’exercices et d’examens, y compris les suppressions concurrentes (tombstones).
+- Limite : cette version préserve les variantes ; elle ne fournit pas encore l’interface permettant de comparer et résoudre les conflits. Les anciens brouillons sans base commune ne sont pas fusionnés question par question.
+
 ## V17.128.0 — Contrôle de concurrence des restaurations cloud
 
 - Ajout d’une écriture conditionnelle commune (lecture, comparaison de `updated_at`, écriture CAS et nouvelle lecture en cas de conflit) pour la récupération des caches locaux côté élève et parent.

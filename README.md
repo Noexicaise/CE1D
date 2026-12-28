@@ -960,3 +960,8 @@ Le module de simulation orale propose désormais un mode examen blanc : situatio
 
 ## V17.94.0 — Précision des barèmes de sciences
 - Précision des crédits partiels dans trois barèmes écrits : comparaison du ruisseau, classement des sources d'énergie et propositions de réduction des déchets. Correction d'un barème qui totalisait 7 points pour une question annoncée sur 6. Les réponses attendues et les totaux des exercices restent inchangés.
+
+
+### V17.129.0 — Préservation des brouillons concurrents
+
+Lorsqu'une synchronisation rencontre deux versions différentes d'un même brouillon d'exercice ou d'examen, la version la plus récente reste la version active et les autres sont conservées dans `conflictVersions` (`hasConflict: true`). Cela évite leur suppression silencieuse. La comparaison et la résolution interactive des conflits restent à développer.
