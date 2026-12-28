@@ -1,5 +1,12 @@
 # CHANGELOG
 
+## V17.134.0 — Références officielles Sciences et atelier expérimental
+- Restauration des 9 PDF officiels de Sciences 2022 à 2026 référencés mais absents du dossier `references/official/`.
+- Conservation de la page officielle 22 de Sciences 2025, déjà référencée dans le support de la question 12 et préchargée hors ligne.
+- Correction de l’atelier expérimental : le protocole attendu ne sélectionne plus l’option erronée qui consiste à modifier plusieurs facteurs à la fois.
+- Ajout de gardes sur les sélecteurs DOM pour éviter les erreurs lorsque des éléments d’interface sont absents.
+
+
 ## V17.133.0 — Limitation IA facultative et désactivée par défaut
 - Ajout dans les paramètres du compte parent d’une option pour activer/désactiver une limite quotidienne de corrections IA (1 à 100).
 - Limitation désactivée par défaut : aucune consommation de quota ni blocage tant que le parent ne l’active pas.

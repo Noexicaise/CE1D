@@ -1,3 +1,11 @@
+# Cap CE1D 2027 — V17.134.0
+
+## Documents officiels de Sciences
+Les questionnaires et corrigés officiels Sciences 2022 à 2025, ainsi que le questionnaire 2026, sont présents dans `references/official/`. Les pages utilisées dans les questions de Sciences 2025 restent les reproductions originales du livret ; la page 22 est référencée et préchargée pour la question 12.
+
+## Atelier expérimental
+L’atelier distingue correctement le facteur que l’on fait varier des conditions que l’on maintient constantes. Les résultats d’exemple sont explicitement signalés comme simulés.
+
 # Cap CE1D 2027 — V17.133.0
 
 ## Limitation des corrections IA
