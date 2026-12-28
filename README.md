@@ -1,3 +1,12 @@
+# Cap CE1D 2027 — V17.133.0
+
+## Limitation des corrections IA
+La limitation est facultative et désactivée par défaut. Le parent peut l’activer dans **Espace parent → Paramètres & sauvegarde**, puis choisir une limite de 1 à 100 corrections par jour UTC. Lorsque l’option est désactivée, Cap CE1D ne bloque pas les corrections IA au titre de ce quota.
+
+Les supports du sujet officiel de Sciences 2025, questions 6 à 12, sont alignés sur les pages du questionnaire PDF d’origine. Les pages originales sont utilisées sans recréation.
+
+Pour activer cette préférence, appliquer la migration `supabase/migrations/20261228_correct_writing_quota_optional.sql` puis redéployer l’Edge Function `correct-writing`. Le secret `SUPABASE_SERVICE_ROLE_KEY` est requis uniquement si une limite est activée ; il n’est pas nécessaire lorsque la limitation reste désactivée.
+
 ## V17.132.0
 
 - Repli de notation explicitement provisoire quand une correction IA manque : estimation par grille affichée avec son dénominateur, sans intégration aux moyennes ni aux acquis confirmés.

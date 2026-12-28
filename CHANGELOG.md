@@ -1,4 +1,13 @@
-## V17.132.0 – Repli provisoire de notation et quota IA serveur
+# CHANGELOG
+
+## V17.133.0 — Limitation IA facultative et désactivée par défaut
+- Ajout dans les paramètres du compte parent d’une option pour activer/désactiver une limite quotidienne de corrections IA (1 à 100).
+- Limitation désactivée par défaut : aucune consommation de quota ni blocage tant que le parent ne l’active pas.
+- Paramètre enregistré par compte parent dans Supabase ; le contrôle est effectué côté Edge Function.
+- Le secret `SUPABASE_SERVICE_ROLE_KEY` n’est requis que si un parent active la limitation ; le mode illimité par défaut continue à fonctionner sans ce secret.
+- Conservation du mécanisme atomique de quota serveur lorsqu’il est activé.
+- Correction des pages officielles Sciences 2025 pour les questions 6 à 12, après vérification directe du questionnaire PDF fourni : Q6 p.10–11, Q7 p.12–13, Q8 p.14–15, Q9 p.16–17, Q10 p.18–19, Q11 p.20–21 et Q12 p.22.
+
 
 - Les examens et exercices affichent désormais une estimation provisoire issue de la grille d’auto-évaluation lorsqu’une correction IA n’est pas disponible. Le nombre de questions et le total de points utilisés sont explicitement affichés.
 - Les résultats provisoires ne sont pas intégrés aux moyennes ni aux validations d’acquis.
