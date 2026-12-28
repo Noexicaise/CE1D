@@ -1,6 +1,6 @@
 # Cap CE1D 2027
 
-## Version actuelle : V17.127.0
+## Version actuelle : V17.128.0
 
 ### Reprise automatique après une coupure réseau
 - Les brouillons restent en attente localement si Supabase est inaccessible.

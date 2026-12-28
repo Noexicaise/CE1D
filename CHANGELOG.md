@@ -1,3 +1,12 @@
+## V17.128.0 — Contrôle de concurrence des restaurations cloud
+
+- Ajout d’une écriture conditionnelle commune (lecture, comparaison de `updated_at`, écriture CAS et nouvelle lecture en cas de conflit) pour la récupération des caches locaux côté élève et parent.
+- La récupération d’un cache hors ligne fusionne à nouveau avec la dernière version cloud après chaque conflit, au lieu d’écraser une modification concurrente.
+- La restauration volontaire d’une sauvegarde utilise désormais une écriture conditionnelle sans fusion : si la progression cloud change pendant l’opération, la restauration est interrompue et les données cloud restent intactes.
+- La sauvegarde normale `persistActiveStudent()` conserve son contrôle CAS existant.
+- Aucun changement de schéma Supabase ni migration SQL requis.
+- Limite connue : les brouillons restent fusionnés en bloc selon leur horodatage ; la fusion question par question et l’écran de résolution des conflits multi-appareils ne sont pas encore implémentés.
+
 ## V17.127.0 — Reprise automatique de la synchronisation après coupure réseau
 
 - Une sauvegarde qui échoue hors ligne reste signalée comme étant en attente au lieu d’être considérée comme terminée.
