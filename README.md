@@ -1,6 +1,23 @@
 # Cap CE1D 2027
 
-## Version actuelle : V17.123.0
+## Version actuelle : V17.126.0
+
+### Synchronisation des brouillons entre appareils
+- Les brouillons d’exercice et d’examen blanc sont maintenant inclus dans les données synchronisées avec Supabase.
+- La version la plus récente entre le stockage local et la copie cloud est utilisée à la reprise.
+- Les suppressions sont synchronisées pour éviter la réapparition d’un ancien brouillon.
+
+### Persistance des demandes de correction IA
+- Les demandes de correction IA qui n’aboutissent pas sont maintenant identifiées dans les brouillons d’exercice et d’examen.
+- Ces réponses restent sans score et peuvent être soumises à une nouvelle demande de correction.
+
+
+### Fiabilité des tableaux de bord et de la progression
+- Les tentatives dont le score est en attente de correction IA sont conservées dans l’historique, mais exclues des moyennes, tendances, meilleurs scores et critères de maîtrise.
+- Les résultats de compétences Sciences ne comptabilisent que les questions effectivement corrigées.
+- L’historique parent indique explicitement les résultats en attente.
+
+## Version précédente : V17.123.0
 
 ### Supports partagés et repères interactifs
 - Le récit « La maison des heures perdues » est désormais affiché automatiquement dans chacune des six questions secondaires qui s’y réfèrent, en entraînement comme en examen blanc, sans duplication dans la banque.

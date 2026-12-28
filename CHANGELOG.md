@@ -1,3 +1,27 @@
+## V17.126.0 — Synchronisation des brouillons entre appareils
+
+- Les brouillons d’entraînement déclenchent désormais une synchronisation après chaque sauvegarde locale.
+- Les brouillons d’examen blanc, y compris les réponses et corrections IA, sont également copiés dans les données de progression synchronisées avec Supabase.
+- À la reprise, l’application compare les dates de sauvegarde locale et synchronisée et charge la version la plus récente.
+- La fusion des données conserve séparément les brouillons par clé et privilégie la sauvegarde la plus récente, sans remplacer les brouillons d’autres chapitres ou profils.
+- La suppression d’un brouillon est représentée par un marqueur horodaté afin qu’une ancienne copie d’un autre appareil ne le réapparaisse pas lors d’une synchronisation ultérieure.
+- Les brouillons restent conservés localement ; la synchronisation cloud nécessite une session connectée et une configuration Supabase fonctionnelle.
+
+## V17.125.0 — Persistance des échecs de correction IA
+
+- Lorsqu’une demande de correction IA n’aboutit pas dans un exercice, la réponse conserve un état explicite « correction non obtenue », sans score comptabilisé.
+- Le même état est sauvegardé dans le brouillon d’examen blanc ; une réponse sans note IA reste exclue du résultat.
+- Une nouvelle demande de correction peut remplacer cet état par une correction IA valide.
+- Aucun score d’auto-évaluation n’est utilisé comme solution de repli ; les données historiques ne sont pas réécrites.
+
+## V17.124.0 — Exclusion des résultats en attente dans les tableaux de bord
+
+- Les examens blancs sans aucun point corrigé par l’IA restent dans l’historique comme résultats en attente, mais ne sont plus considérés comme des résultats d’examen exploitables dans les moyennes et tendances.
+- Les vues de chapitre, meilleurs scores, historiques récents et critères de maîtrise utilisent uniquement les tentatives d’exercice disposant d’un pourcentage calculable.
+- Les tableaux de compétences Sciences des examens blancs ignorent les questions dont les points sont en attente de correction.
+- L’historique parent affiche « En attente » plutôt qu’un pourcentage artificiel pour les tentatives sans résultat.
+- Les données historiques ne sont pas réécrites.
+
 ## V17.123.0 — Notation indépendante de l’auto-évaluation et retours pédagogiques
 
 - L’auto-évaluation personnelle n’est plus comptabilisée dans les exercices ni les examens blancs.
