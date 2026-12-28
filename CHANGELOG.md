@@ -1,3 +1,11 @@
+## V17.127.0 — Reprise automatique de la synchronisation après coupure réseau
+
+- Une sauvegarde qui échoue hors ligne reste signalée comme étant en attente au lieu d’être considérée comme terminée.
+- Au retour de la connexion, la synchronisation est automatiquement relancée ; elle est également retentée lorsque l’application redevient visible.
+- Les modifications locales plus récentes ne sont pas déclarées synchronisées par une ancienne requête en cours : un compteur de révision protège l’état d’attente.
+- Les brouillons restent conservés localement en cas d’échec cloud ; la synchronisation utilise la fusion et le contrôle de concurrence déjà présents en V17.126.0.
+- Aucun changement de schéma Supabase ni aucune migration SQL ne sont requis.
+
 ## V17.126.0 — Synchronisation des brouillons entre appareils
 
 - Les brouillons d’entraînement déclenchent désormais une synchronisation après chaque sauvegarde locale.

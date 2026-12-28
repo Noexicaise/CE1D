@@ -1,6 +1,11 @@
 # Cap CE1D 2027
 
-## Version actuelle : V17.126.0
+## Version actuelle : V17.127.0
+
+### Reprise automatique après une coupure réseau
+- Les brouillons restent en attente localement si Supabase est inaccessible.
+- La synchronisation est relancée automatiquement au retour du réseau ou lorsque l’application revient au premier plan.
+- Une sauvegarde plus ancienne ne peut pas effacer l’indication qu’une modification plus récente attend encore sa synchronisation.
 
 ### Synchronisation des brouillons entre appareils
 - Les brouillons d’exercice et d’examen blanc sont maintenant inclus dans les données synchronisées avec Supabase.
@@ -17,7 +22,7 @@
 - Les résultats de compétences Sciences ne comptabilisent que les questions effectivement corrigées.
 - L’historique parent indique explicitement les résultats en attente.
 
-## Version précédente : V17.123.0
+## Version précédente : V17.126.0
 
 ### Supports partagés et repères interactifs
 - Le récit « La maison des heures perdues » est désormais affiché automatiquement dans chacune des six questions secondaires qui s’y réfèrent, en entraînement comme en examen blanc, sans duplication dans la banque.
