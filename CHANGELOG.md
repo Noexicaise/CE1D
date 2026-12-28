@@ -1,3 +1,11 @@
+## V17.130.0 — 28/12/2026
+
+- Ajout d’une interface de résolution des brouillons divergents pour les exercices et les examens blancs.
+- À la reprise, l’élève voit les différentes versions avec leur date et le nombre de réponses enregistrées, puis choisit explicitement celle à reprendre.
+- Les autres variantes sont conservées dans `resolvedConflictArchive` au lieu d’être supprimées.
+- La résolution est enregistrée localement et relance la synchronisation ; aucune migration Supabase n’est requise.
+- Limite : la résolution choisit une version complète, elle ne fusionne pas automatiquement les réponses question par question. L’archive de secours reste locale à l’appareil qui effectue le choix.
+
 ## V17.129.0 — 28/12/2026
 
 - Synchronisation des brouillons : les copies divergentes d’un même brouillon ne sont plus éliminées silencieusement lors de la fusion locale/cloud.

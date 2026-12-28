@@ -1,3 +1,11 @@
+### V17.130.0 — Résolution explicite des brouillons divergents
+
+- Lorsqu’un brouillon d’exercice ou d’examen comporte plusieurs variantes, une boîte de dialogue présente les versions disponibles, leur date et le nombre de réponses enregistrées.
+- L’élève choisit la version complète à reprendre ; les autres variantes sont conservées dans une archive locale attachée au brouillon résolu.
+- La résolution déclenche une sauvegarde locale et une nouvelle synchronisation.
+- Aucun changement de schéma Supabase requis.
+- Limite : il s’agit d’un choix entre versions complètes, pas encore d’une fusion question par question. Les archives de secours ne sont pas encore répliquées comme historique séparé sur Supabase.
+
 # Cap CE1D 2027
 
 ## Version actuelle : V17.128.0
@@ -962,6 +970,6 @@ Le module de simulation orale propose désormais un mode examen blanc : situatio
 - Précision des crédits partiels dans trois barèmes écrits : comparaison du ruisseau, classement des sources d'énergie et propositions de réduction des déchets. Correction d'un barème qui totalisait 7 points pour une question annoncée sur 6. Les réponses attendues et les totaux des exercices restent inchangés.
 
 
-### V17.129.0 — Préservation des brouillons concurrents
+### V17.130.0 — Préservation des brouillons concurrents
 
 Lorsqu'une synchronisation rencontre deux versions différentes d'un même brouillon d'exercice ou d'examen, la version la plus récente reste la version active et les autres sont conservées dans `conflictVersions` (`hasConflict: true`). Cela évite leur suppression silencieuse. La comparaison et la résolution interactive des conflits restent à développer.
