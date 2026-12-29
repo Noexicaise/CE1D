@@ -1,3 +1,13 @@
+## V17.138.0 — Premier éditeur de schémas scientifiques
+
+- Ajout d’une zone de dessin vectorielle (traits libres) pour les trois exercices de Sciences introduits en V17.135.0 : circuit électrique, vecteurs de forces et organigramme de tri.
+- Dessin tactile et souris, grille, annulation du dernier trait et effacement complet.
+- Sauvegarde par identifiant stable de question dans `questionDrawings`, intégrée à la fusion des données locales et cloud selon `updatedAt`.
+- Dessins inclus dans les tentatives d’exercices et dans les détails des questions d’examen.
+- Les réponses textuelles et les anciens formats de tentatives restent inchangés.
+
+Limites connues : l’éditeur est un outil de tracé libre, pas encore un éditeur de symboles normalisés ni un outil de construction assistée. Les dessins sont conservés dans le profil et synchronisés par le mécanisme de progression existant ; le comportement doit encore être validé sur deux appareils réels.
+
 ## V17.137.0 — Fusion des réponses en cours dans les exercices
 
 - Le résolveur de conflits affiche aussi la réponse non validée de la question active lorsqu’elle n’existe pas encore dans `quizResponses`.

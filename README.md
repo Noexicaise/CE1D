@@ -1,4 +1,5 @@
-# Cap CE1D 2027 — V17.137.0
+# Cap CE1D 2027 — V17.138.0
+
 
 ## Documents officiels de Sciences
 Les questionnaires et corrigés officiels Sciences 2022 à 2025, ainsi que le questionnaire 2026, sont présents dans `references/official/`. Les pages utilisées dans les questions de Sciences 2025 restent les reproductions originales du livret ; la page 22 est référencée et préchargée pour la question 12.
