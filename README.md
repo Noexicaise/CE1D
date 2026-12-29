@@ -1,4 +1,4 @@
-# Cap CE1D 2027 — V17.135.0
+# Cap CE1D 2027 — V17.136.0
 
 ## Documents officiels de Sciences
 Les questionnaires et corrigés officiels Sciences 2022 à 2025, ainsi que le questionnaire 2026, sont présents dans `references/official/`. Les pages utilisées dans les questions de Sciences 2025 restent les reproductions originales du livret ; la page 22 est référencée et préchargée pour la question 12.
@@ -1003,3 +1003,8 @@ Lorsqu'une synchronisation rencontre deux versions différentes d'un même broui
 
 ## Renforcement pédagogique Sciences — V17.135.0
 Trois tâches originales d’entraînement ont été ajoutées : schématisation d’un circuit avec symboles conventionnels (5 points), forces réciproques et vecteurs à l’échelle (6 points), construction d’un organigramme de détermination (6 points). Elles sont identifiées comme entraînement original et ne modifient pas les épreuves officielles.
+
+
+## Persistance des réponses en cours — V17.136.0
+
+Les réponses textuelles ou rédigées en cours de saisie dans un exercice sont maintenant conservées dans le brouillon de session, avec l’identifiant de la question active. La restauration vérifie cet identifiant avant de réinjecter le texte, afin d’éviter de l’afficher sur une autre question. Les réponses déjà validées et leur format restent inchangés.

@@ -1,3 +1,10 @@
+## V17.136.0 — Sauvegarde des réponses en cours dans les exercices
+
+- Sauvegarde du texte au fil de la saisie dans le brouillon d’exercice.
+- Restauration conditionnée à l’identifiant de la question active.
+- Conservation du format historique des réponses validées ; aucune migration de données nécessaire.
+- Version, manifest et cache du service worker harmonisés.
+
 ## V17.135.0 — Renforcement pédagogique Sciences
 - Ajout d’une tâche de schématisation d’un circuit électrique fonctionnel avec symboles conventionnels (5 points).
 - Ajout d’une tâche sur deux forces réciproques, leurs vecteurs et l’échelle (6 points).
