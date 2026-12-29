@@ -1,3 +1,8 @@
+## Version 17.150.0 — 29/12/2026
+
+- Éditeur de schémas : historique Annuler/Rétablir par question, jusqu’à 30 modifications en mémoire de session.
+- Pieds de page application et impression incrémentés en 17.150.0.
+
 ## Version 17.149.0 — 29/12/2026
 
 - Éditeur de schémas : copie et collage de l’élément sélectionné via les boutons ou Ctrl/Cmd+C et Ctrl/Cmd+V. Le presse-papiers est temporaire, non synchronisé.

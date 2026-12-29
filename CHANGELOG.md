@@ -1,3 +1,8 @@
+## 17.150.0 — 29/12/2026
+
+- Ajout d’un historique Annuler/Rétablir par schéma (30 étapes maximum, mémoire de session) couvrant les créations, déplacements, suppressions, duplications, collage et changements de calque.
+- Mise à jour des pieds de page, métadonnées et cache service worker.
+
 ## 17.149.0 — 29/12/2026
 
 - Ajout de la copie/collage d’un élément de schéma sélectionné, via commandes de l’éditeur et raccourcis Ctrl/Cmd+C/V. Presse-papiers limité à la session.
