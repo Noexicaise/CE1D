@@ -1,3 +1,8 @@
+## V17.161.0 — Correction du quota localStorage des profils
+- Stockage des métadonnées de profils sans recopier la progression et les statistiques déjà stockées séparément.
+- Évite les avatars data URI volumineux dans la clé de profils ; repli sans avatar local si le quota est atteint.
+- Hydratation du profil actif depuis les anciennes clés de progression/statistiques pour préserver les données locales existantes.
+
 ## 17.159.0 — 29/12/2026
 
 - Ajout des styles continu, tirets et pointillés pour les tracés, lignes et formes ; modification d’un élément sélectionné intégrée à Annuler/Rétablir.

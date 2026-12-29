@@ -1,3 +1,10 @@
+## Version 17.161.0 — 29/12/2026
+
+- Correction du stockage local des profils : la clé des profils ne duplique plus les données de progression et les statistiques déjà stockées séparément.
+- Les avatars locaux trop volumineux sont écartés de cette clé afin d’éviter l’erreur de quota navigateur ; un repli conserve les métadonnées si le quota est atteint.
+- Le profil actif récupère ses données depuis les anciennes clés locales, pour préserver la progression existante.
+- Pieds de page application et impression incrémentés en 17.161.0.
+
 ## Version 17.160.0 — 29/12/2026
 
 - Ajout de trois styles de trait : continu, tirets et pointillés, pour les nouveaux tracés et les éléments sélectionnés.
