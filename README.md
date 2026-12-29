@@ -1,3 +1,10 @@
+## V17.141.0 — Correction IA avec schéma seul
+
+- Autorise la correction IA par grille lorsqu’un élève a réalisé un schéma valide sans ajouter de texte.
+- Le bouton de vérification d’un exercice écrit devient disponible après le premier tracé.
+- L’écran d’examen autorise également la demande de correction avec un schéma seul.
+- Les questions qui demandent explicitement une explication restent à compléter par du texte pour obtenir les points correspondants.
+
 # Cap CE1D 2027 — V17.140.0
 
 ## Correction IA des schémas scientifiques

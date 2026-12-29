@@ -75,9 +75,9 @@ Deno.serve(async (req) => {
       const serialized = JSON.stringify({ viewBox: "0 0 600 300", elements: safeElements });
       if (safeElements.length && serialized.length <= 18000) drawingContext = serialized;
     }
-    if (!prompt.trim() || !answer.trim()) return json({ error: "La consigne et le texte sont nécessaires." }, 400);
+    if (!prompt.trim() || (!answer.trim() && !(mode === "rubric" && drawingContext))) return json({ error: "La consigne et une réponse ou un schéma sont nécessaires." }, 400);
     if (mode === "writing" && answer.length < 20) return json({ error: "Le texte est trop court pour une correction utile." }, 400);
-    if (mode === "rubric" && answer.length < 3) return json({ error: "La réponse est trop courte pour être analysée." }, 400);
+    if (mode === "rubric" && answer.trim().length < 3 && !drawingContext) return json({ error: "La réponse est trop courte pour être analysée. Ajoute un schéma ou quelques mots." }, 400);
     if (mode === "rubric" && rubric.length === 0) return json({ error: "Aucun critère de correction n’est disponible pour cet exercice." }, 400);
     if (mode === "rubric") {
       const criterionIds = rubric.map((r: any) => r.criterion_id);

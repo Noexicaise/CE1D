@@ -1,3 +1,9 @@
+## [17.141.0] - 2026-12-29
+### Corrigé
+- La correction IA par grille accepte désormais un schéma scientifique valide même si le champ texte est vide.
+- Le bouton de vérification des exercices écrits se déverrouille après un dessin.
+- Le parcours d’examen n’exige plus de texte si un schéma est fourni.
+
 ## V17.140.0 — Transmission des schémas au correcteur IA
 - Ajout d’une sérialisation JSON limitée et filtrée des dessins pour les trois exercices Sciences équipés de l’éditeur.
 - Intégration dans les demandes de correction des exercices et examens.
