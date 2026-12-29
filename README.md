@@ -1,3 +1,8 @@
+## Version 17.155.0 — 29/12/2026
+
+- Ajout d’une commande indépendante pour afficher ou masquer la grille visuelle de l’éditeur de schémas. Le réglage d’aimantation reste distinct.
+- Pieds de page application et impression incrémentés en 17.155.0.
+
 ## Version 17.154.0 — 29/12/2026
 
 - Ajout de l’export des schémas scientifiques au format PNG, en 1600 × 800 pixels, sur fond blanc.

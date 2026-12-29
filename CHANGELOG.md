@@ -1,3 +1,8 @@
+## 17.155.0 — 29/12/2026
+
+- Ajout du bouton « Afficher la grille » dans les éditeurs de schémas. Masquer la grille ne désactive pas l’aimantation, qui reste indépendante.
+- Mise à jour des pieds de page, métadonnées et cache du service worker.
+
 ## 17.154.0 — 29/12/2026
 
 - Ajout du bouton « Exporter PNG » dans l’éditeur de schémas. Conversion locale du SVG en PNG haute résolution (1600 × 800), sur fond blanc.
