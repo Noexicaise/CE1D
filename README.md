@@ -1,4 +1,12 @@
-# Cap CE1D 2027 — V17.139.0
+# Cap CE1D 2027 — V17.140.0
+
+## Correction IA des schémas scientifiques
+- Les trois questions Sciences disposant de l’éditeur graphique transmettent désormais une description vectorielle JSON filtrée au correcteur IA.
+- Seuls les identifiants de ces questions sont éligibles ; les coordonnées sont bornées à la zone 600 × 300, avec un maximum de 100 éléments et 160 points par tracé.
+- Le dessin reste facultatif : sans élément, le payload conserve le comportement antérieur.
+- La fonction Supabase `correct-writing` doit être redéployée depuis `supabase/functions/correct-writing/index.ts`.
+- L’IA doit distinguer ce qu’elle peut lire de ce qui reste ambigu et ne pas supposer de connexion, de sens ou de relation non visible.
+
 
 
 

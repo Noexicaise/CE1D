@@ -1,3 +1,10 @@
+## V17.140.0 — Transmission des schémas au correcteur IA
+- Ajout d’une sérialisation JSON limitée et filtrée des dessins pour les trois exercices Sciences équipés de l’éditeur.
+- Intégration dans les demandes de correction des exercices et examens.
+- Extension de l’Edge Function `correct-writing` : validation stricte de l’identifiant, des types d’éléments, des coordonnées et des limites de taille ; contexte explicite pour l’IA afin qu’elle n’invente pas les éléments illisibles.
+- Les schémas restent facultatifs et les réponses textuelles conservent leur fonctionnement.
+- Version, manifest, cache du service worker et documentation mis à jour.
+
 ## V17.139.0 — Outils spécialisés et protection des dessins divergents
 
 - Ajout des outils de tracé : crayon, ligne, flèche, rectangle et losange.
