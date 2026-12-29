@@ -1,3 +1,8 @@
+## 17.148.0 — 29/12/2026
+
+- Ajout des raccourcis clavier accessibles pour déplacer, supprimer et désélectionner un élément dans l’éditeur de schémas scientifiques.
+- Incrément de la version dans les pieds de page principaux et imprimables, VERSION.txt, README, manifest et cache du service worker.
+
 ## 17.147.0 — 29/12/2026
 
 - Éditeur de schémas : ajout d’une aimantation facultative sur une grille de 15 unités pour faciliter l’alignement des circuits, vecteurs et organigrammes.
