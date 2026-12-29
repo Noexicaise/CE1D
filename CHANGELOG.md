@@ -1,3 +1,11 @@
+## Version 17.164.0 — 29/12/2026
+
+- Correction de l’atelier « Problèmes expérimentaux en sciences » : les événements de choix ciblent désormais les conteneurs `data-group` réellement présents dans la page, au lieu d’identifiants HTML inexistants.
+- Correction des cinq groupes interactifs (hypothèse, lecture des données, conclusion, résultat et limite) qui provoquaient une erreur JavaScript dès l’initialisation.
+- Conservation du mapping des images officielles Sciences 2025 déjà corrigé : questions 6 à 12 associées aux pages PDF 10 à 22.
+- Conservation de `page-22.png` et des neuf PDF officiels de sciences restaurés dans le correctif V17.134.0.
+- Version du pied de page, manifeste et cache hors ligne incrémentés en 17.164.0.
+
 ## Version 17.163.0 — 29/12/2026
 
 - Simplification de la synchronisation des brouillons : une seule version conservée par exercice/examen, sélectionnée selon `updatedAt` ou `savedAt`.
