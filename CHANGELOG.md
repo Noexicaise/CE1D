@@ -1,3 +1,14 @@
+## V17.139.0 — Outils spécialisés et protection des dessins divergents
+
+- Ajout des outils de tracé : crayon, ligne, flèche, rectangle et losange.
+- Ajout des symboles électriques pile, lampe et interrupteur, positionnables sur la grille.
+- Conservation rétrocompatible des dessins de la version précédente (ancien champ `strokes`).
+- La fusion des profils conserve les versions divergentes d’un même dessin au lieu d’en supprimer silencieusement une.
+- Signalement d’un conflit et action permettant de restaurer la version antérieure.
+- Mise à jour du numéro de version, du manifest et du cache du service worker.
+
+Limites : les symboles sont des représentations schématiques simplifiées ; l’éditeur ne vérifie pas la conformité électrique ou scientifique du schéma. Les tests navigateur multi-appareils et cloud réel restent à effectuer.
+
 ## V17.138.0 — Premier éditeur de schémas scientifiques
 
 - Ajout d’une zone de dessin vectorielle (traits libres) pour les trois exercices de Sciences introduits en V17.135.0 : circuit électrique, vecteurs de forces et organigramme de tri.
