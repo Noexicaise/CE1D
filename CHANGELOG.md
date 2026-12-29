@@ -1,3 +1,10 @@
+## Version 17.165.0 — 29/12/2026
+
+- Génération des examens blancs de mathématiques : le premier livret ne retient désormais que les questions officielles 2025–2026 explicitement rattachées au livret 1, avec calculatrice interdite, plus l’exercice méthodologique interne prévu à cet effet.
+- Les questions des anciennes épreuves ou d’autres livrets ne peuvent plus être sélectionnées par simple appartenance au chapitre « Nombres » et interdiction de calculatrice.
+- Pondérations des tâches documentées comme référence du format 2026 ; la ventilation 2025 reste distincte.
+- Version du pied de page, manifeste et cache hors ligne incrémentés en 17.165.0.
+
 ## Version 17.164.0 — 29/12/2026
 
 - Correction de l’atelier « Problèmes expérimentaux en sciences » : les événements de choix ciblent désormais les conteneurs `data-group` réellement présents dans la page, au lieu d’identifiants HTML inexistants.
