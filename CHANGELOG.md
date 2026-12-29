@@ -1,3 +1,9 @@
+## 17.152.0 — 29/12/2026
+
+- Raccourcis clavier Annuler/Rétablir : Ctrl/Cmd+Z, Ctrl/Cmd+Y et Ctrl/Cmd+Maj+Z.
+- Utilisation possible depuis le champ de libellé sans perturber la saisie de texte.
+- Mise à jour des pieds de page, métadonnées et cache du service worker.
+
 ## 17.151.0 — 29/12/2026
 
 - Correctif de l’historique Annuler/Rétablir : le collage clavier Ctrl/Cmd+V enregistre maintenant l’état précédent et peut être annulé/rétabli.

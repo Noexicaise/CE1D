@@ -1,3 +1,9 @@
+## Version 17.152.0 — 29/12/2026
+
+- Ajout des raccourcis Ctrl/Cmd+Z pour annuler et Ctrl/Cmd+Y ou Cmd/Ctrl+Maj+Z pour rétablir les modifications du schéma actif.
+- Les raccourcis sont accessibles depuis la zone de dessin et le champ de libellé, sans détourner la saisie ordinaire.
+- Pieds de page application et impression incrémentés en 17.152.0.
+
 ## Version 17.151.0 — 29/12/2026
 
 - Historique Annuler/Rétablir : les collages effectués avec Ctrl/Cmd+V sont désormais intégrés à l’historique par schéma.
