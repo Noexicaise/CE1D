@@ -1,4 +1,4 @@
-## Version 17.165.0 — 29/12/2026
+## V17.166.0 — Correctif du premier livret de mathématiques\n\n- Intégration des questions officielles 2024 du livret 1 lorsqu'elles relèvent du domaine Nombres et interdisent la calculatrice.\n- Suppression du contournement de sécurité du filtre : le remplissage de secours respecte désormais exactement les mêmes critères d'admissibilité.\n- Les questions des années antérieures au format à trois livrets ne peuvent plus être injectées par le remplissage de secours.\n\n## Version 17.165.0 — 29/12/2026
 
 - Génération des examens blancs de mathématiques : le premier livret ne retient désormais que les questions officielles 2025–2026 explicitement rattachées au livret 1, avec calculatrice interdite, plus l’exercice méthodologique interne prévu à cet effet.
 - Les questions des anciennes épreuves ou d’autres livrets ne peuvent plus être sélectionnées par simple appartenance au chapitre « Nombres » et interdiction de calculatrice.
