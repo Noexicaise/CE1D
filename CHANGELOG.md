@@ -1,3 +1,8 @@
+## V17.145.0 — Gestion avancée des éléments de schéma
+- Ajout de la duplication de l’élément sélectionné, avec léger décalage pour le distinguer.
+- Ajout des commandes Premier plan et Arrière-plan pour modifier l’ordre de superposition.
+- La sélection est conservée après duplication ou changement de plan ; sauvegarde et synchronisation réutilisent le mécanisme existant.
+
 ## [17.144.0] - 2026-12-29
 ### Ajouté
 - Outil de sélection et déplacement d’éléments individuels dans l’éditeur de schémas scientifiques.
