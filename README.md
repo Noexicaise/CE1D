@@ -1,3 +1,8 @@
+## Version 17.156.0 — 29/12/2026
+
+- Ajout d’une palette de cinq couleurs pour les nouveaux tracés, formes, symboles et annotations de l’éditeur de schémas. La couleur est sauvegardée avec chaque élément et conservée dans le contexte de correction IA via une liste blanche. Les anciens dessins restent compatibles.
+- Pieds de page application et impression incrémentés en 17.156.0.
+
 ## Version 17.155.0 — 29/12/2026
 
 - Ajout d’une commande indépendante pour afficher ou masquer la grille visuelle de l’éditeur de schémas. Le réglage d’aimantation reste distinct.

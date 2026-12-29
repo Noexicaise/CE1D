@@ -1,3 +1,8 @@
+## 17.156.0 — 29/12/2026
+
+- Ajout d’une palette vert, bleu, rouge, orange et violet dans l’éditeur de schémas. Les couleurs sont conservées lors de l’édition, de l’export et de la transmission du contexte de dessin à la correction IA.
+- Mise à jour des pieds de page, métadonnées et cache du service worker.
+
 ## 17.155.0 — 29/12/2026
 
 - Ajout du bouton « Afficher la grille » dans les éditeurs de schémas. Masquer la grille ne désactive pas l’aimantation, qui reste indépendante.
