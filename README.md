@@ -1,4 +1,11 @@
-## V17.169.0 — Diversité et reprise du premier livret
+## V17.170.0 — optimisation de la composition des examens de maths
+
+- Le premier livret maximise le barème dans la limite de 15 %, avec cinq questions et sans doublon de modèle.
+- La composition des 36 questions restantes compare 30 solutions exactes et retient celle qui minimise les écarts aux répartitions officielles par domaine et profil de tâche.
+- Une solution alternative peut réutiliser les questions du premier livret si les exclusions récentes abaissent son barème sous 15 points.
+- Format maintenu : 41 questions et 130 points.
+
+## V17.170.0 — Diversité et reprise du premier livret
 
 - Le livret 1 peut être complété depuis la banque entière si les exclusions récentes ne laissent pas cinq questions admissibles.
 - Le remplissage de secours privilégie les questions non exclues et ne réutilise des questions récentes qu’en dernier recours pour préserver le format officiel.
