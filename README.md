@@ -1,3 +1,9 @@
+## Version 17.158.0 — 29/12/2026
+
+- Ajout du réglage d’épaisseur (fine, normale, épaisse, très épaisse) pour les nouveaux éléments de schéma et pour recolorer/redimensionner visuellement un élément sélectionné.
+- L’épaisseur est conservée dans les dessins et transmise au contexte de correction IA ; les anciens éléments conservent l’épaisseur normale par défaut.
+- Pieds de page application et impression incrémentés en 17.158.0.
+
 ## Version 17.157.0 — 29/12/2026
 
 - La palette de couleurs permet désormais de recolorer l’élément sélectionné, sans devoir le redessiner.

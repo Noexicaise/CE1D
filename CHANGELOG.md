@@ -1,3 +1,9 @@
+## 17.158.0 — 29/12/2026
+
+- Ajout du réglage d’épaisseur des traits (2, 4, 6 ou 8 unités), applicable aux tracés, lignes, flèches, formes et symboles. La modification d’un élément sélectionné est intégrée à Annuler/Rétablir.
+- Conservation rétrocompatible de l’épaisseur normale pour les anciens dessins.
+- Mise à jour des pieds de page, métadonnées et cache du service worker.
+
 ## 17.157.0 — 29/12/2026
 
 - La palette de couleurs permet désormais de recolorer l’élément sélectionné, sans devoir le redessiner.
