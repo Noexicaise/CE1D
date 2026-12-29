@@ -1,3 +1,9 @@
+## Version 17.151.0 — 29/12/2026
+
+- Historique Annuler/Rétablir : les collages effectués avec Ctrl/Cmd+V sont désormais intégrés à l’historique par schéma.
+- Les raccourcis de dessin restent accessibles lorsque le champ de libellé est actif, sans perturber la saisie ordinaire.
+- Pieds de page application et impression incrémentés en 17.151.0.
+
 ## Version 17.150.0 — 29/12/2026
 
 - Éditeur de schémas : historique Annuler/Rétablir par question, jusqu’à 30 modifications en mémoire de session.

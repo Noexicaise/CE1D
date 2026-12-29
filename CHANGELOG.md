@@ -1,3 +1,9 @@
+## 17.151.0 — 29/12/2026
+
+- Correctif de l’historique Annuler/Rétablir : le collage clavier Ctrl/Cmd+V enregistre maintenant l’état précédent et peut être annulé/rétabli.
+- Les raccourcis de dessin sont utilisables depuis le champ de libellé pour copier/coller, sans détourner les autres touches de saisie.
+- Mise à jour des pieds de page, métadonnées et cache du service worker.
+
 ## 17.150.0 — 29/12/2026
 
 - Ajout d’un historique Annuler/Rétablir par schéma (30 étapes maximum, mémoire de session) couvrant les créations, déplacements, suppressions, duplications, collage et changements de calque.
