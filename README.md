@@ -1,3 +1,7 @@
+## V17.143.0 — Annotations textuelles dans les schémas
+- Ajout de libellés textuels positionnables dans les schémas scientifiques.
+- Les libellés sont limités à 40 caractères, filtrés et échappés à l’affichage ; ils sont inclus dans le contexte JSON transmis au correcteur IA.
+
 ## V17.142.0 — Repères de points pour les schémas
 - Ajout de l’outil « Point » pour marquer précisément l’origine, l’extrémité ou le point d’application d’un vecteur.
 - Les marqueurs ponctuels sont enregistrés, restaurés, fusionnés et transmis au correcteur IA avec les autres éléments du schéma.

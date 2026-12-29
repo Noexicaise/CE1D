@@ -1,3 +1,8 @@
+## [17.143.0] - 2026-12-29
+### Ajouté
+- Ajout de libellés textuels positionnables dans les schémas scientifiques.
+- Les libellés sont limités à 40 caractères, filtrés et échappés à l’affichage ; ils sont inclus dans le contexte JSON transmis au correcteur IA.
+
 ## [17.142.0] - 2026-12-29
 ### Ajouté
 - Ajout de l’outil « Point » pour marquer précisément l’origine, l’extrémité ou le point d’application d’un vecteur.
