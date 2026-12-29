@@ -1,3 +1,8 @@
+## 17.149.0 — 29/12/2026
+
+- Ajout de la copie/collage d’un élément de schéma sélectionné, via commandes de l’éditeur et raccourcis Ctrl/Cmd+C/V. Presse-papiers limité à la session.
+- Mise à jour du numéro affiché dans les pieds de page, des métadonnées et du cache service worker.
+
 ## 17.148.0 — 29/12/2026
 
 - Ajout des raccourcis clavier accessibles pour déplacer, supprimer et désélectionner un élément dans l’éditeur de schémas scientifiques.

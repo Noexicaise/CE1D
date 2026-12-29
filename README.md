@@ -1,3 +1,8 @@
+## Version 17.149.0 — 29/12/2026
+
+- Éditeur de schémas : copie et collage de l’élément sélectionné via les boutons ou Ctrl/Cmd+C et Ctrl/Cmd+V. Le presse-papiers est temporaire, non synchronisé.
+- Pieds de page de l’application et des vues imprimables incrémentés en 17.149.0.
+
 ## Version 17.148.0 — 29/12/2026
 
 - Éditeur de schémas : déplacement clavier de l’élément sélectionné (flèches, Maj + flèche), suppression avec Suppr/Retour arrière et désélection avec Échap.
