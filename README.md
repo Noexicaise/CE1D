@@ -1,3 +1,10 @@
+## Version 17.162.0 — 29/12/2026
+
+- Désactivation de la sauvegarde persistante des schémas : les dessins restent utilisables pendant la session, mais sont conservés uniquement en mémoire.
+- Suppression des anciens `questionDrawings` du stockage local lors de la lecture de la progression.
+- Les fusions de progression n’importent plus les anciens schémas depuis le cloud ; les autres données (réponses, tentatives, statistiques et brouillons) sont conservées.
+- Pieds de page application et impression incrémentés en 17.162.0.
+
 ## Version 17.161.0 — 29/12/2026
 
 - Correction du stockage local des profils : la clé des profils ne duplique plus les données de progression et les statistiques déjà stockées séparément.
