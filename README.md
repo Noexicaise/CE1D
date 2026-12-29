@@ -1,3 +1,10 @@
+## Version 17.160.0 — 29/12/2026
+
+- Ajout de trois styles de trait : continu, tirets et pointillés, pour les nouveaux tracés et les éléments sélectionnés.
+- Le style est sauvegardé, exporté en SVG/PNG et transmis au contexte de correction IA ; les anciens dessins restent en trait continu.
+- Correction du rendu des anciens tracés enregistrés au format tableau, avec épaisseur normale par défaut.
+- Pieds de page application et impression incrémentés en 17.160.0.
+
 ## Version 17.158.0 — 29/12/2026
 
 - Ajout du réglage d’épaisseur (fine, normale, épaisse, très épaisse) pour les nouveaux éléments de schéma et pour recolorer/redimensionner visuellement un élément sélectionné.
@@ -1118,3 +1125,8 @@ Les réponses textuelles ou rédigées en cours de saisie dans un exercice sont 
 ## Fusion des réponses en cours — V17.137.0
 
 Le résolveur des brouillons d’exercices tient désormais compte de la réponse en cours de saisie, qui est stockée séparément des réponses validées. Lors d’une fusion par question, il conserve la réponse active issue de la version sélectionnée pour cette question ; si aucune sélection ne correspond à une réponse active, il conserve celle de la version la plus récente.
+
+
+### V17.160.0 — Flèches à double pointe
+- Ajout du choix entre flèche simple et flèche à deux pointes dans l’éditeur de schémas scientifiques.
+- Le choix est conservé dans le dessin, repris à la correction IA et respecté à l’export SVG/PNG.

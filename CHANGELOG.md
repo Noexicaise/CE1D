@@ -1,3 +1,9 @@
+## 17.159.0 — 29/12/2026
+
+- Ajout des styles continu, tirets et pointillés pour les tracés, lignes et formes ; modification d’un élément sélectionné intégrée à Annuler/Rétablir.
+- Correction du rendu des anciens tracés au format tableau.
+- Mise à jour des pieds de page, métadonnées et cache du service worker.
+
 ## 17.158.0 — 29/12/2026
 
 - Ajout du réglage d’épaisseur des traits (2, 4, 6 ou 8 unités), applicable aux tracés, lignes, flèches, formes et symboles. La modification d’un élément sélectionné est intégrée à Annuler/Rétablir.
@@ -1323,3 +1329,10 @@ Limites connues : l’éditeur est un outil de tracé libre, pas encore un édit
 - Le parseur numérique ignore désormais les espaces de groupement des milliers (espace standard, insécable et insécable fine), sans supprimer les espaces entre la valeur et son unité.
 - Ajout des conversions de volume entre cm³, dm³, m³ et litres (1 dm³ = 1 L).
 - Les comparaisons restent limitées aux unités de même dimension ; aucune conversion de dimension différente n'est autorisée.
+
+
+## V17.160.0 — Flèches à double pointe
+- Ajout du réglage « Simple / Double » pour les flèches de l’éditeur de schémas.
+- Le réglage s’applique aux nouvelles flèches et peut modifier une flèche sélectionnée.
+- Conservation de la propriété dans les données du dessin et le contexte transmis à la correction IA.
+- Export SVG/PNG compatible avec les deux pointes ; les anciennes flèches restent simples par défaut.
