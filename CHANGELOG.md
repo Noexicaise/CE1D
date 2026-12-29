@@ -1,3 +1,9 @@
+## V17.171.0 — classification des profils de tâches en mathématiques
+
+- Ajout d’une classification explicite des six questions de maths dont le profil CE1D était absent, à partir de leurs barèmes détaillés.
+- Le repli de `mathTaskProfile()` ne classe plus automatiquement un profil absent ou incohérent en « ressources » : il renvoie un profil nul, qui reste identifiable comme non classé dans les audits.
+- Les répartitions des profils de tâches peuvent ainsi être mesurées sans gonfler artificiellement la catégorie « ressources ».
+
 ## V17.170.0 — optimisation de la composition des examens de maths
 
 - Le premier livret maximise le barème dans la limite de 15 %, avec cinq questions et sans doublon de modèle.
