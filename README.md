@@ -1,4 +1,4 @@
-# Cap CE1D 2027 — V17.136.0
+# Cap CE1D 2027 — V17.137.0
 
 ## Documents officiels de Sciences
 Les questionnaires et corrigés officiels Sciences 2022 à 2025, ainsi que le questionnaire 2026, sont présents dans `references/official/`. Les pages utilisées dans les questions de Sciences 2025 restent les reproductions originales du livret ; la page 22 est référencée et préchargée pour la question 12.
@@ -1008,3 +1008,8 @@ Trois tâches originales d’entraînement ont été ajoutées : schématisation
 ## Persistance des réponses en cours — V17.136.0
 
 Les réponses textuelles ou rédigées en cours de saisie dans un exercice sont maintenant conservées dans le brouillon de session, avec l’identifiant de la question active. La restauration vérifie cet identifiant avant de réinjecter le texte, afin d’éviter de l’afficher sur une autre question. Les réponses déjà validées et leur format restent inchangés.
+
+
+## Fusion des réponses en cours — V17.137.0
+
+Le résolveur des brouillons d’exercices tient désormais compte de la réponse en cours de saisie, qui est stockée séparément des réponses validées. Lors d’une fusion par question, il conserve la réponse active issue de la version sélectionnée pour cette question ; si aucune sélection ne correspond à une réponse active, il conserve celle de la version la plus récente.

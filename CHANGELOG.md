@@ -1,3 +1,9 @@
+## V17.137.0 — Fusion des réponses en cours dans les exercices
+
+- Le résolveur de conflits affiche aussi la réponse non validée de la question active lorsqu’elle n’existe pas encore dans `quizResponses`.
+- Lors d’une fusion question par question, la réponse en cours et son identifiant de question sont repris depuis la version sélectionnée pour cette question ; à défaut, la version la plus récente est conservée.
+- Les réponses déjà validées, leur notation et le format des brouillons restent inchangés.
+
 ## V17.136.0 — Sauvegarde des réponses en cours dans les exercices
 
 - Sauvegarde du texte au fil de la saisie dans le brouillon d’exercice.

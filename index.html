@@ -1983,7 +1983,7 @@ function showDraftConflictResolver(type,key,d,onResolved){
    const vals=candidates.map((x,j)=>{
     let value;
     if(type==='exam')value=x.answers?.[i];
-    else value=(x.quizResponses||[]).find(r=>Number(r.queueIndex)===i)?.selected;
+    else {const saved=(x.quizResponses||[]).find(r=>Number(r.queueIndex)===i);value=saved?saved.selected:(Number(x.currentQuestionIndex)===Number(x.queue?.[i])?x.currentAnswer:undefined);}
     const display=value===undefined||value===null||value===''?'(pas de réponse enregistrée)':typeof value==='string'?value:JSON.stringify(value);
     return `<label style="display:block;margin:5px 0"><input type="radio" name="draftMerge_${i}" value="${j}" ${j===0?'checked':''}> Version ${j+1} : <span>${esc(display).slice(0,320)}</span></label>`;
    }).join('');
@@ -2005,6 +2005,10 @@ function showDraftConflictResolver(type,key,d,onResolved){
   }else{
    const byQueueIndex=new Map();chosenByIndex.forEach((j,i)=>{const r=(candidates[j].quizResponses||[]).find(x=>Number(x.queueIndex)===i);if(r)byQueueIndex.set(i,{...r,queueIndex:i});});
    merged.quizResponses=[...byQueueIndex.values()];merged.qIndex=Math.max(...candidates.map(x=>Number(x.qIndex)||0));merged.score=merged.quizResponses.reduce((n,r)=>n+(r.type==='written'?(r.scoringSource==='ai'?(Number(r.earnedPoints)||0):0):(Number(r.earnedPoints)||0)),0);
+   // La réponse en cours n'est pas encore dans quizResponses : la fusion doit la reprendre séparément.
+   const activeCandidateIndex=chosenByIndex.findIndex((candidateIndex,queueIndex)=>Number(candidates[candidateIndex].currentQuestionIndex)===Number(candidates[candidateIndex].queue?.[queueIndex]));
+   if(activeCandidateIndex>=0){const candidateIndex=chosenByIndex[activeCandidateIndex],candidate=candidates[candidateIndex];merged.currentQuestionIndex=candidate.currentQuestionIndex;merged.currentAnswer=candidate.currentAnswer;}
+   else {const latest=candidates.slice().sort((a,b)=>(Date.parse(b.updatedAt||b.savedAt||'')||0)-(Date.parse(a.updatedAt||a.savedAt||'')||0))[0];merged.currentQuestionIndex=latest.currentQuestionIndex??null;merged.currentAnswer=latest.currentAnswer??null;}
   }
   merged.savedAt=new Date().toISOString();merged.updatedAt=merged.savedAt;
   saveResolved(merged,candidates);
