@@ -1,4 +1,4 @@
-## V17.167.0 — Correction de domaines officiels en mathématiques
+## V17.168.0 — Isolation du livret 1 et reprise de génération\n\n- Les questions admissibles au livret 1 sont exclues des livrets 2 et 3, même lorsqu'elles n'ont pas été retenues parmi les cinq questions du premier livret.\n- Si l'historique récent empêche de trouver une combinaison exacte de 36 questions et du solde de points, le générateur retente sur la banque complète, en conservant l'exclusion des questions réservées au livret 1.\n- Le format reste strict : 5 questions au livret 1, 36 questions ensuite, 41 questions et 130 points au total.\n\n## V17.167.0 — Correction de domaines officiels en mathématiques
 
 - Correction des domaines Socles pour les questions officielles de traitement de données identifiées sans ambiguïté dans les grilles 2022, 2023 et 2024.
 - Les items concernés restent dans leur chapitre pédagogique d'origine ; seul le domaine Socles est corrigé.
