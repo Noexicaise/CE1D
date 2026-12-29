@@ -1,3 +1,8 @@
+## 17.154.0 — 29/12/2026
+
+- Ajout du bouton « Exporter PNG » dans l’éditeur de schémas. Conversion locale du SVG en PNG haute résolution (1600 × 800), sur fond blanc.
+- Mise à jour des pieds de page, métadonnées et cache du service worker.
+
 ## 17.153.0 — 29/12/2026
 
 - Ajout du bouton « Exporter SVG » dans l’éditeur de schémas. Export vectoriel du dessin complet, sans grille ni sélection, avec nom de fichier dérivé de l’identifiant de question.

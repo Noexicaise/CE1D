@@ -1,3 +1,9 @@
+## Version 17.154.0 — 29/12/2026
+
+- Ajout de l’export des schémas scientifiques au format PNG, en 1600 × 800 pixels, sur fond blanc.
+- L’export reprend les éléments du dessin sans la grille d’édition ni le cadre de sélection ; les annotations textuelles sont conservées.
+- Pieds de page application et impression incrémentés en 17.154.0.
+
 ## Version 17.153.0 — 29/12/2026
 
 - Ajout de l’export du schéma scientifique actif au format SVG vectoriel, sans grille d’édition ni cadre de sélection.
