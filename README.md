@@ -1,3 +1,9 @@
+## Version 17.153.0 — 29/12/2026
+
+- Ajout de l’export du schéma scientifique actif au format SVG vectoriel, sans grille d’édition ni cadre de sélection.
+- Le fichier exporté conserve les tracés, formes, symboles électriques et annotations textuelles, avec une taille de 1200 × 600 pixels et un viewBox 600 × 300.
+- Pieds de page application et impression incrémentés en 17.153.0.
+
 ## Version 17.152.0 — 29/12/2026
 
 - Ajout des raccourcis Ctrl/Cmd+Z pour annuler et Ctrl/Cmd+Y ou Cmd/Ctrl+Maj+Z pour rétablir les modifications du schéma actif.

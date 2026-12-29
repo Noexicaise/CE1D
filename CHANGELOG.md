@@ -1,3 +1,8 @@
+## 17.153.0 — 29/12/2026
+
+- Ajout du bouton « Exporter SVG » dans l’éditeur de schémas. Export vectoriel du dessin complet, sans grille ni sélection, avec nom de fichier dérivé de l’identifiant de question.
+- Mise à jour des pieds de page, métadonnées et cache du service worker.
+
 ## 17.152.0 — 29/12/2026
 
 - Raccourcis clavier Annuler/Rétablir : Ctrl/Cmd+Z, Ctrl/Cmd+Y et Ctrl/Cmd+Maj+Z.
