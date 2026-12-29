@@ -1,3 +1,7 @@
+## V17.142.0 — Repères de points pour les schémas
+- Ajout de l’outil « Point » pour marquer précisément l’origine, l’extrémité ou le point d’application d’un vecteur.
+- Les marqueurs ponctuels sont enregistrés, restaurés, fusionnés et transmis au correcteur IA avec les autres éléments du schéma.
+
 ## V17.141.0 — Correction IA avec schéma seul
 
 - Autorise la correction IA par grille lorsqu’un élève a réalisé un schéma valide sans ajouter de texte.

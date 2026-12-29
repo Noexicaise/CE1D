@@ -1,3 +1,8 @@
+## [17.142.0] - 2026-12-29
+### Ajouté
+- Ajout de l’outil « Point » pour marquer précisément l’origine, l’extrémité ou le point d’application d’un vecteur.
+- Les marqueurs ponctuels sont enregistrés, restaurés, fusionnés et transmis au correcteur IA avec les autres éléments du schéma.
+
 ## [17.141.0] - 2026-12-29
 ### Corrigé
 - La correction IA par grille accepte désormais un schéma scientifique valide même si le champ texte est vide.
