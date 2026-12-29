@@ -1,3 +1,11 @@
+## V17.144.0 — Sélection et édition individuelle des éléments de schéma
+
+- Ajout d’un outil **Sélection** : toucher ou cliquer un élément pour le sélectionner, puis le déplacer.
+- Ajout de **Supprimer sélection** pour retirer uniquement l’élément choisi.
+- Le déplacement prend en charge les tracés libres, les formes, les symboles, les points et les annotations textuelles.
+- La sélection reste une donnée d’interface : elle n’est ni sauvegardée ni transmise à la correction IA.
+- Sauvegarde et synchronisation des modifications via le mécanisme de dessin existant.
+
 ## V17.143.0 — Annotations textuelles dans les schémas
 - Ajout de libellés textuels positionnables dans les schémas scientifiques.
 - Les libellés sont limités à 40 caractères, filtrés et échappés à l’affichage ; ils sont inclus dans le contexte JSON transmis au correcteur IA.

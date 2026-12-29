@@ -1,3 +1,12 @@
+## [17.144.0] - 2026-12-29
+### Ajouté
+- Outil de sélection et déplacement d’éléments individuels dans l’éditeur de schémas scientifiques.
+- Suppression ciblée de l’élément sélectionné.
+- Prise en charge du déplacement des annotations, tracés libres, formes, symboles et points.
+### Préservation
+- La sélection est uniquement visuelle et n’entre pas dans les données synchronisées ni dans le contexte envoyé à la correction IA.
+- Les formats de dessin existants, y compris les anciens tracés, restent pris en charge.
+
 ## [17.143.0] - 2026-12-29
 ### Ajouté
 - Ajout de libellés textuels positionnables dans les schémas scientifiques.
