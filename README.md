@@ -1,4 +1,4 @@
-## Version 17.145.0
+## Version 17.146.0
 L’éditeur de schémas permet maintenant de dupliquer un élément sélectionné et de modifier son ordre de superposition (premier plan / arrière-plan). Sélectionne d’abord l’élément avec l’outil « Sélection ».
 
 ## V17.144.0 — Sélection et édition individuelle des éléments de schéma

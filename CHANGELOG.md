@@ -1,3 +1,7 @@
+## V17.146.0
+- Ajout de poignées de redimensionnement et de rotation dans l’éditeur de schémas scientifiques.
+- Les transformations restent locales au dessin et sont sauvegardées avec les éléments.
+
 ## V17.145.0 — Gestion avancée des éléments de schéma
 - Ajout de la duplication de l’élément sélectionné, avec léger décalage pour le distinguer.
 - Ajout des commandes Premier plan et Arrière-plan pour modifier l’ordre de superposition.
