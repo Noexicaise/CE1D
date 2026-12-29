@@ -1,3 +1,10 @@
+## Version 17.157.0 — 29/12/2026
+
+- La palette de couleurs permet désormais de recolorer l’élément sélectionné, sans devoir le redessiner.
+- La modification est intégrée à Annuler/Rétablir, sauvegardée et transmise dans le contexte de correction IA.
+- Compatibilité avec les anciens tracés libres enregistrés sous forme de tableaux de points.
+- Pieds de page application et impression incrémentés en 17.157.0.
+
 ## Version 17.156.0 — 29/12/2026
 
 - Ajout d’une palette de cinq couleurs pour les nouveaux tracés, formes, symboles et annotations de l’éditeur de schémas. La couleur est sauvegardée avec chaque élément et conservée dans le contexte de correction IA via une liste blanche. Les anciens dessins restent compatibles.
