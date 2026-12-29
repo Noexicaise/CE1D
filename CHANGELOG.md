@@ -1,3 +1,9 @@
+## 17.147.0 — 29/12/2026
+
+- Éditeur de schémas : ajout d’une aimantation facultative sur une grille de 15 unités pour faciliter l’alignement des circuits, vecteurs et organigrammes.
+- Option désactivée par défaut ; activation indépendante par zone de dessin.
+- Mise à jour cohérente de VERSION.txt, README, manifest, cache du service worker et des pieds de page (application et impression).
+
 ## V17.146.0
 - Ajout de poignées de redimensionnement et de rotation dans l’éditeur de schémas scientifiques.
 - Les transformations restent locales au dessin et sont sauvegardées avec les éléments.

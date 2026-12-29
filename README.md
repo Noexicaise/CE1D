@@ -1,3 +1,10 @@
+## Version 17.147.0 — 29/12/2026
+
+- Ajout d’une option d’aimantation sur une grille de 15 unités dans l’éditeur de schémas scientifiques.
+- L’aimantation est désactivée par défaut et peut être activée/désactivée séparément dans chaque éditeur.
+- Les coordonnées créées ou déplacées sont alignées sur la grille lorsque l’option est active.
+- Version affichée dans les pieds de page de l’application et des vues imprimables mise à jour en 17.147.0.
+
 ## Version 17.146.0
 L’éditeur de schémas permet maintenant de dupliquer un élément sélectionné et de modifier son ordre de superposition (premier plan / arrière-plan). Sélectionne d’abord l’élément avec l’outil « Sélection ».
 
