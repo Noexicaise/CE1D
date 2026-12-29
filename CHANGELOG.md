@@ -1,3 +1,11 @@
+## Version 17.163.0 — 29/12/2026
+
+- Simplification de la synchronisation des brouillons : une seule version conservée par exercice/examen, sélectionnée selon `updatedAt` ou `savedAt`.
+- Suppression de l'archivage cumulatif `resolvedConflictArchive` et des anciennes `conflictVersions` lors des fusions ; les archives historiques ne sont plus recopiées.
+- Les schémas dessinés restent utilisables pendant la session, sans sauvegarde persistante : l'élève peut recommencer son dessin après rechargement ou changement d'appareil.
+- Les réponses et états des quiz/examens restent sauvegardés ; les conflits simultanés sont arbitrés simplement par la date de mise à jour, sans historique de versions.
+- Pieds de page application et impression, manifest et cache incrémentés en 17.163.0.
+
 ## Version 17.162.0 — 29/12/2026
 
 - Désactivation de la sauvegarde persistante des schémas : les dessins restent utilisables pendant la session, mais sont conservés uniquement en mémoire.
