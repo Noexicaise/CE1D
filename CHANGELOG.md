@@ -1,3 +1,11 @@
+## V17.174.0 — fiabilisation de la génération des examens de Sciences
+
+- Remplacement de la recherche aléatoire par recuit simulé du barème Sciences par une programmation dynamique exacte.
+- Le générateur conserve les quotas par chapitre et par bloc, les deux dossiers documentaires obligatoires, 30 questions et exactement 90 points.
+- La sélection minimise les réutilisations des questions des deux examens précédents : priorité aux questions inédites, puis aux questions plus anciennes, puis aux questions du dernier examen.
+- Validation automatisée de 1 000 générations successives avec historique glissant : 1 000/1 000 examens conformes, sans doublon d'identifiant, avec tous les quotas et exactement 90 points.
+- Aucun contenu officiel, aucune donnée Supabase et aucun fichier audio n'ont été modifiés.
+
 ## V17.173.0 — enrichissement ciblé Sciences et Français
 
 - Sciences : ajout de deux missions documentaires originales de niveau 3, l'une sur la richesse spécifique et l'échantillonnage de la biodiversité, l'autre sur le ruissellement, l'érosion et les matières en suspension. Les données, calculs, réponses attendues et barèmes ont été vérifiés.

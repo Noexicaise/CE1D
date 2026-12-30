@@ -1,6 +1,6 @@
-# Cap CE1D 2027 — V17.173.0
+# Cap CE1D 2027 — V17.174.0
 
-Version de travail enrichie en Sciences et Français. Voir `CHANGELOG.md` pour le détail des ajouts.
+Version de travail V17.174.0. Le générateur d'examens de Sciences utilise désormais une optimisation exacte du barème. Voir `CHANGELOG.md` pour le détail.
 
 ## V17.172.0 — fiabilisation du générateur de maths et restauration du visuel officiel
 
