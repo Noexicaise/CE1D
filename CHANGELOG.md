@@ -1,3 +1,12 @@
+## V17.173.0 — enrichissement ciblé Sciences et Français
+
+- Sciences : ajout de deux missions documentaires originales de niveau 3, l'une sur la richesse spécifique et l'échantillonnage de la biodiversité, l'autre sur le ruissellement, l'érosion et les matières en suspension. Les données, calculs, réponses attendues et barèmes ont été vérifiés.
+- Sciences : granularisation interne des 21 questions du chapitre « Histoire de la vie et des sciences » en sous-compétences (fossiles et traces, chronologie, évolution, esprit critique et investigation), sans présenter ces associations comme une certification officielle.
+- Français : ajout de deux tâches de lecture de niveau 3 : croisement de documents et fiabilité d'une enquête ; inférence littéraire justifiée par des indices.
+- Les quatre ajouts sont identifiés comme créations originales CE1D 2027 et ne remplacent aucun document officiel.
+- Les quatre barèmes totalisent exactement les points annoncés : 6, 6, 6 et 5 points.
+- Synchronisation de VERSION.txt, README.md, CHANGELOG.md, pied de page, manifeste et cache du service worker.
+
 ## V17.172.0 — fiabilisation du générateur de maths et restauration du visuel officiel
 
 - Les 100 questions de mathématiques auparavant dépourvues de `taxonomy.socleDomain` reçoivent désormais un domaine Socles explicite, sans inventer de référence de compétence individuelle. Les cinq questions de suites sont rattachées à Nombres et la question sur l’invariance du périmètre à Grandeurs.

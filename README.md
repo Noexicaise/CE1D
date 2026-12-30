@@ -1,3 +1,7 @@
+# Cap CE1D 2027 — V17.173.0
+
+Version de travail enrichie en Sciences et Français. Voir `CHANGELOG.md` pour le détail des ajouts.
+
 ## V17.172.0 — fiabilisation du générateur de maths et restauration du visuel officiel
 
 - Les 100 questions de mathématiques auparavant dépourvues de `taxonomy.socleDomain` reçoivent désormais un domaine Socles explicite, sans inventer de référence de compétence individuelle. Les cinq questions de suites sont rattachées à Nombres et la question sur l’invariance du périmètre à Grandeurs.
@@ -220,7 +224,7 @@ Résolution détaillée des brouillons divergents : comparaison et sélection pa
 
 # Cap CE1D 2027
 
-## Version actuelle : V17.128.0
+## Version actuelle : V17.173.0
 
 ### Reprise automatique après une coupure réseau
 - Les brouillons restent en attente localement si Supabase est inaccessible.
