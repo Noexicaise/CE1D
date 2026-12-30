@@ -1,3 +1,11 @@
+## V17.175.0 — fiabilisation de la correction IA des réponses courtes
+
+- Les réponses écrites très courtes mais non vides ne sont plus rejetées automatiquement par la fonction `correct-writing` en mode barème : l’IA évalue les seuls éléments démontrés et explique les critères non satisfaits.
+- Les critères appartenant à un même `exclusiveGroup` sont transmis au modèle et traités comme des niveaux alternatifs, sans additionner leurs maxima ni leurs points attribués.
+- Le contrôle serveur du total du barème et le calcul du score IA appliquent la même règle que le calcul côté application.
+- Les réponses totalement vides restent refusées ; les contrôles d’authentification, de consentement, de quota et de validité du barème sont conservés.
+- Aucun contenu d’exercice ni résultat d’élève n’est modifié.
+
 ## V17.174.0 — fiabilisation de la génération des examens de Sciences
 
 - Remplacement de la recherche aléatoire par recuit simulé du barème Sciences par une programmation dynamique exacte.

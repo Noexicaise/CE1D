@@ -1,6 +1,6 @@
-# Cap CE1D 2027 — V17.174.0
+# Cap CE1D 2027 — V17.175.0
 
-Version de travail V17.174.0. Le générateur d'examens de Sciences utilise désormais une optimisation exacte du barème. Voir `CHANGELOG.md` pour le détail.
+Version de travail V17.175.0. La correction IA accepte désormais les réponses courtes non vides et gère correctement les critères de barème alternatifs. Voir `CHANGELOG.md` pour le détail.
 
 ## V17.172.0 — fiabilisation du générateur de maths et restauration du visuel officiel
 

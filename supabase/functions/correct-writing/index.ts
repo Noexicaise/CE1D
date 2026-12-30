@@ -52,7 +52,8 @@ Deno.serve(async (req) => {
         accepted: Array.isArray(part.accepted) ? part.accepted.slice(0, 12).map((value: any) => String(value).slice(0, 120)) : [],
       })) : [];
       const accepted = Array.isArray(r.accepted) ? r.accepted.slice(0, 16).map((value: any) => String(value).slice(0, 120)) : [];
-      return { criterion_id: String(r.criterion_id || r.criterionId || r.id || `criterion-${i + 1}-${slug}`).slice(0, 120), criterion, points: Number(r.points), ...(parts.length ? { parts } : {}), ...(accepted.length ? { accepted } : {}) };
+      const exclusiveGroup = typeof r.exclusiveGroup === "string" ? r.exclusiveGroup.trim().slice(0, 80) : "";
+      return { criterion_id: String(r.criterion_id || r.criterionId || r.id || `criterion-${i + 1}-${slug}`).slice(0, 120), criterion, points: Number(r.points), ...(exclusiveGroup ? { exclusiveGroup } : {}), ...(parts.length ? { parts } : {}), ...(accepted.length ? { accepted } : {}) };
     }) : [];
     const chapter = String(body.chapter || "Production écrite").slice(0, 120), subject = String(body.subject || "").slice(0, 80), expectedAnswer = String(body.expectedAnswer || "").slice(0, 5000), explanation = String(body.explanation || "").slice(0, 5000);
     const allowedDrawingQuestions = new Set(["sci-circuit-schema-symboles-003", "sci-force-interaction-vecteurs-002", "sci-tri-organigramme-observations-003"]);
@@ -77,14 +78,23 @@ Deno.serve(async (req) => {
     }
     if (!prompt.trim() || (!answer.trim() && !(mode === "rubric" && drawingContext))) return json({ error: "La consigne et une réponse ou un schéma sont nécessaires." }, 400);
     if (mode === "writing" && answer.length < 20) return json({ error: "Le texte est trop court pour une correction utile." }, 400);
-    if (mode === "rubric" && answer.trim().length < 3 && !drawingContext) return json({ error: "La réponse est trop courte pour être analysée. Ajoute un schéma ou quelques mots." }, 400);
+    // Une réponse très courte reste évaluable : le modèle attribue uniquement
+    // les points démontrés et explique les éléments manquants. Seule une réponse
+    // totalement vide est refusée par le contrôle général ci-dessus.
     if (mode === "rubric" && rubric.length === 0) return json({ error: "Aucun critère de correction n’est disponible pour cet exercice." }, 400);
     if (mode === "rubric") {
       const criterionIds = rubric.map((r: any) => r.criterion_id);
       if (new Set(criterionIds).size !== criterionIds.length) return json({ error: "La grille contient des identifiants de critères dupliqués." }, 400);
       if (rubric.some((r: any) => !Number.isFinite(r.points) || r.points <= 0)) return json({ error: "La grille contient un maximum de points invalide." }, 400);
       if (rubric.some((r: any) => Array.isArray(r.parts) && (!r.parts.length || r.parts.some((part: any) => !part.label.trim() || !Number.isFinite(part.points) || part.points <= 0) || Math.abs(r.parts.reduce((sum: number, part: any) => sum + part.points, 0) - r.points) > 0.001))) return json({ error: "Les sous-critères de la grille sont incomplets ou leur total est incohérent." }, 400);
-      const rubricTotal = rubric.reduce((sum: number, r: any) => sum + r.points, 0);
+      const exclusiveMaximums = new Map<string, number>();
+      let rubricTotal = 0;
+      for (const criterion of rubric) {
+        const group = typeof criterion.exclusiveGroup === "string" ? criterion.exclusiveGroup : "";
+        if (group) exclusiveMaximums.set(group, Math.max(exclusiveMaximums.get(group) || 0, criterion.points));
+        else rubricTotal += criterion.points;
+      }
+      for (const maximum of exclusiveMaximums.values()) rubricTotal += maximum;
       if (Math.abs(rubricTotal - points) > 0.001) return json({ error: "Le total des critères ne correspond pas au maximum de la question." }, 400);
     }
     // Quota facultatif : aucune limite tant que le parent ne l’a pas activée.
@@ -148,7 +158,7 @@ RÈGLES DE NOTATION OBLIGATOIRES :
 - Sciences : accepte les synonymes et formulations accessibles qui expriment correctement le concept. N'accorde pas de crédit à un mot-clé isolé si la relation scientifique demandée est absente ou erronée.
 - Preuves : cite un élément exact de la réponse pour chaque attribution de points. Si la réponse ne démontre pas un élément du critère, indique-le clairement.
 - Barème : attribue un nombre de points justifié entre zéro et le maximum du critère. N'invente ni sous-critère ni point supplémentaire. Le total est la somme des critères et ne dépasse jamais le maximum global.
-Le score est indicatif et ne remplace jamais une correction enseignante. ${frenchRubricInstruction}${scienceRubricInstruction}`
+Le score est indicatif et ne remplace jamais une correction enseignante. Si la réponse de l'élève est très courte, ne refuse pas la correction : évalue normalement chaque critère, attribue uniquement les points démontrés, attribue zéro aux éléments absents et explique avec bienveillance ce qui manque. Une réponse courte peut être juste sur un critère et insuffisante sur les autres. Pour les critères partageant le même exclusiveGroup, ils représentent des niveaux alternatifs : attribue les points à un seul niveau, jamais cumulativement. ${frenchRubricInstruction}${scienceRubricInstruction}`
       : `Tu es un correcteur pédagogique prudent pour un élève du premier degré secondaire en Fédération Wallonie-Bruxelles. ${languageInstruction}
 Évalue uniquement le texte fourni par rapport à la consigne et aux critères. Ne fabrique pas d'erreurs. Distingue le respect de la tâche, le contenu, l'organisation et les ressources linguistiques. Un texte court ou imparfait ne doit pas être pénalisé deux fois pour la même erreur. Le score est indicatif, jamais une note officielle. Pour chaque critère, propose des points cohérents avec le barème et n'excède jamais le maximum indiqué. Les corrections doivent citer un court extrait exact et proposer une amélioration adaptée au niveau. Si un critère n'est pas applicable, explique-le et attribue zéro point pour ce critère.`;
     const rubricModeInstruction = mode === "rubric" ? "Tu analyses une réponse courte ou un raisonnement à partir d’une grille d’auto-correction. Pour chaque critère, renvoie exactement son criterion_id reçu dans le barème ; ne réordonne pas et n'invente aucun identifiant. Ne corriges PAS une production écrite comme une rédaction si ce n’est pas la tâche. Pour CHAQUE critère, indique précisément si la réponse le satisfait totalement, partiellement ou pas du tout, cite un élément observable de la réponse (ou indique qu’aucun élément ne le démontre), explique le jugement en termes accessibles et attribue des points entre 0 et le maximum du critère. Accepte les formulations équivalentes et les raisonnements valides même si les mots diffèrent du corrigé. Ne récompense pas une information absente. Ne donne pas de point sur la seule base d’une supposition. Lorsque le barème contient des sous-critères (parts), évalue chacun séparément et attribue le crédit partiel correspondant ; ne considère pas le critère entier comme faux si une partie seulement manque. Les exemples du champ accepted sont des formulations possibles et non une liste exhaustive : accepte tout synonyme, paraphrase ou formulation néerlandaise/française équivalente qui exprime précisément la même information. Ne pénalise pas l’orthographe ou la grammaire si elles ne sont pas évaluées et si le sens reste clair. Pour les heures, dates, nombres et lieux, vérifie que l’information reste exacte. Le total ne peut jamais dépasser le barème. Le score global doit correspondre à la somme des points attribués aux critères. Le corrigé fourni est une référence, mais une réponse alternative scientifiquement ou mathématiquement correcte doit être reconnue." : "";
@@ -184,7 +194,7 @@ Le score est indicatif et ne remplace jamais une correction enseignante. ${frenc
     const feedback = JSON.parse(outputText);
     feedback.suggested_score = Math.max(0, Math.min(points, Number(feedback.suggested_score) || 0));
     if (Array.isArray(feedback.criteria)) {
-      const byId = new Map(rubric.map((r: any) => [r.criterion_id, r]));
+      const byId = new Map<string, any>(rubric.map((r: any) => [r.criterion_id, r] as [string, any]));
       const received = new Map<string, any>();
       for (const c of feedback.criteria) {
         const id = String(c.criterion_id || "");
@@ -198,7 +208,16 @@ Le score est indicatif et ne remplace jamais une correction enseignante. ${frenc
           ? { ...c, name: source.criterion, suggested_points: Math.max(0, Math.min(source.points, Number(c.suggested_points) || 0)) }
           : { criterion_id: source.criterion_id, name: source.criterion, comment: "Ce critère n’a pas été évalué explicitement par l’analyse.", evidence: "", suggested_points: 0 };
       });
-      feedback.suggested_score = Math.min(points, feedback.criteria.reduce((sum: number, c: any) => sum + c.suggested_points, 0));
+      const exclusiveAwarded = new Map<string, number>();
+      let awardedTotal = 0;
+      for (const c of feedback.criteria) {
+        const source = byId.get(c.criterion_id);
+        const group = typeof source?.exclusiveGroup === "string" ? source.exclusiveGroup : "";
+        if (group) exclusiveAwarded.set(group, Math.max(exclusiveAwarded.get(group) || 0, c.suggested_points));
+        else awardedTotal += c.suggested_points;
+      }
+      for (const awarded of exclusiveAwarded.values()) awardedTotal += awarded;
+      feedback.suggested_score = Math.min(points, awardedTotal);
     }
     return json({ feedback });
   } catch (error) {
