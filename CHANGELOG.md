@@ -1,3 +1,14 @@
+## V17.172.0 — fiabilisation du générateur de maths et restauration du visuel officiel
+
+- Les 100 questions de mathématiques auparavant dépourvues de `taxonomy.socleDomain` reçoivent désormais un domaine Socles explicite, sans inventer de référence de compétence individuelle. Les cinq questions de suites sont rattachées à Nombres et la question sur l’invariance du périmètre à Grandeurs.
+- Le visuel original de la question 13 du CE1D 2025 (cylindre) est restauré pour les deux sous-questions, à partir de la page officielle du livret 2.
+- Le modèle de doublon tient maintenant compte de la compétence et du type d’exercice en plus de l’énoncé normalisé, afin d’éviter de fusionner des questions distinctes partageant un libellé générique.
+- Le solveur compare 10 combinaisons respectant exactement le nombre de questions et le barème total, puis affine la meilleure par échanges contrôlés de 1 à 3 questions en conservant 41 questions et 130 points.
+- L’historique est pris en compte de façon graduelle : le générateur tente d’abord une composition sans question récente, puis ne rouvre la banque complète que si le total de 130 points est mathématiquement inaccessible. Les questions récentes sont alors fortement pénalisées, et le livret 1 recherche la combinaison qui en réutilise le moins possible.
+- Validation automatisée : 30 générations sur 30 respectent 41 questions, 130 points, cinq questions sans calculatrice, l’absence de doublons d’identifiants et de modèles ; les écarts aux cibles 2026 restent au plus à 2 points par domaine et 3 points par profil de tâche.
+- Test de diversité sur trois examens successifs : 5 puis 28 questions réutilisées par rapport aux deux examens précédents. Ces nombres atteignent le minimum calculé sous les contraintes structurelles du format (41 questions, 130 points, cinq questions au livret 1, 15 à 19 points au livret 1 et modèles uniques), sans imposer les cibles de répartition.
+- Le cache du service worker, le manifeste, les pieds de page et `VERSION.txt` sont synchronisés en 17.172.0.
+
 ## V17.171.0 — classification des profils de tâches en mathématiques
 
 - Ajout d’une classification explicite des six questions de maths dont le profil CE1D était absent, à partir de leurs barèmes détaillés.
