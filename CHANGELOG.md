@@ -1,3 +1,11 @@
+## V17.176.0 — sécurisation de la génération des examens de français
+
+- Le générateur ne sélectionne plus un dossier documentaire qui ne contient pas les deux tâches écrites obligatoires (vérification et sélection de source). Si la banque ne permet plus de respecter ces prérequis, il renvoie un examen invalide vide plutôt qu’une composition partielle ou incohérente.
+- La production longue est sélectionnée uniquement si son barème natif et la somme de sa grille totalisent 35 points.
+- Un contrôle final vérifie les 40 questions, l’absence de doublons et la présence des deux compétences documentaires obligatoires.
+- Les quotas et contenus pédagogiques restent inchangés. Aucun sujet officiel, fichier audio ou contenu Supabase n’a été modifié.
+- Tests automatisés : 1 000/1 000 générations françaises conformes sans historique et 500/500 avec historique ; 1 000/1 000 générations Sciences conformes sans historique et 500/500 avec deux examens précédents.
+
 ## V17.175.0 — fiabilisation de la correction IA des réponses courtes
 
 - Les réponses écrites très courtes mais non vides ne sont plus rejetées automatiquement par la fonction `correct-writing` en mode barème : l’IA évalue les seuls éléments démontrés et explique les critères non satisfaits.
