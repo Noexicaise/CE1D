@@ -1,3 +1,10 @@
+## V17.177.0 — priorité effective à la correction IA en examen
+
+- Les auto-évaluations de l’élève ne sont plus utilisées pour calculer les points, le pourcentage provisoire ou les bilans de compétences d’un examen.
+- Les réponses construites sans correction IA valide restent explicitement en attente ; le résultat provisoire ne porte que sur les questions corrigées automatiquement.
+- L’auto-évaluation et les critères cochés restent visibles à titre informatif dans le corrigé détaillé.
+- Aucun barème, corrigé attendu, contenu officiel ou résultat déjà enregistré n’est modifié.
+
 ## V17.176.0 — sécurisation de la génération des examens de français
 
 - Le générateur ne sélectionne plus un dossier documentaire qui ne contient pas les deux tâches écrites obligatoires (vérification et sélection de source). Si la banque ne permet plus de respecter ces prérequis, il renvoie un examen invalide vide plutôt qu’une composition partielle ou incohérente.

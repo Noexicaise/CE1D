@@ -1,6 +1,6 @@
-# Cap CE1D 2027 — V17.176.0
+# Cap CE1D 2027 — V17.177.0
 
-Version de travail V17.176.0. Le générateur de français contrôle désormais explicitement les prérequis des dossiers documentaires et le barème de la production longue, puis valide la structure finale de 40 questions. Voir `CHANGELOG.md` pour le détail.
+Version de travail V17.177.0. La correction IA est désormais la seule source de points pour les réponses construites en examen ; l’auto-évaluation reste informative et ne peut plus alimenter un score provisoire. Voir `CHANGELOG.md` pour le détail.
 
 ## V17.172.0 — fiabilisation du générateur de maths et restauration du visuel officiel
 
