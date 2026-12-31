@@ -1,3 +1,9 @@
+## V17.182.0 — cohérence documentaire de la version
+
+- Correction de l’introduction du README, qui mentionnait encore V17.180.0 malgré l’en-tête V17.181.0.
+- Synchronisation de VERSION.txt, des deux pieds de page, du manifeste et du cache du service worker en V17.182.0.
+- Aucun changement des contenus pédagogiques, des barèmes ou des données de progression.
+
 ## V17.181.0 — dénominateurs complets pour les résultats provisoires
 
 - Les questions écrites en attente de correction IA restent incluses dans le barème total des examens et des entraînements. Elles ne reçoivent aucun point tant qu’une correction IA valide n’est pas disponible.
