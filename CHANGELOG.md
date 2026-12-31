@@ -1,3 +1,10 @@
+## V17.181.0 — dénominateurs complets pour les résultats provisoires
+
+- Les questions écrites en attente de correction IA restent incluses dans le barème total des examens et des entraînements. Elles ne reçoivent aucun point tant qu’une correction IA valide n’est pas disponible.
+- Les résultats par matière et par compétence incluent désormais aussi les questions en attente dans le total possible ; le nombre de questions effectivement corrigées reste distinct.
+- Le score final n’est calculé qu’une fois toutes les réponses construites corrigées par l’IA.
+- Synchronisation de VERSION.txt, README, CHANGELOG, manifeste, pied de page et cache du service worker.
+
 ## V17.180.0 — cohérence des scores après correction IA tardive
 
 - Le pourcentage provisoire est désormais calculé sur le barème total de l’examen, et non uniquement sur les questions déjà corrigées.

@@ -1,4 +1,4 @@
-# Cap CE1D 2027 — V17.180.0
+# Cap CE1D 2027 — V17.181.0
 
 Version de travail V17.180.0. La correction IA est la seule source de points pour les réponses construites ; l’auto-évaluation reste informative et n’alimente aucun score, même provisoire. Voir `CHANGELOG.md` pour le détail.
 
