@@ -1,3 +1,11 @@
+## V17.179.0 — reprise des corrections IA après examen
+
+- Le corrigé détaillé affiche une action de relance pour chaque réponse construite qui n’a pas encore reçu de correction IA valide.
+- Une correction tardive valide est enregistrée dans le détail de la tentative existante ; aucune nouvelle tentative d’examen n’est créée.
+- Le score, le statut provisoire/final, les bilans par matière et par compétence ainsi que l’historique sont recalculés à partir des réponses effectivement corrigées.
+- Le score personnel estimé reste informatif et n’est jamais utilisé comme score IA.
+- En cas d’échec de la relance, la réponse reste en attente et l’élève peut réessayer.
+
 ## V17.178.0 — auto-évaluation strictement informative
 
 - Une auto-évaluation de réponse construite ne crée plus de points, de réponse correcte ou de pourcentage provisoire.

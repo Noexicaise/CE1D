@@ -1,4 +1,4 @@
-# Cap CE1D 2027 — V17.178.0
+# Cap CE1D 2027 — V17.179.0
 
 Version de travail V17.177.0. La correction IA est la seule source de points pour les réponses construites ; l’auto-évaluation reste informative et n’alimente aucun score, même provisoire. Voir `CHANGELOG.md` pour le détail.
 
@@ -1207,3 +1207,8 @@ Le résolveur des brouillons d’exercices tient désormais compte de la répons
 ### V17.160.0 — Flèches à double pointe
 - Ajout du choix entre flèche simple et flèche à deux pointes dans l’éditeur de schémas scientifiques.
 - Le choix est conservé dans le dessin, repris à la correction IA et respecté à l’export SVG/PNG.
+
+
+### V17.179.0
+
+Reprise des corrections IA depuis le corrigé d’un examen terminé, avec mise à jour de la tentative existante, de son score et de ses bilans.
