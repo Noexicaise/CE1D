@@ -1,3 +1,10 @@
+## V17.178.0 — auto-évaluation strictement informative
+
+- Une auto-évaluation de réponse construite ne crée plus de points, de réponse correcte ou de pourcentage provisoire.
+- Les points et les bilans de compétences ne prennent en compte que les réponses corrigées automatiquement ou validées par la correction IA.
+- L’estimation personnelle de l’élève est conservée séparément à titre de retour personnel ; si une correction IA arrive ensuite, elle ne peut pas être confondue avec le score attribué.
+- Le message affiché en cas d’indisponibilité de l’IA précise que l’auto-évaluation n’est pas intégrée au score.
+
 ## V17.177.0 — priorité effective à la correction IA en examen
 
 - Les auto-évaluations de l’élève ne sont plus utilisées pour calculer les points, le pourcentage provisoire ou les bilans de compétences d’un examen.
