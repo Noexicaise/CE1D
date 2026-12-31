@@ -1,3 +1,11 @@
+## V17.180.0 — cohérence des scores après correction IA tardive
+
+- Le pourcentage provisoire est désormais calculé sur le barème total de l’examen, et non uniquement sur les questions déjà corrigées.
+- Les bilans par matière et par compétence conservent le nombre total de questions et de points possibles ; les points obtenus ne sont ajoutés que pour les réponses réellement corrigées.
+- Le nombre de réponses corrigées reste indiqué séparément, ce qui évite de présenter un sous-ensemble corrigé comme un examen complet.
+- Le manifeste, VERSION.txt, README, CHANGELOG et le cache du service worker sont synchronisés en V17.180.0.
+- Aucun contenu officiel, barème de question ou donnée Supabase n’est modifié.
+
 ## V17.179.0 — reprise des corrections IA après examen
 
 - Le corrigé détaillé affiche une action de relance pour chaque réponse construite qui n’a pas encore reçu de correction IA valide.
