@@ -1,3 +1,11 @@
+## V17.184.0 — conservation des brouillons en cas de travail simultané
+
+- La fusion des brouillons d’exercices et d’examens conserve désormais la version la plus récente ainsi qu’une version alternative lorsqu’elles sont réellement différentes.
+- Les marqueurs de conflit ne sont plus supprimés au chargement de la progression ; le mécanisme de résolution existant peut donc présenter les deux versions à l’élève.
+- À la reprise d’un examen, une copie cloud signalant un conflit est prioritaire sur la copie locale isolée, afin de ne pas masquer l’alternative à restaurer.
+- Le nombre de versions concurrentes conservées est limité à deux par brouillon pour éviter une croissance incontrôlée des données synchronisées.
+- Aucun contenu pédagogique, barème, exercice, audio ou visuel officiel n’a été modifié.
+
 ## V17.183.0 — fusion fiable du temps de travail entre appareils
 
 - Les compteurs de temps sont désormais suivis par appareil, avec une base historique conservée pour les données antérieures à cette version.
