@@ -1,3 +1,11 @@
+## V17.183.0 — fusion fiable du temps de travail entre appareils
+
+- Les compteurs de temps sont désormais suivis par appareil, avec une base historique conservée pour les données antérieures à cette version.
+- La fusion Supabase prend le maximum observé pour chaque compteur d’appareil, puis additionne les compteurs distincts : une même période synchronisée plusieurs fois n’est pas doublée, tandis que le temps travaillé en parallèle sur deux appareils n’est plus perdu.
+- Les temps par matière utilisent la même logique ; l’historique des séances reste dédupliqué et conservé.
+- Migration transparente des anciennes sauvegardes et données cloud vers le suivi version 3, sans remise à zéro des temps existants.
+- Aucun contenu pédagogique, barème, exercice, audio ou visuel officiel n’a été modifié.
+
 ## V17.182.0 — cohérence documentaire de la version
 
 - Correction de l’introduction du README, qui mentionnait encore V17.180.0 malgré l’en-tête V17.181.0.
