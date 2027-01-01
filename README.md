@@ -1,6 +1,6 @@
-# Cap CE1D 2027 — V17.187.0
-
-Version V17.187.0. La correction IA reste la seule source de points pour les réponses construites ; l’auto-évaluation est informative. Cette version fiabilise la résolution des conflits de brouillons : une résolution explicite ne peut plus être annulée par une ancienne copie distante, tandis qu’une modification réellement postérieure reste détectée. Voir `CHANGELOG.md` pour le détail.
+# Cap CE1D 2027 — V17.188.0
+ Cette version renforce également la synchronisation immédiate : les modifications arrivant pendant une écriture cloud sont drainées avant de considérer la sauvegarde comme terminée.
+Version V17.188.0. La correction IA reste la seule source de points pour les réponses construites ; l’auto-évaluation est informative. Cette version fiabilise la résolution des conflits de brouillons : une résolution explicite ne peut plus être annulée par une ancienne copie distante, tandis qu’une modification réellement postérieure reste détectée. Voir `CHANGELOG.md` pour le détail.
 
 ## V17.172.0 — fiabilisation du générateur de maths et restauration du visuel officiel
 

@@ -1,3 +1,10 @@
+## V17.188.0 — vidage des modifications concurrentes lors de la synchronisation immédiate
+
+- Une synchronisation déclenchée en arrière-plan vérifie désormais si une nouvelle modification est arrivée pendant l’écriture Supabase.
+- Les révisions successives sont envoyées dans une boucle bornée, au lieu de laisser la dernière modification dépendre d’un minuteur susceptible d’être suspendu par iOS.
+- Si des modifications continuent d’arriver après cinq passes, la synchronisation reste marquée comme en attente et les mécanismes de reprise habituels restent actifs.
+- Une tentative déjà en cours est attendue avant de relancer le vidage, afin d’éviter des écritures simultanées inutiles.
+
 ## V17.187.0 — sauvegarde immédiate lors du passage en arrière-plan
 
 - Une sauvegarde en attente n’attend plus uniquement le minuteur de 1,2 seconde lorsque l’application passe en arrière-plan ou que la page est masquée.
