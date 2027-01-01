@@ -1,4 +1,11 @@
-## V17.185.0 — respect des résolutions de conflits entre appareils
+## V17.186.0 — synchronisation des suppressions de brouillons d’exercices
+
+- La validation d’une tentative ne supprime plus silencieusement l’entrée du brouillon local.
+- Elle écrit un marqueur de suppression horodaté, synchronisable entre appareils.
+- Une ancienne copie distante ne peut ainsi plus faire réapparaître le brouillon terminé lors d’une fusion ultérieure.
+- Le comportement de suppression manuelle et la structure des brouillons existants restent inchangés.
+
+## V17.186.0 — respect des résolutions de conflits entre appareils
 
 - Une résolution explicite de brouillon est désormais horodatée comme une sauvegarde à part entière.
 - Lors d’une fusion, les anciennes copies et alternatives antérieures à cette résolution sont ignorées : elles ne peuvent plus réintroduire un conflit déjà tranché.
