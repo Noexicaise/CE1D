@@ -1,3 +1,11 @@
+## V17.191.0 — protection contre la perte de données lors d’un changement de profil
+
+- Le changement de profil est désormais annulé si l’enregistrement du profil courant dans son cache local indépendant échoue.
+- Les erreurs de stockage pendant la capture du profil courant sont interceptées ; l’application reste sur le profil dont les données sont encore présentes dans les clés locales actives.
+- Un message explicite invite à libérer de l’espace ou à réessayer au lieu de basculer silencieusement vers un autre profil.
+- Le changement de profil retourne un résultat booléen (`true` si le changement a été effectué, `false` s’il a été bloqué).
+- Cette protection évite qu’un échec de cache soit suivi de l’écrasement des clés globales par les données du profil suivant.
+
 ## V17.190.0 — conservation locale indépendante des profils
 
 - Chaque profil quitté dispose désormais d’un cache local dédié, indexé par son identifiant et distinct des clés de progression du profil actif.
