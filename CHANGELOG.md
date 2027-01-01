@@ -1,3 +1,10 @@
+## V17.192.0 — actualisation du cache des profils inactifs après synchronisation cloud
+
+- Après une fusion et une écriture Supabase réussies, les données d’un profil qui n’est plus actif sont désormais réécrites dans son cache local indépendant.
+- Cela évite qu’un rechargement hors connexion restaure une ancienne copie locale alors qu’une synchronisation cloud récente avait déjà enrichi ou fusionné les données de ce profil.
+- Pour le profil actif, les clés locales historiques restent mises à jour comme auparavant ; le cache inactif n’est écrit qu’après confirmation de la sauvegarde cloud.
+- Si l’écriture du cache échoue (quota ou stockage indisponible), la sauvegarde cloud reste acquise et un avertissement est journalisé ; aucune progression cloud n’est annulée.
+
 ## V17.191.0 — protection contre la perte de données lors d’un changement de profil
 
 - Le changement de profil est désormais annulé si l’enregistrement du profil courant dans son cache local indépendant échoue.

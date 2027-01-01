@@ -1,5 +1,5 @@
-# Cap CE1D 2027 — V17.191.0
-Cette version sécurise le changement de profil : si la sauvegarde locale indépendante du profil courant échoue (quota ou stockage indisponible), le changement est annulé afin de ne pas écraser les seules données encore présentes dans les clés locales actives.
+# Cap CE1D 2027 — V17.192.0
+Cette version actualise le cache local indépendant d’un profil inactif après une synchronisation Supabase réussie, afin qu’un rechargement hors connexion ne restaure pas une copie locale antérieure.
 Version V17.190.0. La correction IA reste la seule source de points pour les réponses construites ; l’auto-évaluation est informative. Cette version fiabilise la résolution des conflits de brouillons : une résolution explicite ne peut plus être annulée par une ancienne copie distante, tandis qu’une modification réellement postérieure reste détectée. Voir `CHANGELOG.md` pour le détail.
 
 ## V17.172.0 — fiabilisation du générateur de maths et restauration du visuel officiel
