@@ -1,3 +1,11 @@
+## V17.190.0 — conservation locale indépendante des profils
+
+- Chaque profil quitté dispose désormais d’un cache local dédié, indexé par son identifiant et distinct des clés de progression du profil actif.
+- Au démarrage, les caches valides des profils inactifs sont restaurés en mémoire avant la synchronisation, afin qu’un rechargement hors connexion ne les réduise pas à leurs seules métadonnées.
+- Lors d’un changement de profil, les données courantes sont d’abord capturées, puis mises en cache avant le chargement du profil suivant.
+- Le cache d’un profil est retiré uniquement après copie de ses données dans les clés locales actives ; les caches invalides sont ignorés et les erreurs de quota sont signalées sans interrompre l’application.
+- La suppression d’un profil retire également son cache local.
+
 ## V17.189.0 — priorité aux suppressions explicites de brouillons
 
 - Les marqueurs `deleted` ne sont plus traités comme une simple version concurrente d’un brouillon actif.

@@ -1,5 +1,5 @@
-# Cap CE1D 2027 — V17.189.0
- Cette version traite les marqueurs de suppression des brouillons comme des suppressions effectives lors de la fusion entre appareils.
+# Cap CE1D 2027 — V17.190.0
+ Cette version ajoute un cache local indépendant par profil élève : les progressions des profils inactifs sont conservées lors des changements de profil et restaurées après rechargement, y compris hors connexion. La synchronisation cloud existante reste inchangée.
 Version V17.189.0. La correction IA reste la seule source de points pour les réponses construites ; l’auto-évaluation est informative. Cette version fiabilise la résolution des conflits de brouillons : une résolution explicite ne peut plus être annulée par une ancienne copie distante, tandis qu’une modification réellement postérieure reste détectée. Voir `CHANGELOG.md` pour le détail.
 
 ## V17.172.0 — fiabilisation du générateur de maths et restauration du visuel officiel
