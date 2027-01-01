@@ -1,3 +1,10 @@
+## V17.189.0 — priorité aux suppressions explicites de brouillons
+
+- Les marqueurs `deleted` ne sont plus traités comme une simple version concurrente d’un brouillon actif.
+- Une suppression horodatée écarte les copies antérieures, évitant qu’une ancienne copie soit conservée comme alternative conflictuelle.
+- Un brouillon réellement recréé après la suppression reste admissible et peut redevenir actif.
+- La fusion répétée reste idempotente pour les marqueurs de suppression.
+
 ## V17.188.0 — vidage des modifications concurrentes lors de la synchronisation immédiate
 
 - Une synchronisation déclenchée en arrière-plan vérifie désormais si une nouvelle modification est arrivée pendant l’écriture Supabase.
