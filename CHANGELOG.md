@@ -1,3 +1,12 @@
+## V17.185.0 — respect des résolutions de conflits entre appareils
+
+- Une résolution explicite de brouillon est désormais horodatée comme une sauvegarde à part entière.
+- Lors d’une fusion, les anciennes copies et alternatives antérieures à cette résolution sont ignorées : elles ne peuvent plus réintroduire un conflit déjà tranché.
+- Une modification indépendante dont la date est postérieure à la résolution reste conservée et signalée comme un nouveau conflit.
+- Le marqueur de résolution est conservé dans les synchronisations successives pour rendre le comportement stable, quel que soit l’ordre d’arrivée des copies.
+- Validation automatisée : résolution conservée dans les deux ordres de fusion, anciennes alternatives écartées, modifications postérieures et modifications parallèles toujours détectées.
+- Aucun contenu pédagogique, barème, exercice, audio ou visuel officiel n’a été modifié.
+
 ## V17.184.0 — conservation des brouillons en cas de travail simultané
 
 - La fusion des brouillons d’exercices et d’examens conserve désormais la version la plus récente ainsi qu’une version alternative lorsqu’elles sont réellement différentes.
