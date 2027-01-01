@@ -1,3 +1,10 @@
+## V17.187.0 — sauvegarde immédiate lors du passage en arrière-plan
+
+- Une sauvegarde en attente n’attend plus uniquement le minuteur de 1,2 seconde lorsque l’application passe en arrière-plan ou que la page est masquée.
+- Le navigateur déclenche une tentative immédiate de synchronisation à `visibilitychange` et `pagehide`, ce qui réduit le risque de perdre la dernière modification si iOS suspend l’application.
+- Les tentatives sont dédupliquées et le marqueur de synchronisation en attente n’est effacé qu’après une écriture cloud réussie.
+- Cette sauvegarde reste une tentative au mieux : les navigateurs ne garantissent pas l’achèvement d’une requête réseau pendant `pagehide`.
+
 ## V17.186.0 — synchronisation des suppressions de brouillons d’exercices
 
 - La validation d’une tentative ne supprime plus silencieusement l’entrée du brouillon local.
